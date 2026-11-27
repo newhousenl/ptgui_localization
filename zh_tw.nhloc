@@ -4859,7 +4859,7 @@
 		{
 			"id": "err.need2imagesforstraighten",
 			"machinetranslated": true,
-			"txt": "至少需要2張影像才能拉直全景圖。要調整單個影像，請放置一些「@cptable.verticalline@」控制點並使用@panoeditor.menubar.edit.level@功能。"
+			"txt": "至少需要3張影像才能拉直全景圖。要調整由1或2張影像組成的全景圖，請放置一些「@cptable.verticalline@」控制點並使用@panoeditor.menubar.edit.level@功能。"
 		},
 		{
 			"id": "err.straightenfailed",

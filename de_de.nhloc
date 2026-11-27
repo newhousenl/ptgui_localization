@@ -4698,7 +4698,8 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"txt": "Mindestens 2 Bilder werden benötigt, um das Panorama zu begradigen. Um ein einzelnes Bild zu begradigen, platzieren Sie einige '@cptable.verticalline@' Kontrollpunkte und verwenden Sie die '@panoeditor.menubar.edit.level@' Funktion."
+			"machinetranslated": true,
+			"txt": "Mindestens 3 Bilder werden benötigt, um das Panorama zu begradigen. Um ein Panorama aus 1 oder 2 Bildern zu begradigen, platzieren Sie einige '@cptable.verticalline@' Kontrollpunkte und verwenden Sie die '@panoeditor.menubar.edit.level@' Funktion."
 		},
 		{
 			"id": "err.straightenfailed",

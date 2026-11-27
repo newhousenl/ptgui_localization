@@ -4685,7 +4685,8 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"txt": "Er zijn minimaal 2 afbeeldingen nodig om het panorama recht te trekken. Om een ​​enkele afbeelding te nivelleren, plaatst u enkele '@cptable.verticalline@' controlepunten en gebruikt u de @panoeditor.menubar.edit.level@-functie."
+			"machinetranslated": true,
+			"txt": "Er zijn minimaal 3 afbeeldingen nodig om het panorama recht te trekken. Om een panorama van 1 of 2 afbeeldingen te nivelleren, plaatst u enkele '@cptable.verticalline@' controlepunten en gebruikt u de @panoeditor.menubar.edit.level@-functie."
 		},
 		{
 			"id": "err.straightenfailed",

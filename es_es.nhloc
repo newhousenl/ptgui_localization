@@ -5687,7 +5687,7 @@
 		{
 			"id": "err.need2imagesforstraighten",
 			"machinetranslated": true,
-			"txt": "Se necesitan al menos 2 imágenes para enderezar el panorama. Para nivelar una sola imagen, coloque algunos puntos de control '@cptable.verticalline@' y use la función @panoeditor.menubar.edit.level@."
+			"txt": "Se necesitan al menos 3 imágenes para enderezar el panorama. Para nivelar un panorama de 1 o 2 imágenes, coloque algunos puntos de control '@cptable.verticalline@' y use la función @panoeditor.menubar.edit.level@."
 		},
 		{
 			"id": "err.straightenfailed",

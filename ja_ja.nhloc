@@ -4712,7 +4712,8 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"txt": "パノラマをまっすぐにするには、少なくとも2つの画像が必要です。 1枚の画像を水平にするには、いくつかの「@cptable.verticalline@」コントロールポイントを配置し、@panoeditor.menubar.edit.level@機能を使用します。"
+			"machinetranslated": true,
+			"txt": "パノラマをまっすぐにするには、少なくとも3つの画像が必要です。 1枚または2枚の画像のパノラマを水平にするには、いくつかの「@cptable.verticalline@」コントロールポイントを配置し、@panoeditor.menubar.edit.level@機能を使用します。"
 		},
 		{
 			"id": "err.straightenfailed",

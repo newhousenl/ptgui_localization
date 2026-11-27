@@ -5891,7 +5891,7 @@
 		{
 			"id": "err.need2imagesforstraighten",
 			"machinetranslated": true,
-			"txt": "Для того, чтобы выровнять панораму, требуется как минимум 2 изображения. Для выравнивания одного изображения поместите несколько контрольных точек «@cptable.verticalline@» и используйте функцию @panoeditor.menubar.edit.level@."
+			"txt": "Для того, чтобы выровнять панораму, требуется как минимум 3 изображения. Для выравнивания панорамы из 1 или 2 изображений поместите несколько контрольных точек «@cptable.verticalline@» и используйте функцию @panoeditor.menubar.edit.level@."
 		},
 		{
 			"id": "err.straightenfailed",

@@ -4740,7 +4740,8 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"txt": "K vyrovnání panoramatu je zapotřebí alespoň 2 snímky. Chcete-li vyrovnat jeden snímek, umístěte několik ovládacích bodů \"@cptable.verticalline@\" a použijte funkci @panoeditor.menubar.edit.level@."
+			"machinetranslated": true,
+			"txt": "K vyrovnání panoramatu jsou zapotřebí alespoň 3 snímky. Chcete-li vyrovnat panorama z 1 nebo 2 snímků, umístěte několik ovládacích bodů \"@cptable.verticalline@\" a použijte funkci @panoeditor.menubar.edit.level@."
 		},
 		{
 			"id": "err.straightenfailed",

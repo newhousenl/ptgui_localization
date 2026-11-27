@@ -5819,7 +5819,7 @@
 		{
 			"id": "err.need2imagesforstraighten",
 			"machinetranslated": true,
-			"txt": "Au moins 2 images sont nécessaires pour redresser le panorama. Pour niveler une seule image, placez quelques points de contrôle '@cptable.verticalline@' et utilisez la fonction @panoeditor.menubar.edit.level@."
+			"txt": "Au moins 3 images sont nécessaires pour redresser le panorama. Pour niveler un panorama de 1 ou 2 images, placez quelques points de contrôle '@cptable.verticalline@' et utilisez la fonction @panoeditor.menubar.edit.level@."
 		},
 		{
 			"id": "err.straightenfailed",

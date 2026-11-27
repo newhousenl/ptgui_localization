@@ -4861,7 +4861,7 @@
 },
 {
     "id": "err.need2imagesforstraighten",
-    "txt": "At least 2 images are needed in order to straighten the panorama. To level a single image, place a few '@cptable.verticalline@' control points and use the @panoeditor.menubar.edit.level@ function."
+    "txt": "At least 3 images are needed in order to straighten the panorama. To level a panorama of 1 or 2 images, place a few '@cptable.verticalline@' control points and use the @panoeditor.menubar.edit.level@ function."
 },
 {
     "id": "err.straightenfailed",

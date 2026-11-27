@@ -4738,7 +4738,8 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"txt": "Sono necessarie almeno 2 immagini per raddrizzare il panorama. Per livellare una singola immagine, inserire alcuni punti di controllo di tipo '@cptable.verticalline@' e usare la funzione @panoeditor.menubar.edit.level@."
+			"machinetranslated": true,
+			"txt": "Sono necessarie almeno 3 immagini per raddrizzare il panorama. Per livellare un panorama di 1 o 2 immagini, inserire alcuni punti di controllo di tipo '@cptable.verticalline@' e usare la funzione @panoeditor.menubar.edit.level@."
 		},
 		{
 			"id": "err.straightenfailed",

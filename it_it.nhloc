@@ -6487,7 +6487,8 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"txt": "Immagini bracketing"
+			"machinetranslated": true,
+			"txt": "immagini in bracketing"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",

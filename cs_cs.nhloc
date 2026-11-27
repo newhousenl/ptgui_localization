@@ -6483,27 +6483,33 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
-			"txt": "Skupiny odkazů:"
+			"machinetranslated": true,
+			"txt": "Propojit skupiny po:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"txt": "snímky v závorkách"
+			"machinetranslated": true,
+			"txt": "snímcích expoziční řady"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
-			"txt": "Projekt obsahuje pouze obrázky %0."
+			"machinetranslated": true,
+			"txt": "Projekt obsahuje pouze %0 snímků."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
-			"txt": "Projekt obsahuje obrázky %0, což není násobek %1."
+			"machinetranslated": true,
+			"txt": "Projekt obsahuje %0 snímků, což není násobek %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
-			"txt": "Projekt bude mít jednu sadu obrázků %0."
+			"machinetranslated": true,
+			"txt": "Projekt bude mít jednu sadu po %0 snímcích."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
-			"txt": "Projekt bude mít %0 sady obrázků %1."
+			"machinetranslated": true,
+			"txt": "Projekt bude mít %0 sad po %1 snímcích."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
@@ -8150,7 +8156,8 @@
 		},
 		{
 			"id": "batchbuilder.browsesavetobatchlist",
-			"helptext": "Vyberte název souboru pro uložení seznamu dávkového zpracování na."
+			"machinetranslated": true,
+			"helptext": "Vyberte název souboru pro uložení seznamu dávkového zpracování."
 		},
 		{
 			"id": "batchbuilder.generate",

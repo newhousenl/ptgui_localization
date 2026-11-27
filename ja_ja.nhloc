@@ -6713,32 +6713,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "次のリンク グループ:"
+			"txt": "リンクするグループ:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "括弧付き画像"
+			"txt": "枚のブラケット撮影画像"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "プロジェクトには %0 イメージのみが含まれています。"
+			"txt": "プロジェクトには %0 枚の画像しか含まれていません。"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "プロジェクトには %0 イメージが含まれていますが、これは %1 の倍数ではありません。"
+			"txt": "プロジェクトには %0 枚の画像が含まれていますが、これは %1 の倍数ではありません。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "プロジェクトには、%0 イメージのセットが 1 つ含まれます。"
+			"txt": "プロジェクトには %0 枚の画像のセットが 1 つ含まれます。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "プロジェクトには、%1 イメージの %0 セットが含まれます。"
+			"txt": "プロジェクトには %1 枚の画像のセットが %0 個含まれます。"
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
@@ -8155,7 +8155,8 @@
 		},
 		{
 			"id": "batchbuilder.templatefilename",
-			"helptext": "使用するテンプレートのファイル名。 「Browse」をクリックして選択します。 "
+			"machinetranslated": true,
+			"helptext": "使用するテンプレートのファイル名。「@browse@」をクリックして選択します。"
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",

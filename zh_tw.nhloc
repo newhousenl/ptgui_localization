@@ -7139,32 +7139,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "連結組："
+			"txt": "連結每組："
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "括號內的圖像"
+			"txt": "張包圍曝光影像"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "此項目僅包含 %0 影像。"
+			"txt": "此專案僅包含 %0 張影像。"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "此專案包含 %0 影像，該影像不是 %1 的倍數。"
+			"txt": "此專案包含 %0 張影像，該數量不是 %1 的倍數。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "該專案將有一組 %0 影像。"
+			"txt": "該專案將有一組 %0 張影像。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "該專案將具有 %0 組 %1 影像。"
+			"txt": "該專案將有 %0 組，每組 %1 張影像。"
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",

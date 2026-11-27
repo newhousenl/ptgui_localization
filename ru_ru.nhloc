@@ -1094,7 +1094,7 @@
 		{
 			"id": "batchlist",
 			"machinetranslated": true,
-			"txt": "Список партий"
+			"txt": "Пакетный список"
 		},
 		{
 			"id": "pressshiftforhelp",
@@ -1469,27 +1469,27 @@
 		{
 			"id": "batchstitcher.menubar.recentbatchlists",
 			"machinetranslated": true,
-			"txt": "Последние списки партий"
+			"txt": "Последние пакетные списки"
 		},
 		{
 			"id": "batchstitcher.menubar.savebatchlist",
 			"machinetranslated": true,
-			"txt": "Сохранить список партий"
+			"txt": "Сохранить пакетный список"
 		},
 		{
 			"id": "batchstitcher.menubar.savebatchlistas",
 			"machinetranslated": true,
-			"txt": "Сохранить список партий как"
+			"txt": "Сохранить пакетный список как"
 		},
 		{
 			"id": "batchstitcher.menubar.autosavebatchlist",
 			"machinetranslated": true,
-			"txt": "Автоматическое сохранение списка партий"
+			"txt": "Автоматическое сохранение пакетного списка"
 		},
 		{
 			"id": "batchstitcher.menubar.closebatchlist",
 			"machinetranslated": true,
-			"txt": "Закрыть список партий"
+			"txt": "Закрыть пакетный список"
 		},
 		{
 			"id": "batchstitcher.menubar.closebatchstitcherwhenfinished",
@@ -3578,7 +3578,7 @@
 		{
 			"id": "options.autoaddrelatedimages.enabled",
 			"machinetranslated": true,
-			"txt": "При добавлении одного изображения предлагайте добавить другие изображения, сделанные в одно и то же время"
+			"txt": "При добавлении одного изображения предлагать добавить другие изображения, снятые примерно в то же время"
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
@@ -3588,7 +3588,7 @@
 		{
 			"id": "options.autoaddrelatedimages.secondsbetweenshots",
 			"machinetranslated": true,
-			"txt": "секунд между выстрелами"
+			"txt": "секунд между снимками"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",
@@ -4472,7 +4472,7 @@
 		{
 			"id": "batchbuilder.savetobatchlist",
 			"machinetranslated": true,
-			"txt": "Сохранить в список партий:"
+			"txt": "Сохранить в пакетный список:"
 		},
 		{
 			"id": "batchbuilder.removeproject",
@@ -4522,7 +4522,7 @@
 		{
 			"id": "batchbuilder.batchlistof",
 			"machinetranslated": true,
-			"txt": "Список партий %0"
+			"txt": "Пакетный список %0"
 		},
 		{
 			"id": "batchbuilder.findingpanoramas",
@@ -4537,7 +4537,7 @@
 		{
 			"id": "batchbuilder.asksendtobatchstitcher",
 			"machinetranslated": true,
-			"txt": "Вы хотите отправить сгенерированный список партий в Batch Stitcher?"
+			"txt": "Вы хотите отправить сгенерированный пакетный список в Batch Stitcher?"
 		},
 		{
 			"id": "batchbuilder.or",
@@ -4548,7 +4548,7 @@
 			"id": "batchbuilder.helptext.appendbatchlist",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "Используйте @menubar.file@ | @batchstitcher.menubar.appendbatchlist@ для объединения двух списков партий. Проекты из выбранного списка партий будут добавлены к текущему активному списку партий."
+			"txt": "Используйте @menubar.file@ | @batchstitcher.menubar.appendbatchlist@ для объединения двух пакетных списков. Проекты из выбранного пакетного списка будут добавлены к текущему активному пакетному списку."
 		},
 		{
 			"id": "batchbuilder.newemptyproject",
@@ -4668,7 +4668,7 @@
 		{
 			"id": "batchstitcher.nocpsfoundwarning",
 			"machinetranslated": true,
-			"txt": "Не удалось найти контрольные точки для всех изображений; результирующая панорама содержит неравномерные изображения. Пожалуйста, откройте проект в PTGui, чтобы добавить отсутствующие контрольные точки."
+			"txt": "Не удалось найти контрольные точки для всех изображений; результирующая панорама содержит невыровненные изображения. Пожалуйста, откройте проект в PTGui, чтобы добавить отсутствующие контрольные точки."
 		},
 		{
 			"id": "batchstitcher.notalignedwarning",
@@ -4683,7 +4683,7 @@
 		{
 			"id": "batchstitcher.asksave",
 			"machinetranslated": true,
-			"txt": "Текущий список партий был изменен. Сохранить изменения в %0?"
+			"txt": "Текущий пакетный список был изменен. Сохранить изменения в %0?"
 		},
 		{
 			"id": "batchstitcher.errnoprojectfile",
@@ -4713,7 +4713,7 @@
 		{
 			"id": "batchstitcher.askmergebatchlist",
 			"machinetranslated": true,
-			"txt": "Текущий список пакетов еще не полностью обработан. Вы хотите закрыть текущий список партий и заменить его этим? Или должны быть добавлены проекты из этого списка партий в текущий список партий?"
+			"txt": "Текущий список пакетов еще не полностью обработан. Вы хотите закрыть текущий пакетный список и заменить его этим? Или должны быть добавлены проекты из этого пакетного списка в текущий пакетный список?"
 		},
 		{
 			"id": "blendplaneselector.heading",
@@ -8064,32 +8064,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "Связать группы:"
+			"txt": "Связать группы из:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "изображения в квадратных скобках"
+			"txt": "снимков брекетинга"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "Проект содержит только изображения %0."
+			"txt": "Изображений в проекте: всего %0."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "Проект содержит изображения %0, которые не кратны %1."
+			"txt": "Изображений в проекте: %0. Это число не кратно %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "В проекте будет один набор изображений %0."
+			"txt": "В проекте будет один набор. Изображений в наборе: %0."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "В проекте будут использоваться наборы изображений %0 из изображений %1."
+			"txt": "В проекте будет наборов: %0. Изображений в каждом наборе: %1."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
@@ -8256,17 +8256,17 @@
 		{
 			"id": "batchstitcher.menubar.closebatchlist",
 			"machinetranslated": true,
-			"helptext": "Закройте текущий список партий и очистите список проектов."
+			"helptext": "Закройте текущий пакетный список и очистите список проектов."
 		},
 		{
 			"id": "batchstitcher.menubar.autosavebatchlist",
 			"machinetranslated": true,
-			"helptext": "Автоматически сохранять текущий файл списка партий в актуальном состоянии."
+			"helptext": "Автоматически сохранять текущий файл пакетного списка в актуальном состоянии."
 		},
 		{
 			"id": "batchstitcher.menubar.savebatchlist",
 			"machinetranslated": true,
-			"helptext": "Сохраните текущий список проектов в списке партий."
+			"helptext": "Сохраните текущий список проектов в пакетном списке."
 		},
 		{
 			"id": "mainwindow.maskmenu.fill",
@@ -8411,7 +8411,7 @@
 		{
 			"id": "menubar.tools.openfolder.batchlistfolder",
 			"machinetranslated": true,
-			"helptext": "Откройте папку, в которой списки партий хранятся по умолчанию. Эта папка может быть сконфигурирована в @optionspreferences@ | @options.foldersandfileshtml@."
+			"helptext": "Откройте папку, в которой пакетные списки хранятся по умолчанию. Эта папка может быть сконфигурирована в @optionspreferences@ | @options.foldersandfileshtml@."
 		},
 		{
 			"id": "menubar.tools.openfolder.projectfolder",
@@ -10085,12 +10085,12 @@
 		{
 			"id": "batchbuilder.savetobatchlist",
 			"machinetranslated": true,
-			"helptext": "Сгенерированные проекты будут добавлены в список партий. Пакетный список может быть загружен в целом в пакетный сшиватель. Это будет сохранено в папке по умолчанию для пакетных списков."
+			"helptext": "Сгенерированные проекты будут добавлены в пакетный список. Пакетный список может быть загружен в целом в пакетный сшиватель. Это будет сохранено в папке по умолчанию для пакетных списков."
 		},
 		{
 			"id": "batchbuilder.browsesavetobatchlist",
 			"machinetranslated": true,
-			"helptext": "Выберите имя файла, чтобы сохранить список партий."
+			"helptext": "Выберите имя файла, чтобы сохранить пакетный список."
 		},
 		{
 			"id": "batchbuilder.generate",
@@ -10267,13 +10267,13 @@
 			"id": "batchstitcher.toolbar.openbatchlist",
 			"machinetranslated": true,
 			"label": "@batchstitcher.menubar.openbatchlist@",
-			"helptext": "Загрузите список партий. В списке партий хранится список заданий с полным статусом Done / Not Done для каждого задания."
+			"helptext": "Загрузите пакетный список. В пакетном списке хранится список заданий с полным статусом Done / Not Done для каждого задания."
 		},
 		{
 			"id": "batchstitcher.toolbar.savebatchlist",
 			"machinetranslated": true,
-			"label": "Сохранить в список партий",
-			"helptext": "Сохраните текущее состояние очереди в списке партий. Использование Batch Lists позволяет вам закрыть Batch Stitcher и продолжить работу с того места, где вы остановились."
+			"label": "Сохранить в пакетный список",
+			"helptext": "Сохраните текущее состояние очереди в пакетном списке. Использование Batch Lists позволяет вам закрыть Batch Stitcher и продолжить работу с того места, где вы остановились."
 		},
 		{
 			"id": "batchstitcher.toolbar.start",
@@ -10488,7 +10488,7 @@
 		{
 			"id": "options.foldersandfiles.batchlistfolder",
 			"machinetranslated": true,
-			"helptext": "Место по умолчанию для хранения списков партий. Хотя списки партий могут быть сохранены в любой папке, файлы в папке по умолчанию можно получить быстро. Для получения дополнительной информации о списках партий откройте Batch Stitcher и выберите @help@."
+			"helptext": "Место по умолчанию для хранения пакетных списков. Хотя пакетные списки могут быть сохранены в любой папке, файлы в папке по умолчанию можно получить быстро. Для получения дополнительной информации о пакетных списках откройте Batch Stitcher и выберите @help@."
 		},
 		{
 			"id": "options.foldersandfiles.tempfolder",
@@ -11214,7 +11214,7 @@
 		{
 			"id": "batchstitcher",
 			"machinetranslated": true,
-			"helptext": "<b>@batchstitcher@</b><br><br>Сшивание больших панорам может занять довольно много времени. Batch Stitcher позволяет вам подготовить несколько проектов и сшить их в пакетном режиме. Проекты помещаются в очередь на пакетный сшиватель с помощью кнопки «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» на вкладке @mainwindow.tabs.createpanorama@ и через @menubar.project.sendtemporarycopytobatchstitcher@ в меню @menubar.project@. Вы также можете запустить пакетный сшиватель с помощью @menubar.tools@ | @batchstitcher@ и добавить проекты в очередь вручную.<br><br><b>Использование Batch Stitcher</b><br><br>Основная часть Batch Stitcher (непосредственно под панелью инструментов) - это очередь заданий. В нем перечислены рабочие задания и готовые задания. Успешно завершенные работы обозначены зеленой галочкой с правой стороны. Любые задания, прерванные с ошибкой, обозначаются красным восклицательным знаком; сообщение об ошибке отображается на панели журнала внизу. Если задание в настоящее время обрабатывается, отображается индикатор выполнения.<br><br>Задания можно добавить с помощью @menubar.file@ | @batchstitcher.menubar.addprojects@, используя кнопку @batchstitcher.menubar.addprojects@ на панели инструментов или перетащив файл .pts в окно Batch Stitcher. Рабочие места также будут добавлены при выполнении «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» из главного окна. Один или несколько проектов можно выбрать, перетаскивая мышью. Выбранные проекты можно удалить с помощью клавиши Del. Список проектов можно переупорядочить, перетащив заголовок строки (слева) вверх или вниз.<br><br>Щелкните правой кнопкой мыши <optional platform='mac'>(или Ctrl + клик)</optional> в списке для контекстного меню. Используйте «@batchstitcher.contextmenu.markasdone@» и «@batchstitcher.contextmenu.markasnotdone@» для изменения статуса проекта. Если проект отмечен как «@batchstitcher.contextmenu.deletewhendone@», соответствующий файл проекта (.pts) будет удален после завершения (конечно, сгенерированная панорама будет сохранена). Это используется @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@.<br><br>Batch Stitcher можно запустить и остановить через меню @batchstitcher.menubar.process@ и с помощью кнопок на панели инструментов. Дважды щелкните по заданию (или нажмите клавишу Enter), чтобы открыть проект в новом окне PTGui. <optional product='pro'><br><br><b>Настройки проекта Batch Stitcher</b><br><br>Batch Stitcher может не только сшивать панорамы, но и создавать контрольные точки и выравнивать изображения. Поведение контролируется настройками @mainwindow.projectsettings.batchstitcheractions@ на вкладке @mainwindow.tabs.projectsettings@ проекта: Если выбран <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> , пакетный сшиватель будет генерировать контрольные точки и настроить панораму. Если выбран <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> , пакетный сшиватель будет <b>вышивать</b> панораму.</optional><br><br><b>Списки партий</b><br><br>В списке партий хранится список заданий с полным статусом Done / Not Done для каждого задания. Использование Batch Lists позволяет вам закрыть пакетный файл и продолжить работу с того места, где вы остановились. Пакетный стикер не может возобновить частично завершенные задания (вам нужно перезапустить всю работу), но он запомнит, какие проекты в списке партий уже завершены, а какие нет.<br><br>Создайте пакетный список, загрузив одно или несколько заданий в Batch Stitcher и выбрав @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Существующие списки партий можно открыть с помощью @batchstitcher.menubar.openbatchlist@ или @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>Средство Пакетная сборка (см. Ниже) также создает списки партий, которые могут быть загружены в Batch Stitcher.</optional><br><br>В любой момент может быть активен только один пакетный список. Когда активен список партий и выбран «@batchstitcher.menubar.autosavebatchlist@», любые изменения в списке проектов (например, когда проект завершен или когда проект добавлен в список) немедленно сохраняются в списке партий. Если список партий очень большой (тысячи проектов или более), сохранение списка партий при каждом изменении займет значительное количество времени. В этом случае лучше отключить «@batchstitcher.menubar.autosavebatchlist@» и вручную делать @batchstitcher.menubar.savebatchlist@ для записи измененного списка партий на диск каждый раз в то время.<br><br>@batchbuilder.helptext.appendbatchlist@ <optional product='pro'><br><br><b>Пакетная сборка</b><br><br>Комбинация Batch Stitcher и Пакетная сборка делает PTGui Pro мощным инструментом для быстрого выравнивания и сшивания сотен панорам почти полностью автоматически. Для получения дополнительной информации сделайте @menubar.tools@ | @batchbuilder@ и нажмите кнопку @help@.</optional>"
+			"helptext": "<b>@batchstitcher@</b><br><br>Сшивание больших панорам может занять довольно много времени. Batch Stitcher позволяет вам подготовить несколько проектов и сшить их в пакетном режиме. Проекты помещаются в очередь на пакетный сшиватель с помощью кнопки «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» на вкладке @mainwindow.tabs.createpanorama@ и через @menubar.project.sendtemporarycopytobatchstitcher@ в меню @menubar.project@. Вы также можете запустить пакетный сшиватель с помощью @menubar.tools@ | @batchstitcher@ и добавить проекты в очередь вручную.<br><br><b>Использование Batch Stitcher</b><br><br>Основная часть Batch Stitcher (непосредственно под панелью инструментов) - это очередь заданий. В нем перечислены рабочие задания и готовые задания. Успешно завершенные работы обозначены зеленой галочкой с правой стороны. Любые задания, прерванные с ошибкой, обозначаются красным восклицательным знаком; сообщение об ошибке отображается на панели журнала внизу. Если задание в настоящее время обрабатывается, отображается индикатор выполнения.<br><br>Задания можно добавить с помощью @menubar.file@ | @batchstitcher.menubar.addprojects@, используя кнопку @batchstitcher.menubar.addprojects@ на панели инструментов или перетащив файл .pts в окно Batch Stitcher. Рабочие места также будут добавлены при выполнении «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» из главного окна. Один или несколько проектов можно выбрать, перетаскивая мышью. Выбранные проекты можно удалить с помощью клавиши Del. Список проектов можно переупорядочить, перетащив заголовок строки (слева) вверх или вниз.<br><br>Щелкните правой кнопкой мыши <optional platform='mac'>(или Ctrl + клик)</optional> в списке для контекстного меню. Используйте «@batchstitcher.contextmenu.markasdone@» и «@batchstitcher.contextmenu.markasnotdone@» для изменения статуса проекта. Если проект отмечен как «@batchstitcher.contextmenu.deletewhendone@», соответствующий файл проекта (.pts) будет удален после завершения (конечно, сгенерированная панорама будет сохранена). Это используется @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@.<br><br>Batch Stitcher можно запустить и остановить через меню @batchstitcher.menubar.process@ и с помощью кнопок на панели инструментов. Дважды щелкните по заданию (или нажмите клавишу Enter), чтобы открыть проект в новом окне PTGui. <optional product='pro'><br><br><b>Настройки проекта Batch Stitcher</b><br><br>Batch Stitcher может не только сшивать панорамы, но и создавать контрольные точки и выравнивать изображения. Поведение контролируется настройками @mainwindow.projectsettings.batchstitcheractions@ на вкладке @mainwindow.tabs.projectsettings@ проекта: Если выбран <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> , пакетный сшиватель будет генерировать контрольные точки и настроить панораму. Если выбран <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> , пакетный сшиватель будет <b>вышивать</b> панораму.</optional><br><br><b>Пакетные списки</b><br><br>В пакетном списке хранится список заданий с полным статусом Done / Not Done для каждого задания. Использование Batch Lists позволяет вам закрыть пакетный файл и продолжить работу с того места, где вы остановились. Пакетный стикер не может возобновить частично завершенные задания (вам нужно перезапустить всю работу), но он запомнит, какие проекты в пакетном списке уже завершены, а какие нет.<br><br>Создайте пакетный список, загрузив одно или несколько заданий в Batch Stitcher и выбрав @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Существующие пакетные списки можно открыть с помощью @batchstitcher.menubar.openbatchlist@ или @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>Средство Пакетная сборка (см. Ниже) также создает пакетные списки, которые могут быть загружены в Batch Stitcher.</optional><br><br>В любой момент может быть активен только один пакетный список. Когда активен пакетный список и выбран «@batchstitcher.menubar.autosavebatchlist@», любые изменения в списке проектов (например, когда проект завершен или когда проект добавлен в список) немедленно сохраняются в пакетном списке. Если пакетный список очень большой (тысячи проектов или более), сохранение пакетного списка при каждом изменении займет значительное количество времени. В этом случае лучше отключить «@batchstitcher.menubar.autosavebatchlist@» и вручную делать @batchstitcher.menubar.savebatchlist@ для записи измененного пакетного списка на диск каждый раз в то время.<br><br>@batchbuilder.helptext.appendbatchlist@ <optional product='pro'><br><br><b>Пакетная сборка</b><br><br>Комбинация Batch Stitcher и Пакетная сборка делает PTGui Pro мощным инструментом для быстрого выравнивания и сшивания сотен панорам почти полностью автоматически. Для получения дополнительной информации сделайте @menubar.tools@ | @batchbuilder@ и нажмите кнопку @help@.</optional>"
 		},
 		{
 			"id": "aligntogrid",

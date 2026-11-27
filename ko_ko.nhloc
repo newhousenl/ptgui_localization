@@ -4904,7 +4904,7 @@
 			"id": "cpassistant.multiplepairstoofewcontrolpointstxt",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "다음 이미지 쌍은 겹치고 4개의 컨트롤 포인트 수보다 적습니다.<br>%0<br>"
+			"txt": "다음 이미지 쌍은 겹치지만 컨트롤 포인트가 4개 미만입니다.<br>%0<br>"
 		},
 		{
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
@@ -8085,32 +8085,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "링크 그룹:"
+			"txt": "그룹으로 연결:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "괄호로 묶인 이미지"
+			"txt": "장의 브라케팅 이미지"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "프로젝트에는 %0 이미지만 포함되어 있습니다."
+			"txt": "프로젝트에는 이미지가 %0개만 포함되어 있습니다."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "프로젝트에 %1의 배수가 아닌 %0 이미지가 포함되어 있습니다."
+			"txt": "프로젝트에 이미지가 %0개 있으며, 이는 %1의 배수가 아닙니다."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "프로젝트에는 %0 이미지 세트 하나가 포함됩니다."
+			"txt": "프로젝트에는 이미지 %0개로 된 세트 하나가 포함됩니다."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "프로젝트에는 %1 이미지의 %0 세트가 포함됩니다."
+			"txt": "프로젝트에는 이미지 %1개로 된 세트가 %0개 포함됩니다."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",

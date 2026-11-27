@@ -3538,7 +3538,7 @@
 		{
 			"id": "options.autoaddrelatedimages.enabled",
 			"machinetranslated": true,
-			"txt": "Ao adicionar uma imagem, sugira adicionar outras imagens ao mesmo tempo"
+			"txt": "Ao adicionar uma imagem, sugerir a adição de outras imagens tiradas aproximadamente ao mesmo tempo"
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
@@ -3548,7 +3548,7 @@
 		{
 			"id": "options.autoaddrelatedimages.secondsbetweenshots",
 			"machinetranslated": true,
-			"txt": "segundos entre tiros"
+			"txt": "segundos entre fotografias"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",
@@ -8075,32 +8075,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "Grupos de links de:"
+			"txt": "Ligar grupos de:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "imagens entre colchetes"
+			"txt": "imagens com bracketing"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "O projeto contém apenas imagens %0."
+			"txt": "O projeto contém apenas %0 imagens."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "O projeto contém imagens %0, que não são múltiplas de %1."
+			"txt": "O projeto contém %0 imagens, o que não é um múltiplo de %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "O projeto terá um conjunto de imagens %0."
+			"txt": "O projeto terá um conjunto de %0 imagens."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "O projeto terá conjuntos %0 de imagens %1."
+			"txt": "O projeto terá %0 conjuntos de %1 imagens."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",

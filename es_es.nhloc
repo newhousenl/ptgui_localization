@@ -1072,7 +1072,7 @@
 		},
 		{
 			"id": "batchstitcher",
-			"txt": "Cocido por lotes"
+			"txt": "Stitcher por lotes"
 		},
 		{
 			"id": "batchlist",
@@ -2216,7 +2216,7 @@
 		{
 			"id": "mainwindow.projectsettings.batchstitcheractions.subheading",
 			"machinetranslated": true,
-			"txt": "Cuando este proyecto se carga en Sticher por lotes, o cuando se usa como plantilla en el Batch Builder:"
+			"txt": "Cuando este proyecto se carga en Stitcher por lotes, o cuando se usa como plantilla en el Batch Builder:"
 		},
 		{
 			"id": "mainwindow.projectsettings.batchstitcheractions.align",
@@ -2963,7 +2963,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.saveandsendtobatchstitcher",
 			"machinetranslated": true,
-			"txt": "Guardar y enviar a Sticher por lotes"
+			"txt": "Guardar y enviar a Stitcher por lotes"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendusing",
@@ -3475,17 +3475,17 @@
 		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
-			"txt": "Después de enviar proyectos a Sticher por lotes:"
+			"txt": "Después de enviar proyectos a Stitcher por lotes:"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone.yes",
 			"machinetranslated": true,
-			"txt": "Cerrar el Lote Stitcher cuando haya terminado"
+			"txt": "Cerrar el Stitcher por lotes cuando haya terminado"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone.no",
 			"machinetranslated": true,
-			"txt": "Deje abierto el Lote Stitcher"
+			"txt": "Deje abierto el Stitcher por lotes"
 		},
 		{
 			"id": "options.showintaskbar",
@@ -4392,7 +4392,7 @@
 		{
 			"id": "batchbuilder.asksendtobatchstitcher",
 			"machinetranslated": true,
-			"txt": "¿Desea enviar la lista de lotes generados a Sticher por lotes ahora?"
+			"txt": "¿Desea enviar la lista de lotes generados a Stitcher por lotes ahora?"
 		},
 		{
 			"id": "batchbuilder.or",
@@ -4507,7 +4507,7 @@
 		{
 			"id": "batchstitcher.nocpsfoundwarning",
 			"machinetranslated": true,
-			"txt": "No se pudieron encontrar puntos de control para todas las imágenes; El panorama resultante contiene imágenes no alineadas. Abra el proyecto en PTGui para agregar los puntos de control que faltan."
+			"txt": "No se pudieron encontrar puntos de control para todas las imágenes; el panorama resultante contiene imágenes no alineadas. Abra el proyecto en PTGui para agregar los puntos de control que faltan."
 		},
 		{
 			"id": "batchstitcher.notalignedwarning",
@@ -5741,7 +5741,7 @@
 		},
 		{
 			"id": "warn.tempcopytobatchstitcherwillnotsavegeneratecps",
-			"txt": "Para el proyecto actual, el Cocido por lotes está configurado para generar puntos de control. Está enviando una copia temporal del proyecto actual a cocido por lotes; el proyecto temporal se eliminará al finalizar y los puntos de control generados se perderán. Se recomienda elegir '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' en su lugar.\n\n¿Continuar de todas maneras?"
+			"txt": "Para el proyecto actual, el Stitcher por lotes está configurado para generar puntos de control. Está enviando una copia temporal del proyecto actual a Stitcher por lotes; el proyecto temporal se eliminará al finalizar y los puntos de control generados se perderán. Se recomienda elegir '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' en su lugar.\n\n¿Continuar de todas maneras?"
 		},
 		{
 			"id": "txt.savingproject",
@@ -5840,7 +5840,7 @@
 		{
 			"id": "warn.saveandsendtobatchstitcher.projectwillbeclosed",
 			"machinetranslated": true,
-			"txt": "Para este proyecto, el Sticher por lotes está configurado para generar puntos de control y alinear las imágenes. Después de la alineación, los resultados se volverán a escribir en el archivo de proyecto actual. Para evitar modificaciones simultáneas en el mismo archivo de proyecto, el proyecto en esta ventana se cerrará.\n\nSi no desea que el Sticher por lotes genere puntos de control y modifique el archivo del proyecto, presione @cancel@ ahora y cambie la configuración en @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@.\n\nO presione @ok@ para enviar el proyecto a Sticher por lotes; se cargará un nuevo proyecto vacío en esta ventana."
+			"txt": "Para este proyecto, el Stitcher por lotes está configurado para generar puntos de control y alinear las imágenes. Después de la alineación, los resultados se volverán a escribir en el archivo de proyecto actual. Para evitar modificaciones simultáneas en el mismo archivo de proyecto, el proyecto en esta ventana se cerrará.\n\nSi no desea que el Stitcher por lotes genere puntos de control y modifique el archivo del proyecto, presione @cancel@ ahora y cambie la configuración en @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@.\n\nO presione @ok@ para enviar el proyecto a Stitcher por lotes; se cargará un nuevo proyecto vacío en esta ventana."
 		},
 		{
 			"id": "err.nothingtooptimize",
@@ -7981,32 +7981,32 @@
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
 			"machinetranslated": true,
-			"txt": "Grupos de enlaces de:"
+			"txt": "Vincular grupos de:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "Imágenes de corchetes"
+			"txt": "imágenes con horquillado"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "El proyecto sólo contiene imágenes %0."
+			"txt": "El proyecto solo contiene %0 imágenes."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "El proyecto contiene imágenes %0, que no son múltiplos de %1."
+			"txt": "El proyecto contiene %0 imágenes, que no es un múltiplo de %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "El proyecto tendrá un conjunto de imágenes %0."
+			"txt": "El proyecto tendrá un conjunto de %0 imágenes."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "El proyecto tendrá conjuntos %0 de imágenes %1."
+			"txt": "El proyecto tendrá %0 conjuntos de %1 imágenes."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
@@ -8313,7 +8313,7 @@
 		{
 			"id": "batchstitcher",
 			"machinetranslated": true,
-			"helptext": "El Sticher por lotes se puede utilizar para procesar varios proyectos en segundo plano."
+			"helptext": "El Stitcher por lotes se puede utilizar para procesar varios proyectos en segundo plano."
 		},
 		{
 			"id": "numericaltransform",
@@ -8363,7 +8363,7 @@
 		{
 			"id": "menubar.project.sendtemporarycopytobatchstitcher",
 			"machinetranslated": true,
-			"helptext": "Envíe el proyecto actual a Sticher por lotes para su procesamiento. Se guarda una copia del proyecto actual en un nombre de archivo temporal, que se envía al agrupador por lotes."
+			"helptext": "Envíe el proyecto actual a Stitcher por lotes para su procesamiento. Se guarda una copia del proyecto actual en un nombre de archivo temporal, que se envía al agrupador por lotes."
 		},
 		{
 			"id": "menubar.project.preview",
@@ -9026,7 +9026,7 @@
 		{
 			"id": "projectsettingstab.alignimagesbehavior",
 			"machinetranslated": true,
-			"helptext": "Esta sección controla lo que sucede cuando se hace clic en '@alignimages@' en la pestaña @mainwindow.tabs.projectassistant@, o cuando se carga un proyecto en el Sticher por lotes y se habilita '@alignimages@' en @mainwindow.projectsettings.batchstitcheractions@ a continuación.",
+			"helptext": "Esta sección controla lo que sucede cuando se hace clic en '@alignimages@' en la pestaña @mainwindow.tabs.projectassistant@, o cuando se carga un proyecto en el Stitcher por lotes y se habilita '@alignimages@' en @mainwindow.projectsettings.batchstitcheractions@ a continuación.",
 			"morehelptext": "<br><br>'@alignimages@' realiza varios pasos para configurar el panorama: primero se generan los puntos de control, luego las imágenes se alinean según los puntos de control. Opcionalmente, el panorama se endereza y se elige una proyección adecuada según el campo de visión.<br><br>La personalización de este comportamiento puede ser útil en particular cuando se usan plantillas, o cuando se realiza '@alignimages@' como parte de la costura por lotes. Por ejemplo, la proyección deseada ya puede estar establecida en la plantilla y no debe cambiarse durante la costura por lotes."
 		},
 		{
@@ -9082,7 +9082,7 @@
 		{
 			"id": "projectsettingstab.batchstitcher.align",
 			"machinetranslated": true,
-			"helptext": "Si está habilitado, el Sticher por lotes ejecutará '@alignimages@' antes de coser el panorama.",
+			"helptext": "Si está habilitado, el Stitcher por lotes ejecutará '@alignimages@' antes de coser el panorama.",
 			"morehelptext": "<br><br>Si está habilitado, el agrupador de lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura arriba en @mainwindow.projectsettings.alignimagesbehavior@. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se coserá exactamente como está ahora.<br><br>Al crear plantillas para el procesamiento por lotes en Batch Builder, se debe tener cuidado de establecer esta casilla de verificación de manera adecuada. Esencialmente hay dos casos de uso diferentes para el generador de lotes:<br><br>1. Para coser muchos panoramas usando la misma configuración exacta, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todas las panorámicas tengan las mismas orientaciones de imagen. En este caso, se debe omitir '@alignimages@'.<br>2. o para unir automáticamente una serie de panoramas simplemente apuntando PTGui a una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre una cabeza de trípode panorámica.<br><br>En este último caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si la cabeza panorámica tiene clics, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, el PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse '@alignimages@' antes de la costura.<br><br>Esta casilla de verificación se borra automáticamente: después de ejecutar '@alignimages@', esta casilla de verificación se desactiva y el archivo de proyecto en el disco se actualiza con el panorama alineado. Esto evita que se ejecute '@alignimages@' más de una vez para el mismo proyecto."
 		},
 		{
@@ -9340,7 +9340,7 @@
 		{
 			"id": "createpanoramatab.saveandsendtobatchstitcher",
 			"machinetranslated": true,
-			"helptext": "Envíe el panorama a Sticher por lotes para procesarlo en segundo plano.",
+			"helptext": "Envíe el panorama a Stitcher por lotes para procesarlo en segundo plano.",
 			"morehelptext": "<br><br>Si se modifica el proyecto, el archivo del proyecto se guardará primero en el disco (como en @menubar.file@ | @menubar.file.saveproject@). Luego se abre el agrupador de lotes y el proyecto se agrega a la cola de procesamiento. <optional product='pro'><br><br>El agrupador de lotes puede configurarse para alinear el panorama (consulte @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@). Si este es el caso, el agrupador por lotes actualizará el proyecto en el disco después de que las imágenes se hayan alineado. Para evitar el riesgo de trabajar en diferentes versiones del mismo proyecto, el proyecto debe cerrarse en esta ventana después de iniciar el agrupador por lotes.</optional><br><br>Alternativamente, el proyecto puede enviarse al agrupador de lotes utilizando @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@. Este último guarda el proyecto con un nombre de archivo temporal único y lo envía al agrupador de lotes. Use esto si pretende enviar diferentes versiones del mismo proyecto al agrupador de lotes; @menubar.project.saveandsendtobatchstitcher@ usa el nombre de archivo actual del proyecto, por lo que las versiones anteriores del mismo proyecto se sobrescribirán."
 		},
 		{
@@ -9975,7 +9975,7 @@
 			"id": "batchbuilder.templatelist",
 			"machinetranslated": true,
 			"helptext": "Plantilla a utilizar para generar los archivos del proyecto.",
-			"morehelptext": "<br><br>Batch Builder genera proyectos al cargar primero un grupo de imágenes de origen y luego aplicar la plantilla seleccionada aquí. El proyecto resultante se guarda como un nuevo archivo de proyecto.<br><br>Todas las plantillas en la carpeta de plantillas por defecto se muestran en la lista. Adicionalmente se muestran las siguientes opciones:<br><br><b>@batchbuilder.newemptyproject@:</b> no aplicar ninguna plantilla. Esto da el mismo resultado que iniciar un nuevo proyecto y agregar las imágenes de origen. Cuando se envía a Sticher por lotes, se ejecutará '@alignimages@' y luego se coserá el panorama. Si se han cambiado los ajustes predeterminados utilizando @menubar.file@ | @menubar.file.makedefault@, se usarán los valores predeterminados modificados.<br><br><b>@batchbuilder.usecurrentastemplate@:</b> use el proyecto abierto actualmente y aplíquelo como plantilla después de agregar las imágenes de origen.<br><br><b>@menubar.file.applytemplate.other@:</b> seleccione un archivo de proyecto del disco para usarlo como plantilla."
+			"morehelptext": "<br><br>Batch Builder genera proyectos al cargar primero un grupo de imágenes de origen y luego aplicar la plantilla seleccionada aquí. El proyecto resultante se guarda como un nuevo archivo de proyecto.<br><br>Todas las plantillas en la carpeta de plantillas por defecto se muestran en la lista. Adicionalmente se muestran las siguientes opciones:<br><br><b>@batchbuilder.newemptyproject@:</b> no aplicar ninguna plantilla. Esto da el mismo resultado que iniciar un nuevo proyecto y agregar las imágenes de origen. Cuando se envía a Stitcher por lotes, se ejecutará '@alignimages@' y luego se coserá el panorama. Si se han cambiado los ajustes predeterminados utilizando @menubar.file@ | @menubar.file.makedefault@, se usarán los valores predeterminados modificados.<br><br><b>@batchbuilder.usecurrentastemplate@:</b> use el proyecto abierto actualmente y aplíquelo como plantilla después de agregar las imágenes de origen.<br><br><b>@menubar.file.applytemplate.other@:</b> seleccione un archivo de proyecto del disco para usarlo como plantilla."
 		},
 		{
 			"id": "batchbuilder.templatefilename",
@@ -9991,7 +9991,7 @@
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "Configure si el agrupador por lotes debe analizar y alinear las imágenes antes de coser.",
-			"morehelptext": "<br><br>Por defecto, esto corresponde a la configuración en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ en el proyecto de plantilla. Esta configuración se repite aquí y puede anularse porque es una fuente común de confusión.<br><br>El Sticher por lotes se puede configurar para ejecutar '@alignimages@' antes de coser el panorama. Si está habilitado, el agrupador por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura en la plantilla en @mainwindow.tabs.projectsettings@ - Alinear el comportamiento de las imágenes. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se coserá exactamente como en la plantilla, por lo que la plantilla debe contener imágenes correctamente alineadas.<br><br>Esencialmente hay dos casos de uso diferentes para el generador de lotes:<br><br>1. Para coser muchos panoramas usando la misma configuración exacta, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todas las panorámicas tengan las mismas orientaciones de imagen. En este caso, se debe omitir '@alignimages@'.<br><br>2. o para unir automáticamente una serie de panoramas simplemente apuntando PTGui a una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre una cabeza de trípode panorámica. En este caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si la cabeza panorámica tiene clics, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, el PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse '@alignimages@' antes de la costura."
+			"morehelptext": "<br><br>Por defecto, esto corresponde a la configuración en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ en el proyecto de plantilla. Esta configuración se repite aquí y puede anularse porque es una fuente común de confusión.<br><br>El Stitcher por lotes se puede configurar para ejecutar '@alignimages@' antes de coser el panorama. Si está habilitado, el agrupador por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura en la plantilla en @mainwindow.tabs.projectsettings@ - Alinear el comportamiento de las imágenes. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se coserá exactamente como en la plantilla, por lo que la plantilla debe contener imágenes correctamente alineadas.<br><br>Esencialmente hay dos casos de uso diferentes para el generador de lotes:<br><br>1. Para coser muchos panoramas usando la misma configuración exacta, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todas las panorámicas tengan las mismas orientaciones de imagen. En este caso, se debe omitir '@alignimages@'.<br><br>2. o para unir automáticamente una serie de panoramas simplemente apuntando PTGui a una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre una cabeza de trípode panorámica. En este caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si la cabeza panorámica tiene clics, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, el PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse '@alignimages@' antes de la costura."
 		},
 		{
 			"id": "batchbuilder.savetobatchlist",
@@ -10190,13 +10190,13 @@
 			"id": "batchstitcher.toolbar.start",
 			"machinetranslated": true,
 			"label": "correr",
-			"helptext": "Continuar el procesamiento. El Sticher por lotes comenzará a procesar el primer trabajo sin terminar en la cola."
+			"helptext": "Continuar el procesamiento. El Stitcher por lotes comenzará a procesar el primer trabajo sin terminar en la cola."
 		},
 		{
 			"id": "batchstitcher.toolbar.stop",
 			"machinetranslated": true,
 			"label": "Detener",
-			"helptext": "Dejar de procesar Sticher por lotes abortará el procesamiento del trabajo actual (si existe)."
+			"helptext": "Dejar de procesar Stitcher por lotes abortará el procesamiento del trabajo actual (si existe)."
 		},
 		{
 			"id": "batchstitcher.toolbar.help",
@@ -10367,7 +10367,7 @@
 		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
-			"helptext": "Configura si se debe iniciar el Sticher por lotes con el indicador '@batchstitcher.menubar.closebatchstitcherwhenfinished@' seleccionado. Solo se aplica cuando BCD Stitcher se inicia con @mainwindow.createpanoramatab.saveandsendtobatchstitcher@ (en la pestaña @mainwindow.tabs.createpanorama@) o @menubar.project.sendtemporarycopytobatchstitcher@ (en el menú @menubar.project@)."
+			"helptext": "Configura si se debe iniciar el Stitcher por lotes con el indicador '@batchstitcher.menubar.closebatchstitcherwhenfinished@' seleccionado. Solo se aplica cuando BCD Stitcher se inicia con @mainwindow.createpanoramatab.saveandsendtobatchstitcher@ (en la pestaña @mainwindow.tabs.createpanorama@) o @menubar.project.sendtemporarycopytobatchstitcher@ (en el menú @menubar.project@)."
 		},
 		{
 			"id": "options.showintaskbar",
@@ -10399,7 +10399,7 @@
 		{
 			"id": "options.foldersandfiles.batchlistfolder",
 			"machinetranslated": true,
-			"helptext": "El lugar predeterminado para almacenar listas de lotes. Aunque las listas de lotes se pueden almacenar en cualquier carpeta, se puede acceder rápidamente a los archivos de la carpeta predeterminada. Para obtener más información sobre las listas de lotes, abra Sticher por lotes y seleccione @help@."
+			"helptext": "El lugar predeterminado para almacenar listas de lotes. Aunque las listas de lotes se pueden almacenar en cualquier carpeta, se puede acceder rápidamente a los archivos de la carpeta predeterminada. Para obtener más información sobre las listas de lotes, abra Stitcher por lotes y seleccione @help@."
 		},
 		{
 			"id": "options.foldersandfiles.tempfolder",
@@ -11131,7 +11131,7 @@
 		{
 			"id": "batchstitcher",
 			"machinetranslated": true,
-			"helptext": "<b>@batchstitcher@</b><br><br>La costura de panoramas grandes puede llevar bastante tiempo. El Sticher por lotes le permite preparar múltiples proyectos y hacer que se unan por lotes. Los proyectos se ponen en cola para el agrupador por lotes utilizando el botón '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' en la pestaña @mainwindow.tabs.createpanorama@, y a través de @menubar.project.sendtemporarycopytobatchstitcher@ en el menú @menubar.project@. También puede iniciar el agrupador por lotes utilizando @menubar.tools@ | @batchstitcher@, y agregar proyectos a la cola manualmente.<br><br><b>Usando la cosedora por lotes</b><br><br>La parte principal de Sticher por lotes (directamente debajo de la barra de herramientas) es la cola de trabajos. Esto enumera los trabajos a procesar y los trabajos terminados. Los trabajos finalizados con éxito se indican con una marca de verificación verde en el lado derecho. Cualquier trabajo abortado con un error se indica con un signo de exclamación rojo; el mensaje de error se muestra en el panel Registro en la parte inferior. Si un trabajo se está procesando actualmente, se muestra una barra de progreso.<br><br>Los trabajos se pueden agregar usando @menubar.file@ | @batchstitcher.menubar.addprojects@, usando el botón @batchstitcher.menubar.addprojects@ en la barra de herramientas o arrastrando un archivo .pts a la ventana de Sticher por lotes. Los trabajos también se agregarán cuando se haga '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' desde la ventana principal. Uno o más proyectos se pueden seleccionar arrastrando con el mouse. Los proyectos seleccionados se pueden eliminar con la tecla Supr. La lista de proyectos se puede reordenar arrastrando el encabezado de la fila (en el lado izquierdo) hacia arriba o hacia abajo.<br><br>Botón derecho del ratón <optional platform='mac'>(o Ctrl + clic)</optional> en la lista para un menú contextual. Use '@batchstitcher.contextmenu.markasdone@' y '@batchstitcher.contextmenu.markasnotdone@' para cambiar el estado de un proyecto. Si un proyecto está marcado como '@batchstitcher.contextmenu.deletewhendone@', el archivo de proyecto correspondiente (.pts) se eliminará una vez finalizado (por supuesto, se mantendrá el panorama generado). Esto es utilizado por @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@.<br><br>El Sticher por lotes se puede iniciar y detener a través del menú @batchstitcher.menubar.process@ y usando los botones en la barra de herramientas. Haga doble clic en un trabajo (o presione la tecla Intro) para abrir el proyecto en una nueva ventana PTGui. <optional product='pro'><br><br><b>Ajustes de proyecto de Lote Stitcher</b><br><br>El Sticher por lotes no solo puede coser panoramas sino que también puede generar puntos de control y alinear imágenes. El comportamiento se controla mediante la configuración @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@ del proyecto: si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> , el <b>agrupador de</b> lotes generará puntos de control y configurará el panorama. Si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@, el agrupador agrupador coserá</b> el panorama.</optional><br><br><b>Listas de lotes</b><br><br>Una lista de lotes almacena una lista de trabajos, completa con el estado Hecho / No hecho de cada trabajo. El uso de listas de lotes le permite cerrar el agrupador de lotes y continuar donde lo dejó. El agrupador de lotes no puede reanudar trabajos parcialmente terminados (debe reiniciar todo el trabajo) pero recordará qué proyectos de la lista de lotes ya se han completado y cuáles no.<br><br>Cree una lista de lotes cargando uno o más trabajos en la cosedora de lotes y seleccionando @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Las listas de lotes existentes se pueden abrir utilizando @batchstitcher.menubar.openbatchlist@ o @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>La herramienta Generador de lotes (ver más abajo) también crea listas de lotes que se pueden cargar en el Lote Stitcher.</optional><br><br>Solo una lista de lotes puede estar activa en cualquier momento. Cuando una Lista de lotes está activa y se selecciona '@batchstitcher.menubar.autosavebatchlist@', cualquier cambio en la lista de proyectos (por ejemplo, cuando se completa un proyecto o cuando se agrega un proyecto a la lista) se guarda inmediatamente en la Lista de lotes. Si la lista de lotes es muy grande (miles de proyectos o más), guardar la lista de lotes en cada cambio llevará una cantidad de tiempo considerable. En ese caso, es mejor deshabilitar '@batchstitcher.menubar.autosavebatchlist@' y hacer manualmente @batchstitcher.menubar.savebatchlist@ para escribir la lista de lotes modificada en el disco de vez en cuando.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>Generador de lotes</b><br><br>La combinación de Sticher por lotes y Batch Builder convierte a PTGui Pro en una poderosa herramienta para alinear y coser cientos de panoramas de forma rápida y total de forma rápida y total. Para obtener más información, haga @menubar.tools@ | @batchbuilder@ y presione el botón @help@ allí.</optional>"
+			"helptext": "<b>@batchstitcher@</b><br><br>La costura de panoramas grandes puede llevar bastante tiempo. El Stitcher por lotes le permite preparar múltiples proyectos y hacer que se unan por lotes. Los proyectos se ponen en cola para el agrupador por lotes utilizando el botón '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' en la pestaña @mainwindow.tabs.createpanorama@, y a través de @menubar.project.sendtemporarycopytobatchstitcher@ en el menú @menubar.project@. También puede iniciar el agrupador por lotes utilizando @menubar.tools@ | @batchstitcher@, y agregar proyectos a la cola manualmente.<br><br><b>Usando la cosedora por lotes</b><br><br>La parte principal de Stitcher por lotes (directamente debajo de la barra de herramientas) es la cola de trabajos. Esto enumera los trabajos a procesar y los trabajos terminados. Los trabajos finalizados con éxito se indican con una marca de verificación verde en el lado derecho. Cualquier trabajo abortado con un error se indica con un signo de exclamación rojo; el mensaje de error se muestra en el panel Registro en la parte inferior. Si un trabajo se está procesando actualmente, se muestra una barra de progreso.<br><br>Los trabajos se pueden agregar usando @menubar.file@ | @batchstitcher.menubar.addprojects@, usando el botón @batchstitcher.menubar.addprojects@ en la barra de herramientas o arrastrando un archivo .pts a la ventana de Stitcher por lotes. Los trabajos también se agregarán cuando se haga '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' desde la ventana principal. Uno o más proyectos se pueden seleccionar arrastrando con el mouse. Los proyectos seleccionados se pueden eliminar con la tecla Supr. La lista de proyectos se puede reordenar arrastrando el encabezado de la fila (en el lado izquierdo) hacia arriba o hacia abajo.<br><br>Botón derecho del ratón <optional platform='mac'>(o Ctrl + clic)</optional> en la lista para un menú contextual. Use '@batchstitcher.contextmenu.markasdone@' y '@batchstitcher.contextmenu.markasnotdone@' para cambiar el estado de un proyecto. Si un proyecto está marcado como '@batchstitcher.contextmenu.deletewhendone@', el archivo de proyecto correspondiente (.pts) se eliminará una vez finalizado (por supuesto, se mantendrá el panorama generado). Esto es utilizado por @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@.<br><br>El Stitcher por lotes se puede iniciar y detener a través del menú @batchstitcher.menubar.process@ y usando los botones en la barra de herramientas. Haga doble clic en un trabajo (o presione la tecla Intro) para abrir el proyecto en una nueva ventana PTGui. <optional product='pro'><br><br><b>Ajustes de proyecto de Stitcher por lotes</b><br><br>El Stitcher por lotes no solo puede coser panoramas sino que también puede generar puntos de control y alinear imágenes. El comportamiento se controla mediante la configuración @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@ del proyecto: si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> , el <b>agrupador de</b> lotes generará puntos de control y configurará el panorama. Si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@, el agrupador agrupador coserá</b> el panorama.</optional><br><br><b>Listas de lotes</b><br><br>Una lista de lotes almacena una lista de trabajos, completa con el estado Hecho / No hecho de cada trabajo. El uso de listas de lotes le permite cerrar el agrupador de lotes y continuar donde lo dejó. El agrupador de lotes no puede reanudar trabajos parcialmente terminados (debe reiniciar todo el trabajo) pero recordará qué proyectos de la lista de lotes ya se han completado y cuáles no.<br><br>Cree una lista de lotes cargando uno o más trabajos en la cosedora de lotes y seleccionando @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Las listas de lotes existentes se pueden abrir utilizando @batchstitcher.menubar.openbatchlist@ o @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>La herramienta Generador de lotes (ver más abajo) también crea listas de lotes que se pueden cargar en el Stitcher por lotes.</optional><br><br>Solo una lista de lotes puede estar activa en cualquier momento. Cuando una Lista de lotes está activa y se selecciona '@batchstitcher.menubar.autosavebatchlist@', cualquier cambio en la lista de proyectos (por ejemplo, cuando se completa un proyecto o cuando se agrega un proyecto a la lista) se guarda inmediatamente en la Lista de lotes. Si la lista de lotes es muy grande (miles de proyectos o más), guardar la lista de lotes en cada cambio llevará una cantidad de tiempo considerable. En ese caso, es mejor deshabilitar '@batchstitcher.menubar.autosavebatchlist@' y hacer manualmente @batchstitcher.menubar.savebatchlist@ para escribir la lista de lotes modificada en el disco de vez en cuando.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>Generador de lotes</b><br><br>La combinación de Stitcher por lotes y Batch Builder convierte a PTGui Pro en una poderosa herramienta para alinear y coser cientos de panoramas de forma rápida y total de forma rápida y total. Para obtener más información, haga @menubar.tools@ | @batchbuilder@ y presione el botón @help@ allí.</optional>"
 		},
 		{
 			"id": "aligntogrid",
@@ -11141,7 +11141,7 @@
 		{
 			"id": "batchbuilder",
 			"machinetranslated": true,
-			"helptext": "<b>@batchbuilder@</b><br><br>En combinación con Sticher por lotes, Batch Builder es una herramienta para coser una gran cantidad de panoramas en lote. Por lo general, alimentaría el generador de lotes con una o más carpetas con imágenes de origen y, opcionalmente, un proyecto de plantilla. Analiza las carpetas de imágenes de origen para encontrar grupos de imágenes que forman un panorama. Se crearán archivos de proyecto para cada grupo de imágenes. Los archivos de proyecto generados se pueden enviar a Sticher por lotes para su procesamiento.<br><br><b>Uso</b><br><br>Presione <b>@batchbuilder.detectpanoramas@</b> para escanear una carpeta con imágenes de origen para obtener panoramas. El generador de lotes propone una lista de proyectos. Esto aún no crea realmente archivos de proyecto; Los grupos de imágenes todavía pueden ser modificados. Presione el botón de la cruz negra para eliminar imágenes de un proyecto. Presione el icono de tijeras para cortar un proyecto en dos proyectos separados. Seleccione uno o más proyectos y haga clic derecho <optional platform='mac'>(o Ctrl + clic)</optional> para un menú contextual con opciones adicionales: los proyectos seleccionados pueden combinarse en un solo proyecto o eliminarse de la lista. También los archivos de imagen se pueden agregar manualmente a un proyecto.<br><br>Cuando las imágenes para cada proyecto se hayan configurado correctamente, seleccione una plantilla para usar y presione <b>@batchbuilder.generateprojects@</b> . Esto creará los archivos de proyecto de PTGui, uno para cada grupo de imágenes, y los enviará a Sticher por lotes para su procesamiento.<br><br><b>Plantillas</b><br><br>Normalmente, el generador de lotes se utiliza junto con una plantilla. La plantilla configura, por ejemplo, el tamaño de salida, el formato del archivo y la ubicación para almacenar el archivo del proyecto y el panorama cosido. Una plantilla también puede anular la configuración predeterminada de la lente o configurar el posicionamiento exacto de las imágenes de origen en el panorama.<br><br>Para crear una plantilla, inicie un nuevo proyecto de PTGui Pro, establezca los parámetros deseados y elija @menubar.file@ | @menubar.file.saveastemplate@. Algunas pautas para crear plantillas para usar con Batch Builder:<br><br>• No ingrese un nombre de archivo de salida en la pestaña @mainwindow.tabs.createpanorama@. En su lugar, seleccione '@mainwindow.createpanoramatab.usedefault@' para el nombre de archivo de salida y configure el nombre de archivo de salida deseado en la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@. De lo contrario, todos los proyectos generados se escribirían en el mismo archivo panorámico.<br><br>• En la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@, elija: '@panorama@: @mainwindow.projectsettings.filenaming.saveas@: @mainwindow.projectsettings.filenaming.sameasprojectname@'. El generador de lotes se asegurará de que los nombres de los proyectos sean únicos agregando opcionalmente (1), (2), etc. al nombre. Debido a que esto genera nombres de archivo de proyecto únicos, también resultará en nombres de archivo únicos para el panorama cosido.<br><br>• A menudo, todos los panoramas se tomaron con la misma lente conocida. Si es así, puede ser conveniente usar configuraciones de lentes predefinidas en lugar de dejar que PTGui Pro elija configuraciones de lentes automáticas basadas en los datos EXIF. Esto se puede lograr deseleccionando @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'.<br><br>• Las imágenes circulares de ojo de pez deben recortarse, pero el círculo de recorte será diferente para cada cámara y lente. Para predefinir el círculo de recorte:<br>- Cargue una de sus imágenes de origen en el proyecto de plantilla (para ajustar el recorte, el proyecto debe tener al menos una imagen)<br>- Ajuste el círculo de recorte en la pestaña @mainwindow.tabs.crop@<br>- Retire la imagen de origen otra vez del proyecto. La configuración de recorte se mantendrá incluso cuando se elimine la imagen.<br>- anule la selección de @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@' (de lo contrario, sus ajustes de recorte se anularían según los datos EXIF)<br><br>• Si desea mostrar panorámicas con una proyección y campo de visión predefinidos, deshabilite '@mainwindow.projectsettings.alignimagesbehavior.fit@' y '@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@' en la pestaña @mainwindow.tabs.projectsettings@. Cambie a la proyección y campo de visión deseados en el Editor de Panorama.<br><br>• Si desea emitir un panorama con dimensiones de píxeles específicas: vaya a la pestaña @mainwindow.tabs.createpanorama@ y seleccione '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'. De lo contrario, PTGui seleccionará un tamaño óptimo, que puede ser diferente para cada panorama debido a pequeñas variaciones en los parámetros de lente optimizados.<br><br>• Asegúrese de elegir el valor de apprioriate para @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@. Consulte la información sobre herramientas para obtener más información.<br><br>• Si desea inspeccionar los proyectos generados antes de coserlos, deseleccione @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'. Por lo tanto, el agrupador de lotes solo generará puntos de control, configurará los panoramas y guardará los proyectos modificados. Después de inspeccionar y posiblemente ajustar los proyectos, envíelos nuevamente a la cosedora por lotes para la costura final.<br><br>Cuando se haya configurado la plantilla, elija @menubar.file@ | @menubar.file.saveastemplate@ para guardarla. Luego aparecerá en el generador de lotes en la lista '@batchbuilder.usetemplate@'.<br><br>Ver también: <a href='helppage:workingwithtemplates'>Trabajar con plantillas.</a><br><br>"
+			"helptext": "<b>@batchbuilder@</b><br><br>En combinación con Stitcher por lotes, Batch Builder es una herramienta para coser una gran cantidad de panoramas en lote. Por lo general, alimentaría el generador de lotes con una o más carpetas con imágenes de origen y, opcionalmente, un proyecto de plantilla. Analiza las carpetas de imágenes de origen para encontrar grupos de imágenes que forman un panorama. Se crearán archivos de proyecto para cada grupo de imágenes. Los archivos de proyecto generados se pueden enviar a Stitcher por lotes para su procesamiento.<br><br><b>Uso</b><br><br>Presione <b>@batchbuilder.detectpanoramas@</b> para escanear una carpeta con imágenes de origen para obtener panoramas. El generador de lotes propone una lista de proyectos. Esto aún no crea realmente archivos de proyecto; Los grupos de imágenes todavía pueden ser modificados. Presione el botón de la cruz negra para eliminar imágenes de un proyecto. Presione el icono de tijeras para cortar un proyecto en dos proyectos separados. Seleccione uno o más proyectos y haga clic derecho <optional platform='mac'>(o Ctrl + clic)</optional> para un menú contextual con opciones adicionales: los proyectos seleccionados pueden combinarse en un solo proyecto o eliminarse de la lista. También los archivos de imagen se pueden agregar manualmente a un proyecto.<br><br>Cuando las imágenes para cada proyecto se hayan configurado correctamente, seleccione una plantilla para usar y presione <b>@batchbuilder.generateprojects@</b> . Esto creará los archivos de proyecto de PTGui, uno para cada grupo de imágenes, y los enviará a Stitcher por lotes para su procesamiento.<br><br><b>Plantillas</b><br><br>Normalmente, el generador de lotes se utiliza junto con una plantilla. La plantilla configura, por ejemplo, el tamaño de salida, el formato del archivo y la ubicación para almacenar el archivo del proyecto y el panorama cosido. Una plantilla también puede anular la configuración predeterminada de la lente o configurar el posicionamiento exacto de las imágenes de origen en el panorama.<br><br>Para crear una plantilla, inicie un nuevo proyecto de PTGui Pro, establezca los parámetros deseados y elija @menubar.file@ | @menubar.file.saveastemplate@. Algunas pautas para crear plantillas para usar con Batch Builder:<br><br>• No ingrese un nombre de archivo de salida en la pestaña @mainwindow.tabs.createpanorama@. En su lugar, seleccione '@mainwindow.createpanoramatab.usedefault@' para el nombre de archivo de salida y configure el nombre de archivo de salida deseado en la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@. De lo contrario, todos los proyectos generados se escribirían en el mismo archivo panorámico.<br><br>• En la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@, elija: '@panorama@: @mainwindow.projectsettings.filenaming.saveas@: @mainwindow.projectsettings.filenaming.sameasprojectname@'. El generador de lotes se asegurará de que los nombres de los proyectos sean únicos agregando opcionalmente (1), (2), etc. al nombre. Debido a que esto genera nombres de archivo de proyecto únicos, también resultará en nombres de archivo únicos para el panorama cosido.<br><br>• A menudo, todos los panoramas se tomaron con la misma lente conocida. Si es así, puede ser conveniente usar configuraciones de lentes predefinidas en lugar de dejar que PTGui Pro elija configuraciones de lentes automáticas basadas en los datos EXIF. Esto se puede lograr deseleccionando @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'.<br><br>• Las imágenes circulares de ojo de pez deben recortarse, pero el círculo de recorte será diferente para cada cámara y lente. Para predefinir el círculo de recorte:<br>- Cargue una de sus imágenes de origen en el proyecto de plantilla (para ajustar el recorte, el proyecto debe tener al menos una imagen)<br>- Ajuste el círculo de recorte en la pestaña @mainwindow.tabs.crop@<br>- Retire la imagen de origen otra vez del proyecto. La configuración de recorte se mantendrá incluso cuando se elimine la imagen.<br>- anule la selección de @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@' (de lo contrario, sus ajustes de recorte se anularían según los datos EXIF)<br><br>• Si desea mostrar panorámicas con una proyección y campo de visión predefinidos, deshabilite '@mainwindow.projectsettings.alignimagesbehavior.fit@' y '@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@' en la pestaña @mainwindow.tabs.projectsettings@. Cambie a la proyección y campo de visión deseados en el Editor de Panorama.<br><br>• Si desea emitir un panorama con dimensiones de píxeles específicas: vaya a la pestaña @mainwindow.tabs.createpanorama@ y seleccione '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'. De lo contrario, PTGui seleccionará un tamaño óptimo, que puede ser diferente para cada panorama debido a pequeñas variaciones en los parámetros de lente optimizados.<br><br>• Asegúrese de elegir el valor de apprioriate para @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@. Consulte la información sobre herramientas para obtener más información.<br><br>• Si desea inspeccionar los proyectos generados antes de coserlos, deseleccione @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'. Por lo tanto, el agrupador de lotes solo generará puntos de control, configurará los panoramas y guardará los proyectos modificados. Después de inspeccionar y posiblemente ajustar los proyectos, envíelos nuevamente a la cosedora por lotes para la costura final.<br><br>Cuando se haya configurado la plantilla, elija @menubar.file@ | @menubar.file.saveastemplate@ para guardarla. Luego aparecerá en el generador de lotes en la lista '@batchbuilder.usetemplate@'.<br><br>Ver también: <a href='helppage:workingwithtemplates'>Trabajar con plantillas.</a><br><br>"
 		},
 		{
 			"id": "workingwithtemplates",
@@ -11221,7 +11221,7 @@
 		{
 			"id": "mainwindow.projectsettingstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.projectsettings@</b><br><br>Esta página configura varias configuraciones que afectan el comportamiento de PTGui y el Sticher por lotes. La configuración se guarda como parte del proyecto (o plantilla) actual. Para cambiar la configuración predeterminada para todos los proyectos nuevos, use @menubar.file@ | @menubar.file.makedefault@. Para restablecer PTGui para que use su propia configuración predeterminada, haga @menubar.file@ | @menubar.file.resetdefault@.<br><br>Para obtener más información, desplace el mouse sobre cada parámetro para ver información sobre herramientas.<br><br>Ver también: <a href='helppage:workingwithtemplates'>trabajar con plantillas.</a>"
+			"helptext": "<b>@mainwindow.tabs.projectsettings@</b><br><br>Esta página configura varias configuraciones que afectan el comportamiento de PTGui y el Stitcher por lotes. La configuración se guarda como parte del proyecto (o plantilla) actual. Para cambiar la configuración predeterminada para todos los proyectos nuevos, use @menubar.file@ | @menubar.file.makedefault@. Para restablecer PTGui para que use su propia configuración predeterminada, haga @menubar.file@ | @menubar.file.resetdefault@.<br><br>Para obtener más información, desplace el mouse sobre cada parámetro para ver información sobre herramientas.<br><br>Ver también: <a href='helppage:workingwithtemplates'>trabajar con plantillas.</a>"
 		},
 		{
 			"id": "mainwindow.previewtab",

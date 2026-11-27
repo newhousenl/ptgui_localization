@@ -4632,7 +4632,7 @@
 		{
 			"id": "batchstitcher.nocpsfoundwarning",
 			"machinetranslated": true,
-			"txt": "Impossible de trouver des points de contrôle pour toutes les images. le panorama résultant contient des images non alignées. Veuillez ouvrir le projet dans PTGui pour ajouter les points de contrôle manquants."
+			"txt": "Impossible de trouver des points de contrôle pour toutes les images. Le panorama résultant contient des images non alignées. Veuillez ouvrir le projet dans PTGui pour ajouter les points de contrôle manquants."
 		},
 		{
 			"id": "batchstitcher.notalignedwarning",
@@ -8094,27 +8094,27 @@
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
 			"machinetranslated": true,
-			"txt": "images entre crochets"
+			"txt": "images en bracketing"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
 			"machinetranslated": true,
-			"txt": "Le projet contient uniquement des images %0."
+			"txt": "Le projet ne contient que %0 images."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
 			"machinetranslated": true,
-			"txt": "Le projet contient des images %0, qui ne sont pas un multiple de %1."
+			"txt": "Le projet contient %0 images, ce qui n'est pas un multiple de %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
 			"machinetranslated": true,
-			"txt": "Le projet comportera un ensemble d’images %0."
+			"txt": "Le projet comportera un ensemble de %0 images."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
 			"machinetranslated": true,
-			"txt": "Le projet comprendra des ensembles %0 d’images %1."
+			"txt": "Le projet comprendra %0 ensembles de %1 images."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",

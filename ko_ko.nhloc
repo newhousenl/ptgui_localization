@@ -10087,6 +10087,11 @@
 			"helptext": "사용할 템플릿의 파일 이름. @browse@를 클릭하여 선택하십시오."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "프로젝트 파일을 생성하는 데 사용할 템플릿 파일을 선택합니다."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "배치 스티쳐가 스티칭하기 전에 이미지를 분석하고 정렬해야 하는지 여부를 구성합니다.",

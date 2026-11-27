@@ -9545,6 +9545,11 @@
 			"helptext": "Nome do arquivo do modelo a ser usado. Clique @browse@ para selecionar um."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Selecione o arquivo de modelo a ser usado para gerar os arquivos de projeto."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "Configure se o costurador de lote deve analisar e alinhar as imagens antes de costurar.",
 			"morehelptext": "<br><br>Por padrão, isso corresponde à configuração em @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ no projeto modelo. Esta configuração é repetida aqui e pode ser alterada porque é uma fonte comum de confusão.<br><br>O Costurador de Lote pode ser configurado para executar '@alignimages@' antes de costurar o panorama. Se ativado, o Costurador de Lote analisará primeiro as imagens, gerará pontos de controle, otimizará o projeto, etc. O que exatamente será feito está configurado no modelo em @mainwindow.tabs.projectsettings@ - Comportamento de Alinhamento de Imagens. Após o alinhamento, o arquivo do projeto atualizado será salvo no disco.<br><br>Se desativado, o projeto será costurado exatamente como no modelo, portanto, o modelo deve conter imagens devidamente alinhadas.<br><br>Essencialmente, existem dois casos de uso diferentes para o Construtor de Lote:<br><br>1. Para costurar muitos panoramas usando as mesmas configurações, sem gerar pontos de controle. Isso pode ser usado, por exemplo, com plataformas de múltiplas câmeras, onde todos os panoramas têm garantia de ter as mesmas orientações de imagem. Nesse caso, '@alignimages@' deve ser ignorado.<br><br>2. Ou para costurar automaticamente vários panoramas apenas apontando o PTGui para uma pasta com imagens. As imagens são tiradas, por exemplo, girando a câmera em uma cabeça panorâmica de tripé. Nesse caso, as posições das imagens em cada panorama geralmente serão ligeiramente diferentes. Mesmo que a cabeça panorâmica tenha paradas de clique, as tolerâncias mecânicas causarão pequenas variações nas orientações das imagens em cada panorama. Para compensar isso, o PTGui deve analisar as imagens de cada panorama e gerar pontos de controle, portanto, '@alignimages@' deve ser executado antes de costurar."

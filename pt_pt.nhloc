@@ -10077,6 +10077,11 @@
 			"helptext": "Nome do arquivo do modelo a ser usado. Clique @browse@ para selecionar um."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Selecione o ficheiro de modelo a utilizar para gerar os ficheiros de projeto."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "Configure se o costureiro em lote deve analisar e alinhar as imagens antes de costurar.",

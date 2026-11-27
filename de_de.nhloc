@@ -8695,6 +8695,11 @@
 			"helptext": "Dateiname der zu verwendenden Vorlage. Klicken Sie auf '@browse@', um eine Vorlage auszuwählen."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Wählen Sie die Vorlagendatei aus, die zum Erstellen der Projektdateien verwendet werden soll."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": false,
 			"helptext": "Legt fest, ob der Batch-Stitcher die Bilder vor dem Erstellen analysieren und ausrichten soll.",

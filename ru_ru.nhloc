@@ -10072,6 +10072,11 @@
 			"helptext": "Имя используемого шаблона. Нажмите @browse@, чтобы выбрать один."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Выберите файл шаблона, который будет использоваться для создания файлов проектов."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "Настройте, должен ли пакетный сшиватель анализировать и выравнивать изображения перед сшиванием.",

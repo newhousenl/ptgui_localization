@@ -9983,6 +9983,11 @@
 			"helptext": "Nombre de archivo de la plantilla a utilizar. Haga clic en @browse@ para seleccionar uno."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Seleccione el archivo de plantilla que se usará para generar los archivos de proyecto."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "Configure si el agrupador por lotes debe analizar y alinear las imágenes antes de coser.",

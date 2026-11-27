@@ -8135,6 +8135,11 @@
 			"helptext": "Název souboru šablony, kterou chcete použít. Klepnutím na tlačítko @browse@ vyberte jednu."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Vyberte soubor šablony, který se použije pro vytvoření souborů projektu."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "Nakonfigurujte, zda má Hromadné zpracování analyzovat a zarovnat snímky před spojením.",
 			"morehelptext": "<br><br>Ve výchozím nastavení odpovídá nastavení v @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ v projektu šablony. Toto nastavení se zde opakuje a může být přepsáno, protože je běžným zdrojem zmatku.<br><br>Hromadné zpracování je možné nakonfigurovat tak, aby spouštěl &quot;@alignimages@&quot; před spojením panoramatu. Pokud je povoleno, Hromadné zpracování nejprve analyzuje snímky, generuje kontrolní body, optimalizuje projekt atd. Co přesně bude provedeno, je konfigurováno v šabloně pod @mainwindow.tabs.projectsettings@ - Align Images Behavior. Po zarovnání bude aktualizovaný soubor projektu uložen na disk.<br><br>Je-li zakázán, projekt bude šit přesně jako v šabloně, takže šablona by měla obsahovat řádně zarovnávané snímky.<br><br>V podstatě existují dva různé případy použití pro nástroj Architekt dávkového zpracování:<br><br>1. uspojováním mnoha panoramat pomocí stejných nastavení bez generování kontrolních bodů. To lze použít například s více fotoaparátůovými soupravami, kde jsou zaručeny všechny panoramatické snímky se stejnou orientací snímku. V tomto případě musí být přeskočen '@alignimages@'.<br><br>2. nebo automaticky stitovat řadu panoramatických snímků pouze tím, že PTGui směřujete do složky s snímky. snímky jsou pořízeny například otočením fotoaparátu na panoramatickou hlavu stativu. V takovém případě se pozice snímků v jednotlivých atech obvykle budou mírně lišit. I když se panoramatická hlava zastaví, mechanické tolerance způsobí malé rozdíly v orientaci snímku v každé panorama. Pro kompenzaci tohoto PTGui by měly být analyzovány snímky pro každé a a generovány kontrolní body, takže &quot;@alignimages@&quot; musí být spuštěn před spojením."

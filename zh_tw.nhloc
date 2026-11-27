@@ -9141,6 +9141,11 @@
 			"helptext": "要使用的模板的檔名。單擊@browse@選擇一個。"
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "選擇用於產生專案檔案的範本檔案。"
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": true,
 			"helptext": "配置批量拼接器是否應在拼接前分析和對齊影像。",

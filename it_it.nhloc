@@ -8135,6 +8135,11 @@
 			"helptext": "Nome file del modello da utilizzare. Fai clic su @browse@ per selezionarne uno."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Selezionare il file modello da usare per generare i file di progetto."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "Configura se la cucitrice in lotti deve analizzare e allineare le immagini prima di cucire.",
 			"morehelptext": "<br><br>Di default questo corrisponde all'impostazione sotto @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ nel progetto modello. Questa impostazione viene ripetuta qui e può essere ignorata perché è una fonte comune di confusione.<br><br>Il Batch Stitcher può essere configurato per eseguire &quot;@alignimages@&quot; prima di ricamare il panorama. Se abilitata, la cucitrice batch analizzerà prima le immagini, genererà punti di controllo, ottimizzerà il progetto, ecc. Ciò che esattamente verrà fatto è configurato nel modello sotto @mainwindow.tabs.projectsettings@ - Allinea immagini comportamento. Dopo l'allineamento, il file di progetto aggiornato verrà salvato su disco.<br><br>Se disabilitato, il progetto verrà cucito esattamente come nel modello, quindi il modello dovrebbe contenere immagini allineate correttamente.<br><br>Essenzialmente ci sono due diversi casi d'uso per il Batch Builder:<br><br>1. per cucire molti panorami usando le stesse identiche impostazioni, senza generare punti di controllo. Questo può essere usato per esempio con impianti di ripresa multi-macchina, dove tutti i panorami hanno lo stesso orientamento dell'immagine. In questo caso, '@alignimages@' deve essere saltato.<br><br>2. o per cucire automaticamente un numero di panorami semplicemente puntando PTGui su una cartella con le immagini. Le immagini vengono riprese ad esempio ruotando la fotocamera su una testa panoramica del treppiede. In questo caso, le posizioni dell'immagine in ciascun panorama saranno leggermente diverse. Anche se la testina panoramica ha fermi clic, le tolleranze meccaniche causeranno piccole variazioni nell'orientamento dell'immagine in ogni panorama. Per compensare questo PTGui dovrebbe analizzare le immagini per ogni panorama e generare punti di controllo, quindi '@alignimages@' deve essere eseguito prima di cucire."

@@ -10096,6 +10096,11 @@
 			"helptext": "Nom de fichier du modèle à utiliser. Cliquez sur @browse@ pour en sélectionner un."
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "Sélectionnez le fichier modèle à utiliser pour générer les fichiers de projet."
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"machinetranslated": false,
 			"helptext": "Choix si le Batch Builder doit analyser et aligner les images avant l'assemblage.",

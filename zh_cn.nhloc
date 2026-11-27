@@ -8131,6 +8131,11 @@
 			"helptext": "要使用的模板的文件名。单击@browse@选择一个。"
 		},
 		{
+			"id": "batchbuilder.browsetemplatefilename",
+			"machinetranslated": true,
+			"helptext": "选择用于生成项目文件的模板文件。"
+		},
+		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "配置批量拼接器是否应在拼接前分析和对齐图像。",
 			"morehelptext": "<br><br>默认情况下，这对应于模板项目中@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@下的设置。此处重复此设置，可以覆盖此设置，因为它是常见的混肴源。<br><br>可以将批处理拼接器配置为在拼接全景图之前运行“@alignimages@”。如果启用，批处理混合器将首先分析图像，生成控制点，优化项目等。在@mainwindow.tabs.projectsettings@ - 对齐图像行为下的模板中将配置完成的具体操作。对齐后，更新的项目文件将保存到磁盘。<br><br>如果停用，项目将与模板中的完全拼接，因此模板应包含正确对齐的图像。<br><br>基本上，批处理文件生成器有两种不同的用例：<br><br>1.使用完全相同的设置缝合许多全景图，而不生成控制点。这可以用于例如多相机装备，其中所有全景图保证具有相同的图像取向。在这种情况下，必须跳过“@alignimages@”。<br><br>2.或者通过将 PTGui 指向包含图像的文件夹来自动拼接多个全景图。例如通过在全景三脚架头上旋转相机来拍摄图像。在这种情况下，每个全景图中的图像位置通常会略有不同。即使全景头具有咔嗒声停止，机械公差也会导致每个全景图像中的图像方向发生微小变化。为了补偿这一点，PTGui 应该分析每个全景图像并生成控制点，因此必须在缝合之前运行“@alignimages@”。"

@@ -6562,7 +6562,7 @@
 		},
 		{
 			"id": "dng.outputwillbeover4gb",
-			"txt": "Výstupní soubor DNG bude větší než 4 GB. Mnoho aplikací nedokáže načíst soubory DNG větší než 4 GB a mohou hlásit, že je soubor poškozen."
+			"txt": "Výstupní soubor DNG bude větší než 2 GB. Mnoho aplikací nedokáže načíst soubory DNG větší než 2 GB a mohou hlásit, že je soubor poškozen."
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

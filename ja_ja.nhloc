@@ -6812,7 +6812,7 @@
 		{
 			"id": "dng.outputwillbeover4gb",
 			"machinetranslated": true,
-			"txt": "DNG 出力ファイルは 4 GB より大きくなります。多くのアプリケーションは 4 GB より大きい DNG ファイルを読み込むことができず、ファイルが破損していると報告する場合があります。"
+			"txt": "DNG 出力ファイルは 2 GB より大きくなります。多くのアプリケーションは 2 GB より大きい DNG ファイルを読み込むことができず、ファイルが破損していると報告する場合があります。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

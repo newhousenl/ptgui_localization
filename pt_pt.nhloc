@@ -8177,7 +8177,7 @@
 		{
 			"id": "dng.outputwillbeover4gb",
 			"machinetranslated": true,
-			"txt": "O arquivo de saída DNG será maior que 4 GB. Muitos aplicativos não conseguem carregar arquivos DNG maiores que 4 GB e podem relatar que o arquivo está corrompido."
+			"txt": "O arquivo de saída DNG será maior que 2 GB. Muitos aplicativos não conseguem carregar arquivos DNG maiores que 2 GB e podem relatar que o arquivo está corrompido."
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

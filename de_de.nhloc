@@ -6790,7 +6790,7 @@
 		{
 			"id": "dng.outputwillbeover4gb",
 			"machinetranslated": true,
-			"txt": "Die DNG-Ausgabedatei wird größer als 4 GB sein. Viele Anwendungen können DNG-Dateien, die größer als 4 GB sind, nicht laden und melden möglicherweise, dass die Datei beschädigt ist."
+			"txt": "Die DNG-Ausgabedatei wird größer als 2 GB sein. Viele Anwendungen können DNG-Dateien, die größer als 2 GB sind, nicht laden und melden möglicherweise, dass die Datei beschädigt ist."
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

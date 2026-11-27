@@ -6810,7 +6810,7 @@
 		{
 			"id": "dng.outputwillbeover4gb",
 			"machinetranslated": true,
-			"txt": "Het DNG-uitvoerbestand is groter dan 4 GB. Veel toepassingen kunnen geen DNG bestanden groter dan 4 GB laden en kunnen melden dat het bestand corrupt is."
+			"txt": "Het DNG-uitvoerbestand is groter dan 2 GB. Veel toepassingen kunnen geen DNG bestanden groter dan 2 GB laden en kunnen melden dat het bestand corrupt is."
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

@@ -6689,7 +6689,7 @@
 },
 {
     "id": "dng.outputwillbeover4gb",
-    "txt": "The DNG output file will be larger than 4 GB. Many applications are unable to load DNG files larger than 4 GB and may report that the file is corrupt."
+    "txt": "The DNG output file will be larger than 2 GB. Many applications are unable to load DNG files larger than 2 GB and may report that the file is corrupt."
 },
 {
     "id": "mainwindow.preprocesstab.fringereduction",

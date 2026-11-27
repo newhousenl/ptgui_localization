@@ -6564,7 +6564,7 @@
 		},
 		{
 			"id": "dng.outputwillbeover4gb",
-			"txt": "DNG 输出文件将大于 4 GB。许多应用程序无法加载大于 4 GB 的 DNG 文件，并且可能会报告文件已损坏。"
+			"txt": "DNG 输出文件将大于 2 GB。许多应用程序无法加载大于 2 GB 的 DNG 文件，并且可能会报告文件已损坏。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",

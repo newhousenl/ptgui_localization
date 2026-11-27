@@ -3591,11 +3591,6 @@
 			"txt": "secondes entre les photos"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"txt": "Utiliser la date / heure de prise de vue d'origine à partir des données EXIF"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
 			"txt": "Après avoir envoyé des projets à Batch Stitcher:"
@@ -10464,13 +10459,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": false,
-			"helptext": "Ne considérer que les images prises dans ce laps de temps les unes des autres."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": false,
-			"helptext": "Si cette option est sélectionnée, PTGui recherchera dans les données EXIF ​​de l'image la date de prise de vue d'origine. Sinon, PTGui examinera la date / heure de modification du fichier image.<br><br>Si vous modifiez et enregistrez l'image dans une application de traitement d'image, la date de modification du fichier est modifiée, mais la date de prise de vue d'origine reste la même."
+			"machinetranslated": true,
+			"helptext": "Durée maximale entre deux prises de vue consécutives. PTGui propose les images prises dans une même série que l'image ajoutée, sans pause plus longue entre deux prises de vue consécutives."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

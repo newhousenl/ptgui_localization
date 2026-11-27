@@ -3572,11 +3572,6 @@
 			"txt": "초 까지"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"txt": "EXIF 데이터의 원본 촬영 날짜 / 시간 사용"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
 			"txt": "배치 스티쳐에 프로젝트를 보낸 후 :"
@@ -10456,12 +10451,7 @@
 		{
 			"id": "options.autoaddrelatedimages.threshold",
 			"machinetranslated": true,
-			"helptext": "이 시간대 내에서 촬영한 이미지만 제안합니다."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"helptext": "이 옵션을 선택하면 PTGui는 이미지의 EXIF ​​데이터에서 원래 촬영 날짜를 찾습니다. 이 옵션을 선택하지 않으면 PTGui는 이미지 파일의 수정 날짜 / 시간을 찾습니다.<br><br>이미지 편집 응용 프로그램에서 이미지를 편집하고 저장하면 파일 수정 날짜가 수정되지만 원래 촬영 날짜는 동일하게 유지됩니다."
+			"helptext": "연속된 두 촬영 사이의 최대 시간입니다. PTGui는 추가한 이미지와 같은 연속 촬영에서, 연속된 두 촬영 사이에 이보다 긴 간격이 없는 이미지를 제안합니다."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

@@ -2989,10 +2989,6 @@
     "txt": "seconds between shots"
 },
 {
-    "id": "options.autoaddrelatedimages.useexifdate",
-    "txt": "Use original shooting date/time from EXIF data"
-},
-{
     "id": "options.batchstitcher.closewhendone",
     "txt": "After sending projects to the Batch Stitcher:"
 },
@@ -8588,11 +8584,7 @@
         },
         {
             "id": "options.autoaddrelatedimages.threshold",
-            "helptext": "Only consider images taken within this time frame from each other."
-        },
-        {
-            "id": "options.autoaddrelatedimages.useexifdate",
-            "helptext": "If selected, PTGui will look in the EXIF data of the image for the original shooting date. If not selected, PTGui will look at the modification date/time of the image file instead.<br><br>If you edit and save the image in an image editing appliction, the file modification date is modified but the original shooting date remains the same."
+            "helptext": "The maximum time between two consecutive shots. PTGui suggests the images that were shot in one series with the added image, without a longer pause between two consecutive shots."
         },
         {
             "id": "options.batchstitcher.closewhendone",

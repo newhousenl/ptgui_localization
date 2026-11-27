@@ -2885,10 +2885,6 @@
 			"txt": "Sekunden zwischen den Aufnahmen"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "Original-Aufnahmedatum und -zeit aus EXIF-Daten verwenden"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "Nach dem Senden von Projekten an den Batch-Stitcher:"
 		},
@@ -9061,13 +9057,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": false,
-			"helptext": "Nur Bilder vorschlagen, die innerhalb dieser Zeitspanne aufgenommen wurden."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": false,
-			"helptext": "Wenn ausgewählt, sucht PTGui in den EXIF-Daten des Bildes nach dem ursprünglichen Aufnahmedatum. Wenn nicht ausgewählt, wird PTGui stattdessen das Änderungsdatum und die Änderungszeit der Bilddatei verwenden.<br><br>Wenn Sie das Bild in einer Bildbearbeitungssoftware bearbeiten und speichern, wird das Datum der Dateiänderung geändert, das ursprüngliche Aufnahmedatum bleibt jedoch unverändert."
+			"machinetranslated": true,
+			"helptext": "Die maximale Zeit zwischen zwei aufeinanderfolgenden Aufnahmen. PTGui schlägt die Bilder vor, die in einer Serie mit dem hinzugefügten Bild aufgenommen wurden, ohne eine längere Pause zwischen zwei aufeinanderfolgenden Aufnahmen."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

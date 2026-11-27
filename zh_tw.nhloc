@@ -2870,10 +2870,6 @@
 			"txt": "拍攝之間的秒數"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "使用EXIF數據的原始拍攝日期/時間"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "將專案發送到批次處理器後："
 		},
@@ -9509,12 +9505,7 @@
 		{
 			"id": "options.autoaddrelatedimages.threshold",
 			"machinetranslated": true,
-			"helptext": "僅考慮在此時間範圍內拍攝的影像。"
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"helptext": "如果選擇此選項，PTGui將檢視原始拍攝日期的影像的EXIF數據。如果未選擇，PTGui將檢視影像檔案的修改日期/時間。<br><br>如果在影像編輯應用程式中編輯並儲存影像，則會修改檔案修改日期，但原始拍攝日期保持不變。"
+			"helptext": "兩次連續拍攝之間的最長時間。PTGui 會建議與所新增影像屬於同一組連拍、且相鄰兩次拍攝之間沒有更長間隔的影像。"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

@@ -3591,11 +3591,6 @@
 			"txt": "секунд между выстрелами"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"txt": "Использовать исходную дату / время съемки из данных EXIF"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
 			"txt": "После отправки проектов в Batch Stitcher:"
@@ -10441,12 +10436,7 @@
 		{
 			"id": "options.autoaddrelatedimages.threshold",
 			"machinetranslated": true,
-			"helptext": "Учитывайте только изображения, сделанные в этот период времени друг от друга."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"helptext": "Если выбрано, PTGui будет смотреть в EXIF-данных изображения для исходной даты съемки. Если не выбрано, PTGui вместо этого будет смотреть дату и время изменения файла изображения.<br><br>Если вы редактируете и сохраняете изображение в приложении для редактирования изображений, дата изменения файла изменяется, но исходная дата съемки остается неизменной."
+			"helptext": "Максимальное время между двумя последовательными снимками. PTGui предлагает изображения, снятые в одной серии с добавленным изображением, без более длинной паузы между двумя последовательными снимками."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

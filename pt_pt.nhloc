@@ -3551,11 +3551,6 @@
 			"txt": "segundos entre tiros"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"txt": "Use a data / hora de disparo original dos dados EXIF"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"machinetranslated": true,
 			"txt": "Depois de enviar projetos para o Batch Stitcher:"
@@ -10446,12 +10441,7 @@
 		{
 			"id": "options.autoaddrelatedimages.threshold",
 			"machinetranslated": true,
-			"helptext": "Apenas considere as imagens tiradas dentro desse intervalo de tempo umas das outras."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"machinetranslated": true,
-			"helptext": "Se selecionado, PTGui irá procurar nos dados EXIF ​​da imagem a data de disparo original. Se não for selecionado, o PTGui examinará a data / hora de modificação do arquivo de imagem.<br><br>Se você editar e salvar a imagem em um aplicativo de edição de imagem, a data de modificação do arquivo será modificada, mas a data de gravação original permanecerá a mesma."
+			"helptext": "O tempo máximo entre duas fotografias consecutivas. O PTGui sugere as imagens tiradas numa mesma série com a imagem adicionada, sem uma pausa mais longa entre duas fotografias consecutivas."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

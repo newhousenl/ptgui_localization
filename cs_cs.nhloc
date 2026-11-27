@@ -2896,10 +2896,6 @@
 			"txt": "sekund mezi snímky"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "Použít původní datum / čas pořízení z EXIF dat"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "Po odeslání projektů do dávkového sešívače:"
 		},
@@ -8431,11 +8427,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"helptext": "Zvažte pouze snímky pořízené v tomto časovém rámci."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"helptext": "Je-li vybrána, PTGui bude vypadat v datech EXIF snímku pro datum původního snímání. Není-li vybrána, PTGui namísto toho naměří datum / čas úpravy souboru snímku.<br><br>Pokud upravujete a uložíte snímek v aplikaci pro úpravu snímků, změní se datum změny souboru, ale datum původního snímání zůstane stejné."
+			"machinetranslated": true,
+			"helptext": "Maximální doba mezi dvěma po sobě jdoucími snímky. PTGui navrhne snímky pořízené v jedné sérii s přidaným snímkem, bez delší pauzy mezi dvěma po sobě jdoucími snímky."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

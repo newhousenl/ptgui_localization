@@ -2869,10 +2869,6 @@
 			"txt": "秒之间拍摄的图像"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "使用 EXIF 数据的原始拍摄日期/时间"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "将项目发送到批量拼接器后："
 		},
@@ -8428,11 +8424,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"helptext": "仅考虑在此时间范围内拍摄的图像。"
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"helptext": "选中后，PTGui 将从图像的 EXIF 数据中查找原始拍摄日期。未选中时，PTGui 将查看图像文件的修改日期/时间。<br><br>如果在图像编辑应用程序中编辑并保存图像，文件修改日期会改变，但原始拍摄日期保持不变。"
+			"machinetranslated": true,
+			"helptext": "两次连续拍摄之间的最长时间。PTGui 会建议与所添加图像属于同一组连拍、且相邻两次拍摄之间没有更长间隔的图像。"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

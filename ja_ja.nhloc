@@ -2888,10 +2888,6 @@
 			"txt": "ショット間の秒数"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "EXIFデータから元の撮影日時を使用する"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "バッチスティッチャーにプロジェクトを送った後："
 		},
@@ -8454,11 +8450,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"helptext": "この時間内で撮影した画像のみを検討してください。 "
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"helptext": "これを選択すると、 PTGuiは元の撮影日の画像のEXIFデータを調べます。 これを選択しないと、 PTGuiは代わりに画像ファイルの変更日時を調べます。 <br><br>画像編集アプリケーションで画像を編集して保存すると、 ファイルの変更日は変更されますが、 元の撮影日は変更されません。 "
+			"machinetranslated": true,
+			"helptext": "連続する2枚のショット間の最大時間です。PTGuiは、追加した画像と同じ一連の撮影で、連続するショット間にこれより長い間隔がない画像を提案します。"
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

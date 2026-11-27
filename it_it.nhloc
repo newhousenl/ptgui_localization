@@ -2895,10 +2895,6 @@
 			"txt": "secondi tra scatti"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "Usare data/ora scatto originale da dati EXIF"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "Dopo invio progetti a Batch Stitcher:"
 		},
@@ -8441,11 +8437,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"helptext": "Considera solo immagini scattate in questo intervallo di tempo l'una dall'altra."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"helptext": "Se selezionato, PTGui cercherà nei dati EXIF dell'immagine la data di scatto originale. Se non selezionato, PTGui controllerà invece la data/ora di modifica del file immagine.<br><br>Se modifichi e salvi l'immagine in un'applicazione di editing fotografico, la data di modifica del file viene modificata ma la data di scatto originale rimane la stessa."
+			"machinetranslated": true,
+			"helptext": "Il tempo massimo tra due scatti consecutivi. PTGui suggerisce le immagini scattate in un'unica serie con l'immagine aggiunta, senza una pausa più lunga tra due scatti consecutivi."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

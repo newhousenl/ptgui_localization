@@ -2876,10 +2876,6 @@
 			"txt": "seconden tussen opnames"
 		},
 		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"txt": "Gebruik de originele opnamedatum / -tijd uit EXIF-gegevens"
-		},
-		{
 			"id": "options.batchstitcher.closewhendone",
 			"txt": "Na het verzenden van projecten naar de Batch Stitcher:"
 		},
@@ -8685,11 +8681,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"helptext": "Pak alleen afbeeldingen die binnen dit tijdsbestek van elkaar zijn genomen."
-		},
-		{
-			"id": "options.autoaddrelatedimages.useexifdate",
-			"helptext": "Indien geselecteerd, zal PTGui in de EXIF-gegevens van de afbeelding zoeken naar de oorspronkelijke opnamedatum. Indien niet geselecteerd, zal PTGui in plaats daarvan de wijzigingsdatum / -tijd van het afbeeldingsbestand gebruiken.<br><br>Wanneer u de afbeelding in een applicatie voor beeldbewerking bewerkt en opslaat, wordt de wijzigingsdatum van het bestand gewijzigd. Maar de oorspronkelijke opnamedatum blijft ongewijzigd."
+			"machinetranslated": true,
+			"helptext": "De maximale tijd tussen twee opeenvolgende opnames. PTGui stelt de afbeeldingen voor die in één reeks met de toegevoegde afbeelding zijn genomen, zonder een langere pauze tussen twee opeenvolgende opnames."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",

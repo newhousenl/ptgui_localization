@@ -3869,6 +3869,10 @@
     "txt": "Could not find control points for all images; the resulting panorama contains unaligned images. Please open the project in PTGui to add the missing control points."
 },
 {
+    "id": "batchstitcher.notalignedwarning",
+    "txt": "The images in this project have not been aligned. The @batchstitcher@ stitches the panorama with the images in their current positions: aligning images in the @batchstitcher@ requires PTGui Pro. To align the images, open the project in PTGui and run '@alignimages@'."
+},
+{
     "id": "batchstitcher.confirmabort",
     "txt": "The Batch Stitcher is busy processing a project; this will be aborted. Continue?"
 },

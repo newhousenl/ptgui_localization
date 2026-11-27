@@ -3705,6 +3705,11 @@
 			"txt": "无法找到所有图像的控制点；生成的全景图包含未对齐的图像。请在 PTGui 中打开项目以添加缺少的控制点。"
 		},
 		{
+			"id": "batchstitcher.notalignedwarning",
+			"machinetranslated": true,
+			"txt": "此项目中的图像尚未对齐。@batchstitcher@会按图像的当前位置拼接全景图：在@batchstitcher@中对齐图像需要 PTGui Pro。要对齐图像，请在 PTGui 中打开项目并运行“@alignimages@”。"
+		},
+		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "批量拼接器忙于处理项目；这将被中止。继续？"
 		},

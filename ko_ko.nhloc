@@ -4616,6 +4616,11 @@
 			"txt": "모든 이미지에 대한 컨트롤 포인트를 찾을 수 없습니다. 결과 파노라마에는 정렬되지 않은 이미지가 포함됩니다. PTGui에서 프로젝트를 열어 누락 된 컨트롤 포인트를 추가하십시오."
 		},
 		{
+			"id": "batchstitcher.notalignedwarning",
+			"machinetranslated": true,
+			"txt": "이 프로젝트의 이미지는 정렬되지 않았습니다. @batchstitcher@는 이미지를 현재 위치 그대로 사용하여 파노라마를 스티칭합니다. @batchstitcher@에서 이미지를 정렬하려면 PTGui Pro가 필요합니다. 이미지를 정렬하려면 PTGui에서 프로젝트를 열고 '@alignimages@'를 실행하십시오."
+		},
+		{
 			"id": "batchstitcher.confirmabort",
 			"machinetranslated": true,
 			"txt": "배치 스티쳐는 프로젝트를 처리하는 중입니다. 이 작업이 중단됩니다. 잇다?"

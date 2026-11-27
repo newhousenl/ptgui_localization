@@ -3740,6 +3740,11 @@
 			"txt": "すべての画像のコントロールポイントを見つけることができませんでした。結果のパノラマにはアラインされていない画像が含まれます。不足しているコントロールポイントを追加するには、プロジェクトをPTGuiで開きます。"
 		},
 		{
+			"id": "batchstitcher.notalignedwarning",
+			"machinetranslated": true,
+			"txt": "このプロジェクトの画像は整列されていません。@batchstitcher@は、画像を現在の位置のままパノラマをスティッチします。@batchstitcher@での画像の整列にはPTGui Proが必要です。画像を整列するには、プロジェクトをPTGuiで開いて「@alignimages@」を実行してください。"
+		},
+		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "バッチスティッチャーはプロジェクトの処理に忙しいです。これは中止されます。持続する？"
 		},

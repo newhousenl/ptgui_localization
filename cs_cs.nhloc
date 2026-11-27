@@ -3761,6 +3761,11 @@
 			"txt": "Nepodařilo se najít kontrolní body pro všechny snímky; výsledné panorama obsahuje nezarovnané snímky. Otevřete prosím projekt v PTGui a přidejte chybějící kontrolní body ručně."
 		},
 		{
+			"id": "batchstitcher.notalignedwarning",
+			"machinetranslated": true,
+			"txt": "Snímky v tomto projektu nebyly zarovnány. @batchstitcher@ sešije panorama se snímky v jejich aktuálních pozicích: zarovnání snímků při dávkovém zpracování vyžaduje PTGui Pro. Chcete-li snímky zarovnat, otevřete projekt v PTGui a spusťte '@alignimages@'."
+		},
+		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "Dávkový sešívač právě zpracovává projekt; akce bude přerušena. Pokračovat?"
 		},

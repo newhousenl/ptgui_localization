@@ -6932,6 +6932,11 @@
 			"helptext": "Detecteer belichtingsreeksen en koppel ze."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Het aantal afbeeldingen in elke belichtingsreeks. PTGui koppelt telkens dit aantal opeenvolgende afbeeldingen in het project."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"helptext": "Keer de volgorde van de afbeeldingen om."
 		},

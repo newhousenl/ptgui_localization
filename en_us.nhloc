@@ -6814,6 +6814,10 @@
     "helptext": "Detect bracketed exposures and link them."
 },
 {
+    "id": "linkbracketcustomdialog.numbrackets",
+    "helptext": "The number of images in each set of bracketed exposures. PTGui links each group of this many consecutive images in the project."
+},
+{
     "id": "menubar.images.reverseorder",
     "helptext": "Reverse the order of the images."
 },

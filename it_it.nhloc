@@ -6680,6 +6680,11 @@
 			"helptext": "Rileva esposizioni in bracketing e collegale."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Il numero di immagini in ogni serie di esposizioni in bracketing. PTGui collega ogni gruppo di questo numero di immagini consecutive del progetto."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"helptext": "Inverte ordine delle immagini."
 		},

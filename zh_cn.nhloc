@@ -6681,6 +6681,11 @@
 			"helptext": "检测包围曝光并链接它们。"
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "每组包围曝光中的图像数量。PTGui 会将项目中每组这么多张连续的图像链接在一起。"
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"helptext": "颠倒图像的顺序。"
 		},

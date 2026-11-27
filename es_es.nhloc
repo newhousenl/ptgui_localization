@@ -8216,6 +8216,11 @@
 			"helptext": "Detectar imágenes de horquillado y vincularlas."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "El número de imágenes de cada serie de exposiciones con bracketing. PTGui vincula cada grupo de este número de imágenes consecutivas del proyecto."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "Invertir el orden de las imágenes."

@@ -8310,6 +8310,11 @@
 			"helptext": "Detectar exposições agrupadas e vinculá-las."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "O número de imagens em cada conjunto de exposições com bracketing. O PTGui liga cada grupo com este número de imagens consecutivas do projeto."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "Inverta a ordem das imagens."

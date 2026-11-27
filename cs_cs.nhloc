@@ -6680,6 +6680,11 @@
 			"helptext": "Zjistit HDR expozice a propojit je."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Počet snímků v každé sadě expozičního bracketingu. PTGui propojí vždy tento počet po sobě jdoucích snímků v projektu."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"helptext": "Obrátit pořadí snímků."
 		},

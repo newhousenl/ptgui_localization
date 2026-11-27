@@ -8324,6 +8324,11 @@
 			"helptext": "Détecter les photos bracketées et les lier."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Le nombre d'images dans chaque série d'expositions en bracketing. PTGui lie chaque groupe de ce nombre d'images consécutives du projet."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "Inverser l'ordre des images."

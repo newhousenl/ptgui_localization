@@ -8669,6 +8669,11 @@
 			"helptext": "括弧で括られた曝露を検出してリンクする。"
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "ブラケット撮影の各セットに含まれる画像の数です。PTGuiは、プロジェクト内の連続するこの枚数の画像ごとにリンクします。"
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"helptext": "画像の順序を逆にする。"
 		},

@@ -6923,6 +6923,11 @@
 			"helptext": "Bilder zu Belichtungsreihen verknüpfen"
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Die Anzahl der Aufnahmen pro Belichtungsreihe. PTGui verknüpft jeweils so viele aufeinanderfolgende Bilder des Projekts."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": false,
 			"helptext": "Reihenfolge der Bilder umkehren."

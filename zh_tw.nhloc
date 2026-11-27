@@ -7374,6 +7374,11 @@
 			"helptext": "檢測括號內的曝光並將它們鏈接起來。"
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "每組包圍曝光中的影像數量。PTGui 會將專案中每組這麼多張連續的影像連結在一起。"
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "顛倒影像的順序。"

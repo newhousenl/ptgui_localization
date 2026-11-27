@@ -8299,6 +8299,11 @@
 			"helptext": "Обнаружить кадры из эксповилки и связать их."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "Количество изображений в каждой серии экспозиционного брекетинга. PTGui связывает каждую группу из этого количества последовательных изображений проекта."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "Обратный порядок изображений."

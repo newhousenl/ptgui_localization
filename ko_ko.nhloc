@@ -8320,6 +8320,11 @@
 			"helptext": "브래킷 노출을 감지하고 연결합니다."
 		},
 		{
+			"id": "linkbracketcustomdialog.numbrackets",
+			"machinetranslated": true,
+			"helptext": "브라케팅 노출 세트 하나에 포함된 이미지 수입니다. PTGui는 프로젝트에서 연속된 이 개수의 이미지를 각각 하나의 그룹으로 연결합니다."
+		},
+		{
 			"id": "menubar.images.reverseorder",
 			"machinetranslated": true,
 			"helptext": "이미지의 순서를 반대로하십시오."

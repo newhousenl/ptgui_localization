@@ -4905,7 +4905,7 @@
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "이미지 %0는 쌍은 겹치고 4개의 컨트롤 포인트 수보다 적습니다."
+			"txt": "이미지 %0은(는) 겹치지만 컨트롤 포인트가 4개 미만입니다."
 		},
 		{
 			"id": "cpassistant.pairstoofewcontrolpointsbottomtxt",

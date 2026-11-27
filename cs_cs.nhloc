@@ -4009,8 +4009,9 @@
 		},
 		{
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
+			"machinetranslated": true,
 			"format": "html",
-			"txt": "snímky %0 se překrývají a mají méně než 4 kontrolní body."
+			"txt": "Snímky %0 se překrývají a mají méně než 4 kontrolní body."
 		},
 		{
 			"id": "cpassistant.pairstoofewcontrolpointsbottomtxt",

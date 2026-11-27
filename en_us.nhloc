@@ -4121,7 +4121,7 @@
 {
     "id": "cpassistant.singlepairtoofewcontrolpointstxt",
     "format": "html",
-    "txt": "Images %0 overlap overlap and have fewer than 4 control points."
+    "txt": "Images %0 overlap and have fewer than 4 control points."
 },
 {
     "id": "cpassistant.pairstoofewcontrolpointsbottomtxt",

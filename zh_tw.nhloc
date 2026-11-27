@@ -3964,7 +3964,7 @@
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "影像%0重疊重疊並且控制點少於4個。"
+			"txt": "影像%0重疊並且控制點少於4個。"
 		},
 		{
 			"id": "cpassistant.pairstoofewcontrolpointsbottomtxt",

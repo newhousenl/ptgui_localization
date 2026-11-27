@@ -3975,13 +3975,15 @@
 		},
 		{
 			"id": "cpassistant.multiplepairstoofewcontrolpointstxt",
+			"machinetranslated": true,
 			"format": "html",
-			"txt": "次の画像ペアはオーバーラップし、4つ以下のコントロールポイントを持ちます。<br>%0<br>"
+			"txt": "次の画像ペアはオーバーラップしていますが、コントロールポイントが4つ未満です。<br>%0<br>"
 		},
 		{
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
+			"machinetranslated": true,
 			"format": "html",
-			"txt": "画像%0はオーバーラップし、4つ以下のコントロールポイントを持ちます。"
+			"txt": "画像%0はオーバーラップしていますが、コントロールポイントが4つ未満です。"
 		},
 		{
 			"id": "cpassistant.pairstoofewcontrolpointsbottomtxt",

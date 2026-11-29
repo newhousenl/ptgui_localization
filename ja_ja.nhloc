@@ -8957,7 +8957,7 @@
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
 			"machinetranslated": true,
 			"helptext": "ブラケット化された露出の処理方法を構成します。",
-			"morehelptext": "<br><br>ブラケット露光は次の2つの方法で処理できます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGuiは最初に、ブラケットされた露出の各セットをHDR画像に結合します（またはExposure Fusionを使用してそれらを結合します）。次に、組み合わされた画像がパノラマにブレンドされます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>最初に、いわゆる「ブレンドプレーン」が作成されます。ブレンドプレーンは、1つの露出レベルでの完全なパノラマです（つまり、同じ露出時間、絞り、ISOで撮影されたすべての画像）。最後に、個別のブレンド平面がHDR画像または露出融合画像に結合されます。この方法は、手動露出モードで撮影したパノラマにのみ使用してください。パノラマ全体が各露出レベルで完全に覆われている必要があります。<br><br><b>@options.automatic@：</b>現在のプロジェクトに最適なオプションを選択します。画像が手動露出モードで撮影された場合、ブレンド平面が作成されます。それ以外の場合は、ブラケット画像が最初に結合され、次にブレンドされます。"
+			"morehelptext": "<br><br>ブラケット露光は次の2つの方法で処理できます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGuiは最初に、ブラケットされた露出の各セットをHDR画像に結合します（またはExposure Fusionを使用してそれらを結合します）。次に、組み合わされた画像がパノラマにブレンドされます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>最初に、いわゆる「ブレンドプレーン」が作成されます。ブレンドプレーンは、1つの露出レベルでの完全なパノラマです（つまり、同じ露出時間、絞り、ISOで撮影されたすべての画像）。最後に、個別のブレンド平面がHDR画像または露出融合画像に結合されます。この方法は、手動露出モードで撮影したパノラマにのみ使用してください。パノラマ全体が各露出レベルで完全に覆われている必要があります。<br><br><b>@options.automatic@：</b>現在のプロジェクトに最適なオプションを選択します。@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@の場合、画像が手動露出モードで撮影されていればブレンド平面が作成され、それ以外の場合はブラケット画像が最初に結合され、次にブレンドされます。@mainwindow.exposurehdrpanel.mergemethod.truehdr@の場合、ブラケット画像は常に最初にHDRにマージされ、次にブレンドされます。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",

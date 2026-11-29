@@ -9820,7 +9820,7 @@
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
 			"machinetranslated": true,
 			"helptext": "配置如何處理包圍曝光。",
-			"morehelptext": "<br><br>包圍曝光可以通過兩種方式處理：<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGui首先將每組包圍曝光的圖像組合到HDR圖像中（或使用Exposure Fusion將其組合）。然後，將合併的圖像混合成全景圖。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>首先，創建所謂的“混合平面”。混合平面是一種曝光水平下的完整全景圖（即，所有在相同曝光時間，光圈和ISO下拍攝的圖像）。最後，將單獨的混合平面合併為HDR圖像或曝光融合圖像。此方法僅應用於以手動曝光模式拍攝的全景圖。它要求在每個曝光級別都完全覆蓋整個全景。<br><br><b>@options.automatic@：</b>為當前項目選擇最佳選項。如果圖像是在手動曝光模式下拍攝的，則將創建混合平面。否則，將首先合併包圍的圖像，然後將其融合。"
+			"morehelptext": "<br><br>包圍曝光可以通過兩種方式處理：<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGui首先將每組包圍曝光的圖像組合到HDR圖像中（或使用Exposure Fusion將其組合）。然後，將合併的圖像混合成全景圖。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>首先，創建所謂的“混合平面”。混合平面是一種曝光水平下的完整全景圖（即，所有在相同曝光時間，光圈和ISO下拍攝的圖像）。最後，將單獨的混合平面合併為HDR圖像或曝光融合圖像。此方法僅應用於以手動曝光模式拍攝的全景圖。它要求在每個曝光級別都完全覆蓋整個全景。<br><br><b>@options.automatic@：</b>為當前項目選擇最佳選項。使用@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@時，如果圖像是在手動曝光模式下拍攝的，則創建混合平面；否則先合併包圍曝光的圖像，然後再融合。使用@mainwindow.exposurehdrpanel.mergemethod.truehdr@時，總是先將包圍曝光的圖像合併為HDR，然後再融合。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",

@@ -5819,7 +5819,7 @@
 		{
 			"id": "err.levelingrequireshvcps",
 			"machinetranslated": true,
-			"txt": "Pour niveler le panorama, votre projet doit contenir des points de contrôle du type \"@cptable.horizontalline@\" ou \"@cptable.verticalline@\"."
+			"txt": "Pour niveler le panorama, votre projet doit contenir au moins deux points de contrôle du type \"@cptable.horizontalline@\" ou \"@cptable.verticalline@\" (trois dans certaines projections, ou si les deux types sont utilisés dans la projection rectiligne)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -8501,7 +8501,7 @@
 		{
 			"id": "panoeditor.menubar.edit.level",
 			"machinetranslated": true,
-			"helptext": "Niveler le panorama. Cela nécessite des points de contrôle de type @cptable.verticalline@ ou @cptable.horizontalline@."
+			"helptext": "Niveler le panorama. Cela nécessite au moins deux points de contrôle de type @cptable.verticalline@ ou @cptable.horizontalline@."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

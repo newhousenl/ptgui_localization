@@ -5891,7 +5891,7 @@
 		{
 			"id": "err.levelingrequireshvcps",
 			"machinetranslated": true,
-			"txt": "Чтобы выровнять панораму, ваш проект должен содержать контрольные точки типа «@cptable.horizontalline@» или «@cptable.verticalline@»."
+			"txt": "Чтобы выровнять панораму, ваш проект должен содержать не менее двух контрольных точек типа «@cptable.horizontalline@» или «@cptable.verticalline@» (в некоторых проекциях — трёх, а также в прямолинейной проекции, если используются оба типа)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -8476,7 +8476,7 @@
 		{
 			"id": "panoeditor.menubar.edit.level",
 			"machinetranslated": true,
-			"helptext": "Выровняйте панораму. Для этого требуются контрольные точки типа @cptable.verticalline@ или @cptable.horizontalline@."
+			"helptext": "Выровняйте панораму. Для этого требуется не менее двух контрольных точек типа @cptable.verticalline@ или @cptable.horizontalline@."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

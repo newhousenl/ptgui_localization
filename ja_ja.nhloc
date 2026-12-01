@@ -4713,7 +4713,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "パノラマを水平にするには、プロジェクトに '@cptable.horizontalline@'または '@cptable.verticalline@'のコントロールポイントが含まれている必要があります。"
+			"txt": "パノラマを水平にするには、プロジェクトに '@cptable.horizontalline@'または '@cptable.verticalline@'のコントロールポイントが少なくとも2つ含まれている必要があります（一部の投影法、および直線投影で両方のタイプを使用する場合は3つ）。"
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -8819,7 +8819,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"helptext": "パノラマを水平にする。これには、@cptable.verticalline@または@cptable.horizontalline@タイプのコントロールポイントが必要です。"
+			"helptext": "パノラマを水平にする。これには、@cptable.verticalline@または@cptable.horizontalline@タイプのコントロールポイントが少なくとも2つ必要です。"
 		},
 		{
 			"id": "menubar.controlpoints.generate",

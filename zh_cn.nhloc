@@ -4654,7 +4654,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "要拉平全景图，您的项目应包含“@cptable.horizontalline@”或“@cptable.verticalline@”类别的控制点。"
+			"txt": "要拉平全景图，您的项目应包含至少两个“@cptable.horizontalline@”或“@cptable.verticalline@”类别的控制点（在某些投影中需要三个；在直线投影中同时使用两种类别时也需要三个）。"
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -6825,7 +6825,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"helptext": "使全景图水平。这需要@cptable.verticalline@或@cptable.horizontalline@类别的控制点。"
+			"helptext": "使全景图水平。这需要至少两个@cptable.verticalline@或@cptable.horizontalline@类别的控制点。"
 		},
 		{
 			"id": "menubar.controlpoints.generate",

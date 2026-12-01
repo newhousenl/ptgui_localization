@@ -4686,7 +4686,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "Om het panorama te nivelleren, moet uw project controlepunten bevatten van het type '@cptable.horizontalline@' of '@cptable.verticalline@'."
+			"txt": "Om het panorama te nivelleren, moet uw project minstens twee controlepunten bevatten van het type '@cptable.horizontalline@' of '@cptable.verticalline@' (drie in sommige projecties, of als beide typen worden gebruikt in de rectilineaire projectie)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -7076,7 +7076,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"helptext": "Maak het panorama waterpas. Dit vereist @cptable.verticalline@ of @cptable.horizontalline@ controlepunten."
+			"helptext": "Maak het panorama waterpas. Dit vereist minstens twee @cptable.verticalline@ of @cptable.horizontalline@ controlepunten."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

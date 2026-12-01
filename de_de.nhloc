@@ -4699,7 +4699,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "Um das Panorama auszurichten, muss Ihr Projekt Kontrollpunkte vom Typ '@cptable.horizontalline@' oder '@cptable.verticalline@' enthalten."
+			"txt": "Um das Panorama auszurichten, muss Ihr Projekt mindestens zwei Kontrollpunkte vom Typ '@cptable.horizontalline@' oder '@cptable.verticalline@' enthalten (in manchen Projektionen drei, ebenso in der rectilinearen Projektion, wenn beide Typen verwendet werden)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -7101,7 +7101,7 @@
 		{
 			"id": "panoeditor.menubar.edit.level",
 			"machinetranslated": false,
-			"helptext": "Das Panorama ausrichten. Dies erfordert Kontrollpunkte vom Typ '@cptable.verticalline@' oder '@cptable.horizontalline@'."
+			"helptext": "Das Panorama ausrichten. Dies erfordert mindestens zwei Kontrollpunkte vom Typ '@cptable.verticalline@' oder '@cptable.horizontalline@'."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

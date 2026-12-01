@@ -4739,7 +4739,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "Per livellare il panorama sono necessari punti di controllo di tipo '@cptable.horizontalline@' o '@cptable.verticalline@'."
+			"txt": "Per livellare il panorama sono necessari almeno due punti di controllo di tipo '@cptable.horizontalline@' o '@cptable.verticalline@' (tre in alcune proiezioni, o se nella proiezione rettilinea si usano entrambi i tipi)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -6825,7 +6825,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"helptext": "Livellare il panorama Ciò richiede punti di controllo del tipo @cptable.verticalline@ o @cptable.horizontalline@."
+			"helptext": "Livellare il panorama. Ciò richiede almeno due punti di controllo del tipo @cptable.verticalline@ o @cptable.horizontalline@."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

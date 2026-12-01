@@ -4741,7 +4741,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "Chcete-li vyrovnat panorama, měl by váš projekt obsahovat kontrolní body typu \"@cptable.horizontalline@\" nebo \"@cptable.verticalline@\"."
+			"txt": "Chcete-li vyrovnat panorama, měl by váš projekt obsahovat alespoň dva kontrolní body typu \"@cptable.horizontalline@\" nebo \"@cptable.verticalline@\" (v některých projekcích tři, stejně jako v rektilineární projekci, pokud jsou použity oba typy)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -6830,7 +6830,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"helptext": "Vyrovnat panorama. To vyžaduje kontrolní body typu @cptable.verticalline@ nebo @cptable.horizontalline@."
+			"helptext": "Vyrovnat panorama. To vyžaduje alespoň dva kontrolní body typu @cptable.verticalline@ nebo @cptable.horizontalline@."
 		},
 		{
 			"id": "menubar.controlpoints.generate",

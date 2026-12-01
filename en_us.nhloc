@@ -4861,7 +4861,7 @@
 },
 {
     "id": "err.levelingrequireshvcps",
-    "txt": "To level the panorama, your project should contain control points of the type '@cptable.horizontalline@' or '@cptable.verticalline@'."
+    "txt": "To level the panorama, your project should contain at least two control points of the type '@cptable.horizontalline@' or '@cptable.verticalline@' (three in some projections, or if both types are used in the rectilinear projection)."
 },
 {
     "id": "err.need2imagesforstraighten",
@@ -6959,7 +6959,7 @@
         },
         {
     "id": "panoeditor.menubar.edit.level",
-    "helptext": "Level the panorama. This requires control points of the type @cptable.verticalline@ or @cptable.horizontalline@."
+    "helptext": "Level the panorama. This requires at least two control points of the type @cptable.verticalline@ or @cptable.horizontalline@."
 },
 {
     "id": "menubar.controlpoints.generate",

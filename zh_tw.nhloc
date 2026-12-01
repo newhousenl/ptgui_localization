@@ -4859,7 +4859,7 @@
 		{
 			"id": "err.levelingrequireshvcps",
 			"machinetranslated": true,
-			"txt": "要平整全景圖，您的專案應包含「@cptable.horizontalline@」或「@cptable.verticalline@」類別的控制點。"
+			"txt": "要平整全景圖，您的專案應包含至少兩個「@cptable.horizontalline@」或「@cptable.verticalline@」類別的控制點（在某些投影中需要三個；在直線投影中同時使用兩種類別時也需要三個）。"
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -7551,7 +7551,7 @@
 		{
 			"id": "panoeditor.menubar.edit.level",
 			"machinetranslated": true,
-			"helptext": "調整全景圖。這需要@cptable.verticalline@或@cptable.horizontalline@類別的控制點。"
+			"helptext": "調整全景圖。這需要至少兩個@cptable.verticalline@或@cptable.horizontalline@類別的控制點。"
 		},
 		{
 			"id": "menubar.controlpoints.generate",

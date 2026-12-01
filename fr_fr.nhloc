@@ -4635,11 +4635,6 @@
 			"txt": "Impossible de trouver des points de contrôle pour toutes les images. Le panorama résultant contient des images non alignées. Veuillez ouvrir le projet dans PTGui pour ajouter les points de contrôle manquants."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "Les images de ce projet n'ont pas été alignées. Le @batchstitcher@ assemble le panorama avec les images dans leurs positions actuelles : l'alignement des images dans le @batchstitcher@ nécessite PTGui Pro. Pour aligner les images, ouvrez le projet dans PTGui et lancez '@alignimages@'."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"machinetranslated": false,
 			"txt": "Le programme Batch Builder est en train de traiter un projet. Ce traitement sera stoppé. Continuer?"

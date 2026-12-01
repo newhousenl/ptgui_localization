@@ -4339,11 +4339,6 @@
 			"txt": "Não foi possível encontrar pontos de controle para todas as imagens; o panorama resultante contém imagens desalinhadas. Por favor, abra o projeto no PTGui para adicionar os pontos de controle ausentes."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "As imagens deste projeto não foram alinhadas. O @batchstitcher@ costura o panorama com as imagens nas posições atuais: alinhar imagens no @batchstitcher@ requer o PTGui Pro. Para alinhar as imagens, abra o projeto no PTGui e execute '@alignimages@'."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "O Costurador de Lote está ocupado processando um projeto; isso será interrompido. Continuar?"
 		},

@@ -4510,11 +4510,6 @@
 			"txt": "No se pudieron encontrar puntos de control para todas las imágenes; el panorama resultante contiene imágenes no alineadas. Abra el proyecto en PTGui para agregar los puntos de control que faltan."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "Las imágenes de este proyecto no se han alineado. El @batchstitcher@ une el panorama con las imágenes en sus posiciones actuales: alinear imágenes en el @batchstitcher@ requiere PTGui Pro. Para alinear las imágenes, abra el proyecto en PTGui y ejecute '@alignimages@'."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"machinetranslated": true,
 			"txt": "El agrupador de lotes está ocupado procesando un proyecto; esto será abortado. ¿Continuar?"

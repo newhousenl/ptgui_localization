@@ -3760,11 +3760,6 @@
 			"txt": "Punti di controllo non trovati per tutte le immagini; il panorama risultante contiene immagini non allineate. Aprire il progetto in PTGui per aggiungere i punti di controllo mancanti."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "Le immagini di questo progetto non sono state allineate. Il @batchstitcher@ unisce il panorama con le immagini nelle posizioni attuali: l'allineamento delle immagini nel @batchstitcher@ richiede PTGui Pro. Per allineare le immagini, aprire il progetto in PTGui ed eseguire '@alignimages@'."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "Batch Stitcher sta elaborando un progetto; verrà interrotto. Continuare?"
 		},

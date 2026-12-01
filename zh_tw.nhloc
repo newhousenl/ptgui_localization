@@ -3706,11 +3706,6 @@
 			"txt": "無法找到所有影像的控制點;產生的全景圖包含未對齊的影像。請在PTGui中打開專案以新增缺少的控制點。"
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "此專案中的影像尚未對齊。@batchstitcher@會按影像的目前位置縫合全景圖：在@batchstitcher@中對齊影像需要 PTGui Pro。要對齊影像，請在 PTGui 中開啟專案並執行「@alignimages@」。"
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "批次處理器忙於處理專案; 這將被中止。需要繼續嗎？"
 		},

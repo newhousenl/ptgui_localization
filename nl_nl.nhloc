@@ -3719,11 +3719,6 @@
 			"txt": "Kon geen controlepunten vinden voor sommige afbeeldingen; het resulterende panorama bevat niet-uitgelijnde afbeeldingen. Open het project in PTGui om de ontbrekende controlepunten toe te voegen."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "De afbeeldingen in dit project zijn niet uitgelijnd. De @batchstitcher@ stitcht het panorama met de afbeeldingen op hun huidige posities: afbeeldingen uitlijnen in de @batchstitcher@ vereist PTGui Pro. Open het project in PTGui en voer '@alignimages@' uit om de afbeeldingen uit te lijnen."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "De batchstitcher is bezig met het verwerken van een project; wilt u dit afbreken?"
 		},

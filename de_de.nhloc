@@ -3733,11 +3733,6 @@
 			"txt": "Es konnten nicht für alle Bilder Kontrollpunkte gefunden werden. Das resultierende Panorama enthält nicht ausgerichtete Bilder. Öffnen Sie das Projekt in PTGui, um die fehlenden Kontrollpunkte hinzuzufügen."
 		},
 		{
-			"id": "batchstitcher.notalignedwarning",
-			"machinetranslated": true,
-			"txt": "Die Bilder in diesem Projekt wurden nicht ausgerichtet. Der @batchstitcher@ fügt das Panorama mit den Bildern in ihren aktuellen Positionen zusammen: Das Ausrichten von Bildern im @batchstitcher@ erfordert PTGui Pro. Um die Bilder auszurichten, öffnen Sie das Projekt in PTGui und führen Sie '@alignimages@' aus."
-		},
-		{
 			"id": "batchstitcher.confirmabort",
 			"txt": "Der Batch-Stitcher verarbeitet gerade ein Projekt. Dies wird abgebrochen. Fortsetzen?"
 		},

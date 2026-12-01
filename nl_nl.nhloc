@@ -944,7 +944,7 @@
 		{
 			"id": "optionspreferences",
 			"format": "html",
-			"txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+			"txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 		},
 		{
 			"id": "detailviewer",
@@ -3241,6 +3241,16 @@
 			"txt": "Uw licentiesleutel is alleen geldig voor de standaardversie van PTGui. Voer een licentiesleutel in voor PTGui Pro of download in plaats daarvan de standaardversie."
 		},
 		{
+			"id": "licenseinfo.invalidproduct",
+			"machinetranslated": true,
+			"txt": "Uw licentiecode is niet geldig voor dit product."
+		},
+		{
+			"id": "licenseinfo.trialexpired",
+			"machinetranslated": true,
+			"txt": "Dit is een oude proefversie van %0, die is verlopen. U kunt een nieuwe gratis proefversie downloaden van www.ptgui.com."
+		},
+		{
 			"id": "licenseinfo.oldkey",
 			"txt": "Dit is een oude licentiecode, die niet geldig is voor deze versie van PTGui."
 		},
@@ -3653,6 +3663,11 @@
 		{
 			"id": "batchbuilderdetect.sourcefolder",
 			"txt": "Bronmap:"
+		},
+		{
+			"id": "batchbuilderdetect.selectsourcefolder",
+			"machinetranslated": true,
+			"txt": "Selecteer bronmap"
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefix",
@@ -4228,6 +4243,26 @@
 			"txt": "Dit is geen PTGui Batchlijst."
 		},
 		{
+			"id": "err.notatoningparametersfile",
+			"machinetranslated": true,
+			"txt": "Dit is geen PTGui-bestand met toning parameters."
+		},
+		{
+			"id": "err.notanexposurefusionsettingsfile",
+			"machinetranslated": true,
+			"txt": "Dit is geen PTGui-bestand met Exposure Fusion instellingen."
+		},
+		{
+			"id": "err.tonemapsettingsincompatible",
+			"machinetranslated": true,
+			"txt": "Deze tone mapping-instellingen zijn niet compatibel met deze versie van PTGui."
+		},
+		{
+			"id": "err.oldcameraresponsecurve",
+			"machinetranslated": true,
+			"txt": "Deze camera respons curve is gemaakt met een eerdere versie van PTGui Pro. Het formaat van camera curves is gewijzigd en oude curves zijn niet compatibel met de huidige versie. Maak een nieuwe camera respons curve."
+		},
+		{
 			"id": "err.lensparamsincompatiblewithv10",
 			"txt": "De lensparameters zijn niet compatibel met PTGui 10."
 		},
@@ -4338,6 +4373,41 @@
 		{
 			"id": "txt.allfiles",
 			"txt": "Alle bestanden"
+		},
+		{
+			"id": "txt.cameraresponsecurves",
+			"machinetranslated": true,
+			"txt": "Camera respons curves"
+		},
+		{
+			"id": "txt.vignettingcurves",
+			"machinetranslated": true,
+			"txt": "Vignetteringcurves"
+		},
+		{
+			"id": "txt.tonemappingsettings",
+			"machinetranslated": true,
+			"txt": "Tone mapping-instellingen"
+		},
+		{
+			"id": "txt.ptguibatchlists",
+			"machinetranslated": true,
+			"txt": "PTGui Batchlijsten"
+		},
+		{
+			"id": "txt.ptguimaskimages",
+			"machinetranslated": true,
+			"txt": "PTGui-maskerafbeeldingen"
+		},
+		{
+			"id": "txt.htmltemplate",
+			"machinetranslated": true,
+			"txt": "HTML-sjabloon"
+		},
+		{
+			"id": "txt.papywizarddatafiles",
+			"machinetranslated": true,
+			"txt": "Papywizard-gegevensbestanden"
 		},
 		{
 			"id": "txt.profilenumber",
@@ -4504,6 +4574,31 @@
 			"txt": "Bestand niet gevonden: %0"
 		},
 		{
+			"id": "err.applicationnotfound",
+			"machinetranslated": true,
+			"txt": "Applicatie niet gevonden: %0"
+		},
+		{
+			"id": "err.openfilefilenotfound",
+			"machinetranslated": true,
+			"txt": "Kan '%0' niet openen:\n\nBestand niet gevonden: %1"
+		},
+		{
+			"id": "err.launchapplicationfilenotfound",
+			"machinetranslated": true,
+			"txt": "Kan applicatie '%0' niet starten:\n\nBestand niet gevonden: %1"
+		},
+		{
+			"id": "err.openindefaultapplicationfailed",
+			"machinetranslated": true,
+			"txt": "Kan %0 niet openen in de standaardapplicatie"
+		},
+		{
+			"id": "err.noapplicationforfiletype",
+			"machinetranslated": true,
+			"txt": "Er is geen applicatie gekoppeld aan .%0-bestanden."
+		},
+		{
 			"id": "err.notaptguimaskbitmap",
 			"txt": "Dit lijkt geen PTGui-masker afbeelding te zijn."
 		},
@@ -4638,6 +4733,16 @@
 		{
 			"id": "err.anotherinstancerunning",
 			"txt": "Een ander PTGui-proces lijkt te draaien, maar het reageert niet. U moet het mogelijk handmatig beëindigen in Taakbeheer. Het opnieuw opstarten van de computer zou ook het probleem moeten oplossen."
+		},
+		{
+			"id": "txt.commandlinepassedtorunninginstance",
+			"machinetranslated": true,
+			"txt": "PTGui is al gestart. De opdrachtregel is doorgegeven aan het draaiende PTGui-proces."
+		},
+		{
+			"id": "err.applicationdamaged",
+			"machinetranslated": true,
+			"txt": "De applicatie lijkt beschadigd te zijn. Download deze opnieuw."
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -4897,6 +5002,11 @@
 			"txt": "Om deze functie te gebruiken, moet u eerst afbeeldingen inladen."
 		},
 		{
+			"id": "papywizardimport.undo",
+			"machinetranslated": true,
+			"txt": "Papywizard-import"
+		},
+		{
 			"id": "err.generatecphere.notfound",
 			"txt": "Er konden geen controlepunten gevonden worden in het geselecteerde gebied."
 		},
@@ -4919,6 +5029,11 @@
 		{
 			"id": "err.fovtoolargeforprojection",
 			"txt": "Het gegeven horizontale gezichtsveld is te groot voor de gegeven lensprojectie."
+		},
+		{
+			"id": "err.panoramafovtoowide",
+			"machinetranslated": true,
+			"txt": "Het gezichtsveld van het panorama is te groot voor de projectie."
 		},
 		{
 			"id": "fileformatsettings.qualitytxt",
@@ -5608,6 +5723,16 @@
 			"id": "batchstitcher.askmergebatchlist.append",
 			"machinetranslated": true,
 			"txt": "Toevoegen"
+		},
+		{
+			"id": "batchstitcher.err.cannotremoverunningproject",
+			"machinetranslated": true,
+			"txt": "Het project dat nu gestitched wordt, kan niet worden verwijderd."
+		},
+		{
+			"id": "batchstitcher.err.cannotmodifyrunningproject",
+			"machinetranslated": true,
+			"txt": "Het project dat nu gestitched wordt, kan niet worden gewijzigd."
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
@@ -7353,7 +7478,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "Zoomniveau",
 			"helptext": "Voer een percentage in (100% is de originele grootte), of '@zoomfit@' om volledig uit te zoomen.",
-			"morehelptext": "<br><br><optional platform='windows'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional> En er zijn verschillende sneltoetsen voor het zoomen (zie het @menubar.view@-menu)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional> En er zijn verschillende sneltoetsen voor het zoomen (zie het @menubar.view@-menu)"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",
@@ -7466,7 +7591,7 @@
 		},
 		{
 			"id": "cptab.cptable",
-			"label": "@controlpointstable@",
+			"label": "Lijst met controlepunten",
 			"helptext": "Geeft alle controlepunten voor het geselecteerde paar afbeeldingen weer.",
 			"morehelptext": "<br><br>In de kolom '@cptable.dist@' worden de afstanden van het controlepunt weergegeven. De afstand van het controlepunt geeft aan hoe goed een panorama is uitgelijnd: een lagere afstand betekent een betere uitlijning. Afstanden worden gemeten in bronbeeldpixels. De tabel kan worden gesorteerd door op de kop boven de kolom te klikken.<br><br>Over het algemeen is een afstand van minder dan 5 goed. Punten met een afstand van 20 of hoger hebben aandacht nodig; dit kunnen controlepunten zijn die niet goed zijn uitgelijnd, bijvoorbeeld op bewegende objecten.<br><br>Als er veel controlepunten zijn met grote afstanden, is dit meestal een teken van parallax. Afbeeldingen met parallax kunnen niet perfect worden gestitched. Parallax moet worden vermeden door alle afbeeldingen vanuit exact hetzelfde gezichtspunt te nemen. Met name voor panorama's binnenshuis is het absoluut noodzakelijk om een een panoramische statiefkop te gebruiken om parallax fouten te vermijden."
 		},
@@ -7621,12 +7746,12 @@
 		{
 			"id": "projectsettingstab.alignimages.straighten",
 			"helptext": "Probeer het panorama recht te trekken",
-			"morehelptext": "<br><br>Het rechttrekken zal het panorama verplaatsen of roteren, zodanig dat alle afbeeldingen ongeveer dezelfde @roll@ hebben (voor een panorama met meerdere rijen), of dezelfde @pitch@ (voor een panorama met één rij). Als de camera goed waterpas stond, resulteert dit in een rechte opname.<br><br>Als de camera niet waterpas stond, is extra waterpas stellen van de afbeelding vereist met @cptable.verticalline@-controlepunten (zie tabblad @mainwindow.tabs.controlpoints@).<br><br>Deze functie is ook toegankelijk via de <optional platform='windows'>menubalk in het Panorama Editor venster (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>menubalk: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
+			"morehelptext": "<br><br>Het rechttrekken zal het panorama verplaatsen of roteren, zodanig dat alle afbeeldingen ongeveer dezelfde @roll@ hebben (voor een panorama met meerdere rijen), of dezelfde @pitch@ (voor een panorama met één rij). Als de camera goed waterpas stond, resulteert dit in een rechte opname.<br><br>Als de camera niet waterpas stond, is extra waterpas stellen van de afbeelding vereist met @cptable.verticalline@-controlepunten (zie tabblad @mainwindow.tabs.controlpoints@).<br><br>Deze functie is ook toegankelijk via de <optional platform='windows linux'>menubalk in het Panorama Editor venster (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>menubalk: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"helptext": "Pas de panorama-weergave aan zodat de afbeelding het volledige frame vult.",
-			"morehelptext": "<br><br>Deze functie is ook toegankelijk via de <optional platform='windows'>menubalk in het Panorama-editor venster (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>menubalk: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
+			"morehelptext": "<br><br>Deze functie is ook toegankelijk via de <optional platform='windows linux'>menubalk in het Panorama-editor venster (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>menubalk: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -8048,7 +8173,7 @@
 		{
 			"id": "detailviewer.zoomslider",
 			"label": "Zoom",
-			"helptext": "schuif omhoog om in te zoomen, schuif omlaag om uit te zoomen. <optional platform='windows'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional>"
+			"helptext": "schuif omhoog om in te zoomen, schuif omlaag om uit te zoomen. <optional platform='windows linux'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional>"
 		},
 		{
 			"id": "tonemapsettings.enable",
@@ -8706,7 +8831,7 @@
 		{
 			"id": "options.mousewheelaction",
 			"helptext": "Bepaalt het gedrag van het muiswiel op de tabbladen @mainwindow.tabs.controlpoints@, <optional product='pro'>@mainwindow.tabs.mask@,</optional> @mainwindow.tabs.crop@ en in de Detailviewer.",
-			"morehelptext": "<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.scrolling@:</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@:</b></optional> gebruik het muiswiel <optional platform='mac'>(of door met twee vingers op het touchpad te vegen)</optional> om het beeld te verschuiven.<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.zooming@:</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@:</b></optional> gebruik het muiswiel <optional platform='mac'>(of door met twee vinger op het touchpad te vegen)</optional> om in of uit te zoomen.<br><br>De <optional platform='windows'>Ctrl-toets</optional><optional platform='mac'>Cmd-toets</optional> ingedrukt houden voert de andere actie uit."
+			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@:</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@:</b></optional> gebruik het muiswiel <optional platform='mac'>(of door met twee vingers op het touchpad te vegen)</optional> om het beeld te verschuiven.<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@:</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@:</b></optional> gebruik het muiswiel <optional platform='mac'>(of door met twee vinger op het touchpad te vegen)</optional> om in of uit te zoomen.<br><br>De <optional platform='windows linux'>Ctrl-toets</optional><optional platform='mac'>Cmd-toets</optional> ingedrukt houden voert de andere actie uit."
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -8728,7 +8853,7 @@
 		{
 			"id": "options.foldersandfiles.tempfolder",
 			"helptext": "PTGui slaat tijdelijke gegevens op in deze mappen.",
-			"morehelptext": "<br><br>Voor het stitchen van grote panorama's moeten veel gigabytes aan tijdelijke gegevens worden opgeslagen. PTGui gebruikt in eerste instantie RAM-geheugen voor tijdelijke gegevens. Maar wanneer het geheugen vol raakt, worden tijdelijke gegevens naar de schijf geschreven. PTGui gebruikt <optional platform='windows'>het Windows wisselbestand niet.</optional><optional platform='mac'>het macOS virtueel geheugen niet.</optional> Hier kunt u configureren waar tijdelijke gegevens op schijf worden opgeslagen.<br><br>Eerst worden de tijdelijke mappen gemarkeerd als <b>@options.defaultfolders.tempfiles.preferred@</b> gebruikt, voordat de anderen worden gebruikt. Indien er geen tijdelijke map is geconfigureerd, wordt de standaard map voor tijdelijke bestanden van het besturingssysteem gebruikt. Als er meerdere mappen zijn geconfigureerd, zal PTGui ze tegelijkertijd gebruiken om tot optimale prestaties te komen.<br><br>Voor de beste prestaties:<br>• gebruik altijd een SSD-schijf voor tijdelijke opslag<br>• gebruik geen netwerk- of USB2-drives<br>• tijdelijke gegevens moeten op een afzonderlijke schijf worden opgeslagen die niet gebruikt wordt voor de bronbestanden of panorama-uitvoer."
+			"morehelptext": "<br><br>Voor het stitchen van grote panorama's moeten veel gigabytes aan tijdelijke gegevens worden opgeslagen. PTGui gebruikt in eerste instantie RAM-geheugen voor tijdelijke gegevens. Maar wanneer het geheugen vol raakt, worden tijdelijke gegevens naar de schijf geschreven. PTGui gebruikt <optional platform='windows'>het Windows wisselbestand niet.</optional><optional platform='linux'>de Linux-swapruimte niet.</optional><optional platform='mac'>het macOS virtueel geheugen niet.</optional> Hier kunt u configureren waar tijdelijke gegevens op schijf worden opgeslagen.<br><br>Eerst worden de tijdelijke mappen gemarkeerd als <b>@options.defaultfolders.tempfiles.preferred@</b> gebruikt, voordat de anderen worden gebruikt. Indien er geen tijdelijke map is geconfigureerd, wordt de standaard map voor tijdelijke bestanden van het besturingssysteem gebruikt. Als er meerdere mappen zijn geconfigureerd, zal PTGui ze tegelijkertijd gebruiken om tot optimale prestaties te komen.<br><br>Voor de beste prestaties:<br>• gebruik altijd een SSD-schijf voor tijdelijke opslag<br>• gebruik geen netwerk- of USB2-drives<br>• tijdelijke gegevens moeten op een afzonderlijke schijf worden opgeslagen die niet gebruikt wordt voor de bronbestanden of panorama-uitvoer."
 		},
 		{
 			"id": "options.foldersandfiles.tempfolderpreferred",
@@ -8768,7 +8893,7 @@
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
 			"helptext": "Schakelt de pop-upballon in of uit, die verschijnt wanneer u met de muis over de miniatuurafbeeldingen op het tabblad @mainwindow.tabs.controlpoints@ voor belichtingsreeksen beweegt.",
-			"morehelptext": "<br><br>Voor HDR-projecten combineert PTGui standaard gekoppelde afbeeldingen (belichtingsreeksen) tot één fictieve afbeelding. Op het @mainwindow.tabs.controlpoints@-tabblad kan het nodig zijn om de afzonderlijke afbeeldingen weer te geven in plaats van de gestitchte afbeelding, omdat controlepunten tussen afzonderlijke afbeeldingen worden geplaatst en niet tussen groepen gekoppelde afbeeldingen. Daarom zal PTGui een ballon tonen die de individuele afbeeldingen toont wanneer de muis over de miniatuurafbeeldingen wordt bewogen.<br><br>Als u merkt dat de ballon in de weg zit, kunt u deze hier uitschakelen. Individuele afbeeldingen uit de belichtingsreeksen kunnen nog steeds worden geselecteerd op het @mainwindow.tabs.controlpoints@-tabblad met behulp van de sneltoetsen <optional platform='windows'>Ctrl + Alt + Omhoog en Ctrl + Alt + Omlaag</optional><optional platform='mac'>Cmd + Alt + Omhoog en Cmd + Alt + Omlaag</optional> ."
+			"morehelptext": "<br><br>Voor HDR-projecten combineert PTGui standaard gekoppelde afbeeldingen (belichtingsreeksen) tot één fictieve afbeelding. Op het @mainwindow.tabs.controlpoints@-tabblad kan het nodig zijn om de afzonderlijke afbeeldingen weer te geven in plaats van de gestitchte afbeelding, omdat controlepunten tussen afzonderlijke afbeeldingen worden geplaatst en niet tussen groepen gekoppelde afbeeldingen. Daarom zal PTGui een ballon tonen die de individuele afbeeldingen toont wanneer de muis over de miniatuurafbeeldingen wordt bewogen.<br><br>Als u merkt dat de ballon in de weg zit, kunt u deze hier uitschakelen. Individuele afbeeldingen uit de belichtingsreeksen kunnen nog steeds worden geselecteerd op het @mainwindow.tabs.controlpoints@-tabblad met behulp van de sneltoetsen <optional platform='windows'>Ctrl + Alt + Omhoog en Ctrl + Alt + Omlaag</optional><optional platform='linux'>Ctrl + Shift + Omhoog en Ctrl + Shift + Omlaag</optional><optional platform='mac'>Cmd + Alt + Omhoog en Cmd + Alt + Omlaag</optional> ."
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -9201,6 +9326,21 @@
 			"helptext": "Bekijk of bewerk de kijkrichting van de @detailviewer@"
 		},
 		{
+			"id": "detailviewer.sidebar.view.yaw",
+			"machinetranslated": true,
+			"helptext": "Horizontale kijkrichting van de @detailviewer@, in graden (-180° tot 180°). Yaw 0° en pitch 0° is het midden van het panorama."
+		},
+		{
+			"id": "detailviewer.sidebar.view.pitch",
+			"machinetranslated": true,
+			"helptext": "Verticale kijkrichting van de @detailviewer@, in graden: 0° is de horizon, 90° het zenit en -90° het nadir."
+		},
+		{
+			"id": "detailviewer.sidebar.view.fov",
+			"machinetranslated": true,
+			"helptext": "Diagonaal gezichtsveld van de @detailviewer@, in graden. Een kleiner gezichtsveld zoomt in."
+		},
+		{
 			"id": "patchwindow.openimage",
 			"machinetranslated": true,
 			"label": "Afbeelding openen",
@@ -9239,7 +9379,8 @@
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
 			"machinetranslated": true,
-			"label": "Instellingen"
+			"label": "Instellingen",
+			"helptext": "Aanvullende instellingen voor het geselecteerde bestandsformaat"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -9445,15 +9586,15 @@
 		},
 		{
 			"id": "panoramaeditor",
-			"helptext": "<b>@panoramaeditor@</b><br><br>De Panorama-editor toont een live voorvertoning van het panorama. De panoramische projectie van het panorama kan worden gewijzigd, het panorama kan worden bijgesneden en afzonderlijke afbeeldingen kunnen binnen het panorama worden verplaatst. De Panorama-editor wordt geopend vanuit @menubar.tools@ | @panoramaeditor@ of <optional platform='windows'>door op Ctrl + E te drukken.</optional><optional platform='mac'>door op Cmd + E te drukken.</optional><br><br>De panorama-editor kan in drie modi werken, geactiveerd door op de overeenkomstige werkbalkknop te drukken:<br><br><b>@panoramaeditor.menubar.editindividualimages@:</b> afbeeldingen afzonderlijk binnen het panorama verplaatsen.<br><b>@panoramaeditor.menubar.editpano@:</b> om het panorama als geheel te verplaatsen of draaien.<br><b>@panoeditor.menubar.setcenter@:</b> om het panorama rond een bepaald punt te centreren.<br><br>Afhankelijk van de geselecteerde modus, kan het gehele panorama of afzonderlijke afbeeldingen worden verplaatst. Sleep met de linkermuisknop om te verplaatsen. Sleep met de rechtermuisknop <optional platform='mac'>(of Ctrl + slepen)</optional>om te draaien.<br><br>Klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> in het panorama om een ​​contextmenu te openen om acties uit te voeren op de afbeeldingen onder de muisaanwijzer.<br><br>Links en onder zijn twee <b>Gezichtsveld-schuifregelaars:</b> gebruik deze om het panorama te vergroten of verkleinen.<br><br>Aan de rechterkant is er een <b>zijbalk</b> met verdere bewerkingsopties. De zijbalk kan worden verborgen of op zijn plaats worden vergrendeld met de pijlknop.<br><br>Klik op het vergrootglas om de <b>detailviewer te openen</b>, deze kan worden gebruikt om in te zoomen op specifieke delen van het panorama.<br><br>Er kan een <b>raster</b> over het panorama worden gelegd door de kleine driehoekige knop (onderaan) naar rechts te slepen.<br><br>In de werkbalk kan één van de drie <b>Blend-modi</b> worden geselecteerd: '@panoeditor.menubar.blended@', '@panoeditor.menubar.unblended@' en '@panoeditor.menubar.showseams@'. Zie de tekstballonen aldaar voor meer informatie."
+			"helptext": "<b>@panoramaeditor@</b><br><br>De Panorama-editor toont een live voorvertoning van het panorama. De panoramische projectie van het panorama kan worden gewijzigd, het panorama kan worden bijgesneden en afzonderlijke afbeeldingen kunnen binnen het panorama worden verplaatst. De Panorama-editor wordt geopend vanuit @menubar.tools@ | @panoramaeditor@ of <optional platform='windows linux'>door op Ctrl + E te drukken.</optional><optional platform='mac'>door op Cmd + E te drukken.</optional><br><br>De panorama-editor kan in drie modi werken, geactiveerd door op de overeenkomstige werkbalkknop te drukken:<br><br><b>@panoramaeditor.menubar.editindividualimages@:</b> afbeeldingen afzonderlijk binnen het panorama verplaatsen.<br><b>@panoramaeditor.menubar.editpano@:</b> om het panorama als geheel te verplaatsen of draaien.<br><b>@panoeditor.menubar.setcenter@:</b> om het panorama rond een bepaald punt te centreren.<br><br>Afhankelijk van de geselecteerde modus, kan het gehele panorama of afzonderlijke afbeeldingen worden verplaatst. Sleep met de linkermuisknop om te verplaatsen. Sleep met de rechtermuisknop <optional platform='mac'>(of Ctrl + slepen)</optional>om te draaien.<br><br>Klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> in het panorama om een ​​contextmenu te openen om acties uit te voeren op de afbeeldingen onder de muisaanwijzer.<br><br>Links en onder zijn twee <b>Gezichtsveld-schuifregelaars:</b> gebruik deze om het panorama te vergroten of verkleinen.<br><br>Aan de rechterkant is er een <b>zijbalk</b> met verdere bewerkingsopties. De zijbalk kan worden verborgen of op zijn plaats worden vergrendeld met de pijlknop.<br><br>Klik op het vergrootglas om de <b>detailviewer te openen</b>, deze kan worden gebruikt om in te zoomen op specifieke delen van het panorama.<br><br>Er kan een <b>raster</b> over het panorama worden gelegd door de kleine driehoekige knop (onderaan) naar rechts te slepen.<br><br>In de werkbalk kan één van de drie <b>Blend-modi</b> worden geselecteerd: '@panoeditor.menubar.blended@', '@panoeditor.menubar.unblended@' en '@panoeditor.menubar.showseams@'. Zie de tekstballonen aldaar voor meer informatie."
 		},
 		{
 			"id": "detailviewer",
-			"helptext": "<b>@detailviewer@</b><br><br>De detailviewer toont een realtime voorvertoning van een specifiek deel van het panorama. Gebruik de detailviewer om in het panorama in te zoomen om eventuele stitch- of blendfouten te kunnen zien. In de Perspectief-modus kan de detailviewer ook nuttig zijn om de nadir en zenit van een sferische panorama te inspecteren voordat u gaat stitchen.<br><br>Als u de detailviewer wilt openen, kiest u @menubar.project@ | @detailviewer@ of drukt u op de knop met het vergrootglas in de Panorama-editor.<br><br>Navigeren door de detailviewer gebeurt door te klikken en te slepen met de linkermuisknop. Twee navigatiemodi worden ondersteund, zie hieronder. Als alternatief kunnen de cursortoetsen worden gebruikt. De detailviewer kan ook op een specifiek punt worden gecentreerd door het vergrootglas in de Panorama-editor naar de gewenste positie te slepen.<br><br><optional platform='windows'>Zoomen gebeurt door het muiswiel te bewegen terwijl u de Ctrl-toets ingedrukt houdt,</optional><optional platform='mac'>Zoomen gebeurt door het bewegen van twee vingertoppen op de trackpad,</optional> of door de schuifregelaar aan de linkerkant te slepen. U kunt ook in- en uitzoomen met de toetsen + en -.<br><br>Klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> voor een contextmenu. Vanuit dit contextmenu kan men snel naar een bepaalde afbeelding gaan op de tabbladen @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ en @mainwindow.tabs.controlpoints@.<br><br>Er zijn twee projectiemodi beschikbaar, te selecteren met behulp van de werkbalkknoppen:<br><b>Zoommodus:</b> in deze modus toont de detailviewer een rechthoekige uitsnede van het panorama. Het panorama wordt getoond in de werkelijke projectie.<br><b>Perspectiefmodus:</b> in deze modus wordt de huidige weergave van het panorama geprojecteerd naar een platte (rectilineaire) projectie, vergelijkbaar met een interactieve panorama viewer.<br><br>Twee methoden om te navigeren met de muis worden ondersteund, te selecteren met de werkbalkknoppen:<br><b>Slepen om te verplaatsen:</b> de afbeelding kan in elke richting worden gesleept.<br><b>Slepen en vasthouden:</b> klik en houd de muisknop ingedrukt. Sleep naar de gewenste richting; het beeld wordt continu verplaatst totdat de muisknop wordt losgelaten. <optional platform='mac'>In beide modi kan navigatie ook worden uitgevoerd door het bewegen van twee vingertoppen op het trackpad.</optional><br><br>In de werkbalk, kan één van de drie <b>Blend-modi</b> worden geselecteerd: '@panoeditor.menubar.blended@', '@panoeditor.menubar.unblended@' en '@panoeditor.menubar.showseams@'. Zie de tekstballonnen aldaar voor meer informatie."
+			"helptext": "<b>@detailviewer@</b><br><br>De detailviewer toont een realtime voorvertoning van een specifiek deel van het panorama. Gebruik de detailviewer om in het panorama in te zoomen om eventuele stitch- of blendfouten te kunnen zien. In de Perspectief-modus kan de detailviewer ook nuttig zijn om de nadir en zenit van een sferische panorama te inspecteren voordat u gaat stitchen.<br><br>Als u de detailviewer wilt openen, kiest u @menubar.project@ | @detailviewer@ of drukt u op de knop met het vergrootglas in de Panorama-editor.<br><br>Navigeren door de detailviewer gebeurt door te klikken en te slepen met de linkermuisknop. Twee navigatiemodi worden ondersteund, zie hieronder. Als alternatief kunnen de cursortoetsen worden gebruikt. De detailviewer kan ook op een specifiek punt worden gecentreerd door het vergrootglas in de Panorama-editor naar de gewenste positie te slepen.<br><br><optional platform='windows linux'>Zoomen gebeurt door het muiswiel te bewegen terwijl u de Ctrl-toets ingedrukt houdt,</optional><optional platform='mac'>Zoomen gebeurt door het bewegen van twee vingertoppen op de trackpad,</optional> of door de schuifregelaar aan de linkerkant te slepen. U kunt ook in- en uitzoomen met de toetsen + en -.<br><br>Klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> voor een contextmenu. Vanuit dit contextmenu kan men snel naar een bepaalde afbeelding gaan op de tabbladen @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ en @mainwindow.tabs.controlpoints@.<br><br>Er zijn twee projectiemodi beschikbaar, te selecteren met behulp van de werkbalkknoppen:<br><b>Zoommodus:</b> in deze modus toont de detailviewer een rechthoekige uitsnede van het panorama. Het panorama wordt getoond in de werkelijke projectie.<br><b>Perspectiefmodus:</b> in deze modus wordt de huidige weergave van het panorama geprojecteerd naar een platte (rectilineaire) projectie, vergelijkbaar met een interactieve panorama viewer.<br><br>Twee methoden om te navigeren met de muis worden ondersteund, te selecteren met de werkbalkknoppen:<br><b>Slepen om te verplaatsen:</b> de afbeelding kan in elke richting worden gesleept.<br><b>Slepen en vasthouden:</b> klik en houd de muisknop ingedrukt. Sleep naar de gewenste richting; het beeld wordt continu verplaatst totdat de muisknop wordt losgelaten. <optional platform='mac'>In beide modi kan navigatie ook worden uitgevoerd door het bewegen van twee vingertoppen op het trackpad.</optional><br><br>In de werkbalk, kan één van de drie <b>Blend-modi</b> worden geselecteerd: '@panoeditor.menubar.blended@', '@panoeditor.menubar.unblended@' en '@panoeditor.menubar.showseams@'. Zie de tekstballonnen aldaar voor meer informatie."
 		},
 		{
 			"id": "mainwindow.projectassistant",
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Welkom bij PTGui! U bevindt zich momenteel op het tabblad @mainwindow.tabs.projectassistant@. De projectassistent leidt u in drie eenvoudige stappen door het proces van het maken van een panorama.<br><br>Aan de linkerkant van het venster ziet u de Tabbladbalk. Elk tabblad opent een pagina met verschillende instellingen voor het panorama. Aanvankelijk is alleen het tabblad @mainwindow.tabs.projectassistant@ zichtbaar. Tijdens het proces zullen andere tabbladen zichtbaar worden wanneer ze relevant zijn. U kunt op de knop <b>@advanced@</b> drukken om alle tabbladen weer te geven, maar voor de meeste panorama's is dit niet nodig.<br><br>Om een ​​panorama te stitchen, volgt u de drie stappen:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Druk op deze knop om de bronafbeeldingen te selecteren. U kunt meerdere bestanden tegelijkertijd openen door de knop ingedrukt te houden <optional platform='windows'>Ctrl-toets</optional><optional platform='mac'>Cmd-toets</optional> tijdens het selecteren van bestanden. Tevens kunnen bestanden van (bijv.) @txt.finderorexplorer@ naar het PTGui-venster worden gesleept. <br><br>De volgorde van de afbeeldingen doet er niet toe: in de volgende stap zal PTGui bepalen hoe de beelden elkaar overlappen. PTGui kan meerdere rijen afbeeldingen in hetzelfde panorama verwerken, laad gewoon alle afbeeldingen in één keer in.<br><br>De afbeeldingen kunnen worden geroteerd met behulp van de twee rotatieknoppen. Wanneer u dit doet nadat het panorama is uitgelijnd, roteert het het volledige panorama, de afbeeldingen blijven uitgelijnd.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>In de volgende stap zal PTGui de afbeeldingen uitlijnen. Uitlijnen gebeurt in twee stappen: eerst analyseert PTGui de afbeeldingen en zoekt naar overeenkomsten in overlappende afbeeldingen. Bij dergelijke overeenkomsten worden 'controlepunten' toegevoegd. Vervolgens wordt de Optimizer uitgevoerd. De optimizer probeert de afbeeldingen zodanig te plaatsen dat de controlepunten zo dicht mogelijk op elkaar zitten.<br><br>Wanneer de afbeeldingen zijn uitgelijnd, opent u de Panorama-editor om een voorvertoning van het gestitchte panorama te bekijken. Als er stitchfouten zijn gaat u naar het tabblad @mainwindow.tabs.controlpoints@ om controlepunten toe te voegen of te bewerken en voert u vervolgens de optimizer nogmaals uit. <optional product='pro'>Bewegende objecten kunnen worden verwijderd met behulp van het tabblad @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Druk ten slotte op de knop @mainwindow.tabs.createpanorama@ om naar het tabblad @mainwindow.tabs.createpanorama@ te gaan. Hier kunt u uitvoeropties configureren en het panorama stitchen."
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Welkom bij PTGui! U bevindt zich momenteel op het tabblad @mainwindow.tabs.projectassistant@. De projectassistent leidt u in drie eenvoudige stappen door het proces van het maken van een panorama.<br><br>Aan de linkerkant van het venster ziet u de Tabbladbalk. Elk tabblad opent een pagina met verschillende instellingen voor het panorama. Aanvankelijk is alleen het tabblad @mainwindow.tabs.projectassistant@ zichtbaar. Tijdens het proces zullen andere tabbladen zichtbaar worden wanneer ze relevant zijn. U kunt op de knop <b>@advanced@</b> drukken om alle tabbladen weer te geven, maar voor de meeste panorama's is dit niet nodig.<br><br>Om een ​​panorama te stitchen, volgt u de drie stappen:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Druk op deze knop om de bronafbeeldingen te selecteren. U kunt meerdere bestanden tegelijkertijd openen door de knop ingedrukt te houden <optional platform='windows linux'>Ctrl-toets</optional><optional platform='mac'>Cmd-toets</optional> tijdens het selecteren van bestanden. Tevens kunnen bestanden van (bijv.) @txt.finderorexplorer@ naar het PTGui-venster worden gesleept. <br><br>De volgorde van de afbeeldingen doet er niet toe: in de volgende stap zal PTGui bepalen hoe de beelden elkaar overlappen. PTGui kan meerdere rijen afbeeldingen in hetzelfde panorama verwerken, laad gewoon alle afbeeldingen in één keer in.<br><br>De afbeeldingen kunnen worden geroteerd met behulp van de twee rotatieknoppen. Wanneer u dit doet nadat het panorama is uitgelijnd, roteert het het volledige panorama, de afbeeldingen blijven uitgelijnd.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>In de volgende stap zal PTGui de afbeeldingen uitlijnen. Uitlijnen gebeurt in twee stappen: eerst analyseert PTGui de afbeeldingen en zoekt naar overeenkomsten in overlappende afbeeldingen. Bij dergelijke overeenkomsten worden 'controlepunten' toegevoegd. Vervolgens wordt de Optimizer uitgevoerd. De optimizer probeert de afbeeldingen zodanig te plaatsen dat de controlepunten zo dicht mogelijk op elkaar zitten.<br><br>Wanneer de afbeeldingen zijn uitgelijnd, opent u de Panorama-editor om een voorvertoning van het gestitchte panorama te bekijken. Als er stitchfouten zijn gaat u naar het tabblad @mainwindow.tabs.controlpoints@ om controlepunten toe te voegen of te bewerken en voert u vervolgens de optimizer nogmaals uit. <optional product='pro'>Bewegende objecten kunnen worden verwijderd met behulp van het tabblad @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Druk ten slotte op de knop @mainwindow.tabs.createpanorama@ om naar het tabblad @mainwindow.tabs.createpanorama@ te gaan. Hier kunt u uitvoeropties configureren en het panorama stitchen."
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9477,7 +9618,7 @@
 		},
 		{
 			"id": "mainwindow.controlpointstab",
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Controlepunten worden gebruikt om aan te geven welke punten in de bronafbeeldingen samenvallen. De controlepunten worden door de optimizer gebruikt om de afbeeldingen uit te lijnen: de optimizer wijzigt de beeldpositie en lensparameters zodanig dat alle controlepunten zo dicht mogelijk op elkaar passen.<br><br>PTGui kan automatisch controlepunten vinden: controlepunten worden gegenereerd als onderdeel van '@alignimages@' (op het tabblad @mainwindow.tabs.projectassistant@). Controlepunten kunnen ook worden gegenereerd met @menubar.controlpoints@ | @menubar.controlpoints.generate@. En controlepunten kunnen in een specifiek gebied worden gegenereerd met behulp van @mainwindow.cptab.generatecphere@ (zie hieronder).<br><br>Soms lukt het PTGui niet automatisch controlepunten te genereren. In dat geval kunnen controlepunten met de hand worden toegevoegd. Het venster @controlpointassistant@ (zie @menubar.tools@ | @controlpointassistant@) helpt u te bepalen welke afbeeldingen extra controlepunten nodig hebben.<br><br>Als vuistregel geldt dat elk paar overlappende afbeeldingen ten minste 4 controlepunten moet hebben. Probeer de controlepunten zoveel mogelijk over het overlappingsgebied van het afbeeldingspaar te verdelen.<br><br>Werken met controlepunten is eenvoudig:<br><br>Om een controlepunt <b>toe te voegen</b>: selecteer twee overlappende afbeeldingen door op de miniatuurafbeeldingen boven elk venster te klikken. Klik vervolgens op een punt in de linkerafbeelding en klik op het overeenkomende punt in de rechterafbeelding. PTGui voegt een genummerde vlag toe aan elke controlepunt. Als @menubar.controlpoints.autojump@ is ingeschakeld (zie de onderste werkbalk), springt de muisaanwijzer naar de verwachte locatie in de andere afbeelding nadat u op het eerste punt heeft geklikt.<br><br>Om controlepunten in een bepaald gebied te <b>genereren</b>: selecteer een rechthoek in een van de afbeeldingen door met de muis te slepen terwijl u de Shift-toets ingedrukt houdt. Klik vervolgens met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> in het geselecteerde gebied en kies @mainwindow.cptab.generatecphere@. PTGui zal zoeken naar overeenkomende details in de andere afbeelding. Dit vereist dat de afbeeldingen al zijn uitgelijnd: met andere woorden, de Panorama-editor moet al een goede voorvertoning van uw panorama weergeven.<br><br>Een controlepunt <b>verplaatsen</b>: pak het met de muis en sleep het naar de gewenste locatie. Een controlepunt <b>verwijderen</b> of het type wijzigen: klik met de rechtermuisknop op de vlag of klik met de rechtermuisknop in de lijst met controlepunten.<br><br>Meerdere controlepunten verwijderen: selecteer een rechthoekig gebied in de afbeelding door met de muis te slepen terwijl u de Shift-toets ingedrukt houdt. De geselecteerde controlepunten beginnen te knipperen. Druk vervolgens op de Delete-toets of klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> op een van de geselecteerde controlepunten en kies Verwijderen.<br><br>Extra muis- en toetsenbordopdrachten op het tabblad @mainwindow.tabs.controlpoints@:<br>• Gebruik de rechtermuisknop <optional platform='mac'>(of Ctrl + slepen of met twee vingers vegen)</optional> om de afbeeldingen te slepen en in te schuiven. Houd daarnaast de Alt-toets ingedrukt om snel te slepen. <optional platform='windows'><br>• Houd tijdens het verplaatsen van controlepunten de Ctrl-toets ingedrukt om de muis te vertragen met een extra factor 8<br>• Klik met de middelste muisknop om te schakelen tussen 100% zoom en passend-zoomen.</optional><br>• Controlepunten kunnen worden verplaatst met behulp van het toetsenbord: klik op de vlag van het controlepunt en gebruik de pijltjestoetsen om de vlag te verplaatsen.<br><br>Aan de rechterkant van het venster bevindt zich de tabel met controlepunten. Dit toont een lijst met alle controlepunten voor het geselecteerde paar afbeeldingen. In de kolom '@cptable.dist@' worden de controlepuntafstanden weergegeven. De controlepuntafstand is een maat die aangeeft hoe goed een panorama is uitgelijnd: een lagere afstand betekent een betere uitlijning. Afstanden worden gemeten in bronbeeldpixels. De tabel kan worden gesorteerd door op de kop boven de kolom te klikken.<br><br>Over het algemeen is een afstand van minder dan 5 goed. Punten met een afstand van 20 of hoger hebben aandacht nodig, dit kunnen controlepunten zijn die niet goed zijn uitgelijnd, bijvoorbeeld op bewegende objecten.<br><br>Als er veel controlepunten zijn met grote afstanden is dit meestal een teken van parallax. Afbeeldingen met parallax kunnen niet perfect worden gestitched. Parallax moet worden vermeden door alle afbeeldingen vanuit exact hetzelfde gezichtspunt te nemen. Met name voor panorama's binnenshuis is het absoluut noodzakelijk om een een panoramische statiefkop te gebruiken om parallax fouten te vermijden."
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Controlepunten worden gebruikt om aan te geven welke punten in de bronafbeeldingen samenvallen. De controlepunten worden door de optimizer gebruikt om de afbeeldingen uit te lijnen: de optimizer wijzigt de beeldpositie en lensparameters zodanig dat alle controlepunten zo dicht mogelijk op elkaar passen.<br><br>PTGui kan automatisch controlepunten vinden: controlepunten worden gegenereerd als onderdeel van '@alignimages@' (op het tabblad @mainwindow.tabs.projectassistant@). Controlepunten kunnen ook worden gegenereerd met @menubar.controlpoints@ | @menubar.controlpoints.generate@. En controlepunten kunnen in een specifiek gebied worden gegenereerd met behulp van @mainwindow.cptab.generatecphere@ (zie hieronder).<br><br>Soms lukt het PTGui niet automatisch controlepunten te genereren. In dat geval kunnen controlepunten met de hand worden toegevoegd. Het venster @controlpointassistant@ (zie @menubar.tools@ | @controlpointassistant@) helpt u te bepalen welke afbeeldingen extra controlepunten nodig hebben.<br><br>Als vuistregel geldt dat elk paar overlappende afbeeldingen ten minste 4 controlepunten moet hebben. Probeer de controlepunten zoveel mogelijk over het overlappingsgebied van het afbeeldingspaar te verdelen.<br><br>Werken met controlepunten is eenvoudig:<br><br>Om een controlepunt <b>toe te voegen</b>: selecteer twee overlappende afbeeldingen door op de miniatuurafbeeldingen boven elk venster te klikken. Klik vervolgens op een punt in de linkerafbeelding en klik op het overeenkomende punt in de rechterafbeelding. PTGui voegt een genummerde vlag toe aan elke controlepunt. Als @menubar.controlpoints.autojump@ is ingeschakeld (zie de onderste werkbalk), springt de muisaanwijzer naar de verwachte locatie in de andere afbeelding nadat u op het eerste punt heeft geklikt.<br><br>Om controlepunten in een bepaald gebied te <b>genereren</b>: selecteer een rechthoek in een van de afbeeldingen door met de muis te slepen terwijl u de Shift-toets ingedrukt houdt. Klik vervolgens met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> in het geselecteerde gebied en kies @mainwindow.cptab.generatecphere@. PTGui zal zoeken naar overeenkomende details in de andere afbeelding. Dit vereist dat de afbeeldingen al zijn uitgelijnd: met andere woorden, de Panorama-editor moet al een goede voorvertoning van uw panorama weergeven.<br><br>Een controlepunt <b>verplaatsen</b>: pak het met de muis en sleep het naar de gewenste locatie. Een controlepunt <b>verwijderen</b> of het type wijzigen: klik met de rechtermuisknop op de vlag of klik met de rechtermuisknop in de lijst met controlepunten.<br><br>Meerdere controlepunten verwijderen: selecteer een rechthoekig gebied in de afbeelding door met de muis te slepen terwijl u de Shift-toets ingedrukt houdt. De geselecteerde controlepunten beginnen te knipperen. Druk vervolgens op de Delete-toets of klik met de rechtermuisknop <optional platform='mac'>(of Ctrl + klik)</optional> op een van de geselecteerde controlepunten en kies Verwijderen.<br><br>Extra muis- en toetsenbordopdrachten op het tabblad @mainwindow.tabs.controlpoints@:<br>• Gebruik de rechtermuisknop <optional platform='mac'>(of Ctrl + slepen of met twee vingers vegen)</optional> om de afbeeldingen te slepen en in te schuiven. Houd daarnaast de Alt-toets ingedrukt om snel te slepen. <optional platform='windows linux'><br>• Houd tijdens het verplaatsen van controlepunten de Ctrl-toets ingedrukt om de muis te vertragen met een extra factor 8<br>• Klik met de middelste muisknop om te schakelen tussen 100% zoom en passend-zoomen.</optional><br>• Controlepunten kunnen worden verplaatst met behulp van het toetsenbord: klik op de vlag van het controlepunt en gebruik de pijltjestoetsen om de vlag te verplaatsen.<br><br>Aan de rechterkant van het venster bevindt zich de tabel met controlepunten. Dit toont een lijst met alle controlepunten voor het geselecteerde paar afbeeldingen. In de kolom '@cptable.dist@' worden de controlepuntafstanden weergegeven. De controlepuntafstand is een maat die aangeeft hoe goed een panorama is uitgelijnd: een lagere afstand betekent een betere uitlijning. Afstanden worden gemeten in bronbeeldpixels. De tabel kan worden gesorteerd door op de kop boven de kolom te klikken.<br><br>Over het algemeen is een afstand van minder dan 5 goed. Punten met een afstand van 20 of hoger hebben aandacht nodig, dit kunnen controlepunten zijn die niet goed zijn uitgelijnd, bijvoorbeeld op bewegende objecten.<br><br>Als er veel controlepunten zijn met grote afstanden is dit meestal een teken van parallax. Afbeeldingen met parallax kunnen niet perfect worden gestitched. Parallax moet worden vermeden door alle afbeeldingen vanuit exact hetzelfde gezichtspunt te nemen. Met name voor panorama's binnenshuis is het absoluut noodzakelijk om een een panoramische statiefkop te gebruiken om parallax fouten te vermijden."
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",

@@ -947,7 +947,7 @@
 		{
 			"id": "optionspreferences",
 			"format": "html",
-			"txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+			"txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 		},
 		{
 			"id": "detailviewer",
@@ -3253,6 +3253,16 @@
 			"txt": "ライセンスキーは、標準バージョンのPTGuiにのみ有効です。 PTGui Proのライセンスキーを入力するか、代わりに標準バージョンをダウンロードしてください。"
 		},
 		{
+			"id": "licenseinfo.invalidproduct",
+			"machinetranslated": true,
+			"txt": "このライセンスキーはこの製品では有効ではありません。"
+		},
+		{
+			"id": "licenseinfo.trialexpired",
+			"machinetranslated": true,
+			"txt": "これは%0の古い体験版で、有効期限が切れています。新しい無料体験版はwww.ptgui.comからダウンロードできます。"
+		},
+		{
 			"id": "licenseinfo.oldkey",
 			"txt": "これは古いライセンスキーですが、このバージョンのPTGuiでは有効ではありません。"
 		},
@@ -3674,6 +3684,11 @@
 		{
 			"id": "batchbuilderdetect.sourcefolder",
 			"txt": "ソースフォルダ："
+		},
+		{
+			"id": "batchbuilderdetect.selectsourcefolder",
+			"machinetranslated": true,
+			"txt": "ソースフォルダを選択"
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefix",
@@ -4255,6 +4270,26 @@
 			"txt": "これはPTGuiバッチリストではありません。"
 		},
 		{
+			"id": "err.notatoningparametersfile",
+			"machinetranslated": true,
+			"txt": "これはPTGuiの調色パラメータファイルではありません。"
+		},
+		{
+			"id": "err.notanexposurefusionsettingsfile",
+			"machinetranslated": true,
+			"txt": "これはPTGuiのExposure Fusion設定ファイルではありません。"
+		},
+		{
+			"id": "err.tonemapsettingsincompatible",
+			"machinetranslated": true,
+			"txt": "このトーンマッピング設定は、このバージョンのPTGuiと互換性がありません。"
+		},
+		{
+			"id": "err.oldcameraresponsecurve",
+			"machinetranslated": true,
+			"txt": "このカメラレスポンスカーブは、以前のバージョンのPTGui Proで作成されました。カメラカーブの形式が変更されたため、古いカーブは現在のバージョンと互換性がありません。新しいカメラレスポンスカーブを作成してください。"
+		},
+		{
 			"id": "err.lensparamsincompatiblewithv10",
 			"txt": "レンズパラメータはPTGui10と互換性がありません。"
 		},
@@ -4365,6 +4400,41 @@
 		{
 			"id": "txt.allfiles",
 			"txt": "すべてのファイル"
+		},
+		{
+			"id": "txt.cameraresponsecurves",
+			"machinetranslated": true,
+			"txt": "カメラレスポンスカーブ"
+		},
+		{
+			"id": "txt.vignettingcurves",
+			"machinetranslated": true,
+			"txt": "ビネットカーブ"
+		},
+		{
+			"id": "txt.tonemappingsettings",
+			"machinetranslated": true,
+			"txt": "トーンマッピング設定"
+		},
+		{
+			"id": "txt.ptguibatchlists",
+			"machinetranslated": true,
+			"txt": "PTGuiバッチリスト"
+		},
+		{
+			"id": "txt.ptguimaskimages",
+			"machinetranslated": true,
+			"txt": "PTGuiマスク画像"
+		},
+		{
+			"id": "txt.htmltemplate",
+			"machinetranslated": true,
+			"txt": "HTMLテンプレート"
+		},
+		{
+			"id": "txt.papywizarddatafiles",
+			"machinetranslated": true,
+			"txt": "Papywizardデータファイル"
 		},
 		{
 			"id": "txt.profilenumber",
@@ -4531,6 +4601,31 @@
 			"txt": "ファイルが見つかりません：%0"
 		},
 		{
+			"id": "err.applicationnotfound",
+			"machinetranslated": true,
+			"txt": "アプリケーションが見つかりません：%0"
+		},
+		{
+			"id": "err.openfilefilenotfound",
+			"machinetranslated": true,
+			"txt": "'%0'を開けませんでした：\n\nファイルが見つかりません：%1"
+		},
+		{
+			"id": "err.launchapplicationfilenotfound",
+			"machinetranslated": true,
+			"txt": "アプリケーション'%0'を起動できませんでした：\n\nファイルが見つかりません：%1"
+		},
+		{
+			"id": "err.openindefaultapplicationfailed",
+			"machinetranslated": true,
+			"txt": "%0を既定のアプリケーションで開けませんでした"
+		},
+		{
+			"id": "err.noapplicationforfiletype",
+			"machinetranslated": true,
+			"txt": ".%0ファイルに関連付けられたアプリケーションがありません。"
+		},
+		{
 			"id": "err.notaptguimaskbitmap",
 			"txt": "これはPTGuiマスク画像ではないようです。"
 		},
@@ -4665,6 +4760,16 @@
 		{
 			"id": "err.anotherinstancerunning",
 			"txt": "PTGuiの別のインスタンスが実行されているように見えますが、応答していません。タスクマネージャで手動で終了する必要があります。コンピュータを再起動すると、問題が解決するはずです。"
+		},
+		{
+			"id": "txt.commandlinepassedtorunninginstance",
+			"machinetranslated": true,
+			"txt": "PTGuiはすでに実行中です。コマンドラインは実行中のインスタンスに渡されました。"
+		},
+		{
+			"id": "err.applicationdamaged",
+			"machinetranslated": true,
+			"txt": "アプリケーションが破損しているようです。もう一度ダウンロードしてください。"
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -4918,6 +5023,11 @@
 			"txt": "この機能を使用するには、まず画像をロードする必要があります。"
 		},
 		{
+			"id": "papywizardimport.undo",
+			"machinetranslated": true,
+			"txt": "Papywizardのインポート"
+		},
+		{
 			"id": "err.generatecphere.notfound",
 			"txt": "選択した領域にコントロールポイントが見つかりませんでした。"
 		},
@@ -4940,6 +5050,11 @@
 		{
 			"id": "err.fovtoolargeforprojection",
 			"txt": "この水平視野角では、このレンズ投影に対しては大きすぎます。"
+		},
+		{
+			"id": "err.panoramafovtoowide",
+			"machinetranslated": true,
+			"txt": "パノラマの視野角が、その投影法に対して広すぎます。"
 		},
 		{
 			"id": "fileformatsettings.qualitytxt",
@@ -5603,6 +5718,16 @@
 			"id": "batchstitcher.askmergebatchlist.append",
 			"machinetranslated": true,
 			"txt": "追加する"
+		},
+		{
+			"id": "batchstitcher.err.cannotremoverunningproject",
+			"machinetranslated": true,
+			"txt": "現在スティッチ中のプロジェクトは削除できません。"
+		},
+		{
+			"id": "batchstitcher.err.cannotmodifyrunningproject",
+			"machinetranslated": true,
+			"txt": "現在スティッチ中のプロジェクトは変更できません。"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
@@ -7124,7 +7249,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "ズームレベル",
 			"helptext": "パーセンテージ（100％はオリジナルサイズ）を入力するか、 「Fit」を押して完全に縮小します。 ",
-			"morehelptext": "<br><br><optional platform='windows'>ズームは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>また、 トラックパッド上の2本の指でスワイプすることでズームを行うこともできます。 </optional>また、 ズームのためのキーボードショートカットがいくつかあります（「View」メニューを参照）"
+			"morehelptext": "<br><br><optional platform='windows linux'>ズームは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>また、 トラックパッド上の2本の指でスワイプすることでズームを行うこともできます。 </optional>また、 ズームのためのキーボードショートカットがいくつかあります（「View」メニューを参照）"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",
@@ -7237,7 +7362,7 @@
 		},
 		{
 			"id": "cptab.cptable",
-			"label": "コントロールポイント表",
+			"label": "コントロールポイントリスト",
 			"helptext": "選択した画像のペアのコントロールポイントをすべて一覧表示します。 ",
 			"morehelptext": "<br><br>「Dist」列にコントロールポイントの間隔が表示されます。 コントロールポイントの間隔は、 パノラマがどの程度整列しているかを示します。 間隔はソース画像ピクセルで測定されます。 列の上のヘッダーをクリックすると、 表をソートできます。 <br><br>一般に、 5未満の間隔は良好です。 間隔が20以上のポイントは注意が必要です。 これらは、 被写体がの移動など、 コントロールポイントの位置がずれている可能性があります。 <br><br>大きい長い間隔のコントロールポイントが多数ある場合、 これは通常の視差の兆候です。 視差のある画像を完全にスティッチすることはできません。 視差はすべての画像をまったく同じ視点から撮影することによって避けるべきです。 特に屋内では、 パノラマ三脚ヘッドを使用する必要があります。 "
 		},
@@ -7392,12 +7517,12 @@
 		{
 			"id": "projectsettingstab.alignimages.straighten",
 			"helptext": "パノラマを真っ直ぐにする",
-			"morehelptext": "<br><br>真っ直ぐにすると、 すべての画像がほぼ同じロール角（複数行のパノラマの場合）またはすべての画像がほぼ同じピッチ角（単数行のパノラマの場合）になるように、 パノラマを移動または回転させます。 カメラが適切に水平になっている場合は、 レベルイメージになります。 <br><br>カメラが水平でない場合は、 垂直線のコントロールポイントを使用して追加のレベリングが必要です（「Control Points」タブを参照）。 <br><br>この機能は、 <optional platform='windows'>「Panorama Editor」画面のメニューバー「Edit ＞ Straighten Panorama」</optional><optional platform='mac'>メニューバー「Panorama Editor ＞ Edit ＞ Straighten Panorama」</optional>からもアクセスできます。 "
+			"morehelptext": "<br><br>真っ直ぐにすると、 すべての画像がほぼ同じロール角（複数行のパノラマの場合）またはすべての画像がほぼ同じピッチ角（単数行のパノラマの場合）になるように、 パノラマを移動または回転させます。 カメラが適切に水平になっている場合は、 レベルイメージになります。 <br><br>カメラが水平でない場合は、 垂直線のコントロールポイントを使用して追加のレベリングが必要です（「Control Points」タブを参照）。 <br><br>この機能は、 <optional platform='windows linux'>「Panorama Editor」画面のメニューバー「Edit ＞ Straighten Panorama」</optional><optional platform='mac'>メニューバー「Panorama Editor ＞ Edit ＞ Straighten Panorama」</optional>からもアクセスできます。 "
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"helptext": "画像がフレーム全体を満たすように、 パノラマの視野角を調整します。 ",
-			"morehelptext": "<br><br>この機能は、 <optional platform='windows'>「Panorama Editor」画面のメニューバー「Edit ＞ Fit Panorama」</optional><optional platform='mac'>メニューバー「Panorama Editor ＞ Edit ＞ Fit Panorama」</optional>からもアクセスできます。 "
+			"morehelptext": "<br><br>この機能は、 <optional platform='windows linux'>「Panorama Editor」画面のメニューバー「Edit ＞ Fit Panorama」</optional><optional platform='mac'>メニューバー「Panorama Editor ＞ Edit ＞ Fit Panorama」</optional>からもアクセスできます。 "
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -7580,7 +7705,7 @@
 		{
 			"id": "createpanoramatab.viewoutputfile",
 			"helptext": "生成された出力ファイルを開きます。 ",
-			"morehelptext": "<br><br>PTGuiはプレビューに使用するアプリケーションを尋ねます。 プレビューの追加アプリケーションは<optional platform='windows'>「Options</optional><optional platform='mac'>「Preferences</optional> ＞ Folders &amp; Files」で設定できます。 "
+			"morehelptext": "<br><br>PTGuiはプレビューに使用するアプリケーションを尋ねます。 プレビューの追加アプリケーションは<optional platform='windows linux'>「Options</optional><optional platform='mac'>「Preferences</optional> ＞ Folders &amp; Files」で設定できます。 "
 		},
 		{
 			"id": "createpanoramatab.dragoutputfile",
@@ -7635,7 +7760,7 @@
 		{
 			"id": "createpanoramatab.blendertype",
 			"helptext": "使用するブレンダーを選択します。 ",
-			"morehelptext": "<br><br>PTGuiは独自のブレンダーの他に、 SmartblendとEnblendという2つのブレンドプラグインをサポートしています。 これらは「<optional platform='windows'>Options</optional><optional platform='mac'>Preferences</optional> ＞ Plugins」で最初に設定する必要があります。 ブレンドプラグインには制限があることに注意してください。 PTGuiブレンダーよりも遅く、 底面と天面にブレンド残像を生じることがあり、 非常に大きなパノラマをサポートしていません。 <optional product='pro'>また、 グリーンマスクはPTGuiブレンダーのみでサポートされています。 </optional>"
+			"morehelptext": "<br><br>PTGuiは独自のブレンダーの他に、 SmartblendとEnblendという2つのブレンドプラグインをサポートしています。 これらは「<optional platform='windows linux'>Options</optional><optional platform='mac'>Preferences</optional> ＞ Plugins」で最初に設定する必要があります。 ブレンドプラグインには制限があることに注意してください。 PTGuiブレンダーよりも遅く、 底面と天面にブレンド残像を生じることがあり、 非常に大きなパノラマをサポートしていません。 <optional product='pro'>また、 グリーンマスクはPTGuiブレンダーのみでサポートされています。 </optional>"
 		},
 		{
 			"id": "createpanoramatab.blenderfeather",
@@ -7726,7 +7851,7 @@
 			"id": "panoeditor.toolbar.preview",
 			"label": "外部ビューワーで開く",
 			"helptext": "パノラマエディタのスクリーンショットを取得し、 外部ビューワーを開きます。 ",
-			"morehelptext": "<br><br>PTGuiビューワーで対話的に球面パノラマをプレビューする場合に便利です。 現在表示されているサイズで、パノラマエディタのスクリーンショットが撮影されます。 PTGuiは、 画像を開く必要があるアプリケーションを尋ねます。 追加のアプリケーションは、 「<optional platform='windows'>Options</optional><optional platform='mac'>Preferences</optional> ＞ Folders &amp; Files.」で設定します。 <br><br>これで素早く低解像度のプレビューが得られます。 プレビューをより高品質にするには、代わりにメインウィンドウの「Preview」タブを使用します。"
+			"morehelptext": "<br><br>PTGuiビューワーで対話的に球面パノラマをプレビューする場合に便利です。 現在表示されているサイズで、パノラマエディタのスクリーンショットが撮影されます。 PTGuiは、 画像を開く必要があるアプリケーションを尋ねます。 追加のアプリケーションは、 「<optional platform='windows linux'>Options</optional><optional platform='mac'>Preferences</optional> ＞ Folders &amp; Files.」で設定します。 <br><br>これで素早く低解像度のプレビューが得られます。 プレビューをより高品質にするには、代わりにメインウィンドウの「Preview」タブを使用します。"
 		},
 		{
 			"id": "panoeditor.toolbar.blended",
@@ -7818,7 +7943,7 @@
 		{
 			"id": "detailviewer.zoomslider",
 			"label": "ズーム",
-			"helptext": "ズームインするには上に移動し、 ズームアウトするには下に移動します。 <optional platform='windows'>ズーミングは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>トラックパッド上の2本の指のピンチジェスチャーを使用してズームを行うこともできます。 </optional>"
+			"helptext": "ズームインするには上に移動し、 ズームアウトするには下に移動します。 <optional platform='windows linux'>ズーミングは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>トラックパッド上の2本の指のピンチジェスチャーを使用してズームを行うこともできます。 </optional>"
 		},
 		{
 			"id": "tonemapsettings.enable",
@@ -8473,7 +8598,7 @@
 		{
 			"id": "options.mousewheelaction",
 			"helptext": "コントロールポイントタブ、 <optional product='pro'>マスクタブ、 </optional>トリミングタブ、 および詳細ビューワーで、 マウスホイールの動作を制御します。 ",
-			"morehelptext": "<br><br><b>スクロール（<optional platform='windows'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押したままにするとズーム）</b>：マウスホイール<optional platform='mac'>（または2本の指のタッチパッドスワイプ）</optional>を使用して画像を全方向に移動する<br><br><b>ズーム（<optional platform='windows'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押したままにするとスクロール）</b>：マウスホイール<optional platform='mac'>（または2本の指のタッチパッドスワイプ）</optional>を使用して拡大または縮小します。 <br><br><optional platform='windows'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押し続けると、 他の操作が実行されます。 "
+			"morehelptext": "<br><br><b>スクロール（<optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押したままにするとズーム）</b>：マウスホイール<optional platform='mac'>（または2本の指のタッチパッドスワイプ）</optional>を使用して画像を全方向に移動する<br><br><b>ズーム（<optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押したままにするとスクロール）</b>：マウスホイール<optional platform='mac'>（または2本の指のタッチパッドスワイプ）</optional>を使用して拡大または縮小します。 <br><br><optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押し続けると、 他の操作が実行されます。 "
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -8495,7 +8620,7 @@
 		{
 			"id": "options.foldersandfiles.tempfolder",
 			"helptext": "PTGuiはテンポラリーデータをこのフォルダに保存します。 ",
-			"morehelptext": "<br><br>大きなパノラマをスティッチするには、 数ギガバイトのテンポラリーデータを格納する必要があります。 PTGuiは、 テンポラリーデータ用にメモリを最初に使用します。 しかし、 メモリがいっぱいになると、 テンポラリーデータがディスクに書き込まれます。 PTGuiは<optional platform='windows'>Windowsのスワップ領域</optional><optional platform='mac'>macOSのスワップ領域</optional>を使用しません。 ここで、 テンポラリーデータをディスクに保存する場所を設定できます。 <br><br>最初に、 <b>優先（preferred）</b>とマークされたテンポラリーフォルダが使用されます。 テンポラリーフォルダが設定されていない場合は、 オペレーティングシステムのデフォルトのテンポラリーフォルダが使用されます。 複数のテンポラリーフォルダが設定されている場合、 PTGuiはパフォーマンスを向上させるために使用量のバランスを調整します。 <br><br>最高のパフォーマンスを得るには：<br>•一時的なストレージとして常にSSDドライブを使用する<br>•ネットワークドライブまたはUSB2.0ドライブを使用しない<br>•テンポラリーデータはソース画像やパノラマ出力フォルダとは別のディスクに保存する必要がある"
+			"morehelptext": "<br><br>大きなパノラマをスティッチするには、 数ギガバイトのテンポラリーデータを格納する必要があります。 PTGuiは、 テンポラリーデータ用にメモリを最初に使用します。 しかし、 メモリがいっぱいになると、 テンポラリーデータがディスクに書き込まれます。 PTGuiは<optional platform='windows'>Windowsのスワップ領域</optional><optional platform='linux'>Linuxのスワップ領域</optional><optional platform='mac'>macOSのスワップ領域</optional>を使用しません。 ここで、 テンポラリーデータをディスクに保存する場所を設定できます。 <br><br>最初に、 <b>優先（preferred）</b>とマークされたテンポラリーフォルダが使用されます。 テンポラリーフォルダが設定されていない場合は、 オペレーティングシステムのデフォルトのテンポラリーフォルダが使用されます。 複数のテンポラリーフォルダが設定されている場合、 PTGuiはパフォーマンスを向上させるために使用量のバランスを調整します。 <br><br>最高のパフォーマンスを得るには：<br>•一時的なストレージとして常にSSDドライブを使用する<br>•ネットワークドライブまたはUSB2.0ドライブを使用しない<br>•テンポラリーデータはソース画像やパノラマ出力フォルダとは別のディスクに保存する必要がある"
 		},
 		{
 			"id": "options.foldersandfiles.tempfolderpreferred",
@@ -8535,7 +8660,7 @@
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
 			"helptext": "「Control Points」タブのブラケット画像のサムネール上にマウスを移動すると表示されるポップアップバルーンを有効または無効にします。 ",
-			"morehelptext": "<br><br>HDRプロジェクトの場合、 PTGuiはデフォルトで、 リンクされたブラケット画像を1つのマージされた画像に結合します。 コントロールポイントはリンクされた画像のグループ間ではなく個々の画像間に配置されるため、 「Control Points」タブでは、 マージされた画像の代わりに個々の画像を表示する必要があります。 したがって、 マウスをサムネールの上に置くと、 PTGuiがバルーンをポップアップし、 個々の画像を表示します。 <br><br>バルーンが邪魔になるなら、 ここでそれを無効にすることができます。 「Control Points」タブの中でキーボードショートカット<optional platform='windows'>Ctrl+Alt+UpとCtrl+Alt+Down</optional><optional platform='mac'>Command+Alt+UpとCommand+Alt+Down</optional>を使えば、 ブラケットセットの個別の画像を選択することが出来ます。 "
+			"morehelptext": "<br><br>HDRプロジェクトの場合、 PTGuiはデフォルトで、 リンクされたブラケット画像を1つのマージされた画像に結合します。 コントロールポイントはリンクされた画像のグループ間ではなく個々の画像間に配置されるため、 「Control Points」タブでは、 マージされた画像の代わりに個々の画像を表示する必要があります。 したがって、 マウスをサムネールの上に置くと、 PTGuiがバルーンをポップアップし、 個々の画像を表示します。 <br><br>バルーンが邪魔になるなら、 ここでそれを無効にすることができます。 「Control Points」タブの中でキーボードショートカット<optional platform='windows'>Ctrl+Alt+UpとCtrl+Alt+Down</optional><optional platform='linux'>Ctrl+Shift+UpとCtrl+Shift+Down</optional><optional platform='mac'>Command+Alt+UpとCommand+Alt+Down</optional>を使えば、 ブラケットセットの個別の画像を選択することが出来ます。 "
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -9204,6 +9329,21 @@
 			"helptext": "@detailviewer@ の視野角を検査または編集する"
 		},
 		{
+			"id": "detailviewer.sidebar.view.yaw",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@ の水平方向の視線方向（度、-180°～180°）。ヨー 0°、ピッチ 0° がパノラマの中心です。"
+		},
+		{
+			"id": "detailviewer.sidebar.view.pitch",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@ の垂直方向の視線方向（度）。0° は水平線、90° は天頂、-90° は天底です。"
+		},
+		{
+			"id": "detailviewer.sidebar.view.fov",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@ の対角線の視野角（度）。視野角を小さくするとズームインします。"
+		},
+		{
 			"id": "patchwindow.openimage",
 			"machinetranslated": true,
 			"label": "画像を開く",
@@ -9242,7 +9382,8 @@
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
 			"machinetranslated": true,
-			"label": "設定"
+			"label": "設定",
+			"helptext": "選択したファイル形式の追加設定"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -9432,7 +9573,7 @@
 		},
 		{
 			"id": "workingwithtemplates",
-			"helptext": "<b>テンプレートを使って作業する</b><br><br>テンプレートを使用することで、 頻繁に使用される設定のセットをプロジェクトにすばやく適用できます。 テンプレートは単なる通常のPTGuiプロジェクトファイル（拡張子は.pts）で、 どのプロジェクトもテンプレートとして使用できます。 <br><br>アクティブなプロジェクトからテンプレートを素早く作成し、 それをTemplatesフォルダに保存するには、 「File ＞ Save as Template」を使います。 しかしテンプレートは通常のプロジェクトファイルなので、 「File ＞ Save Project」を使用して保存することもできます。 <br><br>現在のプロジェクトにテンプレートを適用するには、 「File ＞ Apply Template」を使うか、 ツールバーの「Apply Template」ボタンをクリックします。 <br><br>「<optional platform='windows'>Options</optional><optional platform='mac'>Preferences</optional>」では、 テンプレート保存用にデフォルトのテンプレートフォルダを設定できます。 「Save As Template」および「Apply Template」は、 このフォルダのデフォルトになります。 「Apply Template ＞ Other」では、 テンプレートはどのフォルダからでもロードできます。 <br><br>デフォルトでは「Apply Template」は、 コントロールポイントとソース画像以外のすべての設定をテンプレートからコピーします。 コントロールポイントは、 実際のソース画像に固有のものであるため、 コピーされません。 （例えば、 元のプロジェクトの建物のコーナーを指すコントロールポイントは、 別のプロジェクトの青い空を指すことがあるように） スティッチャーがコントロールポイントを無視し、 画像とパノラマ設定のみを使用してパノラマを作成する場合、 コントロールポイントは必要ありません。 <br><br><optional product='pro'>「Project Settings」タブの「Template Behavior」セクションでは、 テンプレートをプロジェクトの特定の部分のみに適用するように制限することができます。 したがって、 オプティマイザの設定を変更するだけのテンプレートを作成することも可能です。 <br><br></optional>常に同じテンプレートを使用している場合は、 「File ＞ Make Default」を使用することを検討してください。 これは、 すべての新しいプロジェクトのデフォルト設定を変更します。 <optional product='pro'><br><br>参照：<a href='helppage:batchbuilder'>Batch Builder</a></optional>"
+			"helptext": "<b>テンプレートを使って作業する</b><br><br>テンプレートを使用することで、 頻繁に使用される設定のセットをプロジェクトにすばやく適用できます。 テンプレートは単なる通常のPTGuiプロジェクトファイル（拡張子は.pts）で、 どのプロジェクトもテンプレートとして使用できます。 <br><br>アクティブなプロジェクトからテンプレートを素早く作成し、 それをTemplatesフォルダに保存するには、 「File ＞ Save as Template」を使います。 しかしテンプレートは通常のプロジェクトファイルなので、 「File ＞ Save Project」を使用して保存することもできます。 <br><br>現在のプロジェクトにテンプレートを適用するには、 「File ＞ Apply Template」を使うか、 ツールバーの「Apply Template」ボタンをクリックします。 <br><br>「<optional platform='windows linux'>Options</optional><optional platform='mac'>Preferences</optional>」では、 テンプレート保存用にデフォルトのテンプレートフォルダを設定できます。 「Save As Template」および「Apply Template」は、 このフォルダのデフォルトになります。 「Apply Template ＞ Other」では、 テンプレートはどのフォルダからでもロードできます。 <br><br>デフォルトでは「Apply Template」は、 コントロールポイントとソース画像以外のすべての設定をテンプレートからコピーします。 コントロールポイントは、 実際のソース画像に固有のものであるため、 コピーされません。 （例えば、 元のプロジェクトの建物のコーナーを指すコントロールポイントは、 別のプロジェクトの青い空を指すことがあるように） スティッチャーがコントロールポイントを無視し、 画像とパノラマ設定のみを使用してパノラマを作成する場合、 コントロールポイントは必要ありません。 <br><br><optional product='pro'>「Project Settings」タブの「Template Behavior」セクションでは、 テンプレートをプロジェクトの特定の部分のみに適用するように制限することができます。 したがって、 オプティマイザの設定を変更するだけのテンプレートを作成することも可能です。 <br><br></optional>常に同じテンプレートを使用している場合は、 「File ＞ Make Default」を使用することを検討してください。 これは、 すべての新しいプロジェクトのデフォルト設定を変更します。 <optional product='pro'><br><br>参照：<a href='helppage:batchbuilder'>Batch Builder</a></optional>"
 		},
 		{
 			"id": "projections",
@@ -9448,15 +9589,15 @@
 		},
 		{
 			"id": "panoramaeditor",
-			"helptext": "<b>パノラマエディタ（Panorama Editor）</b><br><br>パノラマエディタには、 パノラマのライブプレビューが表示されます。 パノラマの投影方法を変更することができ、 パノラマを切り取ることができ、 個々の画像をパノラマ内で移動することができます。 パノラマエディタは、 メインウィンドウのツールメニューから開くか、 <optional platform='windows'>Ctrl</optional><optional platform='mac'>Cmd</optional>+Eを押して開きます。 <br><br>パノラマエディタは、 対応するツールバーのボタンを押して起動する以下の3つのモードで操作できます：<br><b>個々の画像を編集する（Edit individual images）</b>パノラマ内で個別に画像の位置を変更するには<br><b>パノラマを編集（Edit panorama）</b>：パノラマ全体を移動または回転させます。 <br><b>中心点を設定（Set center point）</b>：パノラマを特定の地点の中心に置くことができます。 <br><br>選択したモードに応じて、 パノラマ全体または個々の画像を移動することができます。 左マウスボタンでドラッグして移動します。 右マウスボタンでドラッグ<optional platform='mac'>(またはCtrl+ドラッグ)</optional>して回転させます。 <br><br>パノラマを右クリック<optional platform='mac'>(またはCtrl+クリック)</optional>すると、 コンテキストメニューが表示され、 マウスポインタの下にある画像の操作が実行されます。 <br><br>左と下の2つの<b>視野角スライダ（Field of View sliders）</b>を使用して、 パノラマを拡げたり縮めたりできます。 <br><br>右側にはさらに編集オプションを提供する<b>サイドバー</b>があります。 サイドバーは、 矢印ボタンを使用して非表示にするか、 ロックすることができます。 <br><br>虫めがねアイコンをクリックすると<b>詳細ビューワー</b>が表示され、 これを使用してパノラマの特定の部分を拡大することができます。 <br><br>小さな三角ボタン（下側）を右にドラッグすると、 <b>グリッド</b>を表示することができます。 <br><br>ブレンド（blended）、 未ブレンド（unblended）、 シームプレビュー（seam preview）の3つの<b>ブレンドモード</b>が利用できます。 "
+			"helptext": "<b>パノラマエディタ（Panorama Editor）</b><br><br>パノラマエディタには、 パノラマのライブプレビューが表示されます。 パノラマの投影方法を変更することができ、 パノラマを切り取ることができ、 個々の画像をパノラマ内で移動することができます。 パノラマエディタは、 メインウィンドウのツールメニューから開くか、 <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>+Eを押して開きます。 <br><br>パノラマエディタは、 対応するツールバーのボタンを押して起動する以下の3つのモードで操作できます：<br><b>個々の画像を編集する（Edit individual images）</b>パノラマ内で個別に画像の位置を変更するには<br><b>パノラマを編集（Edit panorama）</b>：パノラマ全体を移動または回転させます。 <br><b>中心点を設定（Set center point）</b>：パノラマを特定の地点の中心に置くことができます。 <br><br>選択したモードに応じて、 パノラマ全体または個々の画像を移動することができます。 左マウスボタンでドラッグして移動します。 右マウスボタンでドラッグ<optional platform='mac'>(またはCtrl+ドラッグ)</optional>して回転させます。 <br><br>パノラマを右クリック<optional platform='mac'>(またはCtrl+クリック)</optional>すると、 コンテキストメニューが表示され、 マウスポインタの下にある画像の操作が実行されます。 <br><br>左と下の2つの<b>視野角スライダ（Field of View sliders）</b>を使用して、 パノラマを拡げたり縮めたりできます。 <br><br>右側にはさらに編集オプションを提供する<b>サイドバー</b>があります。 サイドバーは、 矢印ボタンを使用して非表示にするか、 ロックすることができます。 <br><br>虫めがねアイコンをクリックすると<b>詳細ビューワー</b>が表示され、 これを使用してパノラマの特定の部分を拡大することができます。 <br><br>小さな三角ボタン（下側）を右にドラッグすると、 <b>グリッド</b>を表示することができます。 <br><br>ブレンド（blended）、 未ブレンド（unblended）、 シームプレビュー（seam preview）の3つの<b>ブレンドモード</b>が利用できます。 "
 		},
 		{
 			"id": "detailviewer",
-			"helptext": "<b>詳細ビューワー（Detail Viewer）</b><br><br>詳細ビューワーは、 パノラマの特定の部分のリアルタイムプレビューを表示します。 詳細ビューワーを使用してパノラマを拡大すると、 スティッチやブレンドの不具合を特定できます。 また、 パースペクティブモードでは、 詳細ビューワーは、 スティッチの前に球面パノラマの天面と底面を検査するのに便利です。 <br><br>詳細ビューワーを開くには、 「Project ＞ Detail Viewer」を使用するか、 パノラマエディタで虫めがねボタンを押します。 <br><br>詳細ビューワーを操作するには、 左マウスボタンでドラッグします。 以下の2つのナビゲーションモードがサポートされています。 カーソルキーを使用することもできます。 または、 パノラマエディタの虫めがねを目的の位置にドラッグすることで、 詳細ビューワーを特定のポイントにセンタリングすることができます。 <br><br><optional platform='windows'>ズームは、 Controlキーを押しながらマウスホイールを動かすか、 </optional><optional platform='mac'>ズームは、 2本のピンチトラックパッドのジェスチャーを使用して行うか、 </optional>スライダを左側にドラッグします。 ＋とーのキーボードキーを使用してズームイン/ズームアウトすることもできます。 <br><br>詳細ビューワーを右クリック<optional platform='mac'>(またはCtrl+クリック)</optional>するとコンテキストメニューが表示されます。 このコンテキストメニューから、 「Crop」、 「Mask」、 「Control Points」タブの特定の画像にすばやくジャンプできます。 <br><br>ツールバーのボタンを使用すると、 以下の2つの投影モードが選択できます。 <br><b>ズームモード</b>：このモードでは、 詳細ビューワーにはパノラマの長方形の切り抜きが表示されます。 パノラマはレンダリングされると実際の投影に表示されます。 <br><b>パースペクティブモード</b>：このモードでは、 パノラマの現在のビューは、 インタラクティブなパノラマビューワーと同様に、 フラット（直線）投影に再投影されます。 <br><br>マウスでナビゲートする以下の2つの方法がサポートされており、 ツールバーのボタンを選択して使用します。 <br><b>ドラッグ＆移動</b>：画像をあらゆる方向にドラッグできます。 <br><b>ドラッグ＆ホールド</b>：マウスのボタンをクリックしたままにします。 目的の方向にドラッグします。 <optional platform='mac'>どちらのモードでも、 2本の指スワイプのトラックパッドのジェスチャを使用してナビゲーションを行うことができます。 </optional> <br><br>ブレンド（blended）、 未ブレンド（unblended）、 シームプレビュー（seam preview）の3つの<b>ブレンドモード</b>が利用可能です。 "
+			"helptext": "<b>詳細ビューワー（Detail Viewer）</b><br><br>詳細ビューワーは、 パノラマの特定の部分のリアルタイムプレビューを表示します。 詳細ビューワーを使用してパノラマを拡大すると、 スティッチやブレンドの不具合を特定できます。 また、 パースペクティブモードでは、 詳細ビューワーは、 スティッチの前に球面パノラマの天面と底面を検査するのに便利です。 <br><br>詳細ビューワーを開くには、 「Project ＞ Detail Viewer」を使用するか、 パノラマエディタで虫めがねボタンを押します。 <br><br>詳細ビューワーを操作するには、 左マウスボタンでドラッグします。 以下の2つのナビゲーションモードがサポートされています。 カーソルキーを使用することもできます。 または、 パノラマエディタの虫めがねを目的の位置にドラッグすることで、 詳細ビューワーを特定のポイントにセンタリングすることができます。 <br><br><optional platform='windows linux'>ズームは、 Controlキーを押しながらマウスホイールを動かすか、 </optional><optional platform='mac'>ズームは、 2本のピンチトラックパッドのジェスチャーを使用して行うか、 </optional>スライダを左側にドラッグします。 ＋とーのキーボードキーを使用してズームイン/ズームアウトすることもできます。 <br><br>詳細ビューワーを右クリック<optional platform='mac'>(またはCtrl+クリック)</optional>するとコンテキストメニューが表示されます。 このコンテキストメニューから、 「Crop」、 「Mask」、 「Control Points」タブの特定の画像にすばやくジャンプできます。 <br><br>ツールバーのボタンを使用すると、 以下の2つの投影モードが選択できます。 <br><b>ズームモード</b>：このモードでは、 詳細ビューワーにはパノラマの長方形の切り抜きが表示されます。 パノラマはレンダリングされると実際の投影に表示されます。 <br><b>パースペクティブモード</b>：このモードでは、 パノラマの現在のビューは、 インタラクティブなパノラマビューワーと同様に、 フラット（直線）投影に再投影されます。 <br><br>マウスでナビゲートする以下の2つの方法がサポートされており、 ツールバーのボタンを選択して使用します。 <br><b>ドラッグ＆移動</b>：画像をあらゆる方向にドラッグできます。 <br><b>ドラッグ＆ホールド</b>：マウスのボタンをクリックしたままにします。 目的の方向にドラッグします。 <optional platform='mac'>どちらのモードでも、 2本の指スワイプのトラックパッドのジェスチャを使用してナビゲーションを行うことができます。 </optional> <br><br>ブレンド（blended）、 未ブレンド（unblended）、 シームプレビュー（seam preview）の3つの<b>ブレンドモード</b>が利用可能です。 "
 		},
 		{
 			"id": "mainwindow.projectassistant",
-			"helptext": "<b>プロジェクトアシスタント（Project Assistant）</b><br><br>PTGuiへようこそ！あなたは現在、 プロジェクトアシスタントにいます。 プロジェクトアシスタントは、 3つの簡単なステップでパノラマを作成するプロセスを案内します。 <br><br>ウィンドウの左側にタブバーが表示されます。 各タブは、 パノラマの設定が異なるページを開きます。 最初は「Project Assistant」タブのみが表示されます。 処理中に他のタブが表示されるようになります。 「<b>Advanced</​​b>」ボタンを押すとすべてのタブが表示されますが、 ほとんどのパノラマではこれは必要ありません。 <br><br>パノラマをスティッチするには、 次の3つの手順を実行します。 <br><br><b>1. 画像を読み込む（Load images）</b><br>元画像を選択するために、 このボタンを押して下さい。 <optional platform='windows'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押しながらファイルを選択すると、 複数のファイルを同時に開くことができます。 あるいは、 ファイルを<optional platform='windows'>Windows Explorer.</optional><optional platform='mac'>Finder.</optional>などからPTGuiウィンドウにドラッグ＆ドロップすることもできます。 <br><br>画像の順序はまったく重要ではありません。 次のステップでは、 PTGuiが画像がどのように重なっているかを決めます。 PTGuiは同じパノラマの中で複数行の画像を処理でき、 すべての画像を一度に読み込みます。 <br><br>画像は、 2つの回転ボタンを使用して回転させることができます。 パノラマを整列した後にこれを行うとパノラマ全体が回転し、 画像は整列したままになります。 <br><br><b>2. パノラマの設定（Set up panorama）</b><br>次のステップで、 PTGuiは画像を整列させます。 整列は2つのステップで行われます：最初のPTGuiは画像を分析し、 画像の重なり合うところの一致する特徴を探します。 このような一致した特徴箇所に「コントロールポイント」が追加されます。 次にオプティマイザ（Optimizer）が実行されます。 オプティマイザは、 コントロールポイントが出来るだけ近づくように画像を配置しようとします。 <br><br>画像が整列されたら、 「パノラマエディタ（Panorama Editor）」を開いて、 スティッチされたパノラマのプレビューを表示します。 ミスアライメントがある場合は、 「Control Points」タブに移動してコントロールポイントを追加または編集し、 オプティマイザを実行します。 <optional product='pro'>動いている物体は、 「Mask」タブを使用して削除できます。 </optional><br><br><b>3. パノラマの作成（Create panorama）</b><br>最後に、 ボタンを押して「Create Panorama」タブに切り替えます。 ここで出力オプションを設定し、 パノラマをレンダリングできます。 "
+			"helptext": "<b>プロジェクトアシスタント（Project Assistant）</b><br><br>PTGuiへようこそ！あなたは現在、 プロジェクトアシスタントにいます。 プロジェクトアシスタントは、 3つの簡単なステップでパノラマを作成するプロセスを案内します。 <br><br>ウィンドウの左側にタブバーが表示されます。 各タブは、 パノラマの設定が異なるページを開きます。 最初は「Project Assistant」タブのみが表示されます。 処理中に他のタブが表示されるようになります。 「<b>Advanced</​​b>」ボタンを押すとすべてのタブが表示されますが、 ほとんどのパノラマではこれは必要ありません。 <br><br>パノラマをスティッチするには、 次の3つの手順を実行します。 <br><br><b>1. 画像を読み込む（Load images）</b><br>元画像を選択するために、 このボタンを押して下さい。 <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>キーを押しながらファイルを選択すると、 複数のファイルを同時に開くことができます。 あるいは、 ファイルを@txt.finderorexplorer@などからPTGuiウィンドウにドラッグ＆ドロップすることもできます。 <br><br>画像の順序はまったく重要ではありません。 次のステップでは、 PTGuiが画像がどのように重なっているかを決めます。 PTGuiは同じパノラマの中で複数行の画像を処理でき、 すべての画像を一度に読み込みます。 <br><br>画像は、 2つの回転ボタンを使用して回転させることができます。 パノラマを整列した後にこれを行うとパノラマ全体が回転し、 画像は整列したままになります。 <br><br><b>2. パノラマの設定（Set up panorama）</b><br>次のステップで、 PTGuiは画像を整列させます。 整列は2つのステップで行われます：最初のPTGuiは画像を分析し、 画像の重なり合うところの一致する特徴を探します。 このような一致した特徴箇所に「コントロールポイント」が追加されます。 次にオプティマイザ（Optimizer）が実行されます。 オプティマイザは、 コントロールポイントが出来るだけ近づくように画像を配置しようとします。 <br><br>画像が整列されたら、 「パノラマエディタ（Panorama Editor）」を開いて、 スティッチされたパノラマのプレビューを表示します。 ミスアライメントがある場合は、 「Control Points」タブに移動してコントロールポイントを追加または編集し、 オプティマイザを実行します。 <optional product='pro'>動いている物体は、 「Mask」タブを使用して削除できます。 </optional><br><br><b>3. パノラマの作成（Create panorama）</b><br>最後に、 ボタンを押して「Create Panorama」タブに切り替えます。 ここで出力オプションを設定し、 パノラマをレンダリングできます。 "
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9480,7 +9621,7 @@
 		},
 		{
 			"id": "mainwindow.controlpointstab",
-			"helptext": "<b>コントロールポイント（Control Point）</b><br><br>コントロールポイントは、 ソース画像内のどの点が一致するかを示すために使用されます。 オプティマイザは、 コントロールポイントを使用して画像を調整します。 オプティマイザは、 画像の位置とレンズのパラメータを変更して、 すべてのコントロールポイントができるだけ近く一致するようにします。 <br><br>PTGuiはコントロールポイントを自動的に見つけることができます： コントロールポイントは「Align Images（Project Assistantタブ）」の中で生成されます。 コントロールポイントは「Control Points ＞ Generate Control Points」メニューを使用して生成することもできます。 特定のエリアにコントロールポイント生成するには、 「Generate Control Points Here（下記参照）」を使います。 <br><br>時々、 PTGuiは自動的にコントロールポイントを生成することができません。 その場合、 いくつかのコントロールポイントを手動で追加する必要があります。 「Control Point Assistant（Tools ＞ Control Point Assistant参照）」は、 どの画像に追加のコントロールポイントが必要かを判断するのに役立ちます。 <br><br>経験則として、 オーバーラップ画像の各ペアには少なくとも4つのコントロールポイントが必要です。 画像ペアのオーバーラップ領域のできる限り広い範囲でコントロールポイントを配置して下さい。 <br><br>コントロールポイントの編集は簡単です：<br><br>コントロールポイントを<b>追加</b>するには、 各ペインの上にあるサムネールをクリックしてオーバーラップしている2つの画像を選択します。 次に、 左側の画像内の任意の点をクリックし、 右側の画像内に見つかる対応する点をクリックします。 PTGuiは、 各コントロールポイントに番号の付いたマーカーを追加します。 自動ジャンプが有効になっている場合（下部のツールバーを参照）、 最初のポイントをクリックした後、 マウスポインタが他の画像の予想される位置にジャンプします。 <br><br>特定の領域のコントロールポイントを<b>生成する</b>：画像内をShiftキーを押しながらマウスでドラッグして矩形選択します。 選択した領域で右クリック<optional platform = 'mac'>（またはCtrl+クリック）</ optional>し、 「Generate Control Points」を選択します。 PTGuiは、 他の画像の中に一致するポイントを見つけようとします。 これには、 画像が既に整列されている必要があります（パノラマエディタは既に、 パノラマの適切なプレビューを表示しているはずです）。 <br><br>コントロールポイントを<b>移動する</b>：マウスでコントロールポイントをつかみ、 目的の場所にドラッグします。 <br><br>コントロールポイントを<b>削除する</b>かタイプを変更する：マーカーを右クリックするか、 コントロールポイントリストを右クリックします。 <br><br>複数のコントロールポイントを削除する：Shiftキーを押しながらマウスでドラッグして、 画像内の矩形領域を選択します。 選択したコントロールポイントが点滅を開始します。 次に、 Deleteキーを押すか、 選択したコントロールポイントの1つで右クリック<optional platform = 'mac'>（またはCtrl+クリック）</ optional>し、 「Delete」を選択します。 <br><br>コントロールポイントタブの追加のマウスとキーボードコマンド：<br>• 画像をドラッグやスクロールするには、 マウスの右ボタン<optional platform='mac'>（またはCtrl+ドラッグ、 または2本指スワイプ）</optional>を使って下さい。 さらに、 Altキーを押しながらドラッグすると、 高速にドラッグできます。 <optional platform='windows'><br>• コントロールポイントを移動するときCtrlキーを押しながらマウスを動かすと、 速度が1/8になります。 <br>• マウスの中ボタンをクリックすると、 100％ズームと画面フィットへ交互に切り替わります。 </optional><br>• コントロールポイントは、 キーボードを使用して移動できます：コントロールポイントのフラグをクリックし、 矢印キーを使用してマーカーを移動します。 <br><br>画面右側にコントロールポイントテーブルがあります。 選択した画像のペアのすべてのコントロールポイントのリストが表示されます。 「Dist」列にはコントロールポイントの距離が表示されます。 コントロールポイントの距離は、 パノラマがどの程度整列しているかを示します。 距離はソース画像ピクセルで測定されます。 表は、 列の上のヘッダーをクリックしてソートできます。 <br><br>一般に、 5未満の距離は良好です。 距離が20以上のコントロールポイントは、 注意が必要です。 これらは、 被写体が動いている、 などコントロールポイントの位置がずれている可能性があります。 <br><br>長距離のコントロールポイントが多数ある場合は、 通常は視差の兆候です。 視差のある画像を完全にスティッチすることはできません。 視差は、 すべての画像をまったく同じ視点から撮影することによって回避するべきです。 特に屋内では、 パノラマ三脚ヘッドを使用する必要があります。 "
+			"helptext": "<b>コントロールポイント（Control Point）</b><br><br>コントロールポイントは、 ソース画像内のどの点が一致するかを示すために使用されます。 オプティマイザは、 コントロールポイントを使用して画像を調整します。 オプティマイザは、 画像の位置とレンズのパラメータを変更して、 すべてのコントロールポイントができるだけ近く一致するようにします。 <br><br>PTGuiはコントロールポイントを自動的に見つけることができます： コントロールポイントは「Align Images（Project Assistantタブ）」の中で生成されます。 コントロールポイントは「Control Points ＞ Generate Control Points」メニューを使用して生成することもできます。 特定のエリアにコントロールポイント生成するには、 「Generate Control Points Here（下記参照）」を使います。 <br><br>時々、 PTGuiは自動的にコントロールポイントを生成することができません。 その場合、 いくつかのコントロールポイントを手動で追加する必要があります。 「Control Point Assistant（Tools ＞ Control Point Assistant参照）」は、 どの画像に追加のコントロールポイントが必要かを判断するのに役立ちます。 <br><br>経験則として、 オーバーラップ画像の各ペアには少なくとも4つのコントロールポイントが必要です。 画像ペアのオーバーラップ領域のできる限り広い範囲でコントロールポイントを配置して下さい。 <br><br>コントロールポイントの編集は簡単です：<br><br>コントロールポイントを<b>追加</b>するには、 各ペインの上にあるサムネールをクリックしてオーバーラップしている2つの画像を選択します。 次に、 左側の画像内の任意の点をクリックし、 右側の画像内に見つかる対応する点をクリックします。 PTGuiは、 各コントロールポイントに番号の付いたマーカーを追加します。 自動ジャンプが有効になっている場合（下部のツールバーを参照）、 最初のポイントをクリックした後、 マウスポインタが他の画像の予想される位置にジャンプします。 <br><br>特定の領域のコントロールポイントを<b>生成する</b>：画像内をShiftキーを押しながらマウスでドラッグして矩形選択します。 選択した領域で右クリック<optional platform = 'mac'>（またはCtrl+クリック）</ optional>し、 「Generate Control Points」を選択します。 PTGuiは、 他の画像の中に一致するポイントを見つけようとします。 これには、 画像が既に整列されている必要があります（パノラマエディタは既に、 パノラマの適切なプレビューを表示しているはずです）。 <br><br>コントロールポイントを<b>移動する</b>：マウスでコントロールポイントをつかみ、 目的の場所にドラッグします。 <br><br>コントロールポイントを<b>削除する</b>かタイプを変更する：マーカーを右クリックするか、 コントロールポイントリストを右クリックします。 <br><br>複数のコントロールポイントを削除する：Shiftキーを押しながらマウスでドラッグして、 画像内の矩形領域を選択します。 選択したコントロールポイントが点滅を開始します。 次に、 Deleteキーを押すか、 選択したコントロールポイントの1つで右クリック<optional platform = 'mac'>（またはCtrl+クリック）</ optional>し、 「Delete」を選択します。 <br><br>コントロールポイントタブの追加のマウスとキーボードコマンド：<br>• 画像をドラッグやスクロールするには、 マウスの右ボタン<optional platform='mac'>（またはCtrl+ドラッグ、 または2本指スワイプ）</optional>を使って下さい。 さらに、 Altキーを押しながらドラッグすると、 高速にドラッグできます。 <optional platform='windows linux'><br>• コントロールポイントを移動するときCtrlキーを押しながらマウスを動かすと、 速度が1/8になります。 <br>• マウスの中ボタンをクリックすると、 100％ズームと画面フィットへ交互に切り替わります。 </optional><br>• コントロールポイントは、 キーボードを使用して移動できます：コントロールポイントのフラグをクリックし、 矢印キーを使用してマーカーを移動します。 <br><br>画面右側にコントロールポイントテーブルがあります。 選択した画像のペアのすべてのコントロールポイントのリストが表示されます。 「Dist」列にはコントロールポイントの距離が表示されます。 コントロールポイントの距離は、 パノラマがどの程度整列しているかを示します。 距離はソース画像ピクセルで測定されます。 表は、 列の上のヘッダーをクリックしてソートできます。 <br><br>一般に、 5未満の距離は良好です。 距離が20以上のコントロールポイントは、 注意が必要です。 これらは、 被写体が動いている、 などコントロールポイントの位置がずれている可能性があります。 <br><br>長距離のコントロールポイントが多数ある場合は、 通常は視差の兆候です。 視差のある画像を完全にスティッチすることはできません。 視差は、 すべての画像をまったく同じ視点から撮影することによって回避するべきです。 特に屋内では、 パノラマ三脚ヘッドを使用する必要があります。 "
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",
@@ -9496,7 +9637,7 @@
 		},
 		{
 			"id": "mainwindow.previewtab",
-			"helptext": "<b>プレビュー（Preview）</b><br><br>プレビューを実行して、 最終的なパノラマを確認します。 その結果、 特定のサイズのJPEGファイルが生成されます。 それ以外の場合は「パノラマの作成（Create Panorama）」タブで生成されるパノラマと同じです。 レンダリングする前にPTGuiはプレビューに使用するアプリケーションを尋ねます。 <br><br>プレビューの外部、 アプリケーションは「<optional platform='windows'>Options</optional><optional platform='mac'>Preferences</optional> | Folders &amp; Files.<optional product='pro'>」で設定できます。 <br><br>HDRパノラマの場合、 TrueHDR／露出合成パノラマのみが生成されます。 </optional>"
+			"helptext": "<b>プレビュー（Preview）</b><br><br>プレビューを実行して、 最終的なパノラマを確認します。 その結果、 特定のサイズのJPEGファイルが生成されます。 それ以外の場合は「パノラマの作成（Create Panorama）」タブで生成されるパノラマと同じです。 レンダリングする前にPTGuiはプレビューに使用するアプリケーションを尋ねます。 <br><br>プレビューの外部、 アプリケーションは「<optional platform='windows linux'>Options</optional><optional platform='mac'>Preferences</optional> | Folders &amp; Files.<optional product='pro'>」で設定できます。 <br><br>HDRパノラマの場合、 TrueHDR／露出合成パノラマのみが生成されます。 </optional>"
 		},
 		{
 			"id": "mainwindow.metadatatab",

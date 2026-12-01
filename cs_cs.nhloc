@@ -94,7 +94,7 @@
 		{
 			"id": "txt.finderorexplorer",
 			"format": "html",
-			"txt": "<optional platform='windows'>Průzkumník Windows</optional><optional platforma='mac'>Vyhledat</optional><optional platform='linux'>Správce souborů</optional>"
+			"txt": "<optional platform='windows'>Průzkumník Windows</optional><optional platform='mac'>Finder</optional><optional platform='linux'>Správce souborů</optional>"
 		},
 		{
 			"id": "txt.tb",
@@ -951,7 +951,7 @@
 		{
 			"id": "optionspreferences",
 			"format": "html",
-			"txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+			"txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 		},
 		{
 			"id": "detailviewer",
@@ -3269,6 +3269,16 @@
 			"txt": "Váš licenční klíč platí pouze pro standardní verzi PTGui. Zadejte prosím licenční klíč pro PTGui Pro nebo si stáhněte standardní verzi."
 		},
 		{
+			"id": "licenseinfo.invalidproduct",
+			"machinetranslated": true,
+			"txt": "Váš licenční klíč není platný pro tento produkt."
+		},
+		{
+			"id": "licenseinfo.trialexpired",
+			"machinetranslated": true,
+			"txt": "Toto je stará zkušební verze %0, jejíž platnost vypršela. Novou bezplatnou zkušební verzi si můžete stáhnout z www.ptgui.com."
+		},
+		{
 			"id": "licenseinfo.oldkey",
 			"txt": "Toto je starý licenční klíč, který není platný pro tuto verzi PTGui."
 		},
@@ -3697,6 +3707,11 @@
 			"txt": "Zdrojová složka:"
 		},
 		{
+			"id": "batchbuilderdetect.selectsourcefolder",
+			"machinetranslated": true,
+			"txt": "Vybrat zdrojovou složku"
+		},
+		{
 			"id": "batchbuilderdetect.subfolderprefix",
 			"txt": "Název podsložky musí začínat na:"
 		},
@@ -3787,6 +3802,16 @@
 		{
 			"id": "batchstitcher.askmergebatchlist.append",
 			"txt": "Připojit"
+		},
+		{
+			"id": "batchstitcher.err.cannotremoverunningproject",
+			"machinetranslated": true,
+			"txt": "Projekt, ze kterého se právě generuje panorama, nelze odebrat."
+		},
+		{
+			"id": "batchstitcher.err.cannotmodifyrunningproject",
+			"machinetranslated": true,
+			"txt": "Projekt, ze kterého se právě generuje panorama, nelze změnit."
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
@@ -4283,6 +4308,26 @@
 			"txt": "Toto není seznam dávek PTGui."
 		},
 		{
+			"id": "err.notatoningparametersfile",
+			"machinetranslated": true,
+			"txt": "Toto není soubor tónovacích parametrů PTGui."
+		},
+		{
+			"id": "err.notanexposurefusionsettingsfile",
+			"machinetranslated": true,
+			"txt": "Toto není soubor nastavení fúze expozice PTGui."
+		},
+		{
+			"id": "err.tonemapsettingsincompatible",
+			"machinetranslated": true,
+			"txt": "Toto nastavení mapování tónů není kompatibilní s touto verzí PTGui."
+		},
+		{
+			"id": "err.oldcameraresponsecurve",
+			"machinetranslated": true,
+			"txt": "Tato křivka odezvy fotoaparátu byla vytvořena starší verzí PTGui Pro. Formát křivek fotoaparátu se změnil a staré křivky nejsou s aktuální verzí kompatibilní. Vytvořte prosím novou křivku odezvy fotoaparátu."
+		},
+		{
 			"id": "err.lensparamsincompatiblewithv10",
 			"txt": "Parametry objektivu nejsou kompatibilní s PTGui 10."
 		},
@@ -4393,6 +4438,41 @@
 		{
 			"id": "txt.allfiles",
 			"txt": "Všechny soubory"
+		},
+		{
+			"id": "txt.cameraresponsecurves",
+			"machinetranslated": true,
+			"txt": "Křivky odezvy fotoaparátu"
+		},
+		{
+			"id": "txt.vignettingcurves",
+			"machinetranslated": true,
+			"txt": "Křivky vinětace"
+		},
+		{
+			"id": "txt.tonemappingsettings",
+			"machinetranslated": true,
+			"txt": "Nastavení mapování tónů"
+		},
+		{
+			"id": "txt.ptguibatchlists",
+			"machinetranslated": true,
+			"txt": "Seznamy dávek PTGui"
+		},
+		{
+			"id": "txt.ptguimaskimages",
+			"machinetranslated": true,
+			"txt": "Obrázky masek PTGui"
+		},
+		{
+			"id": "txt.htmltemplate",
+			"machinetranslated": true,
+			"txt": "Šablona HTML"
+		},
+		{
+			"id": "txt.papywizarddatafiles",
+			"machinetranslated": true,
+			"txt": "Datové soubory Papywizard"
 		},
 		{
 			"id": "txt.profilenumber",
@@ -4559,6 +4639,31 @@
 			"txt": "Soubor nenalezen: %0"
 		},
 		{
+			"id": "err.applicationnotfound",
+			"machinetranslated": true,
+			"txt": "Aplikace nenalezena: %0"
+		},
+		{
+			"id": "err.openfilefilenotfound",
+			"machinetranslated": true,
+			"txt": "Nepodařilo se otevřít '%0':\n\nSoubor nenalezen: %1"
+		},
+		{
+			"id": "err.launchapplicationfilenotfound",
+			"machinetranslated": true,
+			"txt": "Nepodařilo se spustit aplikaci '%0':\n\nSoubor nenalezen: %1"
+		},
+		{
+			"id": "err.openindefaultapplicationfailed",
+			"machinetranslated": true,
+			"txt": "Nepodařilo se otevřít %0 ve výchozí aplikaci"
+		},
+		{
+			"id": "err.noapplicationforfiletype",
+			"machinetranslated": true,
+			"txt": "K souborům .%0 není přiřazena žádná aplikace."
+		},
+		{
 			"id": "err.notaptguimaskbitmap",
 			"txt": "Zdá se, že toto není soubor masky PTGui ."
 		},
@@ -4693,6 +4798,16 @@
 		{
 			"id": "err.anotherinstancerunning",
 			"txt": "Část programu PTGui pracuje, ale nereaguje. Možná jí budete muset ve Správci úloh ručně ukončit. Restartování počítače by také mělo vyřešit problém."
+		},
+		{
+			"id": "txt.commandlinepassedtorunninginstance",
+			"machinetranslated": true,
+			"txt": "PTGui už běží. Příkazový řádek byl předán spuštěné instanci."
+		},
+		{
+			"id": "err.applicationdamaged",
+			"machinetranslated": true,
+			"txt": "Aplikace se zdá být poškozená. Stáhněte ji prosím znovu."
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -4944,6 +5059,11 @@
 			"txt": "Chcete-li tuto funkci používat, musíte nejprve načíst snímky."
 		},
 		{
+			"id": "papywizardimport.undo",
+			"machinetranslated": true,
+			"txt": "Import z Papywizard"
+		},
+		{
 			"id": "err.generatecphere.notfound",
 			"txt": "Ve vybrané oblasti nelze nalézt žádné kontrolní body ."
 		},
@@ -4966,6 +5086,11 @@
 		{
 			"id": "err.fovtoolargeforprojection",
 			"txt": "Uvedené horizontální zorné pole je příliš velké pro danou projekci objektivu."
+		},
+		{
+			"id": "err.panoramafovtoowide",
+			"machinetranslated": true,
+			"txt": "Zorné pole panoramatu je pro jeho projekci příliš široké."
 		},
 		{
 			"id": "fileformatsettings.qualitytxt",
@@ -7107,7 +7232,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "Úroveň zvětšení",
 			"helptext": "Zadejte procento (100% je původní velikost) nebo '@zoomfit@' pro úplné oddálení.",
-			"morehelptext": "<br><br><optional platform='windows'>Zoomování lze také provést pomocí kolečka myši.</optional><optional platform='mac'>Přiblížení lze provádět také pomocí dvou prstů přes trackpad.</optional> Existuje také několik klávesových zkratek pro přiblížení (viz menu @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Zoomování lze také provést pomocí kolečka myši.</optional><optional platform='mac'>Přiblížení lze provádět také pomocí dvou prstů přes trackpad.</optional> Existuje také několik klávesových zkratek pro přiblížení (viz menu @menubar.view@)"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",
@@ -7220,7 +7345,7 @@
 		},
 		{
 			"id": "cptab.cptable",
-			"label": "@controlpointstable@",
+			"label": "Seznam kontrolních bodů",
 			"helptext": "Zobrazí seznam všech kontrolních bodů pro vybraný pár snímků.",
 			"morehelptext": "<br><br>Sloupec '@cptable.dist@' sloupec ukazuje vzdálenosti kontrolních bodů. Vzdálenost od řídícího bodu je ukazatelem, jak dobře je panorama vyrovnána: nižší vzdálenost znamená lepší vyrovnání. Vzdálenosti jsou měřeny v pixelech zdrojového snímku. Tabulku lze třídit kliknutím na záhlaví nad sloupcem.<br><br>Obecně platí, že vzdálenost pod 5 je dobrá. Body vyžadující vzdálenost 20 nebo vyšší vyžadují pozornost. Mohou to být nesprávně zarovnaná kontrolní body, například na pohybujících se objektech.<br><br>Pokud existuje mnoho kontrolních bodů s vysokou vzdáleností, je to obvykle známka paralaxy. snímky s paralaxy nelze dokonale spojit. Paralaxe (tzn. že snímek je focen ze dvou různých míst) je třeba se vyhnout u všemch snímků. Je třeba fotografovat z naprosto stejného místa. Zejména v interiéru je nutné použít panoramatickou hlavu stativu, neboť jde velmi těžko dasáhnout stejného umístění senzoru v prostoru."
 		},
@@ -7375,12 +7500,12 @@
 		{
 			"id": "projectsettingstab.alignimages.straighten",
 			"helptext": "Pokus o narovnání panorama",
-			"morehelptext": "<br><br>Rovnání bude pohybovat nebo otáčet panoramatem tak, aby všechny snímky měly zhruba stejný úhel @roll@ (u víceřádkového panoramatického snímku) nebo všechny snímky mají zhruba stejný rozteč (pro panorama jednoho řádku). Pokud je fotoaparát správně vyrovnaný, mělo by to mít za následek vyrovnaný obraz.<br><br>Pokud fotoaparát nebyl na úrovni @cptable.verticalline@ (viz tabulka @mainwindow.tabs.controlpoints@), je nutné další vyrovnání.<br><br>Tato funkce je také přístupná z <optional platform='windows'>panelu nabídek v okně editoru Panorama (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>panel nabídek: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
+			"morehelptext": "<br><br>Rovnání bude pohybovat nebo otáčet panoramatem tak, aby všechny snímky měly zhruba stejný úhel @roll@ (u víceřádkového panoramatického snímku) nebo všechny snímky mají zhruba stejný rozteč (pro panorama jednoho řádku). Pokud je fotoaparát správně vyrovnaný, mělo by to mít za následek vyrovnaný obraz.<br><br>Pokud fotoaparát nebyl na úrovni @cptable.verticalline@ (viz tabulka @mainwindow.tabs.controlpoints@), je nutné další vyrovnání.<br><br>Tato funkce je také přístupná z <optional platform='windows linux'>panelu nabídek v okně editoru Panorama (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>panel nabídek: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"helptext": "Upravit panoramatické pole tak, aby obraz vyplnil celý snímek.",
-			"morehelptext": "<br><br>Tato funkce je také přístupná z <optional platform='windows'>v nabídce Panorama Editor (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>panel nabídek: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
+			"morehelptext": "<br><br>Tato funkce je také přístupná z <optional platform='windows linux'>v nabídce Panorama Editor (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>panel nabídek: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -7801,7 +7926,7 @@
 		{
 			"id": "detailviewer.zoomslider",
 			"label": "Zvětšení",
-			"helptext": "Posun nahoru pro přiblížení, posun dolů pro oddálení. <optional platform='windows'>Zoomování lze také provést pomocí myelové podložky.</optional><optional platform='mac'>Zoomování lze provádět také dvěma gestami na dráze.</optional>"
+			"helptext": "Posun nahoru pro přiblížení, posun dolů pro oddálení. <optional platform='windows linux'>Zoomování lze také provést pomocí myelové podložky.</optional><optional platform='mac'>Zoomování lze provádět také dvěma gestami na dráze.</optional>"
 		},
 		{
 			"id": "tonemapsettings.enable",
@@ -8460,7 +8585,7 @@
 		{
 			"id": "options.mousewheelaction",
 			"helptext": "Řídí Vlastnosti kol myši na kartě @mainwindow.tabs.controlpoints@, <optional product='pro'>Karta @mainwindow.tabs.mask@,</optional> Karta @mainwindow.tabs.crop@ a Prohlížeč detailů.",
-			"morehelptext": "<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> použijte kolečko myši <optional platform='mac'>(nebo přetáhněte dva prsty touchpadem)</optional> přesunout snímek ve všech směrech<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> použijte kolečko myši <optional platform='mac'>(nebo přetáhněte dva prsty touchpadem)</optional> pro přiblížení nebo oddálení.<br><br>Podržte klávesu <optional platform='windows'>Klávesa Ctrl</optional><optional platform='mac'>Cmd klíč</optional> provádí druhou akci."
+			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> použijte kolečko myši <optional platform='mac'>(nebo přetáhněte dva prsty touchpadem)</optional> přesunout snímek ve všech směrech<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> použijte kolečko myši <optional platform='mac'>(nebo přetáhněte dva prsty touchpadem)</optional> pro přiblížení nebo oddálení.<br><br>Podržte klávesu <optional platform='windows linux'>Klávesa Ctrl</optional><optional platform='mac'>Cmd klíč</optional> provádí druhou akci."
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -8482,7 +8607,7 @@
 		{
 			"id": "options.foldersandfiles.tempfolder",
 			"helptext": "PTGui uloží do těchto složek dočasná data.",
-			"morehelptext": "<br><br>Spojení velkých panoramat vyžaduje ukládání mnoha gigabajtů dočasných dat. PTGui zpočátku použije paměť RAM pro dočasná data. Po zaplnění paměti však budou dočasná data zapsána na disk. PTGui nepoužívá <optional platform='windows'>Windows swap space.</optional><optional platform='mac'>swap místo pro MacOS.</optional> Zde můžete nakonfigurovat, kde jsou uložena dočasná data na disku.<br><br>Nejprve budou použity dočasné složky označené jako <b>@options.defaultfolders.tempfiles.preferred@</b> před použitím ostatních. Není-li nakonfigurován žádný dočasný adresář, bude použita výchozí dočasná složka operačního systému. Je-li nakonfigurováno více dočasných složek, PTGui vyváží jejich využití pro zlepšení výkonu.<br><br>Nejlepší výkon:<br>• vždy používejte jednotku SSD pro dočasné ukládání<br>• Nepoužívejte síťové nebo USB2 disky<br>• dočasná data by měla být uložena na samostatném disku odlišném od zdrojových a panoramatických výstupních složek."
+			"morehelptext": "<br><br>Spojení velkých panoramat vyžaduje ukládání mnoha gigabajtů dočasných dat. PTGui zpočátku použije paměť RAM pro dočasná data. Po zaplnění paměti však budou dočasná data zapsána na disk. PTGui nepoužívá <optional platform='windows'>Windows swap space.</optional><optional platform='linux'>odkládací prostor systému Linux.</optional><optional platform='mac'>swap místo pro MacOS.</optional> Zde můžete nakonfigurovat, kde jsou uložena dočasná data na disku.<br><br>Nejprve budou použity dočasné složky označené jako <b>@options.defaultfolders.tempfiles.preferred@</b> před použitím ostatních. Není-li nakonfigurován žádný dočasný adresář, bude použita výchozí dočasná složka operačního systému. Je-li nakonfigurováno více dočasných složek, PTGui vyváží jejich využití pro zlepšení výkonu.<br><br>Nejlepší výkon:<br>• vždy používejte jednotku SSD pro dočasné ukládání<br>• Nepoužívejte síťové nebo USB2 disky<br>• dočasná data by měla být uložena na samostatném disku odlišném od zdrojových a panoramatických výstupních složek."
 		},
 		{
 			"id": "options.foldersandfiles.tempfolderpreferred",
@@ -8522,7 +8647,7 @@
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
 			"helptext": "Aktivujte nebo deaktivujte vyskakovací balón, který se zobrazí při podržení myši nad náhledy na kartě @mainwindow.tabs.controlpoints@ pro expozice v závorce.",
-			"morehelptext": "<br><br>U projektů HDR ve výchozím nastavení kombinuje PTGui propojené snímky (posunované expozice) do jediného sloučeného snímku. Na kartě @mainwindow.tabs.controlpoints@ může být nutné zobrazit jednotlivé snímky namísto sloučeného snímku, protože kontrolní body jsou umístěny mezi jednotlivými snímky, nikoliv mezi skupinami propojených snímků. Proto PTGui vyskočí balón, který bude zobrazovat jednotlivé snímky, když myší nad náhledy.<br><br>Pokud narazíte na balón, můžete ho zde zablokovat. Individuální expozice z množiny expozic s přerušenými úryvky lze ještě vybrat na kartě @mainwindow.tabs.controlpoints@ pomocí klávesových zkratek <optional platform='windows'>Ctrl + Alt + Nahoru a Ctrl + Alt + Dolů</optional><optional platform='mac'>Cmd + Alt + Nahoru a Cmd + Alt + dolů</optional> ."
+			"morehelptext": "<br><br>U projektů HDR ve výchozím nastavení kombinuje PTGui propojené snímky (posunované expozice) do jediného sloučeného snímku. Na kartě @mainwindow.tabs.controlpoints@ může být nutné zobrazit jednotlivé snímky namísto sloučeného snímku, protože kontrolní body jsou umístěny mezi jednotlivými snímky, nikoliv mezi skupinami propojených snímků. Proto PTGui vyskočí balón, který bude zobrazovat jednotlivé snímky, když myší nad náhledy.<br><br>Pokud narazíte na balón, můžete ho zde zablokovat. Individuální expozice z množiny expozic s přerušenými úryvky lze ještě vybrat na kartě @mainwindow.tabs.controlpoints@ pomocí klávesových zkratek <optional platform='windows'>Ctrl + Alt + Nahoru a Ctrl + Alt + Dolů</optional><optional platform='linux'>Ctrl + Shift + Nahoru a Ctrl + Shift + Dolů</optional><optional platform='mac'>Cmd + Alt + Nahoru a Cmd + Alt + dolů</optional> ."
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -8894,6 +9019,21 @@
 			"helptext": "Zkontrolujte nebo upravte pozorovací úhly @detailviewer@"
 		},
 		{
+			"id": "detailviewer.sidebar.view.yaw",
+			"machinetranslated": true,
+			"helptext": "Vodorovný směr pohledu v okně @detailviewer@ ve stupních (-180° až 180°). Natočení 0° a sklon 0° odpovídají středu panoramatu."
+		},
+		{
+			"id": "detailviewer.sidebar.view.pitch",
+			"machinetranslated": true,
+			"helptext": "Svislý směr pohledu v okně @detailviewer@ ve stupních: 0° je horizont, 90° zenit a -90° nadir."
+		},
+		{
+			"id": "detailviewer.sidebar.view.fov",
+			"machinetranslated": true,
+			"helptext": "Úhlopříčné zorné pole v okně @detailviewer@ ve stupních. Menší zorné pole obraz přiblíží."
+		},
+		{
 			"id": "patchwindow.openimage",
 			"label": "Otevřete obrázek",
 			"helptext": "Otevřete obrázek pro retušování."
@@ -8925,7 +9065,9 @@
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"label": "Nastavení"
+			"machinetranslated": true,
+			"label": "Nastavení",
+			"helptext": "Další nastavení pro vybraný formát souboru"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -9100,15 +9242,15 @@
 		},
 		{
 			"id": "panoramaeditor",
-			"helptext": "<b>@panoramaeditor@</b><br><br>Editor panoramatu zobrazuje živý náhled spojeného panoramatu. Projekci panoramatu lze změnit, panorama lze oříznout a jednotlivé snímky lze v rámci panoramatu přesouvat. Editor panoramatu se otevírá přes @menubar.tools@ | @panoramaeditor@, nebo <optional platform='windows'>stiskem Ctrl + E</optional><optional platform='mac'>stiskem Cmd + E</optional>.<br><br>Editor panoramatu může pracovat ve třech režimech, které se aktivují příslušným tlačítkem na panelu nástrojů:<br><b>@panoramaeditor.menubar.editindividualimages@:</b> Pro individuální umístění snímků v rámci panoramatu.<br><b>@panoramaeditor.menubar.editpano@:</b> Pro posun nebo otočení panoramatu jako celku.<br><b>@panoeditor.menubar.setcenter@:</b> Pro vycentrování panoramatu kolem určitého bodu.<br><br>V závislosti na zvoleném režimu lze posouvat celé panorama nebo jednotlivé snímky. Tažením levým tlačítkem myši posouváte. Tažením pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + tažení)</optional> otáčíte.<br><br>Kliknutím pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> v ploše panoramatu vyvoláte kontextovou nabídku pro akce se snímky pod ukazatelem myši.<br><br>Vlevo a dole se nacházejí dva <b>posuvníky zorného pole:</b> použijte je pro rozšíření nebo zmenšení panoramatu.<br><br>Na pravé straně je <b>postranní panel</b> nabízející další možnosti úprav. Panel lze skrýt nebo ukotvit pomocí tlačítka se šipkou.<br><br>Kliknutím na lupu otevřete <b>prohlížeč detailů</b>, který slouží k přiblížení konkrétních částí panoramatu.<br><br><b>Mřížku</b> lze zobrazit přetažením malého trojúhelníkového tlačítka (dole) směrem doprava.<br><br>Na panelu nástrojů lze vybrat jeden ze tří <b>režimů zobrazení</b>: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ a @panoeditor.menubar.showseams@. Další informace naleznete v nápovědě."
+			"helptext": "<b>@panoramaeditor@</b><br><br>Editor panoramatu zobrazuje živý náhled spojeného panoramatu. Projekci panoramatu lze změnit, panorama lze oříznout a jednotlivé snímky lze v rámci panoramatu přesouvat. Editor panoramatu se otevírá přes @menubar.tools@ | @panoramaeditor@, nebo <optional platform='windows linux'>stiskem Ctrl + E</optional><optional platform='mac'>stiskem Cmd + E</optional>.<br><br>Editor panoramatu může pracovat ve třech režimech, které se aktivují příslušným tlačítkem na panelu nástrojů:<br><b>@panoramaeditor.menubar.editindividualimages@:</b> Pro individuální umístění snímků v rámci panoramatu.<br><b>@panoramaeditor.menubar.editpano@:</b> Pro posun nebo otočení panoramatu jako celku.<br><b>@panoeditor.menubar.setcenter@:</b> Pro vycentrování panoramatu kolem určitého bodu.<br><br>V závislosti na zvoleném režimu lze posouvat celé panorama nebo jednotlivé snímky. Tažením levým tlačítkem myši posouváte. Tažením pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + tažení)</optional> otáčíte.<br><br>Kliknutím pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> v ploše panoramatu vyvoláte kontextovou nabídku pro akce se snímky pod ukazatelem myši.<br><br>Vlevo a dole se nacházejí dva <b>posuvníky zorného pole:</b> použijte je pro rozšíření nebo zmenšení panoramatu.<br><br>Na pravé straně je <b>postranní panel</b> nabízející další možnosti úprav. Panel lze skrýt nebo ukotvit pomocí tlačítka se šipkou.<br><br>Kliknutím na lupu otevřete <b>prohlížeč detailů</b>, který slouží k přiblížení konkrétních částí panoramatu.<br><br><b>Mřížku</b> lze zobrazit přetažením malého trojúhelníkového tlačítka (dole) směrem doprava.<br><br>Na panelu nástrojů lze vybrat jeden ze tří <b>režimů zobrazení</b>: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ a @panoeditor.menubar.showseams@. Další informace naleznete v nápovědě."
 		},
 		{
 			"id": "detailviewer",
-			"helptext": "<b>@detailviewer@</b><br><br>Prohlížeč podrobností zsnímkuje náhled konkrétní části panorama v reálném čase. Pomocí prohlížeče podrobností můžete přiblížit panoramatu, aby bylo možné zaznamenat možné švy nebo splynutí. Také v režimu Perspective může prohlížeč detailů užitečné pro kontrolu nadir a zenitu sférické panorama před spojováním.<br><br>Chcete-li otevřít Prohlížeč detailů, zvolte @menubar.project@ | @detailviewer@ nebo stiskněte tlačítko lupy v Editoru panoramatických snímků.<br><br>Navigace v detailním prohlížeči se provádí kliknutím a tažením levým tlačítkem myši. Jsou podporovány dva režimy navigace, viz níže. Alternativně lze použít kurzorové klávesy. Prohlížeč detailů lze také vystředit na určitý bod přetažením lupy v Editoru panoramatických snímků na požadovanou pozici.<br><br><optional platform='windows'>Zoomování se provádí otočením kolečka myši při současném podržení ovládacího tlačítka,</optional><optional platform='mac'>Zvětšování se provádí dvěma gesty na dráze,</optional> nebo přetažením posuvníku na levé straně. Klávesy + a - můžete také přiblížit a oddálit.<br><br>Pravým kliknutím <optional platform='mac'>(nebo kliknutím Ctrl +)</optional> v Detail Viewer vyvolá kontextové menu. Z tohoto kontextového menu lze rychle přejít na konkrétní snímek na kartách @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ a @mainwindow.tabs.controlpoints@.<br><br>K dispozici jsou dva režimy zobrazení, vybrané pomocí tlačítek na panelu nástrojů:<br><b>Režim zvětšení:</b> v tomto režimu zsnímkuje prohlížeč podrobností obdélníkový výřez a. Panorama je zobrazena ve skutečném zobrazení.<br><b>Režim výhledu:</b> V tomto režimu je aktuální pohled na panorama přepracován na rovnou (přímočarou) projekci, podobně jako u interaktivního panoramatického prohlížeče.<br><br>Jsou podporovány dva způsoby navigace s myší, zvolené pomocí tlačítek na panelu nástrojů:<br><b>Přetáhnout:</b> snímek lze přetáhnout v každém směru.<br><b>Přetáhněte a podržte:</b> klepněte a přidržte tlačítko myši. Přetáhněte požadovaný směr; pohled se bude trvale pohybovat, dokud nebude tlačítko myši uvolněno. <optional platform='mac'>V obou režimech lze také navigaci provést dvěma gestami pohybujícími se po dráze.</optional><br><br>Na panelu nástrojů lze vybrat jeden ze tří <b>režimů Blend</b> : @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ a @panoeditor.menubar.showseams@. Další informace naleznete na nápovědě."
+			"helptext": "<b>@detailviewer@</b><br><br>Prohlížeč podrobností zsnímkuje náhled konkrétní části panorama v reálném čase. Pomocí prohlížeče podrobností můžete přiblížit panoramatu, aby bylo možné zaznamenat možné švy nebo splynutí. Také v režimu Perspective může prohlížeč detailů užitečné pro kontrolu nadir a zenitu sférické panorama před spojováním.<br><br>Chcete-li otevřít Prohlížeč detailů, zvolte @menubar.project@ | @detailviewer@ nebo stiskněte tlačítko lupy v Editoru panoramatických snímků.<br><br>Navigace v detailním prohlížeči se provádí kliknutím a tažením levým tlačítkem myši. Jsou podporovány dva režimy navigace, viz níže. Alternativně lze použít kurzorové klávesy. Prohlížeč detailů lze také vystředit na určitý bod přetažením lupy v Editoru panoramatických snímků na požadovanou pozici.<br><br><optional platform='windows linux'>Zoomování se provádí otočením kolečka myši při současném podržení ovládacího tlačítka,</optional><optional platform='mac'>Zvětšování se provádí dvěma gesty na dráze,</optional> nebo přetažením posuvníku na levé straně. Klávesy + a - můžete také přiblížit a oddálit.<br><br>Pravým kliknutím <optional platform='mac'>(nebo kliknutím Ctrl +)</optional> v Detail Viewer vyvolá kontextové menu. Z tohoto kontextového menu lze rychle přejít na konkrétní snímek na kartách @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ a @mainwindow.tabs.controlpoints@.<br><br>K dispozici jsou dva režimy zobrazení, vybrané pomocí tlačítek na panelu nástrojů:<br><b>Režim zvětšení:</b> v tomto režimu zsnímkuje prohlížeč podrobností obdélníkový výřez a. Panorama je zobrazena ve skutečném zobrazení.<br><b>Režim výhledu:</b> V tomto režimu je aktuální pohled na panorama přepracován na rovnou (přímočarou) projekci, podobně jako u interaktivního panoramatického prohlížeče.<br><br>Jsou podporovány dva způsoby navigace s myší, zvolené pomocí tlačítek na panelu nástrojů:<br><b>Přetáhnout:</b> snímek lze přetáhnout v každém směru.<br><b>Přetáhněte a podržte:</b> klepněte a přidržte tlačítko myši. Přetáhněte požadovaný směr; pohled se bude trvale pohybovat, dokud nebude tlačítko myši uvolněno. <optional platform='mac'>V obou režimech lze také navigaci provést dvěma gestami pohybujícími se po dráze.</optional><br><br>Na panelu nástrojů lze vybrat jeden ze tří <b>režimů Blend</b> : @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ a @panoeditor.menubar.showseams@. Další informace naleznete na nápovědě."
 		},
 		{
 			"id": "mainwindow.projectassistant",
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Vítejte v PTGui! Právě jste na kartě @mainwindow.tabs.projectassistant@. Asistent projektu vás provede procesem vytváření panoramatu ve třech jednoduchých krocích.<br><br>Na levé straně okna se zobrazí panel Tab. Každá karta otevře stránku s různými nastaveními pro panorama. Zpočátku je zobrazena pouze karta @mainwindow.tabs.projectassistant@. Během procesu budou jiné karty viditelné, pokud jsou relevantní. Stisknutím tlačítka <b>@advanced@</b> můžete zobrazit všechny karty, ale pro většinu panoramat to není nutné.<br><br>Chcete-li šit panoramatu, postupujte podle těchto tří kroků:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Stisknutím tohoto tlačítka vyberte zdrojové snímky. Můžete otevřít více souborů najednou podržením tlačítka <optional platform='windows'>Klávesa Ctrl</optional><optional platform='mac'>Cmd klíč</optional> při výběru souborů. Případně je možné soubory přetáhnout z (např.) @txt.finderorexplorer@ do okna PTGui<br><br>Pořadí snímků není vůbec důležité: v dalším kroku určí PTGui, jak se snímky překrývají. PTGui dokáže zpracovat více řádek snímků ve stejném panoramatu, stačí načíst všechny snímky najednou.<br><br>snímky lze otáčet pomocí dvou otočných tlačítek. Pokud to provedete po zarovnání panoramatu, otočí se celá a, obraz zůstane zarovnán.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>V následujícím kroku PTGui zarovná snímky. Zarovnání se provádí ve dvou krocích: nejprve PTGui analyzuje snímky a hledá odpovídající funkce v překrývajících se snímcích. Při těchto odpovídajících funkcích se přidávají &quot;kontrolní body&quot;. Následně bude spuštěn Optimalizátor. Optimalizátor se pokusí umístit snímky tak, aby kontrolní body odpovídaly co nejblíže.<br><br>Když byly snímky zarovnány, Otevřít editor Panorama a Zobrazit náhled spojené panorama. Pokud dojde k odchylkám, přejděte na kartu @mainwindow.tabs.controlpoints@ pro přidání nebo úpravu kontrolních bodů a spusťte optimalizátor. <optional product='pro'>Přesunuté objekty lze odstranit pomocí karty @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Nakonec stisknutím tlačítka @mainwindow.tabs.createpanorama@ přepnete na kartu @mainwindow.tabs.createpanorama@. Zde můžete konfigurovat možnosti výstupu a šit panoramatu."
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Vítejte v PTGui! Právě jste na kartě @mainwindow.tabs.projectassistant@. Asistent projektu vás provede procesem vytváření panoramatu ve třech jednoduchých krocích.<br><br>Na levé straně okna se zobrazí panel Tab. Každá karta otevře stránku s různými nastaveními pro panorama. Zpočátku je zobrazena pouze karta @mainwindow.tabs.projectassistant@. Během procesu budou jiné karty viditelné, pokud jsou relevantní. Stisknutím tlačítka <b>@advanced@</b> můžete zobrazit všechny karty, ale pro většinu panoramat to není nutné.<br><br>Chcete-li šit panoramatu, postupujte podle těchto tří kroků:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Stisknutím tohoto tlačítka vyberte zdrojové snímky. Můžete otevřít více souborů najednou podržením tlačítka <optional platform='windows linux'>Klávesa Ctrl</optional><optional platform='mac'>Cmd klíč</optional> při výběru souborů. Případně je možné soubory přetáhnout z (např.) @txt.finderorexplorer@ do okna PTGui<br><br>Pořadí snímků není vůbec důležité: v dalším kroku určí PTGui, jak se snímky překrývají. PTGui dokáže zpracovat více řádek snímků ve stejném panoramatu, stačí načíst všechny snímky najednou.<br><br>snímky lze otáčet pomocí dvou otočných tlačítek. Pokud to provedete po zarovnání panoramatu, otočí se celá a, obraz zůstane zarovnán.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>V následujícím kroku PTGui zarovná snímky. Zarovnání se provádí ve dvou krocích: nejprve PTGui analyzuje snímky a hledá odpovídající funkce v překrývajících se snímcích. Při těchto odpovídajících funkcích se přidávají &quot;kontrolní body&quot;. Následně bude spuštěn Optimalizátor. Optimalizátor se pokusí umístit snímky tak, aby kontrolní body odpovídaly co nejblíže.<br><br>Když byly snímky zarovnány, Otevřít editor Panorama a Zobrazit náhled spojené panorama. Pokud dojde k odchylkám, přejděte na kartu @mainwindow.tabs.controlpoints@ pro přidání nebo úpravu kontrolních bodů a spusťte optimalizátor. <optional product='pro'>Přesunuté objekty lze odstranit pomocí karty @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Nakonec stisknutím tlačítka @mainwindow.tabs.createpanorama@ přepnete na kartu @mainwindow.tabs.createpanorama@. Zde můžete konfigurovat možnosti výstupu a šit panoramatu."
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9132,7 +9274,7 @@
 		},
 		{
 			"id": "mainwindow.controlpointstab",
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrolní body se používají k označení toho, které body zdrojových snímků se shodují. Kontrolní body používají optimalizátor pro zarovnání snímků: optimalizátor upravuje polohu snímku a parametry objektivu tak, aby všechny kontrolní body odpovídaly co možná nejvíce.<br><br>PTGui může automaticky nalézt kontrolní body: kontrolní body jsou generovány jako součást '@alignimages@' (na kartě @mainwindow.tabs.projectassistant@). Kontrolní body mohou být také generovány pomocí @menubar.controlpoints@ | @menubar.controlpoints.generate@. A kontrolní body mohou být generovány v konkrétní oblasti pomocí @mainwindow.cptab.generatecphere@ (viz níže).<br><br>Někdy PTGui není schopen automaticky generovat kontrolní body, v takovém případě musíte ručně přidat několik ovládacích bodů. Okno @controlpointassistant@ (viz @menubar.tools@ | @controlpointassistant@) vám pomůže určit, které snímky potřebují další kontrolní body.<br><br>Jako pravidlo platí, že každá dvojice překrývajících se snímků by měla mít alespoň 4 kontrolní body. Pokuste se co nejvíce rozšířit kontrolní body v oblasti přesahu dvojice snímků.<br><br>Editace kontrolních bodů je snadná:<br><br>Chcete-li <b>přidat</b> ovládací bod, vyberte dva překrývající se snímky kliknutím na náhledy nad každým podoknem. Potom klikněte na bod v levé ruce a klikněte na příslušný bod v pravém snímku. PTGui přidá očíslovanou značku pro každý kontrolní bod. Je-li zapnutá funkce @menubar.controlpoints.autojump@ (viz spodní panel nástrojů), ukazatel myši po klepnutí na první bod přeskočí na očekávané místo na druhém snímku.<br><br>Pro <b>generování</b> kontrolních bodů v určité oblasti: vyberte obdélník v jednom z snímků tažením myší podržíte stisknutou klávesu Shift. Potom klikněte pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> ve zvolené oblasti a zvolte @mainwindow.cptab.generatecphere@. PTGui se pokusí nalézt shodné detaily v druhém snímku. To vyžaduje, aby snímky byly již zarovnány: jinými slovy, Panorama Editor by již měl zobrazit náhled vašeho a.<br><br>Chcete-li <b>přesunout</b> ovládací bod: uchopte jej myší a přetáhněte ho na požadované místo. Chcete <b>-</b> li <b>odstranit</b> kontrolní bod nebo změnit typ: klepněte pravým tlačítkem na značku nebo klepněte pravým tlačítkem myši na seznam kontrolních bodů.<br><br>Chcete-li odstranit více kontrolních bodů: vyberte obdélníkovou oblast v obraze přetažením myší při současném podržení klávesy Shift. Vybrané kontrolní body začnou blikat. Poté stiskněte klávesu Delete nebo klepněte pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> na jednom z vybraných kontrolních bodů a zvolte Odstranit.<br><br>Další příkazy myši a klávesnice na kartě @mainwindow.tabs.controlpoints@:<br>• Použijte pravé tlačítko myši <optional platform='mac'>(nebo Ctrl + přetáhněte nebo přetáhněte prst po prstu)</optional> pro přetahování a posouvání snímků. Kromě toho přidržte klávesu Alt pro rychlé přetahování. <optional platform='windows'><br>• Během přesunu ovládacích bodů podržte stisknutou klávesu Ctrl zpomalení myši o faktor 8<br>• Klepnutím prostředním tlačítkem myši přepnete mezi 100% zoomem a zoomem.</optional><br>• Ovládací body lze přesunout pomocí klávesnice: klikněte na vlajku ovládacího bodu a pomocí šipek přesuňte značku.<br><br>Na pravé straně okna je tabulka kontrolních bodů. Zobrazí se seznam všech kontrolních bodů pro vybraný pár snímků. Sloupec '@cptable.dist@' zsnímkuje vzdálenosti kontrolních bodů. Vzdálenost od řídícího bodu je ukazatelem, jak dobře je panorama vyrovnána: nižší vzdálenost znamená lepší vyrovnání. Vzdálenosti jsou měřeny v pixelech zdrojového snímku. Tabulku lze třídit kliknutím na záhlaví nad sloupcem.<br><br>Obecně platí, že vzdálenost pod 5 je dobrá. Body vyžadující vzdálenost 20 nebo vyšší vyžadují pozornost. Mohou to být nesprávně zarovnaná kontrolní body, například na pohybujících se objektech.<br><br>Pokud existuje mnoho kontrolních bodů s vysokou vzdáleností, je to obvykle známka paralaxy. snímky s paralaxy nelze dokonale stitovat. Paralaxu je třeba vyhnout všem snímkům z přesně stejného pohledu. Zejména v interiéru je nutné použít panoramatickou hlavu stativu."
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrolní body se používají k označení toho, které body zdrojových snímků se shodují. Kontrolní body používají optimalizátor pro zarovnání snímků: optimalizátor upravuje polohu snímku a parametry objektivu tak, aby všechny kontrolní body odpovídaly co možná nejvíce.<br><br>PTGui může automaticky nalézt kontrolní body: kontrolní body jsou generovány jako součást '@alignimages@' (na kartě @mainwindow.tabs.projectassistant@). Kontrolní body mohou být také generovány pomocí @menubar.controlpoints@ | @menubar.controlpoints.generate@. A kontrolní body mohou být generovány v konkrétní oblasti pomocí @mainwindow.cptab.generatecphere@ (viz níže).<br><br>Někdy PTGui není schopen automaticky generovat kontrolní body, v takovém případě musíte ručně přidat několik ovládacích bodů. Okno @controlpointassistant@ (viz @menubar.tools@ | @controlpointassistant@) vám pomůže určit, které snímky potřebují další kontrolní body.<br><br>Jako pravidlo platí, že každá dvojice překrývajících se snímků by měla mít alespoň 4 kontrolní body. Pokuste se co nejvíce rozšířit kontrolní body v oblasti přesahu dvojice snímků.<br><br>Editace kontrolních bodů je snadná:<br><br>Chcete-li <b>přidat</b> ovládací bod, vyberte dva překrývající se snímky kliknutím na náhledy nad každým podoknem. Potom klikněte na bod v levé ruce a klikněte na příslušný bod v pravém snímku. PTGui přidá očíslovanou značku pro každý kontrolní bod. Je-li zapnutá funkce @menubar.controlpoints.autojump@ (viz spodní panel nástrojů), ukazatel myši po klepnutí na první bod přeskočí na očekávané místo na druhém snímku.<br><br>Pro <b>generování</b> kontrolních bodů v určité oblasti: vyberte obdélník v jednom z snímků tažením myší podržíte stisknutou klávesu Shift. Potom klikněte pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> ve zvolené oblasti a zvolte @mainwindow.cptab.generatecphere@. PTGui se pokusí nalézt shodné detaily v druhém snímku. To vyžaduje, aby snímky byly již zarovnány: jinými slovy, Panorama Editor by již měl zobrazit náhled vašeho a.<br><br>Chcete-li <b>přesunout</b> ovládací bod: uchopte jej myší a přetáhněte ho na požadované místo. Chcete <b>-</b> li <b>odstranit</b> kontrolní bod nebo změnit typ: klepněte pravým tlačítkem na značku nebo klepněte pravým tlačítkem myši na seznam kontrolních bodů.<br><br>Chcete-li odstranit více kontrolních bodů: vyberte obdélníkovou oblast v obraze přetažením myší při současném podržení klávesy Shift. Vybrané kontrolní body začnou blikat. Poté stiskněte klávesu Delete nebo klepněte pravým tlačítkem myši <optional platform='mac'>(nebo Ctrl + kliknutí)</optional> na jednom z vybraných kontrolních bodů a zvolte Odstranit.<br><br>Další příkazy myši a klávesnice na kartě @mainwindow.tabs.controlpoints@:<br>• Použijte pravé tlačítko myši <optional platform='mac'>(nebo Ctrl + přetáhněte nebo přetáhněte prst po prstu)</optional> pro přetahování a posouvání snímků. Kromě toho přidržte klávesu Alt pro rychlé přetahování. <optional platform='windows linux'><br>• Během přesunu ovládacích bodů podržte stisknutou klávesu Ctrl zpomalení myši o faktor 8<br>• Klepnutím prostředním tlačítkem myši přepnete mezi 100% zoomem a zoomem.</optional><br>• Ovládací body lze přesunout pomocí klávesnice: klikněte na vlajku ovládacího bodu a pomocí šipek přesuňte značku.<br><br>Na pravé straně okna je tabulka kontrolních bodů. Zobrazí se seznam všech kontrolních bodů pro vybraný pár snímků. Sloupec '@cptable.dist@' zsnímkuje vzdálenosti kontrolních bodů. Vzdálenost od řídícího bodu je ukazatelem, jak dobře je panorama vyrovnána: nižší vzdálenost znamená lepší vyrovnání. Vzdálenosti jsou měřeny v pixelech zdrojového snímku. Tabulku lze třídit kliknutím na záhlaví nad sloupcem.<br><br>Obecně platí, že vzdálenost pod 5 je dobrá. Body vyžadující vzdálenost 20 nebo vyšší vyžadují pozornost. Mohou to být nesprávně zarovnaná kontrolní body, například na pohybujících se objektech.<br><br>Pokud existuje mnoho kontrolních bodů s vysokou vzdáleností, je to obvykle známka paralaxy. snímky s paralaxy nelze dokonale stitovat. Paralaxu je třeba vyhnout všem snímkům z přesně stejného pohledu. Zejména v interiéru je nutné použít panoramatickou hlavu stativu."
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",

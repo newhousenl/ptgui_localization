@@ -949,7 +949,7 @@
 		},
 		{
 			"id": "optionspreferences",
-			"txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+			"txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 		},
 		{
 			"id": "detailviewer",
@@ -3250,6 +3250,16 @@
 			"txt": "Ihr Lizenzschlüssel gilt nur für die Standardversion von PTGui. Bitte geben Sie einen Lizenzschlüssel für PTGui Pro ein oder laden Sie stattdessen die Standardversion herunter."
 		},
 		{
+			"id": "licenseinfo.invalidproduct",
+			"machinetranslated": true,
+			"txt": "Ihr Lizenzschlüssel ist für dieses Produkt nicht gültig."
+		},
+		{
+			"id": "licenseinfo.trialexpired",
+			"machinetranslated": true,
+			"txt": "Dies ist eine alte Testversion von %0, die abgelaufen ist. Eine neue kostenlose Testversion können Sie von www.ptgui.com herunterladen."
+		},
+		{
 			"id": "licenseinfo.oldkey",
 			"txt": "Dies ist ein alter Lizenzschlüssel, der für diese Version von PTGui nicht gültig ist."
 		},
@@ -3667,6 +3677,11 @@
 		{
 			"id": "batchbuilderdetect.sourcefolder",
 			"txt": "Quellordner:"
+		},
+		{
+			"id": "batchbuilderdetect.selectsourcefolder",
+			"machinetranslated": true,
+			"txt": "Quellordner auswählen"
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefix",
@@ -4241,6 +4256,26 @@
 			"txt": "Dies ist keine PTGui-Batch-Liste."
 		},
 		{
+			"id": "err.notatoningparametersfile",
+			"machinetranslated": true,
+			"txt": "Dies ist keine PTGui-Datei mit Parametern der Belichtungskurve."
+		},
+		{
+			"id": "err.notanexposurefusionsettingsfile",
+			"machinetranslated": true,
+			"txt": "Dies ist keine PTGui-Datei mit Exposure-Fusion-Einstellungen."
+		},
+		{
+			"id": "err.tonemapsettingsincompatible",
+			"machinetranslated": true,
+			"txt": "Diese Tone-Mapping-Einstellungen sind mit dieser Version von PTGui nicht kompatibel."
+		},
+		{
+			"id": "err.oldcameraresponsecurve",
+			"machinetranslated": true,
+			"txt": "Diese Kamera-Kurve wurde mit einer früheren Version von PTGui Pro erstellt. Das Format der Kamera-Kurven wurde geändert, alte Kurven sind mit der aktuellen Version nicht kompatibel. Bitte erstellen Sie eine neue Kamera-Kurve."
+		},
+		{
 			"id": "err.lensparamsincompatiblewithv10",
 			"txt": "Die Objektivparameter sind nicht mit PTGui 10 kompatibel."
 		},
@@ -4351,6 +4386,41 @@
 		{
 			"id": "txt.allfiles",
 			"txt": "Alle Dateien"
+		},
+		{
+			"id": "txt.cameraresponsecurves",
+			"machinetranslated": true,
+			"txt": "Kamera-Kurven"
+		},
+		{
+			"id": "txt.vignettingcurves",
+			"machinetranslated": true,
+			"txt": "Vignettierungskurven"
+		},
+		{
+			"id": "txt.tonemappingsettings",
+			"machinetranslated": true,
+			"txt": "Tone-Mapping-Einstellungen"
+		},
+		{
+			"id": "txt.ptguibatchlists",
+			"machinetranslated": true,
+			"txt": "PTGui-Batch-Listen"
+		},
+		{
+			"id": "txt.ptguimaskimages",
+			"machinetranslated": true,
+			"txt": "PTGui-Maskenbilder"
+		},
+		{
+			"id": "txt.htmltemplate",
+			"machinetranslated": true,
+			"txt": "HTML-Vorlage"
+		},
+		{
+			"id": "txt.papywizarddatafiles",
+			"machinetranslated": true,
+			"txt": "Papywizard-Datendateien"
 		},
 		{
 			"id": "txt.profilenumber",
@@ -4517,6 +4587,31 @@
 			"txt": "Datei nicht gefunden: %0"
 		},
 		{
+			"id": "err.applicationnotfound",
+			"machinetranslated": true,
+			"txt": "Anwendung nicht gefunden: %0"
+		},
+		{
+			"id": "err.openfilefilenotfound",
+			"machinetranslated": true,
+			"txt": "'%0' konnte nicht geöffnet werden:\n\nDatei nicht gefunden: %1"
+		},
+		{
+			"id": "err.launchapplicationfilenotfound",
+			"machinetranslated": true,
+			"txt": "Die Anwendung '%0' konnte nicht gestartet werden:\n\nDatei nicht gefunden: %1"
+		},
+		{
+			"id": "err.openindefaultapplicationfailed",
+			"machinetranslated": true,
+			"txt": "%0 konnte nicht in der Standardanwendung geöffnet werden"
+		},
+		{
+			"id": "err.noapplicationforfiletype",
+			"machinetranslated": true,
+			"txt": "Für .%0-Dateien ist keine Anwendung zugeordnet."
+		},
+		{
 			"id": "err.notaptguimaskbitmap",
 			"txt": "Dies scheint keine PTGui-Maske zu sein."
 		},
@@ -4651,6 +4746,16 @@
 		{
 			"id": "err.anotherinstancerunning",
 			"txt": "Eine andere Instanz von PTGui scheint zu laufen, reagiert aber nicht. Möglicherweise müssen Sie sie im Task-Manager manuell beenden. Ein Neustart des Computers wird das Problem auch lösen."
+		},
+		{
+			"id": "txt.commandlinepassedtorunninginstance",
+			"machinetranslated": true,
+			"txt": "PTGui wird bereits ausgeführt. Die Befehlszeile wurde an die laufende Instanz übergeben."
+		},
+		{
+			"id": "err.applicationdamaged",
+			"machinetranslated": true,
+			"txt": "Die Anwendung scheint beschädigt zu sein. Bitte laden Sie sie erneut herunter."
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -4910,6 +5015,11 @@
 			"txt": "Um diese Funktion nutzen zu können, müssen Sie zuerst Ihre Bilder laden."
 		},
 		{
+			"id": "papywizardimport.undo",
+			"machinetranslated": true,
+			"txt": "Papywizard-Import"
+		},
+		{
 			"id": "err.generatecphere.notfound",
 			"txt": "Im ausgewählten Bereich wurden keine Kontrollpunkte gefunden."
 		},
@@ -4932,6 +5042,11 @@
 		{
 			"id": "err.fovtoolargeforprojection",
 			"txt": "Der angegebene horizontale Bildwinkel ist zu groß für die gegebene Objektivprojektion."
+		},
+		{
+			"id": "err.panoramafovtoowide",
+			"machinetranslated": true,
+			"txt": "Das Sichtfeld des Panoramas ist für seine Projektion zu groß."
 		},
 		{
 			"id": "fileformatsettings.qualitytxt",
@@ -5607,6 +5722,16 @@
 			"id": "batchstitcher.askmergebatchlist.append",
 			"machinetranslated": true,
 			"txt": "Anhängen"
+		},
+		{
+			"id": "batchstitcher.err.cannotremoverunningproject",
+			"machinetranslated": true,
+			"txt": "Das Projekt, dessen Panorama gerade erstellt wird, kann nicht entfernt werden."
+		},
+		{
+			"id": "batchstitcher.err.cannotmodifyrunningproject",
+			"machinetranslated": true,
+			"txt": "Das Projekt, dessen Panorama gerade erstellt wird, kann nicht geändert werden."
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
@@ -7440,7 +7565,7 @@
 			"machinetranslated": false,
 			"label": "Zoomstufe",
 			"helptext": "Geben Sie einen Prozentwert ein (100% entspricht der Originalgröße) oder passen Sie das Bild mit '@zoomfit@' an das Fenster an.",
-			"morehelptext": "<br><br><optional platform='windows'>Sie können auch mit dem Mausrad zoomen.</optional><optional platform='mac'>Sie können auch mit Zweifingerbewegungen auf dem Trackpad zoomen.</optional> Zudem gibt es zum Zoomen mehrere Tastenkombinationen (siehe Menü '@menubar.view@')"
+			"morehelptext": "<br><br><optional platform='windows linux'>Sie können auch mit dem Mausrad zoomen.</optional><optional platform='mac'>Sie können auch mit Zweifingerbewegungen auf dem Trackpad zoomen.</optional> Zudem gibt es zum Zoomen mehrere Tastenkombinationen (siehe Menü '@menubar.view@')"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",
@@ -7574,7 +7699,7 @@
 		{
 			"id": "cptab.cptable",
 			"machinetranslated": false,
-			"label": "@controlpointstable@",
+			"label": "Kontrollpunktliste",
 			"helptext": "Enthält alle Kontrollpunkte für das ausgewählte Bildpaar.",
 			"morehelptext": "<br><br>Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
 		},
@@ -7757,13 +7882,13 @@
 			"id": "projectsettingstab.alignimages.straighten",
 			"machinetranslated": false,
 			"helptext": "Das Panorama begradigen",
-			"morehelptext": "<br><br>Beim Begradigen wird das Panorama so verschoben oder gedreht, dass alle Bilder ungefähr den gleichen @roll@ (für ein mehrzeiliges Panorama) haben oder alle Bilder ungefähr denselben @pitch@ haben (für ein einzelnes Zeilenpanorama). Wenn die Kamera korrekt ausgerichtet wurde, sollte dies zu einem geraden Bild führen.<br><br>Wenn die Kamera nicht waagerecht ausgerichtet war, ist eine zusätzliche Nivellierung mit Hilfe der Kontrollpunkte '@cptable.verticalline@' erforderlich (siehe Registerkarte '@mainwindow.tabs.controlpoints@').<br><br>Diese Funktion können Sie auch im Panorama-Editor über <optional platform='windows'>das Menü '@menubar.edit@' | '@panoeditor.menubar.edit.straightenpano@'</optional><optional platform='mac'>die Menüleiste Panorama-Editor | '@menubar.edit@' | '@panoeditor.menubar.edit.straightenpano@'</optional> ausführen."
+			"morehelptext": "<br><br>Beim Begradigen wird das Panorama so verschoben oder gedreht, dass alle Bilder ungefähr den gleichen @roll@ (für ein mehrzeiliges Panorama) haben oder alle Bilder ungefähr denselben @pitch@ haben (für ein einzelnes Zeilenpanorama). Wenn die Kamera korrekt ausgerichtet wurde, sollte dies zu einem geraden Bild führen.<br><br>Wenn die Kamera nicht waagerecht ausgerichtet war, ist eine zusätzliche Nivellierung mit Hilfe der Kontrollpunkte '@cptable.verticalline@' erforderlich (siehe Registerkarte '@mainwindow.tabs.controlpoints@').<br><br>Diese Funktion können Sie auch im Panorama-Editor über <optional platform='windows linux'>das Menü '@menubar.edit@' | '@panoeditor.menubar.edit.straightenpano@'</optional><optional platform='mac'>die Menüleiste Panorama-Editor | '@menubar.edit@' | '@panoeditor.menubar.edit.straightenpano@'</optional> ausführen."
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"machinetranslated": false,
 			"helptext": "Den horizontalen und vertikalen Bildwinkel so einstellen, dass das Panorama in das so eingestellte Sichtfeld exakt hineinpasst.",
-			"morehelptext": "<br><br>Diese Funktion können Sie auch im Panorama-Editor über <optional platform='windows'>das Menü  '@menubar.edit@' | '@panoeditor.menubar.edit.fitpano@'</optional><optional platform='mac'>die Menüleiste Panorama-Editor | '@menubar.edit@' | '@panoeditor.menubar.edit.fitpano@'</optional> ausführen."
+			"morehelptext": "<br><br>Diese Funktion können Sie auch im Panorama-Editor über <optional platform='windows linux'>das Menü  '@menubar.edit@' | '@panoeditor.menubar.edit.fitpano@'</optional><optional platform='mac'>die Menüleiste Panorama-Editor | '@menubar.edit@' | '@panoeditor.menubar.edit.fitpano@'</optional> ausführen."
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -8281,7 +8406,7 @@
 			"id": "detailviewer.zoomslider",
 			"machinetranslated": false,
 			"label": "Zoomen",
-			"helptext": "Nach oben bewegen, um hineinzuzoomen, nach unten, um herauszuzoomen. <optional platform='windows'>Sie können auch mit der Maus zoomen.</optional><optional platform='mac'>Auf dem Trackpad können Sie mit zwei Finger-Pinch-Gesten zoomen.</optional>"
+			"helptext": "Nach oben bewegen, um hineinzuzoomen, nach unten, um herauszuzoomen. <optional platform='windows linux'>Sie können auch mit der Maus zoomen.</optional><optional platform='mac'>Auf dem Trackpad können Sie mit zwei Finger-Pinch-Gesten zoomen.</optional>"
 		},
 		{
 			"id": "tonemapsettings.enable",
@@ -9085,7 +9210,7 @@
 			"id": "options.mousewheelaction",
 			"machinetranslated": false,
 			"helptext": "Legt das Verhalten des Mausrads auf den Registerkarten '@mainwindow.tabs.controlpoints@' <optional product='pro'>, '@mainwindow.tabs.mask@'</optional> und '@mainwindow.tabs.crop@' und im Detail-Viewer fest.",
-			"morehelptext": "<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> Mit dem Mausrad <optional platform='mac'>(oder zwei Finger Touchpad Swipe)</optional> bewegen Sie das Bild in alle Richtungen.<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> Mit dem Mausrad <optional platform='mac'>(oder zwei Finger Touchpad Swipe)</optional> zoomen Sie in das Bild hinein oder heraus.<br><br>Halten Sie die <optional platform='windows'>Strg-Taste</optional><optional platform='mac'>Befehlstaste</optional> für weitere Aktionen gedrückt."
+			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> Mit dem Mausrad <optional platform='mac'>(oder zwei Finger Touchpad Swipe)</optional> bewegen Sie das Bild in alle Richtungen.<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> Mit dem Mausrad <optional platform='mac'>(oder zwei Finger Touchpad Swipe)</optional> zoomen Sie in das Bild hinein oder heraus.<br><br>Halten Sie die <optional platform='windows linux'>Strg-Taste</optional><optional platform='mac'>Befehlstaste</optional> für weitere Aktionen gedrückt."
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -9112,7 +9237,7 @@
 			"id": "options.foldersandfiles.tempfolder",
 			"machinetranslated": false,
 			"helptext": "PTGui speichert temporäre Daten in diesen Ordnern.",
-			"morehelptext": "<br><br>Das Erstellen großer Panoramen erfordert das Zwischenspeichern von großen temporären Datenmengen. PTGui wird zunächst RAM-Speicher für die temporäre Daten verwenden. Wenn der Speicher voll ist, werden temporäre Daten auf den Datenträger geschrieben. PTGui verwendet nicht <optional platform='windows'> die Windows Auslagerungsdatei</optional><optional platform='mac'>den MacOS Auslagerungsspeicher.</optional>. Hier können Sie konfigurieren, wo temporäre Daten auf dem Datenträger gespeichert werden.<br><br>Zuerst werden die temporären Ordner mit der Bezeichnung '@options.defaultfolders.tempfiles.preferred@' verwendet, bevor die anderen verwendet werden. Wenn kein temporärer Ordner konfiguriert ist, wird der standardmäßige temporäre Ordner des Betriebssystems verwendet. Wenn mehrere temporäre Ordner konfiguriert sind, wird PTGui ihre Nutzung ausgleichen, um die Leistung zu verbessern.<br><br>Für die beste Leistung:<br>• Verwenden Sie immer ein SSD-Laufwerk für den temporären Speicher<br>• Verwenden Sie keine Netzwerk- oder USB2-Laufwerke<br>• Temporäre Daten sollten Sie auf einem separaten Datenträger speichern, der sich von den Quellbildern und dem Panorama-Ausgabeordner unterscheidet."
+			"morehelptext": "<br><br>Das Erstellen großer Panoramen erfordert das Zwischenspeichern von großen temporären Datenmengen. PTGui wird zunächst RAM-Speicher für die temporäre Daten verwenden. Wenn der Speicher voll ist, werden temporäre Daten auf den Datenträger geschrieben. PTGui verwendet nicht <optional platform='windows'> die Windows Auslagerungsdatei</optional><optional platform='linux'>den Linux-Auslagerungsspeicher</optional><optional platform='mac'>den MacOS Auslagerungsspeicher.</optional>. Hier können Sie konfigurieren, wo temporäre Daten auf dem Datenträger gespeichert werden.<br><br>Zuerst werden die temporären Ordner mit der Bezeichnung '@options.defaultfolders.tempfiles.preferred@' verwendet, bevor die anderen verwendet werden. Wenn kein temporärer Ordner konfiguriert ist, wird der standardmäßige temporäre Ordner des Betriebssystems verwendet. Wenn mehrere temporäre Ordner konfiguriert sind, wird PTGui ihre Nutzung ausgleichen, um die Leistung zu verbessern.<br><br>Für die beste Leistung:<br>• Verwenden Sie immer ein SSD-Laufwerk für den temporären Speicher<br>• Verwenden Sie keine Netzwerk- oder USB2-Laufwerke<br>• Temporäre Daten sollten Sie auf einem separaten Datenträger speichern, der sich von den Quellbildern und dem Panorama-Ausgabeordner unterscheidet."
 		},
 		{
 			"id": "options.foldersandfiles.tempfolderpreferred",
@@ -9161,7 +9286,7 @@
 			"id": "options.cpeditor.showimagepickerballoon",
 			"machinetranslated": false,
 			"helptext": "Aktiviert oder deaktiviert die Sprechblase, die angezeigt wird, wenn Sie auf der Registerkarte '@mainwindow.tabs.controlpoints@' die Maus über die Miniaturansichten von Belichtungsreihen bewegen.",
-			"morehelptext": "<br><br>Bei HDR-Projekten kombiniert PTGui standardmäßig verknüpfte Bilder (aus Belichtungsreihen) zu einem einzigen zusammengefügten Bild. Auf der Registerkarte '@mainwindow.tabs.controlpoints@' kann es erforderlich sein, die einzelnen Bilder anstelle des zusammengefügten Bildes auszuwählen, da Kontrollpunkte zwischen einzelnen Bildern und nicht zwischen Gruppen verknüpfter Bilder platziert werden. Wenn Sie mit der Maus über die Vorschaubilder fahren, öffnet PTGui eine Sprechblase, die die einzelnen Bilder zeigt.<br><br>Sollte Sie die Sprechblase stören, deaktivieren Sie sie hier. Einzelne Belichtungen aus den Belichtungsreihen können Sie weiterhin auf der Registerkarte '@mainwindow.tabs.controlpoints@' mit den Tastaturkurzbefehlen <optional platform='windows'>Strg + Alt + Hoch und Strg + Alt + Runter</optional><optional platform='mac'>Cmd + Alt + Hoch und Cmd + Alt + Runter</optional> auswählen."
+			"morehelptext": "<br><br>Bei HDR-Projekten kombiniert PTGui standardmäßig verknüpfte Bilder (aus Belichtungsreihen) zu einem einzigen zusammengefügten Bild. Auf der Registerkarte '@mainwindow.tabs.controlpoints@' kann es erforderlich sein, die einzelnen Bilder anstelle des zusammengefügten Bildes auszuwählen, da Kontrollpunkte zwischen einzelnen Bildern und nicht zwischen Gruppen verknüpfter Bilder platziert werden. Wenn Sie mit der Maus über die Vorschaubilder fahren, öffnet PTGui eine Sprechblase, die die einzelnen Bilder zeigt.<br><br>Sollte Sie die Sprechblase stören, deaktivieren Sie sie hier. Einzelne Belichtungen aus den Belichtungsreihen können Sie weiterhin auf der Registerkarte '@mainwindow.tabs.controlpoints@' mit den Tastaturkurzbefehlen <optional platform='windows'>Strg + Alt + Hoch und Strg + Alt + Runter</optional><optional platform='linux'>Strg + Umschalt + Hoch und Strg + Umschalt + Runter</optional><optional platform='mac'>Cmd + Alt + Hoch und Cmd + Alt + Runter</optional> auswählen."
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -9614,6 +9739,21 @@
 			"helptext": "Überprüft oder bearbeitet die Blickwinkel des @detailviewer@"
 		},
 		{
+			"id": "detailviewer.sidebar.view.yaw",
+			"machinetranslated": true,
+			"helptext": "Horizontale Blickrichtung im @detailviewer@ in Grad (-180° bis 180°). Gierwinkel 0° und Nickwinkel 0° entsprechen der Mitte des Panoramas."
+		},
+		{
+			"id": "detailviewer.sidebar.view.pitch",
+			"machinetranslated": true,
+			"helptext": "Vertikale Blickrichtung im @detailviewer@ in Grad: 0° ist der Horizont, 90° der Zenit und -90° der Nadir."
+		},
+		{
+			"id": "detailviewer.sidebar.view.fov",
+			"machinetranslated": true,
+			"helptext": "Diagonales Sichtfeld im @detailviewer@ in Grad. Ein kleineres Sichtfeld vergrößert die Ansicht."
+		},
+		{
 			"id": "patchwindow.openimage",
 			"label": "Bild öffnen",
 			"helptext": "Ein Bild zum Retuschieren öffnen."
@@ -9649,7 +9789,8 @@
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
 			"machinetranslated": true,
-			"label": "Einstellungen"
+			"label": "Einstellungen",
+			"helptext": "Weitere Einstellungen für das ausgewählte Dateiformat"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -9837,17 +9978,17 @@
 		{
 			"id": "panoramaeditor",
 			"machinetranslated": false,
-			"helptext": "<b>@panoramaeditor@</b><br><br>Der Panorama-Editor zeigt eine Live-Vorschau des Panoramas. Sie können die Projektion des Panoramas verändern, das Panorama beschneiden und einzelne Bilder innerhalb des Panoramas verschieben. Den Panorama-Editor öffnen Sie mit '@menubar.tools@' | '@panoramaeditor@' oder durch <optional platform='windows'>Drücken von Strg + E</optional><optional platform='mac'>Drücken von Cmd + E</optional>.<br><br>Der Panorama-Editor bietet drei Modi, die Sie durch Auswahl der entsprechenden Schaltfläche in der Symbolleiste aktivieren:<br><br><b>@panoramaeditor.menubar.editindividualimages@:</b> Um einzelne Bilder innerhalb des Panoramas neu zu positionieren.<br><b>@panoramaeditor.menubar.editpano@:</b> Um das Panorama als Ganzes zu verschieben oder zu drehen.<br><b>@panoeditor.menubar.setcenter@:</b> Um das Panorama um einen gewünschten Punkt zu zentrieren.<br><br>Je nach gewähltem Modus verschieben Sie entweder das gesamte Panorama oder einzelne Bilder. Ziehen Sie mit der linken Maustaste, um zu verschieben, der rechten<optional platform='mac'> (oder Strg + Ziehen)</optional>, um zu rotieren.<br><br>Für weitere Aktionen öffnen Sie mit einem Rechtsklick <optional platform='mac'>(oder Strg + Klick)</optional> auf das Panorama das Kontextmenü.<br><br>Am linken und unteren Fensterrand befinden sich zwei Schieberegler für die Bildwinkel. Mit ihnen stellen Sie die Größe des Panoramas ein.<br><br>Auf der rechten Seite befindet sich die Seitenleiste mit weiteren Bearbeitungsoptionen. Mit der Pfeiltaste blenden Sie die Seitenleiste aus oder halten sie geöffnet.<br><br>Klicken Sie auf die Lupe, um den Detail-Viewer aufzurufen, mit dem Sie Details des Panoramas bewerten können.<br><br>Mit dem kleinen Dreieck unten können Sie ein Raster überlagern. Ziehen Sie das Dreieck nach rechts und legen so die Größe des Rasters fest. Klicken Sie auf das Dreieck, um das Raster schnell ein- und auszublenden.<br><br>In der Symbolleiste wählen Sie einen von drei Überblendmodi aus:<br><br>• '@panoeditor.menubar.blended@'<br> • '@panoeditor.menubar.unblended@'<br>• '@panoeditor.menubar.showseams@'<br><br> Weitere Informationen erhalten Sie in den Tooltips.<br><br> Standardmäßig enthält das fertige Panarama alles in dem eingestellten Sichtfeld, das durch den eingestellten horizontalen und vertikalen Bildwinkel definiert ist. Unabhängig davon können Sie das Panorama noch zuschneiden. Ziehen Sie dazu von allen 4 Kanten des Sichtfelds die gelben Zuschnittlinien (sie sind initial nicht sichtbar) in den Rahmen hinein. Das fertige Panorama wird nur den Bereich innerhalb der gelben Zuschnittlinien enthalten."
+			"helptext": "<b>@panoramaeditor@</b><br><br>Der Panorama-Editor zeigt eine Live-Vorschau des Panoramas. Sie können die Projektion des Panoramas verändern, das Panorama beschneiden und einzelne Bilder innerhalb des Panoramas verschieben. Den Panorama-Editor öffnen Sie mit '@menubar.tools@' | '@panoramaeditor@' oder durch <optional platform='windows linux'>Drücken von Strg + E</optional><optional platform='mac'>Drücken von Cmd + E</optional>.<br><br>Der Panorama-Editor bietet drei Modi, die Sie durch Auswahl der entsprechenden Schaltfläche in der Symbolleiste aktivieren:<br><br><b>@panoramaeditor.menubar.editindividualimages@:</b> Um einzelne Bilder innerhalb des Panoramas neu zu positionieren.<br><b>@panoramaeditor.menubar.editpano@:</b> Um das Panorama als Ganzes zu verschieben oder zu drehen.<br><b>@panoeditor.menubar.setcenter@:</b> Um das Panorama um einen gewünschten Punkt zu zentrieren.<br><br>Je nach gewähltem Modus verschieben Sie entweder das gesamte Panorama oder einzelne Bilder. Ziehen Sie mit der linken Maustaste, um zu verschieben, der rechten<optional platform='mac'> (oder Strg + Ziehen)</optional>, um zu rotieren.<br><br>Für weitere Aktionen öffnen Sie mit einem Rechtsklick <optional platform='mac'>(oder Strg + Klick)</optional> auf das Panorama das Kontextmenü.<br><br>Am linken und unteren Fensterrand befinden sich zwei Schieberegler für die Bildwinkel. Mit ihnen stellen Sie die Größe des Panoramas ein.<br><br>Auf der rechten Seite befindet sich die Seitenleiste mit weiteren Bearbeitungsoptionen. Mit der Pfeiltaste blenden Sie die Seitenleiste aus oder halten sie geöffnet.<br><br>Klicken Sie auf die Lupe, um den Detail-Viewer aufzurufen, mit dem Sie Details des Panoramas bewerten können.<br><br>Mit dem kleinen Dreieck unten können Sie ein Raster überlagern. Ziehen Sie das Dreieck nach rechts und legen so die Größe des Rasters fest. Klicken Sie auf das Dreieck, um das Raster schnell ein- und auszublenden.<br><br>In der Symbolleiste wählen Sie einen von drei Überblendmodi aus:<br><br>• '@panoeditor.menubar.blended@'<br> • '@panoeditor.menubar.unblended@'<br>• '@panoeditor.menubar.showseams@'<br><br> Weitere Informationen erhalten Sie in den Tooltips.<br><br> Standardmäßig enthält das fertige Panarama alles in dem eingestellten Sichtfeld, das durch den eingestellten horizontalen und vertikalen Bildwinkel definiert ist. Unabhängig davon können Sie das Panorama noch zuschneiden. Ziehen Sie dazu von allen 4 Kanten des Sichtfelds die gelben Zuschnittlinien (sie sind initial nicht sichtbar) in den Rahmen hinein. Das fertige Panorama wird nur den Bereich innerhalb der gelben Zuschnittlinien enthalten."
 		},
 		{
 			"id": "detailviewer",
 			"machinetranslated": false,
-			"helptext": "<b>@detailviewer@</b><br><br>Der Detail-Viewer zeigt eine Echtzeitvorschau eines Teils des Panoramas. Verwenden Sie den Detail-Viewer, um in das Panorama zu zoomen und nach möglichen Übergangs- oder Überblendfehlern zu suchen. Im Perspektivmodus kann der Detail-Viewer auch nützlich sein, um Nadir und Zenit eines sphärischen Panoramas vor dem Erstellen zu untersuchen.<br><br>Den Detail-Viewer öffnen Sie mit '@menubar.project@' | '@detailviewer@' oder klicken Sie auf das Lupen-Symbol im Panorama-Editor.<br><br>Im Detail-Viewer navigieren Sie durch Klicken und Ziehen mit der linken Maustaste. Es werden zwei Navigationsmodi unterstützt, siehe unten. Alternativ verwenden Sie die Cursortasten. Den Detail-Viewer können Sie auch auf einen Punkt stellen, indem Sie die Lupe im Panorama-Editor an die gewünschte Position ziehen.<br><br><optional platform='windows'>Zoomen erfolgt durch Drehen des Mausrads bei gedrückter Strg-Taste</optional><optional platform='mac'>Zoomen erfolgt mit zwei Finger-Pinch-Trackpad-Gesten,</optional> oder indem Sie den Schieberegler auf der linken Seite ziehen. Sie können auch mit den Tasten '+' und '-' zoomen.<br><br>Mit einem Rechtsklick <optional platform='mac'>(oder Strg + Klick)</optional> im Detail-Viewer öffnen Sie das Kontextmenü. Über dieses Kontextmenü springen Sie schnell zu einem Bild in den Registerkarten '@mainwindow.tabs.crop@', '@mainwindow.tabs.mask@' und '@mainwindow.tabs.controlpoints@'.<br><br>Es stehen Ihnen zwei Projektionsmodi zur Verfügung, die Sie mit den Schaltflächen in der Symbolleiste auswählen:<br><br><b>Zoom-Modus:</b> In diesem Modus zeigt der Detail-Viewer einen rechteckigen Ausschnitt des Panoramas an. Das Panorama wird in der aktuellen Projektion angezeigt.<br><b>Perspektivischer Modus:</b> In diesem Modus wird die aktuelle Ansicht des Panoramas wie bei einem interaktiven Panorama-Viewer in eine flache (rectilineare) Projektion umgewandelt und angezeigt.<br><br>Es werden zwei Methoden zur Navigation mit der Maus unterstützt, die Sie mit den Schaltflächen in der Symbolleiste auswählen:<br><br><b>Ziehen zum Verschieben:</b> Ziehen Sie das Bild in jede Richtung.<br><b>Ziehen und halten:</b> Klicken und halten Sie die Maustaste gedrückt. Ziehen Sie in die gewünschte Richtung und die Ansicht wird kontinuierlich verschoben, bis Sie die Maustaste wieder losgelassen. <optional platform='mac'>In beiden Modi können die Navigation auch mit zwei Fingerwisch-Trackpad-Gesten ausführen.</optional><br><br>In der Symbolleiste wählen Sie einen von drei Überblendmodi aus:<br><br>•  '@panoeditor.menubar.blended@'<br>•  '@panoeditor.menubar.unblended@'<br>•  '@panoeditor.menubar.showseams@'<br><br> Weitere Informationen erhalten Sie in den Tooltips."
+			"helptext": "<b>@detailviewer@</b><br><br>Der Detail-Viewer zeigt eine Echtzeitvorschau eines Teils des Panoramas. Verwenden Sie den Detail-Viewer, um in das Panorama zu zoomen und nach möglichen Übergangs- oder Überblendfehlern zu suchen. Im Perspektivmodus kann der Detail-Viewer auch nützlich sein, um Nadir und Zenit eines sphärischen Panoramas vor dem Erstellen zu untersuchen.<br><br>Den Detail-Viewer öffnen Sie mit '@menubar.project@' | '@detailviewer@' oder klicken Sie auf das Lupen-Symbol im Panorama-Editor.<br><br>Im Detail-Viewer navigieren Sie durch Klicken und Ziehen mit der linken Maustaste. Es werden zwei Navigationsmodi unterstützt, siehe unten. Alternativ verwenden Sie die Cursortasten. Den Detail-Viewer können Sie auch auf einen Punkt stellen, indem Sie die Lupe im Panorama-Editor an die gewünschte Position ziehen.<br><br><optional platform='windows linux'>Zoomen erfolgt durch Drehen des Mausrads bei gedrückter Strg-Taste</optional><optional platform='mac'>Zoomen erfolgt mit zwei Finger-Pinch-Trackpad-Gesten,</optional> oder indem Sie den Schieberegler auf der linken Seite ziehen. Sie können auch mit den Tasten '+' und '-' zoomen.<br><br>Mit einem Rechtsklick <optional platform='mac'>(oder Strg + Klick)</optional> im Detail-Viewer öffnen Sie das Kontextmenü. Über dieses Kontextmenü springen Sie schnell zu einem Bild in den Registerkarten '@mainwindow.tabs.crop@', '@mainwindow.tabs.mask@' und '@mainwindow.tabs.controlpoints@'.<br><br>Es stehen Ihnen zwei Projektionsmodi zur Verfügung, die Sie mit den Schaltflächen in der Symbolleiste auswählen:<br><br><b>Zoom-Modus:</b> In diesem Modus zeigt der Detail-Viewer einen rechteckigen Ausschnitt des Panoramas an. Das Panorama wird in der aktuellen Projektion angezeigt.<br><b>Perspektivischer Modus:</b> In diesem Modus wird die aktuelle Ansicht des Panoramas wie bei einem interaktiven Panorama-Viewer in eine flache (rectilineare) Projektion umgewandelt und angezeigt.<br><br>Es werden zwei Methoden zur Navigation mit der Maus unterstützt, die Sie mit den Schaltflächen in der Symbolleiste auswählen:<br><br><b>Ziehen zum Verschieben:</b> Ziehen Sie das Bild in jede Richtung.<br><b>Ziehen und halten:</b> Klicken und halten Sie die Maustaste gedrückt. Ziehen Sie in die gewünschte Richtung und die Ansicht wird kontinuierlich verschoben, bis Sie die Maustaste wieder losgelassen. <optional platform='mac'>In beiden Modi können die Navigation auch mit zwei Fingerwisch-Trackpad-Gesten ausführen.</optional><br><br>In der Symbolleiste wählen Sie einen von drei Überblendmodi aus:<br><br>•  '@panoeditor.menubar.blended@'<br>•  '@panoeditor.menubar.unblended@'<br>•  '@panoeditor.menubar.showseams@'<br><br> Weitere Informationen erhalten Sie in den Tooltips."
 		},
 		{
 			"id": "mainwindow.projectassistant",
 			"machinetranslated": false,
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Willkommen bei PTGui! Sie befinden sich auf der Registerkarte '@mainwindow.tabs.projectassistant@'. Der Projektassistent führt Sie in drei einfachen Schritten durch den Erstellungsprozess eines Panoramas.<br><br>Auf der linken Seite des Fensters befindet sich die Registerkarten-Leiste. Jede Registerkarte öffnet eine Seite mit verschiedenen Einstellungen für das Panorama. Zu Beginn ist nur die Registerkarte '@mainwindow.tabs.projectassistant@' sichtbar. Während des Vorgangs werden weitere Registerkarten eingeblendet, sobald sie von Bedeutung sind. Mit der Schaltfläche '@advanced@' blenden Sie alle Registerkarten ein. Dies ist jedoch für die meisten Panoramen nicht notwendig.<br><br>Ein Panorama erstellen Sie in drei Schritten:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Mit dieser Schaltfläche wählen Sie die Quellbilder aus. Sie können mehrere Dateien gleichzeitig öffnen, indem Sie die <optional platform='windows'>Strg-Taste</optional><optional platform='mac'>Befehlstaste</optional> während der Auswahl der Dateien gedrückt halten. Alternativ ziehen Sie die Dateien per Drag &amp; Drop, z.B. aus dem @txt.finderorexplorer@, in das PTGui-Fenster. Die Reihenfolge der Bilder ist nicht wichtig.<br><br>Im nächsten Schritt bestimmt PTGui die Überlappung der Bilder. PTGui kann mehrere Reihen von Bildern im selben Panorama verarbeiten, laden Sie einfach alle Bilder auf einmal.<br><br>Die Bilder drehen Sie bei Bedarf mit den zwei Dreh-Schaltflächen. Wenn die Bilder bereits ausgerichtet sind, wird das gesamte Panorama gedreht. Die Bilder bleiben so ausgerichtet.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>Jetzt richtet PTGui die Bilder in zwei Schritten aus. Zuerst analysiert PTGui die Bilder und sucht in überlappenden Bildern nach übereinstimmenden Merkmalen. Bei solchen Übereinstimmungsmerkmalen werden Kontrollpunkte hinzugefügt. Anschließend versucht der Optimierer die Bilder so zu platzieren, dass die Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>Nachdem die Bilder ausgerichtet sind, öffnen Sie den Panorama-Editor, um in der Vorschau das zusammengesetzte Panorama zu beurteilen. Im Fall von fehlerhaften Ausrichtungen wechseln Sie zur Registerkarte '@mainwindow.tabs.controlpoints@'. Fügen Sie dort  Kontrollpunkte hinzu oder bearbeiten Sie sie und führen dann den Optimierer aus. <optional product='pro'>Bewegte Objekte entfernen Sie über die Registerkarte '@mainwindow.tabs.mask@'.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Wechseln Sie abschließend mit der Schaltfläche '@mainwindow.tabs.createpanorama@' zur Registerkarte '@mainwindow.tabs.createpanorama@'. Dort konfigurieren Sie die Ausgabeoptionen und erstellen das Panorama."
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Willkommen bei PTGui! Sie befinden sich auf der Registerkarte '@mainwindow.tabs.projectassistant@'. Der Projektassistent führt Sie in drei einfachen Schritten durch den Erstellungsprozess eines Panoramas.<br><br>Auf der linken Seite des Fensters befindet sich die Registerkarten-Leiste. Jede Registerkarte öffnet eine Seite mit verschiedenen Einstellungen für das Panorama. Zu Beginn ist nur die Registerkarte '@mainwindow.tabs.projectassistant@' sichtbar. Während des Vorgangs werden weitere Registerkarten eingeblendet, sobald sie von Bedeutung sind. Mit der Schaltfläche '@advanced@' blenden Sie alle Registerkarten ein. Dies ist jedoch für die meisten Panoramen nicht notwendig.<br><br>Ein Panorama erstellen Sie in drei Schritten:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Mit dieser Schaltfläche wählen Sie die Quellbilder aus. Sie können mehrere Dateien gleichzeitig öffnen, indem Sie die <optional platform='windows linux'>Strg-Taste</optional><optional platform='mac'>Befehlstaste</optional> während der Auswahl der Dateien gedrückt halten. Alternativ ziehen Sie die Dateien per Drag &amp; Drop, z.B. aus dem @txt.finderorexplorer@, in das PTGui-Fenster. Die Reihenfolge der Bilder ist nicht wichtig.<br><br>Im nächsten Schritt bestimmt PTGui die Überlappung der Bilder. PTGui kann mehrere Reihen von Bildern im selben Panorama verarbeiten, laden Sie einfach alle Bilder auf einmal.<br><br>Die Bilder drehen Sie bei Bedarf mit den zwei Dreh-Schaltflächen. Wenn die Bilder bereits ausgerichtet sind, wird das gesamte Panorama gedreht. Die Bilder bleiben so ausgerichtet.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>Jetzt richtet PTGui die Bilder in zwei Schritten aus. Zuerst analysiert PTGui die Bilder und sucht in überlappenden Bildern nach übereinstimmenden Merkmalen. Bei solchen Übereinstimmungsmerkmalen werden Kontrollpunkte hinzugefügt. Anschließend versucht der Optimierer die Bilder so zu platzieren, dass die Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>Nachdem die Bilder ausgerichtet sind, öffnen Sie den Panorama-Editor, um in der Vorschau das zusammengesetzte Panorama zu beurteilen. Im Fall von fehlerhaften Ausrichtungen wechseln Sie zur Registerkarte '@mainwindow.tabs.controlpoints@'. Fügen Sie dort  Kontrollpunkte hinzu oder bearbeiten Sie sie und führen dann den Optimierer aus. <optional product='pro'>Bewegte Objekte entfernen Sie über die Registerkarte '@mainwindow.tabs.mask@'.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Wechseln Sie abschließend mit der Schaltfläche '@mainwindow.tabs.createpanorama@' zur Registerkarte '@mainwindow.tabs.createpanorama@'. Dort konfigurieren Sie die Ausgabeoptionen und erstellen das Panorama."
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9942,7 +10083,7 @@
 		{
 			"id": "mainwindow.controlpointstab",
 			"machinetranslated": false,
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrollpunkte zeigen an, welche Punkte in den Quellbildern übereinstimmen. Die Kontrollpunkte werden vom Optimierer zum Ausrichten der Bilder verwendet. Der Optimierer ändert die Bildposition und die Objektivparameter so, dass alle Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>PTGui kann Kontrollpunkte automatisch finden:<br><br>• Kontrollpunkte werden als Teil von '@alignimages@' (auf der Registerkarte '@mainwindow.tabs.projectassistant@') generiert. <br>• Kontrollpunkte erzeugen Sie mit '@menubar.controlpoints@' | '@menubar.controlpoints.generate@'.<br>• Mit '@mainwindow.cptab.generatecphere@' erzeugen Sie Kontrollpunkte in einem vorgegebenen Bereich (siehe unten).<br><br>Manchmal kann PTGui Kontrollpunkte nicht automatisch generieren. In diesem Fall müssen Sie einige Kontrollpunkte manuell hinzufügen. Mit dem '@controlpointassistant@' (siehe '@menubar.tools@' | '@controlpointassistant@') überprüfen Sie, welche Bilder zusätzliche Kontrollpunkte benötigen.<br><br>Als Faustregel sollte jedes Paar überlappender Bilder mindestens 4 Kontrollpunkte haben. Versuchen Sie, die Kontrollpunkte so weit wie möglich über den Überlappungsbereich des Bildpaars zu verteilen.<br><br>Die Bearbeitung von Kontrollpunkten ist einfach:<br><br>Einen Kontrollpunkt fügen Sie hinzu, indem Sie zwei überlappende Bilder durch Anklicken der Miniaturansichten über jedem Bereich auswählen. Klicken Sie auf einen Punkt im linken Bild und anschließend auf den entsprechenden Punkt im rechten Bild. PTGui fügt jedem Kontrollpunkt einen nummerierten Marker hinzu. Wenn '@menubar.controlpoints.autojump@' aktiviert ist (siehe untere Symbolleiste), springt der Mauszeiger zur gewünschten Position im anderen Bild, nachdem Sie auf den ersten Punkt geklickt haben.<br><br>So erstellen Sie Kontrollpunkte in einem vorgegebenen Bereich:<br><br>Wählen Sie ein Rechteck in einem der Bilder aus, indem Sie es mit gedrückter Umschalttaste mit der Maus aufziehen. Dann klicken Sie mit der rechten Maustaste <optional platform='mac'>(oder Strg + Klick)</optional> in den ausgewählten Bereich und wählen Sie '@mainwindow.cptab.generatecphere@'. PTGui wird versuchen, übereinstimmende Details in dem anderen Bild zu finden. Dies setzt voraus, dass die Bilder bereits ausgerichtet sind. Der Panorama-Editor sollte also bereits eine korrekte Vorschau Ihres Panoramas anzeigen.<br><br>Um einen Kontrollpunkt zu verschieben, greifen Sie ihn mit der Maus und ziehen ihn zur gewünschten Position. Sie löschen einen Kontrollpunkt oder ändern seinen Typ, indem Sie mit der rechten Maustaste auf den Marker oder in die Kontrollpunktliste klicken.<br><br>Mehrere Kontrollpunkte löschen Sie, indem Sie einen rechteckigen Bereich im Bild durch ziehen mit der Maus bei gedrückter Umschalttaste auswählen. Die ausgewählten Kontrollpunkte beginnen zu blinken. Drücken Sie dann die Entf-Taste oder klicken Sie mit der rechten Maustaste <optional platform='mac'>(oder Strg + Klick)</optional> auf einen der ausgewählten Kontrollpunkte und wählen Sie '@delete@'.<br><br>Zusätzliche Maus- und Tastaturbefehle auf der Registerkarte '@mainwindow.tabs.controlpoints@':<br><br>• Verwenden Sie die rechte Maustaste<optional platform='mac'>( oder Strg + Ziehen oder zwei Finger streichen)</optional>, um die Bilder zu verschieben und zu scrollen. Halten Sie zusätzlich die Alt-Taste gedrückt, um schnell zu ziehen. <optional platform='windows'><br>• Halten Sie beim Verschieben von Kontrollpunkten die Strg-Taste gedrückt, um die Maus um einen zusätzlichen Faktor von 8 zu verlangsamen<br>• Klicken Sie mit der mittleren Maustaste, um zwischen 100% Zoom und Zoom zu wechseln.</optional><br>• Kontrollpunkte können Sie mit der Tastatur verschieben. Klicken Sie auf das Kontrollpunkt-Flag und bewegen Sie den Marker mit den Pfeiltasten.<br><br>Auf der rechten Seite des Fensters befindet sich die Kontrollpunkttabelle. Diese enthält die Liste aller Kontrollpunkte für das ausgewählte Bildpaar. Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Die Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, so ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrollpunkte zeigen an, welche Punkte in den Quellbildern übereinstimmen. Die Kontrollpunkte werden vom Optimierer zum Ausrichten der Bilder verwendet. Der Optimierer ändert die Bildposition und die Objektivparameter so, dass alle Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>PTGui kann Kontrollpunkte automatisch finden:<br><br>• Kontrollpunkte werden als Teil von '@alignimages@' (auf der Registerkarte '@mainwindow.tabs.projectassistant@') generiert. <br>• Kontrollpunkte erzeugen Sie mit '@menubar.controlpoints@' | '@menubar.controlpoints.generate@'.<br>• Mit '@mainwindow.cptab.generatecphere@' erzeugen Sie Kontrollpunkte in einem vorgegebenen Bereich (siehe unten).<br><br>Manchmal kann PTGui Kontrollpunkte nicht automatisch generieren. In diesem Fall müssen Sie einige Kontrollpunkte manuell hinzufügen. Mit dem '@controlpointassistant@' (siehe '@menubar.tools@' | '@controlpointassistant@') überprüfen Sie, welche Bilder zusätzliche Kontrollpunkte benötigen.<br><br>Als Faustregel sollte jedes Paar überlappender Bilder mindestens 4 Kontrollpunkte haben. Versuchen Sie, die Kontrollpunkte so weit wie möglich über den Überlappungsbereich des Bildpaars zu verteilen.<br><br>Die Bearbeitung von Kontrollpunkten ist einfach:<br><br>Einen Kontrollpunkt fügen Sie hinzu, indem Sie zwei überlappende Bilder durch Anklicken der Miniaturansichten über jedem Bereich auswählen. Klicken Sie auf einen Punkt im linken Bild und anschließend auf den entsprechenden Punkt im rechten Bild. PTGui fügt jedem Kontrollpunkt einen nummerierten Marker hinzu. Wenn '@menubar.controlpoints.autojump@' aktiviert ist (siehe untere Symbolleiste), springt der Mauszeiger zur gewünschten Position im anderen Bild, nachdem Sie auf den ersten Punkt geklickt haben.<br><br>So erstellen Sie Kontrollpunkte in einem vorgegebenen Bereich:<br><br>Wählen Sie ein Rechteck in einem der Bilder aus, indem Sie es mit gedrückter Umschalttaste mit der Maus aufziehen. Dann klicken Sie mit der rechten Maustaste <optional platform='mac'>(oder Strg + Klick)</optional> in den ausgewählten Bereich und wählen Sie '@mainwindow.cptab.generatecphere@'. PTGui wird versuchen, übereinstimmende Details in dem anderen Bild zu finden. Dies setzt voraus, dass die Bilder bereits ausgerichtet sind. Der Panorama-Editor sollte also bereits eine korrekte Vorschau Ihres Panoramas anzeigen.<br><br>Um einen Kontrollpunkt zu verschieben, greifen Sie ihn mit der Maus und ziehen ihn zur gewünschten Position. Sie löschen einen Kontrollpunkt oder ändern seinen Typ, indem Sie mit der rechten Maustaste auf den Marker oder in die Kontrollpunktliste klicken.<br><br>Mehrere Kontrollpunkte löschen Sie, indem Sie einen rechteckigen Bereich im Bild durch ziehen mit der Maus bei gedrückter Umschalttaste auswählen. Die ausgewählten Kontrollpunkte beginnen zu blinken. Drücken Sie dann die Entf-Taste oder klicken Sie mit der rechten Maustaste <optional platform='mac'>(oder Strg + Klick)</optional> auf einen der ausgewählten Kontrollpunkte und wählen Sie '@delete@'.<br><br>Zusätzliche Maus- und Tastaturbefehle auf der Registerkarte '@mainwindow.tabs.controlpoints@':<br><br>• Verwenden Sie die rechte Maustaste<optional platform='mac'>( oder Strg + Ziehen oder zwei Finger streichen)</optional>, um die Bilder zu verschieben und zu scrollen. Halten Sie zusätzlich die Alt-Taste gedrückt, um schnell zu ziehen. <optional platform='windows linux'><br>• Halten Sie beim Verschieben von Kontrollpunkten die Strg-Taste gedrückt, um die Maus um einen zusätzlichen Faktor von 8 zu verlangsamen<br>• Klicken Sie mit der mittleren Maustaste, um zwischen 100% Zoom und Zoom zu wechseln.</optional><br>• Kontrollpunkte können Sie mit der Tastatur verschieben. Klicken Sie auf das Kontrollpunkt-Flag und bewegen Sie den Marker mit den Pfeiltasten.<br><br>Auf der rechten Seite des Fensters befindet sich die Kontrollpunkttabelle. Diese enthält die Liste aller Kontrollpunkte für das ausgewählte Bildpaar. Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Die Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, so ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
 		},
 		{
 			"id": "patchwindow",

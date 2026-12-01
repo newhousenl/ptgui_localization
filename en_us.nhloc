@@ -983,7 +983,7 @@
 {
     "id": "optionspreferences",
     "format": "html",
-    "txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+    "txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 },
 {
     "id": "detailviewer",
@@ -3362,6 +3362,14 @@
     "txt": "Your license key is valid for the standard version of PTGui only. Please enter a license key for PTGui Pro, or download the standard version instead."
 },
 {
+    "id": "licenseinfo.invalidproduct",
+    "txt": "Your license key is not valid for this product."
+},
+{
+    "id": "licenseinfo.trialexpired",
+    "txt": "This is an old trial version of %0, which has expired. You can download a new free trial version from www.ptgui.com."
+},
+{
     "id": "licenseinfo.oldkey",
     "txt": "This is an old license key, which is not valid for this version of PTGui."
 },
@@ -3803,6 +3811,10 @@
     "txt": "Source folder:"
 },
 {
+    "id": "batchbuilderdetect.selectsourcefolder",
+    "txt": "Select Source Folder"
+},
+{
     "id": "batchbuilderdetect.subfolderprefix",
     "txt": "Subfolder name prefix:",
     "txtfortranslate": "Subfolder name should begin with:"
@@ -3895,6 +3907,14 @@
 {
     "id": "batchstitcher.askmergebatchlist.append",
     "txt": "Append"
+},
+{
+    "id": "batchstitcher.err.cannotremoverunningproject",
+    "txt": "The project that is currently being stitched cannot be removed."
+},
+{
+    "id": "batchstitcher.err.cannotmodifyrunningproject",
+    "txt": "The project that is currently being stitched cannot be changed."
 },
 {
     "id": "batchstitcher.askmergebatchlist",
@@ -4397,6 +4417,22 @@
     "txt": "This is not a PTGui Batch List."
 },
 {
+    "id": "err.notatoningparametersfile",
+    "txt": "This is not a PTGui toning parameters file."
+},
+{
+    "id": "err.notanexposurefusionsettingsfile",
+    "txt": "This is not a PTGui exposure fusion settings file."
+},
+{
+    "id": "err.tonemapsettingsincompatible",
+    "txt": "These tone mapping settings are not compatible with this version of PTGui."
+},
+{
+    "id": "err.oldcameraresponsecurve",
+    "txt": "This camera response curve was generated with a previous version of PTGui Pro. The format for camera curves has been changed and old curves are incompatible with the current version. Please generate a new camera response curve."
+},
+{
     "id": "err.lensparamsincompatiblewithv10",
     "txt": "The lens parameters are not compatible with PTGui 10."
 },
@@ -4510,6 +4546,34 @@
 {
     "id": "txt.allfiles",
     "txt": "All files"
+},
+{
+    "id": "txt.cameraresponsecurves",
+    "txt": "Camera response curves"
+},
+{
+    "id": "txt.vignettingcurves",
+    "txt": "Vignetting curves"
+},
+{
+    "id": "txt.tonemappingsettings",
+    "txt": "Tone Mapping Settings"
+},
+{
+    "id": "txt.ptguibatchlists",
+    "txt": "PTGui Batch Lists"
+},
+{
+    "id": "txt.ptguimaskimages",
+    "txt": "PTGui Mask Images"
+},
+{
+    "id": "txt.htmltemplate",
+    "txt": "HTML Template"
+},
+{
+    "id": "txt.papywizarddatafiles",
+    "txt": "Papywizard data files"
 },
 {
     "id": "txt.profilenumber",
@@ -4679,6 +4743,26 @@
     "txt": "File not found: %0"
 },
 {
+    "id": "err.applicationnotfound",
+    "txt": "Application not found: %0"
+},
+{
+    "id": "err.openfilefilenotfound",
+    "txt": "Failed to open '%0':\n\nFile not found: %1"
+},
+{
+    "id": "err.launchapplicationfilenotfound",
+    "txt": "Failed to launch application '%0':\n\nFile not found: %1"
+},
+{
+    "id": "err.openindefaultapplicationfailed",
+    "txt": "Failed to open %0 in its default application"
+},
+{
+    "id": "err.noapplicationforfiletype",
+    "txt": "No application is associated with .%0 files."
+},
+{
     "id": "err.notaptguimaskbitmap",
     "txt": "This does not seem to be a PTGui mask image."
 },
@@ -4814,6 +4898,14 @@
 {
     "id": "err.anotherinstancerunning",
     "txt": "Another instance of PTGui seems to be running but it is not responding. You may need to terminate it manually in Task Manager. Rebooting the computer should also solve the problem."
+},
+{
+    "id": "txt.commandlinepassedtorunninginstance",
+    "txt": "PTGui is already running. The command line has been passed to the running instance."
+},
+{
+    "id": "err.applicationdamaged",
+    "txt": "The application appears to be damaged. Please download it again."
 },
 {
     "id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -5067,6 +5159,10 @@
     "txt": "To use this function you first need to load your images."
 },
 {
+    "id": "papywizardimport.undo",
+    "txt": "Papywizard Import"
+},
+{
     "id": "err.generatecphere.notfound",
     "txt": "Could not find any control points in the selected area."
 },
@@ -5089,6 +5185,10 @@
 {
     "id": "err.fovtoolargeforprojection",
     "txt": "The given horizontal field of view is too large for the given lens projection."
+},
+{
+    "id": "err.panoramafovtoowide",
+    "txt": "The field of view of the panorama is too wide for its projection."
 },
 {
     "id": "fileformatsettings.qualitytxt",
@@ -6454,15 +6554,15 @@
 },
 {
     "id": "menubar.view.gototab",
-    "txt": "Go to tab"
+    "txt": "Go to Tab"
 },
 {
     "id": "menubar.view.nexttab",
-    "txt": "Next tab"
+    "txt": "Next Tab"
 },
 {
     "id": "menubar.view.previoustab",
-    "txt": "Previous tab"
+    "txt": "Previous Tab"
 },
 {
     "id": "menubar.view.togglesimpleadvanced",
@@ -7240,7 +7340,7 @@
             "id": "zoomtoolbar.zoomlevel",
             "label": "Zoom level",
             "helptext": "Enter a percentage (100 % is original size), or '@zoomfit@' to zoom out completely.",
-            "morehelptext": "<br><br><optional platform='windows'>Zooming can also be done using the mouse wheel.</optional><optional platform='mac'>Zooming can also be done using two finger swipe on the trackpad.</optional>And there are several keyboard shortcuts for zooming (see the @menubar.view@ menu)"
+            "morehelptext": "<br><br><optional platform='windows linux'>Zooming can also be done using the mouse wheel.</optional><optional platform='mac'>Zooming can also be done using two finger swipe on the trackpad.</optional>And there are several keyboard shortcuts for zooming (see the @menubar.view@ menu)"
         },
         {
             "id": "previewexposuretoolbar.exposure",
@@ -7353,7 +7453,7 @@
         },
         {
             "id": "cptab.cptable",
-            "label": "@controlpointstable@",
+            "label": "Control point list",
             "helptext": "Lists all control points for the selected pair of images.",
             "morehelptext": "<br><br>The '@cptable.dist@' column shows the control point distances. The control point distance is an indication of how well a panorama is aligned: a lower distance means better alignment. Distances are measured in source image pixels. The table can be sorted by clicking on the header above the column.<br><br>In general a distance below 5 is good. Points with a distance of 20 or higher need attention; these could be misaligned control points, for example on moving objects.<br><br>If there are many control points with high distance, this usually is a sign of parallax. Images with parallax cannot be stitched perfectly. Parallax should be avoided by taking all images from exactly the same viewpoint. Especially indoors, using a panoramic tripod head is necessary."
 
@@ -7510,12 +7610,12 @@
         {
             "id": "projectsettingstab.alignimages.straighten",
             "helptext": "Attempt to straighten the panorama",
-            "morehelptext": "<br><br>Straightening will move or rotate the panorama such that all images have roughly the same @roll@ angle (for a multi row panorama), or all images have roughly the same @pitch@ angle (for a single row panorama). If the camera was properly levelled, this should result in a level image.<br><br>If the camera was not level, additional levelling is required using @cptable.verticalline@ control points (see the @mainwindow.tabs.controlpoints@ tab).<br><br>This function can also be accessed from the <optional platform='windows'>menu bar in the Panorama Editor window (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>menu bar: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
+            "morehelptext": "<br><br>Straightening will move or rotate the panorama such that all images have roughly the same @roll@ angle (for a multi row panorama), or all images have roughly the same @pitch@ angle (for a single row panorama). If the camera was properly levelled, this should result in a level image.<br><br>If the camera was not level, additional levelling is required using @cptable.verticalline@ control points (see the @mainwindow.tabs.controlpoints@ tab).<br><br>This function can also be accessed from the <optional platform='windows linux'>menu bar in the Panorama Editor window (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>menu bar: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
         },
         {
             "id": "projectsettingstab.alignimages.fit",
             "helptext": "Adjust the panorama field of view so that the image fills the entire frame.",
-            "morehelptext": "<br><br>This function can also be accessed from the <optional platform='windows'>menu bar in the Panorama Editor window (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>menu bar: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
+            "morehelptext": "<br><br>This function can also be accessed from the <optional platform='windows linux'>menu bar in the Panorama Editor window (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>menu bar: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
         },
         {
             "id": "projectsettingstab.alignimages.chooseprojection",
@@ -7947,7 +8047,7 @@
         {
             "id": "detailviewer.zoomslider",
             "label": "Zoom",
-            "helptext": "Move up to zoom in, move down to zoom out.<optional platform='windows'>Zooming can also be done using the mouse weel.</optional><optional platform='mac'>Zooming can also be done using two finger pinch gestures on the trackpad.</optional>"
+            "helptext": "Move up to zoom in, move down to zoom out.<optional platform='windows linux'>Zooming can also be done using the mouse weel.</optional><optional platform='mac'>Zooming can also be done using two finger pinch gestures on the trackpad.</optional>"
         },
         {
             "id": "tonemapsettings.enable",
@@ -8605,7 +8705,7 @@
         {
             "id": "options.mousewheelaction",
             "helptext": "Controls mouse wheel behavior in the @mainwindow.tabs.controlpoints@ tab, <optional product='pro'>@mainwindow.tabs.mask@ tab,</optional>@mainwindow.tabs.crop@ tab and Detail Viewer.",
-            "morehelptext": "<br><br><b><optional platform='windows'>@options.mousewheelaction.nonmac.scrolling@</optional><optional platform='mac'>@options.mousewheelaction.mac.scrolling@</optional>:</b>use the mouse wheel<optional platform='mac'>(or two finger touchpad swipe)</optional>to move the image in all directions<br><br><b><optional platform='windows'>@options.mousewheelaction.nonmac.zooming@</optional><optional platform='mac'>@options.mousewheelaction.mac.zooming@</optional>:</b>use the mouse wheel<optional platform='mac'>(or two finger touchpad swipe)</optional>to zoom in or out.<br><br>Holding down the <optional platform='windows'>Ctrl key</optional><optional platform='mac'>Cmd key</optional> performs the other action."
+            "morehelptext": "<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.scrolling@</optional><optional platform='mac'>@options.mousewheelaction.mac.scrolling@</optional>:</b>use the mouse wheel<optional platform='mac'>(or two finger touchpad swipe)</optional>to move the image in all directions<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.zooming@</optional><optional platform='mac'>@options.mousewheelaction.mac.zooming@</optional>:</b>use the mouse wheel<optional platform='mac'>(or two finger touchpad swipe)</optional>to zoom in or out.<br><br>Holding down the <optional platform='windows linux'>Ctrl key</optional><optional platform='mac'>Cmd key</optional> performs the other action."
         },
         {
             "id": "options.disablemouserepositioning",
@@ -8627,7 +8727,7 @@
         {
             "id": "options.foldersandfiles.tempfolder",
             "helptext": "PTGui will store temporary data in these folders.",
-            "morehelptext": "<br><br>Stitching large panoramas requires storing many gigabytes of temporary data. PTGui will initially use RAM memory for temporary data. But when memory gets full temporary data will be written to disk. PTGui does not use <optional platform='windows'>Windows swap space.</optional><optional platform='mac'>macOS swap space.</optional>Here you can configure where temporary data is stored on disk.  <br><br>First the temporary folders marked as <b>@options.defaultfolders.tempfiles.preferred@</b> will be used, before using the others. If no temporary folder is configured, the default temporary folder of the operating system will be used. If multiple temporary folders are configured, PTGui will balance their usage to improve performance.<br><br>For the best performance:<br>• always use an SSD drive for temporary storage<br>• don't use network or USB2 drives<br>• temporary data should be stored on a separate disk, different from the source images and panorama output folder."
+            "morehelptext": "<br><br>Stitching large panoramas requires storing many gigabytes of temporary data. PTGui will initially use RAM memory for temporary data. But when memory gets full temporary data will be written to disk. PTGui does not use <optional platform='windows'>Windows swap space.</optional><optional platform='linux'>Linux swap space.</optional><optional platform='mac'>macOS swap space.</optional>Here you can configure where temporary data is stored on disk.  <br><br>First the temporary folders marked as <b>@options.defaultfolders.tempfiles.preferred@</b> will be used, before using the others. If no temporary folder is configured, the default temporary folder of the operating system will be used. If multiple temporary folders are configured, PTGui will balance their usage to improve performance.<br><br>For the best performance:<br>• always use an SSD drive for temporary storage<br>• don't use network or USB2 drives<br>• temporary data should be stored on a separate disk, different from the source images and panorama output folder."
         },
         {
             "id": "options.foldersandfiles.tempfolderpreferred",
@@ -8667,7 +8767,7 @@
         {
             "id": "options.cpeditor.showimagepickerballoon",
             "helptext": "Enable or disable the popup balloon that appears when hovering the mouse over the thumbnails in the @mainwindow.tabs.controlpoints@ tab for bracketed exposures.",
-            "morehelptext": "<br><br>For HDR projects, PTGui by default combines linked images (bracketed exposures) into a single merged image. In the @mainwindow.tabs.controlpoints@ tab it may be necessary to display the individual images instead of the merged image, because control points are placed between individual images, not between groups of linked images. Therefore PTGui will pop up a balloon, showing the individual images, when hovering the mouse over the thumbnails.<br><br>If you find the balloon gets in your way, you can disable it here. Individual exposures from the set of bracketed exposures can still be selected in the @mainwindow.tabs.controlpoints@ tab using the keyboard shortcuts <optional platform='windows'>Ctrl+Alt+Up and Ctrl+Alt+Down</optional><optional platform='mac'>Cmd+Alt+Up and Cmd+Alt+Down</optional>."
+            "morehelptext": "<br><br>For HDR projects, PTGui by default combines linked images (bracketed exposures) into a single merged image. In the @mainwindow.tabs.controlpoints@ tab it may be necessary to display the individual images instead of the merged image, because control points are placed between individual images, not between groups of linked images. Therefore PTGui will pop up a balloon, showing the individual images, when hovering the mouse over the thumbnails.<br><br>If you find the balloon gets in your way, you can disable it here. Individual exposures from the set of bracketed exposures can still be selected in the @mainwindow.tabs.controlpoints@ tab using the keyboard shortcuts <optional platform='windows'>Ctrl+Alt+Up and Ctrl+Alt+Down</optional><optional platform='linux'>Ctrl+Shift+Up and Ctrl+Shift+Down</optional><optional platform='mac'>Cmd+Alt+Up and Cmd+Alt+Down</optional>."
         },
         {
             "id": "options.cpgenerator.maxcpsperimagepair",
@@ -9027,6 +9127,18 @@
             "helptext": "Inspect or edit the viewing angles of the @detailviewer@"
         },
         {
+            "id": "detailviewer.sidebar.view.yaw",
+            "helptext": "Horizontal viewing direction of the @detailviewer@, in degrees (-180° to 180°). Yaw 0° with pitch 0° is the center of the panorama."
+        },
+        {
+            "id": "detailviewer.sidebar.view.pitch",
+            "helptext": "Vertical viewing direction of the @detailviewer@, in degrees: 0° is the horizon, 90° the zenith and -90° the nadir."
+        },
+        {
+            "id": "detailviewer.sidebar.view.fov",
+            "helptext": "Diagonal field of view of the @detailviewer@, in degrees. A smaller field of view zooms in."
+        },
+        {
             "id": "patchwindow.openimage",
             "helptext": "Open an image for retouching.",
             "label": "Open Image"
@@ -9059,7 +9171,7 @@
         {
             "id": "detailviewer.sidebar.patch.format.settings",
             "label": "Settings",
-            "txt": "Additional settings for the selected file format"
+            "helptext": "Additional settings for the selected file format"
         },
         {
             "id": "detailviewer.sidebar.patch.size",
@@ -9242,15 +9354,15 @@
         },
         {
             "id": "panoramaeditor",
-            "helptext": "<b>@panoramaeditor@</b><br><br>The Panorama Editor shows a live preview of the panorama. The panoramic projection of the panorama can be changed, the panorama can be cropped and individual images can be moved within the panorama. The Panorama Editor is opened from @menubar.tools@ | @panoramaeditor@, or by <optional platform='windows'>pressing Ctrl+E</optional><optional platform='mac'>pressing Cmd+E</optional>.<br><br>The panorama editor can operate in three modes, activated by pressing the corresponding toolbar button:<br><b>@panoramaeditor.menubar.editindividualimages@:</b>To reposition images individually within the panorama.<br><b>@panoramaeditor.menubar.editpano@:</b> to move or rotate the panorama as a whole.<br><b>@panoeditor.menubar.setcenter@:</b> to center the panorama around a certain point.<br><br>Depending on the selected mode, either the entire panorama or individual images can be moved around. Drag with the left mouse button to move. Drag with the right mouse button <optional platform='mac'>(or Ctrl+drag)</optional> to rotate.<br><br>Right click <optional platform='mac'>(or Ctrl+click)</optional>in the panorama to bring up a context menu to perform actions on the images below the mouse pointer.<br><br>At the left and bottom are two <b>Field of View sliders:</b>use these to widen or narrow the panorama.<br><br>At the right hand side there is a <b>sidebar</b> offering further editing options. The sidebar can be hidden or locked in place using the arrow button.<br><br>Click the magnifying glass to bring up the <b>Detail Viewer</b>, this can be used to zoom into specific parts of the panorama.<br><br>A <b>grid</b> can be overlaid by dragging the little triangular button (at the bottom) towards the right.<br><br>In the toolbar, one of three <b>Blend modes</b> can be selected: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ and @panoeditor.menubar.showseams@. See the tooltips for more information."
+            "helptext": "<b>@panoramaeditor@</b><br><br>The Panorama Editor shows a live preview of the panorama. The panoramic projection of the panorama can be changed, the panorama can be cropped and individual images can be moved within the panorama. The Panorama Editor is opened from @menubar.tools@ | @panoramaeditor@, or by <optional platform='windows linux'>pressing Ctrl+E</optional><optional platform='mac'>pressing Cmd+E</optional>.<br><br>The panorama editor can operate in three modes, activated by pressing the corresponding toolbar button:<br><b>@panoramaeditor.menubar.editindividualimages@:</b>To reposition images individually within the panorama.<br><b>@panoramaeditor.menubar.editpano@:</b> to move or rotate the panorama as a whole.<br><b>@panoeditor.menubar.setcenter@:</b> to center the panorama around a certain point.<br><br>Depending on the selected mode, either the entire panorama or individual images can be moved around. Drag with the left mouse button to move. Drag with the right mouse button <optional platform='mac'>(or Ctrl+drag)</optional> to rotate.<br><br>Right click <optional platform='mac'>(or Ctrl+click)</optional>in the panorama to bring up a context menu to perform actions on the images below the mouse pointer.<br><br>At the left and bottom are two <b>Field of View sliders:</b>use these to widen or narrow the panorama.<br><br>At the right hand side there is a <b>sidebar</b> offering further editing options. The sidebar can be hidden or locked in place using the arrow button.<br><br>Click the magnifying glass to bring up the <b>Detail Viewer</b>, this can be used to zoom into specific parts of the panorama.<br><br>A <b>grid</b> can be overlaid by dragging the little triangular button (at the bottom) towards the right.<br><br>In the toolbar, one of three <b>Blend modes</b> can be selected: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ and @panoeditor.menubar.showseams@. See the tooltips for more information."
         },
         {
             "id": "detailviewer",
-            "helptext": "<b>@detailviewer@</b><br><br>The detail viewer shows a real time preview of a specific part of the panorama. Use the detail viewer to zoom into the panorama to spot possible stitching or blending faults. Also, in Perspective mode the detail viewer can be useful to inspect the nadir and zenith of a spherical panorama before stitching.<br><br>To open the Detail Viewer choose @menubar.project@ | @detailviewer@, or press the magnifying glass button in the Panorama Editor.<br><br>Navigating the detail viewer is done by clicking and dragging with the left mouse button. Two modes of navigation are supported, see below. Alternatively the cursor keys can be used. The detail viewer can also be centered to a specific point by dragging the magnifying glass in the Panorama Editor to the desired position.<br><br><optional platform='windows'>Zooming is done by rolling the mouse wheel while holding down the Control key,</optional><optional platform='mac'>Zooming is done using two finger pinch trackpad gestures,</optional> or by dragging the slider at the left hand side. You can also zoom in and out using the + and - keyboard keys.<br><br>Right clicking <optional platform='mac'>(or Ctrl+clicking)</optional> in the Detail Viewer brings up a context menu. From this context menu one can quickly jump to a particular image in the @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ and @mainwindow.tabs.controlpoints@ tabs.<br><br>Two projection modes are available, selected using the toolbar buttons:<br><b>Zoom mode:</b>in this mode the detail viewer shows a rectangular crop of the panorama. The panorama is shown in the actual projection.<br><b>Perspective mode:</b>In this mode the current view of the panorama is reprojected to a flat (rectilinear) projection, similar to an interactive panorama viewer.<br><br>Two methods for navigating with the mouse are supported, selected using the toolbar buttons:<br><b>Drag to move:</b>the image can be dragged in every direction.<br><b>Drag and hold:</b>click and hold down the mouse button. Drag to the desired direction; the view will continuously move until the mouse button is released.<optional platform='mac'>In either mode, navigation can also be done using two finger swipe trackpad gestures.</optional><br><br>In the toolbar, one of three <b>Blend modes</b> can be selected: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ and @panoeditor.menubar.showseams@. See the tooltips for more information."
+            "helptext": "<b>@detailviewer@</b><br><br>The detail viewer shows a real time preview of a specific part of the panorama. Use the detail viewer to zoom into the panorama to spot possible stitching or blending faults. Also, in Perspective mode the detail viewer can be useful to inspect the nadir and zenith of a spherical panorama before stitching.<br><br>To open the Detail Viewer choose @menubar.project@ | @detailviewer@, or press the magnifying glass button in the Panorama Editor.<br><br>Navigating the detail viewer is done by clicking and dragging with the left mouse button. Two modes of navigation are supported, see below. Alternatively the cursor keys can be used. The detail viewer can also be centered to a specific point by dragging the magnifying glass in the Panorama Editor to the desired position.<br><br><optional platform='windows linux'>Zooming is done by rolling the mouse wheel while holding down the Control key,</optional><optional platform='mac'>Zooming is done using two finger pinch trackpad gestures,</optional> or by dragging the slider at the left hand side. You can also zoom in and out using the + and - keyboard keys.<br><br>Right clicking <optional platform='mac'>(or Ctrl+clicking)</optional> in the Detail Viewer brings up a context menu. From this context menu one can quickly jump to a particular image in the @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ and @mainwindow.tabs.controlpoints@ tabs.<br><br>Two projection modes are available, selected using the toolbar buttons:<br><b>Zoom mode:</b>in this mode the detail viewer shows a rectangular crop of the panorama. The panorama is shown in the actual projection.<br><b>Perspective mode:</b>In this mode the current view of the panorama is reprojected to a flat (rectilinear) projection, similar to an interactive panorama viewer.<br><br>Two methods for navigating with the mouse are supported, selected using the toolbar buttons:<br><b>Drag to move:</b>the image can be dragged in every direction.<br><b>Drag and hold:</b>click and hold down the mouse button. Drag to the desired direction; the view will continuously move until the mouse button is released.<optional platform='mac'>In either mode, navigation can also be done using two finger swipe trackpad gestures.</optional><br><br>In the toolbar, one of three <b>Blend modes</b> can be selected: @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ and @panoeditor.menubar.showseams@. See the tooltips for more information."
         },
         {
             "id": "mainwindow.projectassistant",
-            "helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Welcome to PTGui! You are currently in the @mainwindow.tabs.projectassistant@ tab. The Project Assistant guides you through the process of creating a panorama in three easy steps.<br><br>At the left hand side of the window you see the Tab Bar. Each tab opens a page with different settings for the panorama. Initially only the @mainwindow.tabs.projectassistant@ tab is visible. During the process other tabs will become visible when they are relevant. You can press the <b>@advanced@</b> button to show all tabs, but for most panoramas this is not necessary.<br><br>To stitch a panorama, follow the three steps:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Press this button to select the source images. You can open multiple files at once, by holding down the <optional platform='windows'>Ctrl key</optional><optional platform='mac'>Cmd key</optional> while selecting files. Alternatively, files can be dragged and dropped from (e.g.) @txt.finderorexplorer@ into the PTGui window<br><br>The order of the images is not important at all: in the next step, PTGui will determine how the images overlap. PTGui can handle multiple rows of images in the same panorama, just load all images in one go.<br><br>The images can be rotated using the two rotate buttons. If you do this after aligning the panorama it will rotate the entire panorama, the images will stay aligned.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>In the next step PTGui will align the images. Aligning is done in two steps: first PTGui will analyze the images and look for matching features in overlapping images. At such matching features, 'control points' are added. Next the Optimizer will be run. The optimizer will attempt to place the images such that the control points match as closely as possible.<br><br>When the images have been aligned, open the Panorama Editor to see a preview of the stitched panorama. If there are misalignments go to the @mainwindow.tabs.controlpoints@ tab to add or edit control points, then run the optimizer.<optional product='pro'>Moving objects can be removed using the @mainwindow.tabs.mask@ tab.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Finally, press the @mainwindow.tabs.createpanorama@ button to switch to the @mainwindow.tabs.createpanorama@ tab. Here you can configure output options and stitch the panorama."
+            "helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>Welcome to PTGui! You are currently in the @mainwindow.tabs.projectassistant@ tab. The Project Assistant guides you through the process of creating a panorama in three easy steps.<br><br>At the left hand side of the window you see the Tab Bar. Each tab opens a page with different settings for the panorama. Initially only the @mainwindow.tabs.projectassistant@ tab is visible. During the process other tabs will become visible when they are relevant. You can press the <b>@advanced@</b> button to show all tabs, but for most panoramas this is not necessary.<br><br>To stitch a panorama, follow the three steps:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Press this button to select the source images. You can open multiple files at once, by holding down the <optional platform='windows linux'>Ctrl key</optional><optional platform='mac'>Cmd key</optional> while selecting files. Alternatively, files can be dragged and dropped from (e.g.) @txt.finderorexplorer@ into the PTGui window<br><br>The order of the images is not important at all: in the next step, PTGui will determine how the images overlap. PTGui can handle multiple rows of images in the same panorama, just load all images in one go.<br><br>The images can be rotated using the two rotate buttons. If you do this after aligning the panorama it will rotate the entire panorama, the images will stay aligned.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>In the next step PTGui will align the images. Aligning is done in two steps: first PTGui will analyze the images and look for matching features in overlapping images. At such matching features, 'control points' are added. Next the Optimizer will be run. The optimizer will attempt to place the images such that the control points match as closely as possible.<br><br>When the images have been aligned, open the Panorama Editor to see a preview of the stitched panorama. If there are misalignments go to the @mainwindow.tabs.controlpoints@ tab to add or edit control points, then run the optimizer.<optional product='pro'>Moving objects can be removed using the @mainwindow.tabs.mask@ tab.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Finally, press the @mainwindow.tabs.createpanorama@ button to switch to the @mainwindow.tabs.createpanorama@ tab. Here you can configure output options and stitch the panorama."
         },
         {
             "id": "mainwindow.sourceimagestab",
@@ -9274,7 +9386,7 @@
         },
         {
             "id": "mainwindow.controlpointstab",
-            "helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Control points are used to indicate which points in the source images coincide. The control points are used by the optimizer to align the images: the optimizer modifies the image position and lens parameters such that all control points match as closely as possible.<br><br>PTGui can find control points automatically: control points are generated as part of '@alignimages@' (in the @mainwindow.tabs.projectassistant@ tab). Control points can also be generated using @menubar.controlpoints@ | @menubar.controlpoints.generate@. And control points can be generated in a specific area using @mainwindow.cptab.generatecphere@ (see below).<br><br>Sometimes PTGui is not able to generate control points automatically, in which case you need to add a few control points by hand. The @controlpointassistant@ window (see @menubar.tools@ | @controlpointassistant@) helps you determine which images need additional control points.<br><br>As a rule of thumb, each pair of overlapping images should have at least 4 control points. Try to spread the control points as much as possible across the overlap area of the image pair.<br><br>Editing control points is easy:<br><br>To <b>add</b> a control point, select two overlapping images by clicking on the thumbnails above each pane. Then click on a point in the left hand image and click on the corresponding point in the right hand image. PTGui will add a numbered marker for each control points. If @menubar.controlpoints.autojump@ is enabled (see the bottom toolbar), the mouse pointer will jump to the expected location in the other image after you've clicked the first point.<br><br>To <b>generate</b> control points in a certain area: select a rectangle in one of the images by dragging with the mouse while holding down the Shift key. Then right-click <optional platform='mac'>(or Ctrl+click)</optional> in the selected area and choose @mainwindow.cptab.generatecphere@. PTGui will try to find matching details in the other image. This requires that the images are already aligned: in other words, the Panorama Editor should already show a proper preview of your panorama.<br><br>To <b>move</b> a control point: grab it with the mouse and drag to the desired location. To <b>delete</b> a control point or change the type: right-click on the marker, or right-click in the control point list.<br><br>To delete multiple control points: select a rectangular area in the image by dragging with the mouse while holding down the Shift key. The selected control points will start flashing. Then press the Delete key, or right-click <optional platform='mac'>(or Ctrl+click)</optional> on one of the selected control points and choose Delete.<br><br>Additional mouse and keyboard commands in the @mainwindow.tabs.controlpoints@ tab: <br>• Use the right mouse button <optional platform='mac'>(or Ctrl+drag or two finger swipe)</optional>to drag and scroll the images. Additionally hold down the Alt key for fast dragging.<optional platform='windows'><br>• While moving control points, hold down the Ctrl key to slow down the mouse by an extra factor of 8<br>• Click with the middle mouse button to toggle between 100% zoom and zoom-to-fit.</optional><br>• Control points can be moved using the keyboard: click on the control point flag, and use the arrow keys to move the marker. <br><br>At the right hand side of the window is the control points table. This shows a list of all control points for the selected pair of images. The '@cptable.dist@' column shows the control point distances. The control point distance is an indication of how well a panorama is aligned: a lower distance means better alignment. Distances are measured in source image pixels. The table can be sorted by clicking on the header above the column.<br><br>In general a distance below 5 is good. Points with a distance of 20 or higher need attention; these could be misaligned control points, for example on moving objects.<br><br>If there are many control points with high distance, this usually is a sign of parallax. Images with parallax cannot be stitched perfectly. Parallax should be avoided by taking all images from exactly the same viewpoint. Especially indoors, using a panoramic tripod head is necessary."
+            "helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Control points are used to indicate which points in the source images coincide. The control points are used by the optimizer to align the images: the optimizer modifies the image position and lens parameters such that all control points match as closely as possible.<br><br>PTGui can find control points automatically: control points are generated as part of '@alignimages@' (in the @mainwindow.tabs.projectassistant@ tab). Control points can also be generated using @menubar.controlpoints@ | @menubar.controlpoints.generate@. And control points can be generated in a specific area using @mainwindow.cptab.generatecphere@ (see below).<br><br>Sometimes PTGui is not able to generate control points automatically, in which case you need to add a few control points by hand. The @controlpointassistant@ window (see @menubar.tools@ | @controlpointassistant@) helps you determine which images need additional control points.<br><br>As a rule of thumb, each pair of overlapping images should have at least 4 control points. Try to spread the control points as much as possible across the overlap area of the image pair.<br><br>Editing control points is easy:<br><br>To <b>add</b> a control point, select two overlapping images by clicking on the thumbnails above each pane. Then click on a point in the left hand image and click on the corresponding point in the right hand image. PTGui will add a numbered marker for each control points. If @menubar.controlpoints.autojump@ is enabled (see the bottom toolbar), the mouse pointer will jump to the expected location in the other image after you've clicked the first point.<br><br>To <b>generate</b> control points in a certain area: select a rectangle in one of the images by dragging with the mouse while holding down the Shift key. Then right-click <optional platform='mac'>(or Ctrl+click)</optional> in the selected area and choose @mainwindow.cptab.generatecphere@. PTGui will try to find matching details in the other image. This requires that the images are already aligned: in other words, the Panorama Editor should already show a proper preview of your panorama.<br><br>To <b>move</b> a control point: grab it with the mouse and drag to the desired location. To <b>delete</b> a control point or change the type: right-click on the marker, or right-click in the control point list.<br><br>To delete multiple control points: select a rectangular area in the image by dragging with the mouse while holding down the Shift key. The selected control points will start flashing. Then press the Delete key, or right-click <optional platform='mac'>(or Ctrl+click)</optional> on one of the selected control points and choose Delete.<br><br>Additional mouse and keyboard commands in the @mainwindow.tabs.controlpoints@ tab: <br>• Use the right mouse button <optional platform='mac'>(or Ctrl+drag or two finger swipe)</optional>to drag and scroll the images. Additionally hold down the Alt key for fast dragging.<optional platform='windows linux'><br>• While moving control points, hold down the Ctrl key to slow down the mouse by an extra factor of 8<br>• Click with the middle mouse button to toggle between 100% zoom and zoom-to-fit.</optional><br>• Control points can be moved using the keyboard: click on the control point flag, and use the arrow keys to move the marker. <br><br>At the right hand side of the window is the control points table. This shows a list of all control points for the selected pair of images. The '@cptable.dist@' column shows the control point distances. The control point distance is an indication of how well a panorama is aligned: a lower distance means better alignment. Distances are measured in source image pixels. The table can be sorted by clicking on the header above the column.<br><br>In general a distance below 5 is good. Points with a distance of 20 or higher need attention; these could be misaligned control points, for example on moving objects.<br><br>If there are many control points with high distance, this usually is a sign of parallax. Images with parallax cannot be stitched perfectly. Parallax should be avoided by taking all images from exactly the same viewpoint. Especially indoors, using a panoramic tripod head is necessary."
         },
         {
             "id": "mainwindow.optimizersettingstab",

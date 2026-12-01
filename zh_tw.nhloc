@@ -947,7 +947,7 @@
 		{
 			"id": "optionspreferences",
 			"format": "html",
-			"txt": "<optional platform='windows'>@options@</optional><optional platform='mac'>@preferences@</optional>"
+			"txt": "<optional platform='windows linux'>@options@</optional><optional platform='mac'>@preferences@</optional>"
 		},
 		{
 			"id": "detailviewer",
@@ -3235,6 +3235,16 @@
 			"txt": "您的許可證序號僅對標準版本的PTGui有效。請輸入PTGui Pro的許可證序號，或者下載標準版本。"
 		},
 		{
+			"id": "licenseinfo.invalidproduct",
+			"machinetranslated": true,
+			"txt": "您的許可證序號對此產品無效。"
+		},
+		{
+			"id": "licenseinfo.trialexpired",
+			"machinetranslated": true,
+			"txt": "這是已過期的%0舊試用版。您可以從www.ptgui.com下載新的免費試用版。"
+		},
+		{
 			"id": "licenseinfo.oldkey",
 			"txt": "這是舊的許可證序號，對此版本的PTGui無效。"
 		},
@@ -3644,6 +3654,11 @@
 		{
 			"id": "batchbuilderdetect.sourcefolder",
 			"txt": "原始資料夾："
+		},
+		{
+			"id": "batchbuilderdetect.selectsourcefolder",
+			"machinetranslated": true,
+			"txt": "選擇原始資料夾"
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefix",
@@ -4302,6 +4317,26 @@
 			"txt": "這不是PTGui批量清單。"
 		},
 		{
+			"id": "err.notatoningparametersfile",
+			"machinetranslated": true,
+			"txt": "這不是PTGui調色參數檔案。"
+		},
+		{
+			"id": "err.notanexposurefusionsettingsfile",
+			"machinetranslated": true,
+			"txt": "這不是PTGui曝光融合設定檔案。"
+		},
+		{
+			"id": "err.tonemapsettingsincompatible",
+			"machinetranslated": true,
+			"txt": "這些色調對映設定與此版本的PTGui不相容。"
+		},
+		{
+			"id": "err.oldcameraresponsecurve",
+			"machinetranslated": true,
+			"txt": "此相機應對曲線是以舊版PTGui Pro產生的。相機曲線的格式已變更，舊曲線與目前版本不相容。請產生新的相機應對曲線。"
+		},
+		{
 			"id": "err.lensparamsincompatiblewithv10",
 			"machinetranslated": true,
 			"txt": "鏡頭參數與PTGui 10不相容。"
@@ -4435,6 +4470,41 @@
 			"id": "txt.allfiles",
 			"machinetranslated": true,
 			"txt": "全部檔案"
+		},
+		{
+			"id": "txt.cameraresponsecurves",
+			"machinetranslated": true,
+			"txt": "相機應對曲線"
+		},
+		{
+			"id": "txt.vignettingcurves",
+			"machinetranslated": true,
+			"txt": "漸暈曲線"
+		},
+		{
+			"id": "txt.tonemappingsettings",
+			"machinetranslated": true,
+			"txt": "色調對映設定"
+		},
+		{
+			"id": "txt.ptguibatchlists",
+			"machinetranslated": true,
+			"txt": "PTGui批次清單"
+		},
+		{
+			"id": "txt.ptguimaskimages",
+			"machinetranslated": true,
+			"txt": "PTGui遮罩影像"
+		},
+		{
+			"id": "txt.htmltemplate",
+			"machinetranslated": true,
+			"txt": "HTML模板"
+		},
+		{
+			"id": "txt.papywizarddatafiles",
+			"machinetranslated": true,
+			"txt": "Papywizard資料檔案"
 		},
 		{
 			"id": "txt.profilenumber",
@@ -4632,6 +4702,31 @@
 			"txt": "找不到檔案：%0"
 		},
 		{
+			"id": "err.applicationnotfound",
+			"machinetranslated": true,
+			"txt": "找不到應用程式：%0"
+		},
+		{
+			"id": "err.openfilefilenotfound",
+			"machinetranslated": true,
+			"txt": "無法開啟「%0」：\n\n找不到檔案：%1"
+		},
+		{
+			"id": "err.launchapplicationfilenotfound",
+			"machinetranslated": true,
+			"txt": "無法啟動應用程式「%0」：\n\n找不到檔案：%1"
+		},
+		{
+			"id": "err.openindefaultapplicationfailed",
+			"machinetranslated": true,
+			"txt": "無法在預設應用程式中開啟 %0"
+		},
+		{
+			"id": "err.noapplicationforfiletype",
+			"machinetranslated": true,
+			"txt": "沒有與 .%0 檔案關聯的應用程式。"
+		},
+		{
 			"id": "err.notaptguimaskbitmap",
 			"machinetranslated": true,
 			"txt": "這似乎不是PTGui遮罩影像。"
@@ -4800,6 +4895,16 @@
 			"id": "err.anotherinstancerunning",
 			"machinetranslated": true,
 			"txt": "另一個PTGui實例似乎正在執行但它沒有應對。您可能需要在工作管理員中手動終止它。重新啟動電腦也應該解決問題。"
+		},
+		{
+			"id": "txt.commandlinepassedtorunninginstance",
+			"machinetranslated": true,
+			"txt": "PTGui已在執行中。命令列已傳遞給正在執行的實例。"
+		},
+		{
+			"id": "err.applicationdamaged",
+			"machinetranslated": true,
+			"txt": "應用程式似乎已損壞。請重新下載。"
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
@@ -5107,6 +5212,11 @@
 			"txt": "要使用此功能，首先需要載入影像。"
 		},
 		{
+			"id": "papywizardimport.undo",
+			"machinetranslated": true,
+			"txt": "Papywizard匯入"
+		},
+		{
 			"id": "err.generatecphere.notfound",
 			"machinetranslated": true,
 			"txt": "無法在所選區域中找到任何控制點。"
@@ -5135,6 +5245,11 @@
 			"id": "err.fovtoolargeforprojection",
 			"machinetranslated": true,
 			"txt": "對於給定的透鏡投影，給定的水平視場太大。"
+		},
+		{
+			"id": "err.panoramafovtoowide",
+			"machinetranslated": true,
+			"txt": "全景圖的視野對其投影方式而言太寬。"
 		},
 		{
 			"id": "fileformatsettings.qualitytxt",
@@ -6038,6 +6153,16 @@
 			"id": "batchstitcher.askmergebatchlist.append",
 			"machinetranslated": true,
 			"txt": "附加"
+		},
+		{
+			"id": "batchstitcher.err.cannotremoverunningproject",
+			"machinetranslated": true,
+			"txt": "無法移除正在產生全景的專案。"
+		},
+		{
+			"id": "batchstitcher.err.cannotmodifyrunningproject",
+			"machinetranslated": true,
+			"txt": "無法修改正在產生全景的專案。"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
@@ -7890,7 +8015,7 @@
 			"machinetranslated": true,
 			"label": "縮放級別",
 			"helptext": "輸入百分比（100％是原始大小），或「@zoomfit@」完全縮小。",
-			"morehelptext": "<br><br><optional platform='windows'>也可以使用滑鼠滾輪進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指輕掃來完成縮放。</optional>並且有幾個用於縮放的鍵盤快捷鍵（參見@menubar.view@菜單）"
+			"morehelptext": "<br><br><optional platform='windows linux'>也可以使用滑鼠滾輪進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指輕掃來完成縮放。</optional>並且有幾個用於縮放的鍵盤快捷鍵（參見@menubar.view@菜單）"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",
@@ -8025,7 +8150,7 @@
 		{
 			"id": "cptab.cptable",
 			"machinetranslated": true,
-			"label": "@controlpointstable@",
+			"label": "控制點列表",
 			"helptext": "列出所選影像對的所有控制點。",
 			"morehelptext": "<br><br>'@cptable.dist@'列顯示控制點距離。控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以源影像像素測量。可以通過單擊列上方的標題對錶進行排序。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。"
 		},
@@ -8208,13 +8333,13 @@
 			"id": "projectsettingstab.alignimages.straighten",
 			"machinetranslated": true,
 			"helptext": "嘗試拉直全景",
-			"morehelptext": "<br><br>矯直將移動或旋轉全景圖，使得所有影像具有大致相同的@roll@角度（對於多行全景圖），或者所有影像具有大致相同的@pitch@角度（對於單行全景圖）。如果相機已正確調平，則應產生水平影像。<br><br>如果相機不是水平，則需要使用@cptable.verticalline@控制點進行額外調平（參見@mainwindow.tabs.controlpoints@標籤）。<br><br>也可以從中訪問此功能<optional platform='windows'>全景編輯器視窗中的菜單欄（@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@）。</optional><optional platform='mac'>菜單欄：全景編輯視窗 | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@。</optional>"
+			"morehelptext": "<br><br>矯直將移動或旋轉全景圖，使得所有影像具有大致相同的@roll@角度（對於多行全景圖），或者所有影像具有大致相同的@pitch@角度（對於單行全景圖）。如果相機已正確調平，則應產生水平影像。<br><br>如果相機不是水平，則需要使用@cptable.verticalline@控制點進行額外調平（參見@mainwindow.tabs.controlpoints@標籤）。<br><br>也可以從中訪問此功能<optional platform='windows linux'>全景編輯器視窗中的菜單欄（@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@）。</optional><optional platform='mac'>菜單欄：全景編輯視窗 | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@。</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"machinetranslated": true,
 			"helptext": "調整全景視野，使影像填滿整個畫面。",
-			"morehelptext": "<br><br>也可以從中訪問此功能<optional platform='windows'>全景編輯器視窗中的菜單欄（@menubar.edit@ | @panoeditor.menubar.edit.fitpano@）。</optional><optional platform='mac'>菜單欄：全景編輯視窗 | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@。</optional>"
+			"morehelptext": "<br><br>也可以從中訪問此功能<optional platform='windows linux'>全景編輯器視窗中的菜單欄（@menubar.edit@ | @panoeditor.menubar.edit.fitpano@）。</optional><optional platform='mac'>菜單欄：全景編輯視窗 | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@。</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -8726,7 +8851,7 @@
 			"id": "detailviewer.zoomslider",
 			"machinetranslated": true,
 			"label": "放大",
-			"helptext": "向上移動以放大，向下移動以縮小。 <optional platform='windows'>也可以使用滑鼠進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指捏合手勢進行縮放。</optional>"
+			"helptext": "向上移動以放大，向下移動以縮小。 <optional platform='windows linux'>也可以使用滑鼠進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指捏合手勢進行縮放。</optional>"
 		},
 		{
 			"id": "tonemapsettings.enable",
@@ -9531,7 +9656,7 @@
 			"id": "options.mousewheelaction",
 			"machinetranslated": true,
 			"helptext": "控制@mainwindow.tabs.controlpoints@選項卡中的滑鼠滾輪行為， <optional product='pro'>@mainwindow.tabs.mask@標籤，</optional> @mainwindow.tabs.crop@選項卡和詳細資訊檢視器。",
-			"morehelptext": "<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>向所有方向移動影像<br><br><optional platform='windows'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>放大或縮小。<br><br>壓低了<optional platform='windows'>Ctrl鍵</optional><optional platform='mac'>Cmd鍵</optional>執行其他操作。"
+			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>向所有方向移動影像<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>放大或縮小。<br><br>壓低了<optional platform='windows linux'>Ctrl鍵</optional><optional platform='mac'>Cmd鍵</optional>執行其他操作。"
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -9558,7 +9683,7 @@
 			"id": "options.foldersandfiles.tempfolder",
 			"machinetranslated": true,
 			"helptext": "PTGui會將臨時數據儲存在這些資料夾中。",
-			"morehelptext": "<br><br>拼接大型全景圖需要儲存許多千兆位元組的臨時數據。 PTGui最初將使用RAM記憶體作為臨時數據。但是當記憶體變滿時，臨時數據將被寫入磁碟。 PTGui不使用<optional platform='windows'>Windows交換空間。</optional><optional platform='mac'>macOS交換空間。</optional>您可以在此處配置臨時數據儲存在磁碟上的位置。<br><br>首先使用標記為<b>@options.defaultfolders.tempfiles.preferred@</b>的臨時資料夾，然後再使用其他資料夾。如果未配置臨時資料夾，則將使用操作系統的預設臨時資料夾。如果配置了多個臨時資料夾，PTGui將平衡其使用情況以提高效能。<br><br>爲了獲得最佳效能：<br>•始終使用SSD驅動器進行臨時儲存<br>•請勿使用網路或USB2驅動器<br>•臨時數據應儲存在單獨的磁碟上，與源影像和全景輸出資料夾不同。"
+			"morehelptext": "<br><br>拼接大型全景圖需要儲存許多千兆位元組的臨時數據。 PTGui最初將使用RAM記憶體作為臨時數據。但是當記憶體變滿時，臨時數據將被寫入磁碟。 PTGui不使用<optional platform='windows'>Windows交換空間。</optional><optional platform='linux'>Linux交換空間。</optional><optional platform='mac'>macOS交換空間。</optional>您可以在此處配置臨時數據儲存在磁碟上的位置。<br><br>首先使用標記為<b>@options.defaultfolders.tempfiles.preferred@</b>的臨時資料夾，然後再使用其他資料夾。如果未配置臨時資料夾，則將使用操作系統的預設臨時資料夾。如果配置了多個臨時資料夾，PTGui將平衡其使用情況以提高效能。<br><br>爲了獲得最佳效能：<br>•始終使用SSD驅動器進行臨時儲存<br>•請勿使用網路或USB2驅動器<br>•臨時數據應儲存在單獨的磁碟上，與源影像和全景輸出資料夾不同。"
 		},
 		{
 			"id": "options.foldersandfiles.tempfolderpreferred",
@@ -9607,7 +9732,7 @@
 			"id": "options.cpeditor.showimagepickerballoon",
 			"machinetranslated": true,
 			"helptext": "啟用或停用將滑鼠懸停在@mainwindow.tabs.controlpoints@選項卡中縮圖上方時出現的彈出氣球，以進行括號曝光。",
-			"morehelptext": "<br><br>對於HDR專案，預設情況下PTGui將鏈接影像（包圍曝光）組合成單個合併影像。在@mainwindow.tabs.controlpoints@選項卡中，可能需要顯示單個影像而不是合併影像，因為控制點位於各個影像之間，而不是在鏈接影像組之間。因此，當滑鼠懸停在縮圖上時，PTGui會彈出一個氣球，顯示各個影像。<br><br>如果您發現氣球妨礙了您，可以在此處停用它。使用鍵盤快捷鍵仍可在@mainwindow.tabs.controlpoints@選項卡中選擇一組括號曝光中的單獨曝光<optional platform='windows'>Ctrl + Alt +向上和Ctrl + Alt +向下</optional><optional platform='mac'>Cmd + Alt + Up和Cmd + Alt + Down</optional> 。"
+			"morehelptext": "<br><br>對於HDR專案，預設情況下PTGui將鏈接影像（包圍曝光）組合成單個合併影像。在@mainwindow.tabs.controlpoints@選項卡中，可能需要顯示單個影像而不是合併影像，因為控制點位於各個影像之間，而不是在鏈接影像組之間。因此，當滑鼠懸停在縮圖上時，PTGui會彈出一個氣球，顯示各個影像。<br><br>如果您發現氣球妨礙了您，可以在此處停用它。使用鍵盤快捷鍵仍可在@mainwindow.tabs.controlpoints@選項卡中選擇一組括號曝光中的單獨曝光<optional platform='windows'>Ctrl + Alt +向上和Ctrl + Alt +向下</optional><optional platform='linux'>Ctrl + Shift +向上和Ctrl + Shift +向下</optional><optional platform='mac'>Cmd + Alt + Up和Cmd + Alt + Down</optional> 。"
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -10067,6 +10192,21 @@
 			"helptext": "檢視或編輯 @detailviewer@ 的視角"
 		},
 		{
+			"id": "detailviewer.sidebar.view.yaw",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@的水平觀察方向，以度為單位（-180° 至 180°）。偏航 0° 和俯仰 0° 是全景圖的中心。"
+		},
+		{
+			"id": "detailviewer.sidebar.view.pitch",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@的垂直觀察方向，以度為單位：0° 為地平線，90° 為天頂，-90° 為最低點。"
+		},
+		{
+			"id": "detailviewer.sidebar.view.fov",
+			"machinetranslated": true,
+			"helptext": "@detailviewer@的對角線視野，以度為單位。視野越小，放大倍數越大。"
+		},
+		{
 			"id": "patchwindow.openimage",
 			"machinetranslated": true,
 			"label": "打開影像",
@@ -10105,7 +10245,8 @@
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
 			"machinetranslated": true,
-			"label": "設定"
+			"label": "設定",
+			"helptext": "所選檔案格式的其他設定"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -10319,17 +10460,17 @@
 		{
 			"id": "panoramaeditor",
 			"machinetranslated": true,
-			"helptext": "<b>@panoramaeditor@</b><br><br>全景編輯器顯示全景的實時預覽。可以更改全景的全景投影，可以裁剪全景圖並且可以在全景圖中移動單個影像。全景編輯器從@menubar.tools@ | @panoramaeditor@打開，或者由<optional platform='windows'>按Ctrl + E.</optional><optional platform='mac'>按下Cmd + E.</optional> 。<br><br>全景編輯器可以在三種模式下操作，通過按相應的工具欄按鈕啟用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景圖中單獨重新定點陣圖像。<br><b>@panoramaeditor.menubar.editpano@：</b>整體移動或旋轉全景圖。<br><b>@panoeditor.menubar.setcenter@：</b>將全景圖圍繞某個點居中。<br><br>根據所選模式，可以移動整個全景圖或單個影像。用滑鼠左鍵拖動移動。用滑鼠右鍵拖動<optional platform='mac'>（或Ctrl +拖動）</optional>旋轉。<br><br>右鍵點選<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在全景圖中調出上下文菜單，對滑鼠指針下方的影像執行操作。<br><br>在左側和底部是兩個<b>視野滑塊：</b>使用這些<b>滑塊</b>加寬或縮小全景。<br><br>在右側有一個<b>側欄</b>提供進一步的編輯選項。可以使用箭頭按鈕隱藏或鎖定側邊欄。<br><br>單擊放大鏡以顯示<b>詳細資訊檢視器</b> ，這可用於放大全景圖的特定部分。<br><br>通過向右拖動小三角形按鈕（在底部）可以覆蓋<b>網格</b> 。<br><br>在工具欄中，可以選擇三種<b>拼接模式中的</b>一種：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有關更多資訊，請參閱工具提示。"
+			"helptext": "<b>@panoramaeditor@</b><br><br>全景編輯器顯示全景的實時預覽。可以更改全景的全景投影，可以裁剪全景圖並且可以在全景圖中移動單個影像。全景編輯器從@menubar.tools@ | @panoramaeditor@打開，或者由<optional platform='windows linux'>按Ctrl + E.</optional><optional platform='mac'>按下Cmd + E.</optional> 。<br><br>全景編輯器可以在三種模式下操作，通過按相應的工具欄按鈕啟用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景圖中單獨重新定點陣圖像。<br><b>@panoramaeditor.menubar.editpano@：</b>整體移動或旋轉全景圖。<br><b>@panoeditor.menubar.setcenter@：</b>將全景圖圍繞某個點居中。<br><br>根據所選模式，可以移動整個全景圖或單個影像。用滑鼠左鍵拖動移動。用滑鼠右鍵拖動<optional platform='mac'>（或Ctrl +拖動）</optional>旋轉。<br><br>右鍵點選<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在全景圖中調出上下文菜單，對滑鼠指針下方的影像執行操作。<br><br>在左側和底部是兩個<b>視野滑塊：</b>使用這些<b>滑塊</b>加寬或縮小全景。<br><br>在右側有一個<b>側欄</b>提供進一步的編輯選項。可以使用箭頭按鈕隱藏或鎖定側邊欄。<br><br>單擊放大鏡以顯示<b>詳細資訊檢視器</b> ，這可用於放大全景圖的特定部分。<br><br>通過向右拖動小三角形按鈕（在底部）可以覆蓋<b>網格</b> 。<br><br>在工具欄中，可以選擇三種<b>拼接模式中的</b>一種：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有關更多資訊，請參閱工具提示。"
 		},
 		{
 			"id": "detailviewer",
 			"machinetranslated": true,
-			"helptext": "<b>@detailviewer@</b><br><br>詳細資訊檢視器顯示全景圖特定部分的實時預覽。使用細節檢視器可放大全景圖以發現可能的拼接或拼接故障。此外，在「透視」模式下，細節檢視器可用於在縫合之前檢查球形全景圖的最低點和天頂點。<br><br>要打開詳細資訊檢視器，請選擇@menubar.project@ | @detailviewer@，或按全景編輯視窗中的放大鏡按鈕。<br><br>通過單擊並使用滑鼠左鍵拖動來完成導航細節檢視器。支援兩種導航模式，請參見下文。或者，可以使用游標鍵。通過將全景編輯視窗中的放大鏡拖動到所需位置，細節檢視器也可以居中到特定點。<br><br><optional platform='windows'>通過在按住Control鍵的同時滾動滑鼠滾輪來完成縮放，</optional><optional platform='mac'>使用兩個手指捏觸控板手勢完成縮放，</optional>或者通過拖動左側的滑塊。您還可以使用+和 - 鍵盤鍵進行放大和縮小。<br><br>右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在詳細資訊檢視器中顯示上下文菜單。在此上下文菜單中，可以快速跳轉到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@選項卡中的特定影像。<br><br>可以使用工具欄按鈕選擇兩種投影模式：<br><b>縮放模式：</b>在此模式下，細節檢視器顯示全景的矩形裁剪。全景顯示在實際投影中。<br><b>透視模式：</b>在此模式下，全景的當前檢視將重新投影到平面（直線）投影，類似於互動式全景檢視器。<br><br>使用工具欄按鈕選擇兩種使用滑鼠導航的方法：<br><b>拖動移動：</b>可以在每個方向拖動影像。<br><b>拖放：</b>單擊並按住滑鼠按鈕。拖動到所需的方向;檢視將持續移動，直到釋放滑鼠按鈕。 <optional platform='mac'>在任一模式中，也可以使用兩個手指輕掃觸控板手勢來完成導航。</optional><br><br>在工具欄中，可以選擇三種<b>拼接模式中的</b>一種：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有關更多資訊，請參閱工具提示。"
+			"helptext": "<b>@detailviewer@</b><br><br>詳細資訊檢視器顯示全景圖特定部分的實時預覽。使用細節檢視器可放大全景圖以發現可能的拼接或拼接故障。此外，在「透視」模式下，細節檢視器可用於在縫合之前檢查球形全景圖的最低點和天頂點。<br><br>要打開詳細資訊檢視器，請選擇@menubar.project@ | @detailviewer@，或按全景編輯視窗中的放大鏡按鈕。<br><br>通過單擊並使用滑鼠左鍵拖動來完成導航細節檢視器。支援兩種導航模式，請參見下文。或者，可以使用游標鍵。通過將全景編輯視窗中的放大鏡拖動到所需位置，細節檢視器也可以居中到特定點。<br><br><optional platform='windows linux'>通過在按住Control鍵的同時滾動滑鼠滾輪來完成縮放，</optional><optional platform='mac'>使用兩個手指捏觸控板手勢完成縮放，</optional>或者通過拖動左側的滑塊。您還可以使用+和 - 鍵盤鍵進行放大和縮小。<br><br>右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在詳細資訊檢視器中顯示上下文菜單。在此上下文菜單中，可以快速跳轉到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@選項卡中的特定影像。<br><br>可以使用工具欄按鈕選擇兩種投影模式：<br><b>縮放模式：</b>在此模式下，細節檢視器顯示全景的矩形裁剪。全景顯示在實際投影中。<br><b>透視模式：</b>在此模式下，全景的當前檢視將重新投影到平面（直線）投影，類似於互動式全景檢視器。<br><br>使用工具欄按鈕選擇兩種使用滑鼠導航的方法：<br><b>拖動移動：</b>可以在每個方向拖動影像。<br><b>拖放：</b>單擊並按住滑鼠按鈕。拖動到所需的方向;檢視將持續移動，直到釋放滑鼠按鈕。 <optional platform='mac'>在任一模式中，也可以使用兩個手指輕掃觸控板手勢來完成導航。</optional><br><br>在工具欄中，可以選擇三種<b>拼接模式中的</b>一種：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有關更多資訊，請參閱工具提示。"
 		},
 		{
 			"id": "mainwindow.projectassistant",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>歡迎來到PTGui！您目前位於@mainwindow.tabs.projectassistant@標籤中。專案助理通過三個簡單的步驟指導您完成建立全景圖的過程。<br><br>在視窗的左側，您會看到Tab Bar。每個選項卡打開一個頁面，其中包含不同的全景設定。最初只能看到@mainwindow.tabs.projectassistant@選項卡。在此過程中，其他選項卡在相關時將變為可見。您可以按<b>@advanced@</b>按鈕顯示所有選項卡，但對於大多數全景圖，這不是必需的。<br><br>要拼接全景圖，請按照以下三個步驟操作：<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>按此按鈕選擇源影像。您可以一次打開多個檔案，方法是按住<optional platform='windows'>Ctrl鍵</optional><optional platform='mac'>Cmd鍵</optional>在選擇檔案時。或者，可以將檔案從（例如）@txt.finderorexplorer@拖放到PTGui視窗中<br><br>影像的順序根本不重要：在下一步中，PTGui將確定影像如何重疊。 PTGui可以在同一個全景圖中處理多行影像，只需一次載入所有影像。<br><br>可以使用兩個旋轉按鈕旋轉影像。如果在對齊全景圖后執行此操作，它將旋轉整個全景圖，影像將保持對齊。<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>在下一步中，PTGui將對齊影像。對齊分兩步完成：首先，PTGui將分析影像並在重疊影像中查詢匹配的特徵。在這種匹配功能中，新增了「控制點」。接下來將執行優化程式。優化器將嘗試放置影像，使控制點儘可能匹配。<br><br>對齊影像后，打開全景編輯器以檢視拼接全景的預覽。如果存在未對齊，請轉到@mainwindow.tabs.controlpoints@選項卡以新增或編輯控制點，然後執行優化程式。 <optional product='pro'>可以使用@mainwindow.tabs.mask@選項卡刪除移動對象。</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>最後，按@mainwindow.tabs.createpanorama@按鈕切換到@mainwindow.tabs.createpanorama@選項卡。您可以在此處配置輸出選項並拼接全景圖。"
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>歡迎來到PTGui！您目前位於@mainwindow.tabs.projectassistant@標籤中。專案助理通過三個簡單的步驟指導您完成建立全景圖的過程。<br><br>在視窗的左側，您會看到Tab Bar。每個選項卡打開一個頁面，其中包含不同的全景設定。最初只能看到@mainwindow.tabs.projectassistant@選項卡。在此過程中，其他選項卡在相關時將變為可見。您可以按<b>@advanced@</b>按鈕顯示所有選項卡，但對於大多數全景圖，這不是必需的。<br><br>要拼接全景圖，請按照以下三個步驟操作：<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>按此按鈕選擇源影像。您可以一次打開多個檔案，方法是按住<optional platform='windows linux'>Ctrl鍵</optional><optional platform='mac'>Cmd鍵</optional>在選擇檔案時。或者，可以將檔案從（例如）@txt.finderorexplorer@拖放到PTGui視窗中<br><br>影像的順序根本不重要：在下一步中，PTGui將確定影像如何重疊。 PTGui可以在同一個全景圖中處理多行影像，只需一次載入所有影像。<br><br>可以使用兩個旋轉按鈕旋轉影像。如果在對齊全景圖后執行此操作，它將旋轉整個全景圖，影像將保持對齊。<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>在下一步中，PTGui將對齊影像。對齊分兩步完成：首先，PTGui將分析影像並在重疊影像中查詢匹配的特徵。在這種匹配功能中，新增了「控制點」。接下來將執行優化程式。優化器將嘗試放置影像，使控制點儘可能匹配。<br><br>對齊影像后，打開全景編輯器以檢視拼接全景的預覽。如果存在未對齊，請轉到@mainwindow.tabs.controlpoints@選項卡以新增或編輯控制點，然後執行優化程式。 <optional product='pro'>可以使用@mainwindow.tabs.mask@選項卡刪除移動對象。</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>最後，按@mainwindow.tabs.createpanorama@按鈕切換到@mainwindow.tabs.createpanorama@選項卡。您可以在此處配置輸出選項並拼接全景圖。"
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -10359,7 +10500,7 @@
 		{
 			"id": "mainwindow.controlpointstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制點用於指示源影像中的哪些點重合。優化器使用控制點來對齊影像：優化器修改影像位置和鏡頭參數，使所有控制點儘可能匹配。<br><br>PTGui可以自動找到控制點：控制點作為「@alignimages@」的一部分產生（在@mainwindow.tabs.projectassistant@選項卡中）。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@產生控制點。並且可以使用@mainwindow.cptab.generatecphere@在特定區域產生控制點（參見下文）。<br><br>有時PTGui無法自動產生控制點，在這種情況下，您需要手動新增一些控制點。 @controlpointassistant@視窗（參見@menubar.tools@ | @controlpointassistant@）可幫助您確定哪些影像需要額外的控制點。<br><br>根據經驗，每對重疊影像應至少有4個控制點。嘗試儘可能地在影像對的重疊區域上擴充套件控制點。<br><br>編輯控制點很簡單：<br><br>要<b>新增</b>控制點，請通過單擊每個窗格上方的縮圖選擇兩個重疊的影像。然後單擊左側影像中的一個點，然後單擊右側影像中的相應點。 PTGui將為每個控制點新增一個帶編號的標記。如果啟用了@menubar.controlpoints.autojump@（參見底部工具欄），則在單擊第一個點后，滑鼠指針將跳轉到另一個影像中的預期位置。<br><br>要在特定區域中<b>產生</b>控制點：在按住Shift鍵的同時通過滑鼠拖動來選擇其中一個影像中的矩形。然後右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在所選區域中選擇@mainwindow.cptab.generatecphere@。 PTGui將嘗試在其他影像中查詢匹配的詳細資訊。這要求影像已經對齊：換句話說，全景編輯器應該已經顯示了正確的全景預覽。<br><br>要<b>移動</b>控制點：用滑鼠抓住它並拖動到所需位置。要<b>刪除</b>控制點或更改類別：右鍵單擊標記，或右鍵單擊控制點列表。<br><br>要刪除多個控制點：在按住Shift鍵的同時用滑鼠拖動來選擇影像中的矩形區域。選定的控制點將開始閃爍。然後按Delete鍵，或右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在其中一個選定的控制點上，選擇「刪除」。<br><br>@mainwindow.tabs.controlpoints@選項卡中的其他滑鼠和鍵盤命令：<br>•使用滑鼠右鍵<optional platform='mac'>（或按Ctrl +拖動或雙指滑動）</optional>拖動和滾動影像。另外，按住Alt鍵可快速拖動。 <optional platform='windows'><br>•移動控制點時，按住Ctrl鍵可使滑鼠減速8倍<br>•單擊滑鼠中鍵可在100％縮放和縮放比例之間切換。</optional><br>•可以使用鍵盤移動控制點：單擊控制點標誌，然後使用箭頭鍵移動標記。<br><br>在視窗的右側是控制點表。這顯示了所選影像對的所有控制點的列表。 '@cptable.dist@'列顯示控制點距離。控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以源影像像素測量。可以通過單擊列上方的標題對錶進行排序。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。<br><br>@mainwindow.imageparamstab.helptext2@"
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制點用於指示源影像中的哪些點重合。優化器使用控制點來對齊影像：優化器修改影像位置和鏡頭參數，使所有控制點儘可能匹配。<br><br>PTGui可以自動找到控制點：控制點作為「@alignimages@」的一部分產生（在@mainwindow.tabs.projectassistant@選項卡中）。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@產生控制點。並且可以使用@mainwindow.cptab.generatecphere@在特定區域產生控制點（參見下文）。<br><br>有時PTGui無法自動產生控制點，在這種情況下，您需要手動新增一些控制點。 @controlpointassistant@視窗（參見@menubar.tools@ | @controlpointassistant@）可幫助您確定哪些影像需要額外的控制點。<br><br>根據經驗，每對重疊影像應至少有4個控制點。嘗試儘可能地在影像對的重疊區域上擴充套件控制點。<br><br>編輯控制點很簡單：<br><br>要<b>新增</b>控制點，請通過單擊每個窗格上方的縮圖選擇兩個重疊的影像。然後單擊左側影像中的一個點，然後單擊右側影像中的相應點。 PTGui將為每個控制點新增一個帶編號的標記。如果啟用了@menubar.controlpoints.autojump@（參見底部工具欄），則在單擊第一個點后，滑鼠指針將跳轉到另一個影像中的預期位置。<br><br>要在特定區域中<b>產生</b>控制點：在按住Shift鍵的同時通過滑鼠拖動來選擇其中一個影像中的矩形。然後右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在所選區域中選擇@mainwindow.cptab.generatecphere@。 PTGui將嘗試在其他影像中查詢匹配的詳細資訊。這要求影像已經對齊：換句話說，全景編輯器應該已經顯示了正確的全景預覽。<br><br>要<b>移動</b>控制點：用滑鼠抓住它並拖動到所需位置。要<b>刪除</b>控制點或更改類別：右鍵單擊標記，或右鍵單擊控制點列表。<br><br>要刪除多個控制點：在按住Shift鍵的同時用滑鼠拖動來選擇影像中的矩形區域。選定的控制點將開始閃爍。然後按Delete鍵，或右鍵單擊<optional platform='mac'>（或按住Ctrl鍵並單擊）</optional>在其中一個選定的控制點上，選擇「刪除」。<br><br>@mainwindow.tabs.controlpoints@選項卡中的其他滑鼠和鍵盤命令：<br>•使用滑鼠右鍵<optional platform='mac'>（或按Ctrl +拖動或雙指滑動）</optional>拖動和滾動影像。另外，按住Alt鍵可快速拖動。 <optional platform='windows linux'><br>•移動控制點時，按住Ctrl鍵可使滑鼠減速8倍<br>•單擊滑鼠中鍵可在100％縮放和縮放比例之間切換。</optional><br>•可以使用鍵盤移動控制點：單擊控制點標誌，然後使用箭頭鍵移動標記。<br><br>在視窗的右側是控制點表。這顯示了所選影像對的所有控制點的列表。 '@cptable.dist@'列顯示控制點距離。控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以源影像像素測量。可以通過單擊列上方的標題對錶進行排序。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。<br><br>@mainwindow.imageparamstab.helptext2@"
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",

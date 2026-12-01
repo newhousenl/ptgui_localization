@@ -1816,7 +1816,7 @@
 		{
 			"id": "mainwindow.lensparams.makeexifassociation",
 			"machinetranslated": true,
-			"txt": "렌즈 데이터베이스 기록과 EXIF ​​연결"
+			"txt": "렌즈 데이터베이스 기록과 EXIF 연결"
 		},
 		{
 			"id": "mainwindow.lensparams.showlensdatabase",
@@ -1846,7 +1846,7 @@
 		{
 			"id": "mainwindow.lensparams.confirmmakecameradbassociationforimageswithoutexif",
 			"machinetranslated": true,
-			"txt": "이렇게 하면 EXIF ​​카메라 정보가 없는 모든 이미지의 현재 센서 크기가 사용됩니다. 적용할까요?"
+			"txt": "이렇게 하면 EXIF 카메라 정보가 없는 모든 이미지의 현재 센서 크기가 사용됩니다. 적용할까요?"
 		},
 		{
 			"id": "mainwindow.lensparams.cameradatabase.show",
@@ -2515,7 +2515,7 @@
 		{
 			"id": "mainwindow.projectsettings.batchbuilder.useexifshort",
 			"machinetranslated": true,
-			"txt": "이미지의 EXIF ​​데이터를 사용하여 각 프로젝트의 렌즈 설정을 초기화하십시오."
+			"txt": "이미지의 EXIF 데이터를 사용하여 각 프로젝트의 렌즈 설정을 초기화하십시오."
 		},
 		{
 			"id": "mainwindow.projectsettings.batchbuilder.useexif",
@@ -2530,12 +2530,12 @@
 		{
 			"id": "mainwindow.projectsettings.misc.useexiforientation",
 			"machinetranslated": true,
-			"txt": "로드시 EXIF ​​오리엔테이션 태그로 이미지 회전"
+			"txt": "로드시 EXIF 오리엔테이션 태그로 이미지 회전"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useexif",
 			"machinetranslated": true,
-			"txt": "이미지를 추가할 때 EXIF ​​데이터를 사용하여 렌즈 설정을 자동으로 초기화합니다(배치 빌더 제외)."
+			"txt": "이미지를 추가할 때 EXIF 데이터를 사용하여 렌즈 설정을 자동으로 초기화합니다(배치 빌더 제외)."
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.askinitializeandoptimize",
@@ -2827,7 +2827,7 @@
 		{
 			"id": "mainwindow.metadata.cameralocation",
 			"machinetranslated": true,
-			"txt": "카메라 위치"
+			"txt": "카메라 위치:"
 		},
 		{
 			"id": "mainwindow.metadata.useexiflocation",
@@ -3288,7 +3288,7 @@
 			"id": "philosphere.heading",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "필로스피어(PhiloSpere)는 다면체에 파노라마 사진을 투영한 것으로 실제 구체와 비슷한 모양입니다. 파노라마 사진을 인쇄하는 가장 좋은 방법일 것입니다. 필로(Philo)가 발명한 <a href=\"http://www.philohome.com/rhombicuboctahedron/rhombicuboctahedron.htm\">웹 사이트에서 자세한 정보를 얻을 수 있습니다.</a><br><br>필로스피어를 만들려면 <b>@philosphere.start@</b> 버튼을 클릭하십시오. 파노라마 이미지의 위치를 ​​묻는 메시지가 표시됩니다. 사용되는 이미지는 투영법이 360° x 180° 인 파노라마만 가능합니다. PTGui는 PhiloSphere에 인쇄, 접기 및 접착할 수있는 두 개의 이미지를 만듭니다."
+			"txt": "필로스피어(PhiloSphere)는 다면체에 파노라마 사진을 투영한 것으로 실제 구체와 비슷한 모양입니다. 파노라마 사진을 인쇄하는 가장 좋은 방법일 것입니다. 필로(Philo)가 발명한 <a href=\"http://www.philohome.com/rhombicuboctahedron/rhombicuboctahedron.htm\">웹 사이트에서 자세한 정보를 얻을 수 있습니다.</a><br><br>필로스피어를 만들려면 <b>@philosphere.start@</b> 버튼을 클릭하십시오. 파노라마 이미지의 위치를 묻는 메시지가 표시됩니다. 사용되는 이미지는 투영법이 360° x 180° 인 파노라마만 가능합니다. PTGui는 PhiloSphere에 인쇄, 접기 및 접착할 수있는 두 개의 이미지를 만듭니다."
 		},
 		{
 			"id": "philosphere.outputsize",
@@ -3720,7 +3720,7 @@
 		{
 			"id": "options.cpeditor.magnifier.magnification",
 			"machinetranslated": true,
-			"txt": "확대"
+			"txt": "확대:"
 		},
 		{
 			"id": "options.cpeditor.magnifier.autocontrast",
@@ -4333,7 +4333,7 @@
 		{
 			"id": "err.jpeg.exiftoolarge",
 			"machinetranslated": true,
-			"txt": "JPEG 파일을 쓰지 못했습니다. EXIF ​​크기가 64KB를 초과합니다."
+			"txt": "JPEG 파일을 쓰지 못했습니다. EXIF 크기가 64KB를 초과합니다."
 		},
 		{
 			"id": "err.jpeg.unsupportednumcomponents",
@@ -4728,7 +4728,7 @@
 		{
 			"id": "sensorsizedialog.heading1",
 			"machinetranslated": true,
-			"txt": "PTGui는 카메라의 센서 크기를 알아야 합니다. 이미지의 EXIF ​​데이터에 카메라 정보가 포함되어 있지 않습니다."
+			"txt": "PTGui는 카메라의 센서 크기를 알아야 합니다. 이미지의 EXIF 데이터에 카메라 정보가 포함되어 있지 않습니다."
 		},
 		{
 			"id": "sensorsizedialog.heading2",
@@ -4825,7 +4825,7 @@
 			"id": "cpassistant.toimprovegotocptable",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "결과를 향상 시키려면 <a href=0>@controlpointstable@</a> 로 이동하여 가장 거리가 먼 값 순으로 나열하여 컨트롤 포인트의 위치를 ​​확인하십시오."
+			"txt": "결과를 향상 시키려면 <a href=0>@controlpointstable@</a> 로 이동하여 가장 거리가 먼 값 순으로 나열하여 컨트롤 포인트의 위치를 확인하십시오."
 		},
 		{
 			"id": "cpassistant.nocontrolpoints",
@@ -5040,12 +5040,12 @@
 		{
 			"id": "focallengthdialog.heading.unknownlenstype",
 			"machinetranslated": true,
-			"txt": "PTGui는 이미지가 어안 렌즈 또는 일반 렌즈로 찍혔는지 여부를 알아야하지만 EXIF ​​데이터로는 확인할 수 없습니다. 어떤 종류의 렌즈가 사용되었는지 알려주십시오 :"
+			"txt": "PTGui는 이미지가 어안 렌즈 또는 일반 렌즈로 찍혔는지 여부를 알아야하지만 EXIF 데이터로는 확인할 수 없습니다. 어떤 종류의 렌즈가 사용되었는지 알려주십시오 :"
 		},
 		{
 			"id": "focallengthdialog.heading.unknownfocallength",
 			"machinetranslated": true,
-			"txt": "PTGui는 렌즈의 초점 길이와 종류를 알아야하지만 EXIF ​​데이터로는 확인할 수 없습니다. 어떤 종류의 렌즈가 사용되었는지 알려주십시오 :"
+			"txt": "PTGui는 렌즈의 초점 길이와 종류를 알아야하지만 EXIF 데이터로는 확인할 수 없습니다. 어떤 종류의 렌즈가 사용되었는지 알려주십시오 :"
 		},
 		{
 			"id": "focallengthdialog.regularlens",
@@ -5130,7 +5130,7 @@
 		{
 			"id": "lensdatabase.addmappingtxt",
 			"machinetranslated": true,
-			"txt": "이 렌즈 설정을 특정 EXIF ​​데이터가있는 이미지의 기본 설정으로 사용하려면 이미지를로드하고 @mainwindow.tabs.lenssettings@ 탭으로 이동하십시오(PTGui는 고급 모드 여야 함). 연관은 'EXIF - @mainwindow.lensparams.makeexifassociation@'를 통해 추가 될 수 있습니다."
+			"txt": "이 렌즈 설정을 특정 EXIF 데이터가있는 이미지의 기본 설정으로 사용하려면 이미지를로드하고 @mainwindow.tabs.lenssettings@ 탭으로 이동하십시오(PTGui는 고급 모드 여야 함). 연관은 'EXIF - @mainwindow.lensparams.makeexifassociation@'를 통해 추가 될 수 있습니다."
 		},
 		{
 			"id": "lensdatabase.confirmdeletesingleitem",
@@ -5185,7 +5185,7 @@
 		{
 			"id": "lensdatabase.exifassociationsheading",
 			"machinetranslated": true,
-			"txt": "이러한 설정은 다음 EXIF ​​데이터가 포함 된 이미지가로드 될 때 자동으로 적용됩니다."
+			"txt": "이러한 설정은 다음 EXIF 데이터가 포함 된 이미지가로드 될 때 자동으로 적용됩니다."
 		},
 		{
 			"id": "errorsframe.caption",
@@ -6090,7 +6090,7 @@
 		{
 			"id": "err.nobracketedfound",
 			"machinetranslated": true,
-			"txt": "HDR 노출 세트를 찾을 수 없습니다.\n\n이 기능을 사용하려면 프로젝트의 이미지에 노출 브라케팅 시퀀스가 반복되어야 합니다. 자세한 내용은  www.ptgui.com/kb/101 을 참조하십시오."
+			"txt": "HDR 노출 세트를 찾을 수 없습니다.\n\n이 기능을 사용하려면 프로젝트의 이미지에 노출 브라케팅 시퀀스가 반복되어야 합니다. 브라케팅 이미지를 원하는 세트 크기로 연결하려면 @menubar.images@ | @menubar.images.linkbracketed@을(를) 사용하십시오."
 		},
 		{
 			"id": "txt.confirmoverwrite.one",
@@ -6801,12 +6801,12 @@
 		{
 			"id": "gridsetup.errwiderthan360byoverlap",
 			"machinetranslated": true,
-			"txt": "설정에 따라 파노라마가 360°보다 넓어집니다. 360° 파노라마 인 경우 '@gridsetup.stretch360@'확인란을 선택하십시오. 그렇지 않으면 이미지가 서로 가깝도록 수평 중복 비율을 높이십시오."
+			"txt": "설정에 따라 파노라마가 360°보다 넓어집니다. 360° 파노라마 인 경우 '@gridsetup.stretch360@' 옵션을 선택하십시오. 그렇지 않으면 이미지가 서로 가깝도록 수평 중복 비율을 높이십시오."
 		},
 		{
 			"id": "gridsetup.errwiderthan360byspacing",
 			"machinetranslated": true,
-			"txt": "설정에 따라 파노라마가 360°보다 넓어집니다. 360° 파노라마 인 경우 '@gridsetup.stretch360@'확인란을 선택하십시오. 그렇지 않으면 이미지가 서로 가깝게되도록 수평 간격을 줄이십시오."
+			"txt": "설정에 따라 파노라마가 360°보다 넓어집니다. 360° 파노라마 인 경우 '@gridsetup.stretch360@' 옵션을 선택하십시오. 그렇지 않으면 이미지가 서로 가깝게되도록 수평 간격을 줄이십시오."
 		},
 		{
 			"id": "gridsetup.errhigherthan180byoverlap",
@@ -6816,7 +6816,7 @@
 		{
 			"id": "gridsetup.errhigherthan180byspacing",
 			"machinetranslated": true,
-			"txt": "설정에 따라 파노라마가 180°보다 넓어집니다. 이미지가 더 가까워 지도록 수직 간격 띄우기 각을 줄입니다."
+			"txt": "설정에 따라 파노라마가 180°보다 높아집니다. 이미지가 더 가까워 지도록 수직 간격 띄우기 각을 줄입니다."
 		},
 		{
 			"id": "qtvrsettings.cubefacesize",
@@ -7889,7 +7889,7 @@
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingsomecontrolpoint",
 			"machinetranslated": true,
-			"txt": " %0 제어점(%1 전체 제어점 중)이 삭제됩니다. 프로젝트를 진행하고 다시 최적화하시겠습니까?"
+			"txt": "%0 제어점(%1 전체 제어점 중)이 삭제됩니다. 프로젝트를 진행하고 다시 최적화하시겠습니까?"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.enableblendplanes",
@@ -8055,7 +8055,7 @@
 		{
 			"id": "mainwindow.imageparamstab.helptextwhitepoint",
 			"machinetranslated": true,
-			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@, @mainwindow.imageparameters.whitepoint.tint@:</b>각 소스 이미지의 원래 화이트 밸런스를 구성합니다. 파노라마에 대해 다른 화이트 밸런스가 선택되거나(@panoramaeditor@의 @panoramaeditor.sidebar.postprocess@ 패널에서) 다른 화이트 밸런스가 있는 이미지가 파노라마에 혼합된 경우 PTGui는 대상 화이트 밸런스로 변환합니다. 이를 위해서는 소스 이미지의 원래 화이트 밸런스를 알아야 합니다. <b>@mainwindow.imageparameters.whitepoint.temperature@</b>는 켈빈 색 온도이며 청황색 균형을 조정합니다. 일반적인 값은 백열등의 경우 3000K, 일출 또는 일몰의 경우 3500K, 일광의 경우 5000K, 흐린 하늘의 경우 6500K입니다. <b>@mainwindow.imageparameters.whitepoint.tint@</b>는 녹색-자홍색 균형을 조정합니다. 소스 이미지의 경우 일반적으로 중립 값 0으로 설정할 수 있습니다.",
+			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@, @mainwindow.imageparameters.whitepoint.tint@:</b> 각 소스 이미지의 원래 화이트 밸런스를 구성합니다. 파노라마에 대해 다른 화이트 밸런스가 선택되거나(@panoramaeditor@의 @panoramaeditor.sidebar.postprocess@ 패널에서) 다른 화이트 밸런스가 있는 이미지가 파노라마에 혼합된 경우 PTGui는 대상 화이트 밸런스로 변환합니다. 이를 위해서는 소스 이미지의 원래 화이트 밸런스를 알아야 합니다. <b>@mainwindow.imageparameters.whitepoint.temperature@</b>는 켈빈 색 온도이며 청황색 균형을 조정합니다. 일반적인 값은 백열등의 경우 3000K, 일출 또는 일몰의 경우 3500K, 일광의 경우 5000K, 흐린 하늘의 경우 6500K입니다. <b>@mainwindow.imageparameters.whitepoint.tint@</b>는 녹색-자홍색 균형을 조정합니다. 소스 이미지의 경우 일반적으로 중립 값 0으로 설정할 수 있습니다.",
 			"format": "html"
 		},
 		{
@@ -8597,7 +8597,7 @@
 		{
 			"id": "menubar.project.initializeandoptimize",
 			"machinetranslated": true,
-			"helptext": "렌즈 특성 계수를 재설정하고 모든 원본 이미지의 위치를 ​​다시 초기화하십시오."
+			"helptext": "렌즈 특성 계수를 재설정하고 모든 원본 이미지의 위치를 다시 초기화하십시오."
 		},
 		{
 			"id": "menubar.project.aligntogrid",
@@ -8778,7 +8778,7 @@
 			"id": "projectassistant.images",
 			"machinetranslated": true,
 			"helptext": "파노라마작업을 위한 소스 이미지",
-			"morehelptext": "<br><br>소스 이미지를 추가, 제거 또는 재배치하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하십시오.<br><br>X가 표시된 이미지는 파노라마에서 제외됩니다. <optional product='pro'>'VP'로 표시된 이미지는 시점 교정 기능을 사용합니다.</optional> 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>하면 이러한 설정을 변경하기 위한 상황에 맞는 메뉴가 나타납니다.<br><br>참조 : <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>소스 이미지를 추가, 제거 또는 재배치하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하십시오.<br><br>X가 표시된 이미지는 파노라마에서 제외됩니다.<optional product='pro'> 'VP'로 표시된 이미지는 시점 교정 기능을 사용합니다.</optional> 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>하면 이러한 설정을 변경하기 위한 상황에 맞는 메뉴가 나타납니다.<br><br>참조 : <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",
@@ -8813,7 +8813,7 @@
 			"machinetranslated": true,
 			"label": "렌즈 데이터베이스 파일",
 			"helptext": "프로젝트는 하나 이상의 렌즈 데이터베이스 파일을 포함할 수 있습니다. 초기에는 모든 이미지에 대해 '@txt.globallensprofile@'라는 단일 렌즈 데이터베이스 파일이 적용되었습니다.",
-			"morehelptext": "<br><br>아래의 + 버튼을 클릭하면 렌즈 데이터베이스 파일을 추가할 수 있습니다. 다른 EXIF ​​렌즈 데이터가 있는 이미지가 프로젝트에 추가되면 다중 렌즈 데이터베이스 파일이 자동으로 생성됩니다. 두 개 이상의 렌즈 데이터베이스 파일이 있는 경우 각 이미지에 아래 '@mainwindow.lensparams.useindividual@'목록에 렌즈 데이터베이스을 할당할 수 있습니다.<br><br>각 렌즈 데이터베이스에는 렌즈의 <optional product='pro'>비네팅 및 카메라 커브 설정,</optional> 시프트 및 @shear@ 계수, 크롭 영역 설정 등이 있습니다."
+			"morehelptext": "<br><br>아래의 + 버튼을 클릭하면 렌즈 데이터베이스 파일을 추가할 수 있습니다. 다른 EXIF 렌즈 데이터가 있는 이미지가 프로젝트에 추가되면 다중 렌즈 데이터베이스 파일이 자동으로 생성됩니다. 두 개 이상의 렌즈 데이터베이스 파일이 있는 경우 각 이미지에 아래 '@mainwindow.lensparams.useindividual@'목록에 렌즈 데이터베이스을 할당할 수 있습니다.<br><br>각 렌즈 데이터베이스에는 렌즈 설정, 비네팅 커브, 시프트 및 @shear@ 계수, 크롭 영역 설정 등이 있습니다."
 		},
 		{
 			"id": "lensparams.globallens.add",
@@ -8828,24 +8828,24 @@
 		{
 			"id": "lensparams.lenstype",
 			"machinetranslated": true,
-			"helptext": "<b>렌즈의 종류 :</b> 대부분의 경우 PTGui는 이미지의 EXIF ​​데이터를 검사하여 자동으로 이를 확인할 수 있습니다.",
+			"helptext": "<b>렌즈의 종류 :</b> 대부분의 경우 PTGui는 이미지의 EXIF 데이터를 검사하여 자동으로 이를 확인할 수 있습니다.",
 			"morehelptext": "<br><br><b>@+projection.rectilinear@ :</b> 가장 일반적인 렌즈 유형입니다. 장면의 직선이 이미지에서 직선으로 표시됩니다.<br><br><b>@+projection.cylindrical@ :</b> 원본 이미지로 원통형 파노라마 이미지를 로드하는 데 사용할 수 있습니다.<br><br><b>@+projection.fisheye@ :</b> 일반적으로 표준 렌즈보다 넓은 화각을 갖지만 직선은 이미지에서 곡선으로 왜곡됩니다. <br><br><b>@projection.circularfisheye@ :</b> 화각이 180° 이상이며 전체 프레임을 커버하지 않는 원형 이미지로 투사합니다. <br><br><b>@projection.fullframefisheye@ :</b> 원형 어안 렌즈보다 화각이 좁고 전체 프레임을 커버합니다.<br><br><b>@+projection.equirectangular@ :</b> 이미 스티칭된 구형 파노라마를 소스 이미지로 로드합니다."
 		},
 		{
 			"id": "lensparams.lensdatabasebutton",
 			"machinetranslated": true,
 			"helptext": "렌즈 정보는 나중에 사용할 수 있도록 렌즈 데이터베이스에 저장할 수 있습니다.",
-			"morehelptext": "<br><br>렌즈 데이터베이스는 처음에는 비어 있습니다.이 데이터베이스를 사용하여 자신의 설정을 저장할 수 있습니다. 각 레코드는 렌즈 정보, 시프트 &amp; @shear@ 계수 및 크롭 계수로 구성됩니다. 현재 선택된 설정을 렌즈 데이터베이스에 저장하려면 @save@를 사용하고, 렌즈 데이터베이스에서 설정을 가져오려면 @load@를 사용하십시오.<br><br>렌즈 데이터베이스 레코드는 현재 불러와진 이미지의 EXIF ​​데이터와 연관될 수 있으므로 유사한 이미지를 불러올 때 렌즈 설정이 자동으로 적용됩니다. 아래 EXIF ​​버튼을 클릭하면 됩니다.<br><br>렌즈 데이터베이스는 @menubar.tools@ 메뉴를 통해 열 수 있습니다. 참조 : <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용</a>"
+			"morehelptext": "<br><br>렌즈 데이터베이스는 처음에는 비어 있습니다.이 데이터베이스를 사용하여 자신의 설정을 저장할 수 있습니다. 각 레코드는 렌즈 정보, 시프트 &amp; @shear@ 계수 및 크롭 계수로 구성됩니다. 현재 선택된 설정을 렌즈 데이터베이스에 저장하려면 @save@를 사용하고, 렌즈 데이터베이스에서 설정을 가져오려면 @load@를 사용하십시오.<br><br>렌즈 데이터베이스 레코드는 현재 불러와진 이미지의 EXIF 데이터와 연관될 수 있으므로 유사한 이미지를 불러올 때 렌즈 설정이 자동으로 적용됩니다. 아래 EXIF 버튼을 클릭하면 됩니다.<br><br>렌즈 데이터베이스는 @menubar.tools@ 메뉴를 통해 열 수 있습니다. 참조 : <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용</a>"
 		},
 		{
 			"id": "lensparams.focallength",
 			"machinetranslated": true,
-			"helptext": "렌즈의 초점 거리(밀리미터). 대부분 PTGui는 EXIF ​​데이터에서 이를 자동으로 판별할 수 있습니다. 35mm 환산 초점 거리가 아닌 실제 초점 거리를 입력하십시오.<br><br>값은 정확하지 않아도 됩니다. PTGui는 '@alignimages@'을 실행할 때 초점 거리의 대략적인 추정이 필요합니다. 컨트롤 포인트를 생성하고 최적화를 실행한 후에 이 값은 최적화된 초점 거리로 업데이트됩니다."
+			"helptext": "렌즈의 초점 거리(밀리미터). 대부분 PTGui는 EXIF 데이터에서 이를 자동으로 판별할 수 있습니다. 35mm 환산 초점 거리가 아닌 실제 초점 거리를 입력하십시오.<br><br>값은 정확하지 않아도 됩니다. PTGui는 '@alignimages@'을 실행할 때 초점 거리의 대략적인 추정이 필요합니다. 컨트롤 포인트를 생성하고 최적화를 실행한 후에 이 값은 최적화된 초점 거리로 업데이트됩니다."
 		},
 		{
 			"id": "lensparams.theoreticalfocallength",
 			"machinetranslated": true,
-			"helptext": "이론상 초점 거리로서 EXIF ​​데이터에서 결정됩니다. 비어있을 수도 있습니다.<br><br>가능한 경우 @menubar.project@ &#62; @menubar.project.initializeandoptimize@는 초점 거리를 이 값으로 재설정합니다."
+			"helptext": "이론상 초점 거리로서 EXIF 데이터에서 결정됩니다. 비어있을 수도 있습니다.<br><br>가능한 경우 @menubar.project@ &#62; @menubar.project.initializeandoptimize@는 초점 거리를 이 값으로 재설정합니다."
 		},
 		{
 			"id": "lensparams.horizontalfieldofview",
@@ -8855,7 +8855,7 @@
 		{
 			"id": "lensparams.fisheyefactor",
 			"machinetranslated": true,
-			"helptext": "다른 종류의 어안 렌즈 투영이 존재한다면, 사용되는 특정 어안 투영 값을 여기에 설정합니다. PTGui는 EXIF ​​데이터로 수많은 공통 렌즈 모델을 인식하고 이 값을 자동으로 설정합니다. 여의치 않다면 대부분의 어안 렌즈의 등고선 투영에 해당하는 -0.5 값을 입력하십시오.",
+			"helptext": "다른 종류의 어안 렌즈 투영이 존재한다면, 사용되는 특정 어안 투영 값을 여기에 설정합니다. PTGui는 EXIF 데이터로 수많은 공통 렌즈 모델을 인식하고 이 값을 자동으로 설정합니다. 여의치 않다면 대부분의 어안 렌즈의 등고선 투영에 해당하는 -0.5 값을 입력하십시오.",
 			"morehelptext": "<br><br>일반적인 값은 다음과 같습니다.<br>등거리형(Equidistant) : 0<br>평사형(Stereographic) : 0.5<br>직교형(Orthographic) : -1.0<br>이퀴솔리드(Equisolid) : -0.5<br>직선형(Rectilinear 비 어안) : 1.0<br>시장에 나와 있는 대부분의 어안 렌즈는 대략 동등한 투영법을 사용합니다. 값은 중요하지 않습니다. 자동 렌즈 왜곡 보정(a / b / c)은 오류를 보정합니다.<br><br>이 값은 최적화 도구에서 계산할 수 있습니다. 최적화 도구로 계산하려면 a / b / c 렌즈 왜곡 계수를 0으로 설정하십시오. @mainwindow.tabs.optimizer@ 탭을 확장 모드로 전환하고 어안 계수 최적화를 체크하고 a / b / c 렌즈 왜곡  계수 최적화 옵션을 해지하십시오. 시차가 없는 이미지를 사용하고 컨트롤 포인트가 전체 중첩 영역에 걸쳐 있는지 확인하십시오.<br><br>수학적 원리 : PTGui는 어안 렌즈에 대해 다음 투영 함수를 사용합니다.<br>R = f / k tan(kθ) [0 &lt;k≤1에 대하여]<br>R = fθ [k = 0의 경우]<br>R = f / ksin(kθ) [-1≤k &lt;0의 경우]<br>R은 투영된 반경, f는 초점 거리, θ는 입사 광선의 각도, k는 어안 계수입니다."
 		},
 		{
@@ -8884,7 +8884,7 @@
 		{
 			"id": "lensparams.sensorsize",
 			"machinetranslated": true,
-			"helptext": "센서 대각선 / 크롭 비율 : 카메라 센서의 대각선 크기입니다. 이것은 일반적으로 '크롭 비율'또는 '초점 거리 배수'로 표현됩니다. 대부분의 카메라에서 PTGui는 EXIF ​​데이터를 통해 자동으로 이를 판별할 수 있습니다.",
+			"helptext": "센서 대각선 / 크롭 비율 : 카메라 센서의 대각선 크기입니다. 이것은 일반적으로 '크롭 비율'또는 '초점 거리 배수'로 표현됩니다. 대부분의 카메라에서 PTGui는 EXIF 데이터를 통해 자동으로 이를 판별할 수 있습니다.",
 			"morehelptext": "<br><br>1x의 크롭 비율은 36x24mm의 고전적인 풀 프레임 센서 치수에 해당합니다. 센서가 작으면 크롭 비율이 1보다 커집니다.<br><br>직선 및 어안 렌즈의 경우 PTGui는 센서의 크기를 알아야 합니다. 렌즈의 투영은 이 값과 초점 거리를 함께 결정합니다."
 		},
 		{
@@ -8896,7 +8896,7 @@
 		{
 			"id": "lensparams.exifbutton",
 			"machinetranslated": true,
-			"helptext": "<b>EXIF 연동 :</b><br><br>• EXIF ​​데이터에서 렌즈 설정 또는 센서 크기를 초기화 합니다.<br>• 현재 이미지의 EXIF ​​데이터를 특정 렌즈 데이터베이스 레코드에 연결합니다. 동일한 렌즈로 촬영한 이미지를 불러올 때 렌즈 설정이 자동으로 적용됩니다.",
+			"helptext": "<b>EXIF 연동 :</b><br><br>• EXIF 데이터에서 렌즈 설정 또는 센서 크기를 초기화 합니다.<br>• 현재 이미지의 EXIF 데이터를 특정 렌즈 데이터베이스 레코드에 연결합니다. 동일한 렌즈로 촬영한 이미지를 불러올 때 렌즈 설정이 자동으로 적용됩니다.",
 			"morehelptext": "<br><br>참조 : <a href='helppage:lensdatabase'>렌즈 데이터베이스</a> <a href='helppage:cameradatabase'>사용</a> 및 <a href='helppage:cameradatabase'>카메라 데이터베이스 사용</a>"
 		},
 		{
@@ -8973,7 +8973,7 @@
 			"id": "masktoolbar.red",
 			"machinetranslated": true,
 			"label": "@mainwindow.maskmenu.red@ [R]",
-			"helptext": "빨간 마스크를 칠합니다. 빨간 마스크는 파노라마에서 원하지 않는 이미지 부분을 제거하는 데 사용됩니다. 마스크 영역은 투명 해집니다.<br><br>파노라마를 스티칭할 때 블렌더는 다른 이미지의 겹치는 부분을 사용합니다."
+			"helptext": "빨간 마스크를 칠합니다. 빨간 마스크는 파노라마에서 원하지 않는 이미지 부분을 제거하는 데 사용됩니다. 파노라마를 스티칭할 때 블렌더는 다른 이미지의 겹치는 부분을 사용합니다.<br><br>기본적으로 마스크 영역은 투명해지며, 다른 이미지가 덮지 않는 부분은 파노라마에 구멍으로 남습니다. @panoramaeditor@의 @panoramaeditor.sidebar.blendsettings@ 패널에서 빨간 마스크에 대해 '@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@'을(를) 선택하면 마스크는 솔기를 옮기는 데만 사용되며, 다른 이미지가 덮지 않는 마스크 영역은 파노라마에 그대로 표시됩니다."
 		},
 		{
 			"id": "masktoolbar.green",
@@ -9015,7 +9015,7 @@
 			"id": "masktoolbar.linkscrollbars",
 			"machinetranslated": true,
 			"label": "@menubar.controlpoints.linkscrollbars@",
-			"helptext": "두 이미지의 스크롤 위치를 연결하여 파노라마의 동일한 부분을 표시합니다. PTGui는 이미지가 어떤 방식으로 겹쳐지는지 알아야 하기 때문에 이미지가 컨트롤 포인트에 의해 연결된 후에 ​​작동합니다."
+			"helptext": "두 이미지의 스크롤 위치를 연결하여 파노라마의 동일한 부분을 표시합니다. PTGui는 이미지가 어떤 방식으로 겹쳐지는지 알아야 하기 때문에 이미지가 컨트롤 포인트에 의해 연결된 후에 작동합니다."
 		},
 		{
 			"id": "masktoolbar.radius",
@@ -9060,7 +9060,7 @@
 			"machinetranslated": true,
 			"label": "@menubar.controlpoints.autojump@",
 			"helptext": "활성화하면 첫 번째 포인트를 배치한 후 마우스 커서가 자동으로 옆의 이미지로 이동합니다.",
-			"morehelptext": "마우스가 움직이는 정확한 위치는 두 이미지에서 다른 컨트롤 포인트의 위치를 ​​기반으로 계산됩니다. 따라서 이 기능은 현재 이미지 쌍에 대해 두 개 이상의 기존 컨트롤 포인트가 있는 경우에만 작동합니다."
+			"morehelptext": "마우스가 움직이는 정확한 위치는 두 이미지에서 다른 컨트롤 포인트의 위치를 기반으로 계산됩니다. 따라서 이 기능은 현재 이미지 쌍에 대해 두 개 이상의 기존 컨트롤 포인트가 있는 경우에만 작동합니다."
 		},
 		{
 			"id": "cptoolbar.autoadd",
@@ -9073,7 +9073,7 @@
 			"id": "cptoolbar.linkscrollbars",
 			"machinetranslated": true,
 			"label": "@menubar.controlpoints.linkscrollbars@",
-			"helptext": "두 이미지의 스크롤 위치를 연결하여 파노라마의 동일한 부분을 표시합니다. PTGui는 이미지가 어떤 방식으로 겹쳐 지는지 알아야 하기 때문에 이미지가 컨트롤 포인트에 의해 연결된 후에 만 ​​작동합니다."
+			"helptext": "두 이미지의 스크롤 위치를 연결하여 파노라마의 동일한 부분을 표시합니다. PTGui는 이미지가 어떤 방식으로 겹쳐 지는지 알아야 하기 때문에 이미지가 컨트롤 포인트에 의해 연결된 후에 만 작동합니다."
 		},
 		{
 			"id": "cptoolbar.autocontrast",
@@ -9131,7 +9131,7 @@
 			"id": "optimizertab.optimizeglobally",
 			"machinetranslated": true,
 			"helptext": "최적화할 전역 렌즈 설정을 선택하십시오.",
-			"morehelptext": "<br><br>체크 박스를 선택하면 최적화 도구가 @mainwindow.tabs.lenssettings@ 탭에서 선택한 설정을 조정합니다.<br><br><b>@mainwindow.optimizertab.fovfocallength@ :</b> 선택하면 화각(또는 초점 거리)를 최적화합니다. 360° 파노라마의 경우 항상 활성화해야 합니다. 긴 망원 렌즈로 촬영한 이미지에서 부분 파노라마를 스티칭할 때 이미지에는 최적화 도구가 정확한 초점 길이를 결정할 단서가 없습니다. 이 경우 초점 길이를 사전 설정된 값으로 고정하고 최적화를 비활성화할 수 있습니다. 또한, 시차가 있는 이미지는 잘못된 초점 길이 값으로 최적화될 수 있습니다. 이는 초점 길이 최적화를 비활성화하여 예방할 수 있습니다.<br><br><b>a / b / c :</b> 선택하면 렌즈 왜곡 보정을 최적화합니다. 사전 보정된 렌즈 데이터를 사용하면 이 기능을 비활성화할 수 있습니다. 그러나 일반적으로 가장 정확히 스티칭을 하려면 a, b 및 c를 최적화해야 합니다.<br><br><b>@mainwindow.imageparameters.fisheyefactor@ :</b> 이 옵션을 선택하면 @mainwindow.tabs.lenssettings@ 탭에서 @mainwindow.imageparameters.fisheyefactor@ 계수를 최적화합니다(어안 렌즈 사용시에만 적용 가능). 일반적으로 이 값을 최적화하면 안됩니다. PTGui는 EXIF ​​데이터에서 감지된 렌즈 모델을 기반으로 어안 계수를 사전 설정된 값으로 설정합니다. 그러나 이 계수의 최적화를 원할 경우 렌즈 왜곡 보정의 간섭을 피해야합니다. 따라서 어안 계수를 최적화하기 전에 @mainwindow.tabs.lenssettings@ 탭에서 a, b 및 c를 0으로 재설정하십시오. a / b / c 또는 어안 계수는 최적화할 수 있으나, 서로 간섭하기 때문에 동시에 최적화하면 둘 다 최적화되지 않습니다.<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@ :</b> 선택하면 렌즈 시프트 계수가 최적화됩니다. 대부분의 경우 이 옵션을 활성화해야 합니다. 시차가 많은 이미지의 경우에만 부정합을 방지하기 위해 시프트 최적화를 비활성화할 수 있습니다.<br><br><b>@+shear@ :</b> 선택하면 @shear@를 최적화 합니다. 디지털 카메라의 이미지에는 @shear@ 왜곡이 나타나지 않습니다. 이것은 슬릿 스캐닝 카메라 또는 플랫 베드 스캐너의 이미지에만 사용해야 합니다. 수평 또는 수직 @shear@ 만 최적화해야 하며 둘 다 동시에 최적화해야 합니다.<br><br>@mainwindow.tabs.lenssettings@ 탭에 여러 개의 렌즈 데이터베이스 파일이 생성된 경우 각 렌즈 데이터베이스 파일별로 최적화를 제어할 수 있습니다."
+			"morehelptext": "<br><br>체크 박스를 선택하면 최적화 도구가 @mainwindow.tabs.lenssettings@ 탭에서 선택한 설정을 조정합니다.<br><br><b>@mainwindow.optimizertab.fovfocallength@ :</b> 선택하면 화각(또는 초점 거리)를 최적화합니다. 360° 파노라마의 경우 항상 활성화해야 합니다. 긴 망원 렌즈로 촬영한 이미지에서 부분 파노라마를 스티칭할 때 이미지에는 최적화 도구가 정확한 초점 길이를 결정할 단서가 없습니다. 이 경우 초점 길이를 사전 설정된 값으로 고정하고 최적화를 비활성화할 수 있습니다. 또한, 시차가 있는 이미지는 잘못된 초점 길이 값으로 최적화될 수 있습니다. 이는 초점 길이 최적화를 비활성화하여 예방할 수 있습니다.<br><br><b>a / b / c :</b> 선택하면 렌즈 왜곡 보정을 최적화합니다. 사전 보정된 렌즈 데이터를 사용하면 이 기능을 비활성화할 수 있습니다. 그러나 일반적으로 가장 정확히 스티칭을 하려면 a, b 및 c를 최적화해야 합니다.<br><br><b>@mainwindow.imageparameters.fisheyefactor@ :</b> 이 옵션을 선택하면 @mainwindow.tabs.lenssettings@ 탭에서 @mainwindow.imageparameters.fisheyefactor@ 계수를 최적화합니다(어안 렌즈 사용시에만 적용 가능). 일반적으로 이 값을 최적화하면 안됩니다. PTGui는 EXIF 데이터에서 감지된 렌즈 모델을 기반으로 어안 계수를 사전 설정된 값으로 설정합니다. 그러나 이 계수의 최적화를 원할 경우 렌즈 왜곡 보정의 간섭을 피해야합니다. 따라서 어안 계수를 최적화하기 전에 @mainwindow.tabs.lenssettings@ 탭에서 a, b 및 c를 0으로 재설정하십시오. a / b / c 또는 어안 계수는 최적화할 수 있으나, 서로 간섭하기 때문에 동시에 최적화하면 둘 다 최적화되지 않습니다.<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@ :</b> 선택하면 렌즈 시프트 계수가 최적화됩니다. 대부분의 경우 이 옵션을 활성화해야 합니다. 시차가 많은 이미지의 경우에만 부정합을 방지하기 위해 시프트 최적화를 비활성화할 수 있습니다.<br><br><b>@+shear@ :</b> 선택하면 @shear@를 최적화 합니다. 디지털 카메라의 이미지에는 @shear@ 왜곡이 나타나지 않습니다. 이것은 슬릿 스캐닝 카메라 또는 플랫 베드 스캐너의 이미지에만 사용해야 합니다. 수평 또는 수직 @shear@ 만 최적화해야 하며 둘 다 동시에 최적화해야 합니다.<br><br>@mainwindow.tabs.lenssettings@ 탭에 여러 개의 렌즈 데이터베이스 파일이 생성된 경우 각 렌즈 데이터베이스 파일별로 최적화를 제어할 수 있습니다."
 		},
 		{
 			"id": "optimizertab.optimizeperimage",
@@ -9192,7 +9192,7 @@
 			"id": "exposurehdrtab.exposurecompensation",
 			"machinetranslated": true,
 			"helptext": "자동 노출로 인한 노출 차이를 조정합니다.",
-			"morehelptext": "<br><br>PTGui는 노출 차이를 어느정도 보정할 수 있지만 최상의 결과를 얻으려면 겹치는 이미지가 거의 동일한 노출을 가져야 합니다.<br><br>자동 노출 모드로 촬영된 경우(예 : 카메라의 Av 모드 사용시) 인접한 이미지의 노출 수준이 다를 수 있습니다. 노출 보정은 EXIF ​​데이터를 검사하고 합성하기 전에 각 이미지의 노출 수준을 평균 노출로 조정합니다. 고 대비 장면을 처리하기 위해 톤 매핑과 함께 사용할 수 있습니다."
+			"morehelptext": "<br><br>PTGui는 노출 차이를 어느정도 보정할 수 있지만 최상의 결과를 얻으려면 겹치는 이미지가 거의 동일한 노출을 가져야 합니다.<br><br>자동 노출 모드로 촬영된 경우(예 : 카메라의 Av 모드 사용시) 인접한 이미지의 노출 수준이 다를 수 있습니다. 노출 보정은 EXIF 데이터를 검사하고 합성하기 전에 각 이미지의 노출 수준을 평균 노출로 조정합니다. 고 대비 장면을 처리하기 위해 톤 매핑과 함께 사용할 수 있습니다."
 		},
 		{
 			"id": "exposurehdrtab.optimizenow",
@@ -9371,25 +9371,25 @@
 			"id": "projectsettingstab.templatebehavior.linkimages",
 			"machinetranslated": true,
 			"helptext": "이 프로젝트를 템플릿으로 적용할 때 이미지의 연결에 영향을 줄지 여부 및 방법을 제어합니다.",
-			"morehelptext": "<br><br>HDR 파노라마의 경우 브래킷 노출이 연결될 수 있습니다. 연결된 이미지는 강제로 동일한 이미지 특성 계수를 갖기 때문에 효과적으로 단일 이미지로 처리됩니다. 템플릿을 적용할 때 대상 프로젝트에서 브래킷 노출 세트가 아직 연결되지 않았거나 대상 프로젝트의 템플릿 프로젝트와 다른 수의 브래킷 노출 세트가 있을 수 있습니다.<br><br>따라서 PTGui Pro는 템플릿을 적용할 때 이미지 연결을 변경할 수 있습니다. 이 설정은 배치 빌더에도 영향을 줍니다. 프로젝트 파일을 생성 할 때 이 설정에 따라 이미지가 연결됩니다.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@ :</b> 대상 프로젝트의 이미지를 템플릿 프로젝트와 동일하게 정확히 연결합니다(즉, 대상 프로젝트의 이미지에 동일한 수의 브래킷 노출이 있다고 가정).<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@ :</b> 원본 이미지의 노출 특성 계수에서 반복되는 시퀀스를 찾아 브래킷 노출을 감지합니다. 그러면 @menubar.images@ &#62; @menubar.images.linkbracketed@ 기능이 실행됩니다.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@ :</b> 대상 프로젝트를 있는 그대로 유지하십시오.<br>이미지를 연결한 후에 템플릿의 설정은 연결된 각 이미지 그룹에 대한 대상 프로젝트에 적용됩니다. 브래킷 노출 세트 수는 템플릿과 대상 프로젝트에서 다를 수 있습니다."
+			"morehelptext": "<br><br>HDR 파노라마의 경우 브래킷 노출이 연결될 수 있습니다. 연결된 이미지는 하나의 브래킷 노출 세트로 처리됩니다. 세트의 이미지가 같은 위치도 공유하는지는 @mainwindow.tabs.imageparameters@ 탭의 @mainwindow.imageparameters.linked@ 확인란으로 설정합니다. 템플릿을 적용할 때 대상 프로젝트에서 브래킷 노출 세트가 아직 연결되지 않았거나 대상 프로젝트의 템플릿 프로젝트와 다른 수의 브래킷 노출 세트가 있을 수 있습니다.<br><br>따라서 PTGui Pro는 템플릿을 적용할 때 이미지 연결을 변경할 수 있습니다. 이 설정은 배치 빌더에도 영향을 줍니다. 프로젝트 파일을 생성 할 때 이 설정에 따라 이미지가 연결됩니다.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@ :</b> 대상 프로젝트의 이미지를 템플릿 프로젝트와 동일하게 정확히 연결합니다(즉, 대상 프로젝트의 이미지에 동일한 수의 브래킷 노출이 있다고 가정).<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@ :</b> 원본 이미지의 노출 특성 계수에서 반복되는 시퀀스를 찾아 브래킷 노출을 감지합니다. 그러면 @menubar.images@ &#62; @menubar.images.linkbracketed@ 기능이 실행됩니다.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@ :</b> 대상 프로젝트를 있는 그대로 유지하십시오.<br>이미지를 연결한 후에 템플릿의 설정은 연결된 각 이미지 그룹에 대한 대상 프로젝트에 적용됩니다. 브래킷 노출 세트 수는 템플릿과 대상 프로젝트에서 다를 수 있습니다."
 		},
 		{
 			"id": "projectsettingstab.batchbuilder.useexif",
 			"machinetranslated": true,
 			"helptext": "활성화한 경우 배치 빌더는 생성된 프로젝트에 자동 렌즈 설정을 사용합니다.",
-			"morehelptext": "<br><br>이렇게 하면 템플릿 프로젝트의 렌즈 설정이 무시되고 새 프로젝트에 이미지를 추가할 때 자동 적용된 기본 렌즈 특성 계수가 사용됩니다. 다른 카메라 또는 렌즈로 촬영한 이미지에 동일한 템플릿를 사용하려면 이 옵션을 사용하십시오.<br><br>배치 빌더는 렌즈 데이터베이스 및 카메라 데이터베이스에서 작성된 EXIF ​​연계를 우선합니다.<br><br>비활성화한 경우 이미지의 EXIF ​​데이터가 무시되고 렌즈 특성 계수를 템플릿 프로젝트에서 간단히 복사합니다."
+			"morehelptext": "<br><br>이렇게 하면 템플릿 프로젝트의 렌즈 설정이 무시되고 새 프로젝트에 이미지를 추가할 때 자동 적용된 기본 렌즈 특성 계수가 사용됩니다. 다른 카메라 또는 렌즈로 촬영한 이미지에 동일한 템플릿를 사용하려면 이 옵션을 사용하십시오.<br><br>배치 빌더는 렌즈 데이터베이스 및 카메라 데이터베이스에서 작성된 EXIF 연계를 우선합니다.<br><br>비활성화한 경우 이미지의 EXIF 데이터가 무시되고 렌즈 특성 계수를 템플릿 프로젝트에서 간단히 복사합니다."
 		},
 		{
 			"id": "projectsettingstab.misc.useexiforientation",
 			"machinetranslated": true,
 			"helptext": "EXIF의 세로 방향 정보로 이미지를 처리하는 방법을 제어합니다.",
-			"morehelptext": "<br><br>세로 방향으로 이미지를 촬영할 때 많은 카메라는 EXIF에 ​​오리엔테이션 정보가 추가된 상태여서 실제로 가로 방향으로 이미지를 출력합니다. ​​오리엔테이션 정보는 이미지 판독기에 이미지의 실제 방향을 알려줍니다. 이 설정은 PTGui에서 이러한 이미지를 처리하는 방법을 제어합니다.<br><br><b>선택 취소 :</b> 방향이 무시되고 이미지가 가로 이미지로 불러와집니다. 새 PTGui 프로젝트에 이러한 이미지를 추가할 때 이미지를 세로 방향으로 가져오기 위해 적절한 @roll@ 각도가 적용되지만 기술적으로는 가로 이미지로 처리됩니다.<br><br><b>선택됨 :</b> 불러올 때 올바른 방향을 적용하여 이미지가 세로 방향 불러와집니다.<br><br>이 설정은 원래 ​​오리엔테이션 정보를 지원하지 않는 다른 응용 프로그램과의 호환성을 위해 추가되었습니다. 요즘 대부분의 응용 프로그램에서는 ​​오리엔테이션 정보를 지원하기 때문에 이 설정을 사용 가능으로 유지하는 것이 좋습니다.<br><br>이미지를 불러온 후에는 이 설정을 변경할 수 없으므로 첫 번째 이미지를 불러오기 전에 설정해야 합니다."
+			"morehelptext": "<br><br>세로 방향으로 이미지를 촬영할 때 많은 카메라는 EXIF에 오리엔테이션 정보가 추가된 상태여서 실제로 가로 방향으로 이미지를 출력합니다. 오리엔테이션 정보는 이미지 판독기에 이미지의 실제 방향을 알려줍니다. 이 설정은 PTGui에서 이러한 이미지를 처리하는 방법을 제어합니다.<br><br><b>선택 취소 :</b> 방향이 무시되고 이미지가 가로 이미지로 불러와집니다. 새 PTGui 프로젝트에 이러한 이미지를 추가할 때 이미지를 세로 방향으로 가져오기 위해 적절한 @roll@ 각도가 적용되지만 기술적으로는 가로 이미지로 처리됩니다.<br><br><b>선택됨 :</b> 불러올 때 올바른 방향을 적용하여 이미지가 세로 방향 불러와집니다.<br><br>이 설정은 원래 오리엔테이션 정보를 지원하지 않는 다른 응용 프로그램과의 호환성을 위해 추가되었습니다. 요즘 대부분의 응용 프로그램에서는 오리엔테이션 정보를 지원하기 때문에 이 설정을 사용 가능으로 유지하는 것이 좋습니다.<br><br>이미지를 불러온 후에는 이 설정을 변경할 수 없으므로 첫 번째 이미지를 불러오기 전에 설정해야 합니다."
 		},
 		{
 			"id": "projectsettingstab.misc.useexif",
 			"machinetranslated": true,
 			"helptext": "프로젝트에 이미지를 추가할 때 렌즈 설정을 자동으로 초기화 합니다.",
-			"morehelptext": "<br><br>이 옵션을 선택하면 PTGui가 이미지의 EXIF ​​데이터를 분석하여 카메라 및 렌즈 유형을 결정합니다. 렌즈 설정은 이 데이터에 따라 초기화됩니다. 기본 설정은 렌즈 데이터베이스 및 카메라 데이터베이스에서 연관을 지정하여 사용자 정의하거나 재정의할 수 있습니다.<br><br>이것은 '@mainwindow.projectassistant.loadimages@'버튼을 누르거나 PTGui 창으로 이미지를 끌어서 떨어트려 프로젝트에 추가된 이미지에만 적용됩니다.<br><br>이 옵션을 비활성화하면 EXIF ​​데이터가 무시되고 이 프로젝트에 이미지를 추가할 때 현재 렌즈 설정이 유지됩니다.<br><br>배치 빌더의 경우 별도의 설정을 사용할 수 있습니다. 위의 @mainwindow.projectsettings.batchbuilder@을 참조하십시오."
+			"morehelptext": "<br><br>이 옵션을 선택하면 PTGui가 이미지의 EXIF 데이터를 분석하여 카메라 및 렌즈 유형을 결정합니다. 렌즈 설정은 이 데이터에 따라 초기화됩니다. 기본 설정은 렌즈 데이터베이스 및 카메라 데이터베이스에서 연관을 지정하여 사용자 정의하거나 재정의할 수 있습니다.<br><br>이것은 '@mainwindow.projectassistant.loadimages@'버튼을 누르거나 PTGui 창으로 이미지를 끌어서 떨어트려 프로젝트에 추가된 이미지에만 적용됩니다.<br><br>이 옵션을 비활성화하면 EXIF 데이터가 무시되고 이 프로젝트에 이미지를 추가할 때 현재 렌즈 설정이 유지됩니다.<br><br>배치 빌더의 경우 별도의 설정을 사용할 수 있습니다. 위의 @mainwindow.projectsettings.batchbuilder@을 참조하십시오."
 		},
 		{
 			"id": "projectsettingstab.misc.askinitializeandoptimize",
@@ -9400,7 +9400,7 @@
 			"id": "projectsettingstab.misc.supportduallenscameras",
 			"machinetranslated": true,
 			"helptext": "원샷 360° 카메라에 대한 지원을 구성합니다.",
-			"morehelptext": "<br><br>여러 종류의 360° 원샷 파노라마 카메라가 존재하며, 두 개의 원형 어안 이미지를 나란히 포함하는 한개의 이미지 파일로 촬영됩니다. 스티칭 하려면 이미지의 각 절반을 별도의 소스 이미지로 프로젝트에 불러와야 합니다.<br><br>이 옵션을 사용하면 PTGui에서 이중 렌즈 어안 이미지가 프로젝트에 추가된 것을 감지하여 동일한 이미지 파일을 두 번 불러옵니다. 원본과 복사본 이미지 각각에는 결합된 이미지에서 각 부분을 추출하기 위해 개별 마스크와 원형 크롭영역이 생깁니다. 복사본은 -90° 및 + 90° @yaw@에 배치됩니다.<br><br>배치 빌더는 동일한 동작을 지원합니다.<br><br>미세 조정은 여전히 ​​필요합니다. 제조 공차로 인해 동일한 유형의 개별 카메라간에 작은 차이가 생겨 이미지 원의 오프셋이 약간씩 차이가 납니다. 사진을 찍고(카메라 가까이에 물체가 없는 외부), 컨트롤 포인트를 추가하고 최적화하여 각각의 개별 카메라에 대한 템플릿을 만들 수 있습니다. 그런 다음 @menubar.file@ &#62; @menubar.file.saveastemplate@을 실행합니다. 이 템플릿은 @menubar.file@ &#62; @menubar.file.applytemplate@ 또는 배치 빌더를 통해 사용할 수 있습니다."
+			"morehelptext": "<br><br>여러 종류의 360° 원샷 파노라마 카메라가 존재하며, 두 개의 원형 어안 이미지를 나란히 포함하는 한개의 이미지 파일로 촬영됩니다. 스티칭 하려면 이미지의 각 절반을 별도의 소스 이미지로 프로젝트에 불러와야 합니다.<br><br>이 옵션을 사용하면 PTGui에서 이중 렌즈 어안 이미지가 프로젝트에 추가된 것을 감지하여 동일한 이미지 파일을 두 번 불러옵니다. 원본과 복사본 이미지 각각에는 결합된 이미지에서 각 부분을 추출하기 위해 개별 마스크와 원형 크롭영역이 생깁니다. 복사본은 서로 등을 맞댄 방향으로(@yaw@ 180° 간격) 배치됩니다. 첫 번째 이미지는 파노라마 중앙에, 두 번째 이미지는 그 뒤에 배치됩니다. Insta360 X3, X4, X5, X6은 그 반대입니다.<br><br>배치 빌더는 동일한 동작을 지원합니다.<br><br>미세 조정은 여전히 필요합니다. 제조 공차로 인해 동일한 유형의 개별 카메라간에 작은 차이가 생겨 이미지 원의 오프셋이 약간씩 차이가 납니다. 사진을 찍고(카메라 가까이에 물체가 없는 외부), 컨트롤 포인트를 추가하고 최적화하여 각각의 개별 카메라에 대한 템플릿을 만들 수 있습니다. 그런 다음 @menubar.file@ &#62; @menubar.file.saveastemplate@을 실행합니다. 이 템플릿은 @menubar.file@ &#62; @menubar.file.applytemplate@ 또는 배치 빌더를 통해 사용할 수 있습니다."
 		},
 		{
 			"id": "projectsettingstab.misc.switchtoequirectforwideanglesourceimages",
@@ -9416,7 +9416,7 @@
 			"id": "previewtab.previewbutton",
 			"machinetranslated": true,
 			"helptext": "미리보기를 스티칭하고 표시합니다. 스티칭하기 전에 PTGui는 미리보기에 사용할 응용 프로그램을 묻습니다.",
-			"morehelptext": "<br><br>미리보기는 항상 JPEG 이미지로 생성됩니다. 다른 형식의 경우 @mainwindow.createpanoramatab.createpanorama@ 기능을 사용하십시오.<br><br>미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.foldersandfileshtml@에서 구성 할 수 있습니다."
+			"morehelptext": "<br><br>미리보기는 항상 JPEG 이미지로 생성됩니다. 다른 형식의 경우 @mainwindow.createpanoramatab.createpanorama@ 기능을 사용하십시오.<br><br>미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.viewers@에서 구성 할 수 있습니다."
 		},
 		{
 			"id": "previewtab.includeimages",
@@ -9426,18 +9426,18 @@
 		{
 			"id": "metadatatab.uselocationofsourceimages",
 			"machinetranslated": true,
-			"helptext": "가능한 경우 소스 이미지에서 파노라마로 위치 데이터를 복사합니다. 원본 이미지에 EXIF ​​GPS 데이터가 있어야합니다."
+			"helptext": "가능한 경우 소스 이미지에서 파노라마로 위치 데이터를 복사합니다. 원본 이미지에 EXIF GPS 데이터가 있어야합니다."
 		},
 		{
 			"id": "metadatatab.latlon",
 			"machinetranslated": true,
 			"helptext": "이 파노라마를 찍은 곳의 GPS 좌표를 입력하십시오.",
-			"morehelptext": "<br><br>위치는 항상 위도와 경도가 쉼표로 구분되어 입력되어야합니다. 음의 좌표는 남반구와 동쪽 경도에 사용됩니다. 모든 공통 좌표 형식이 지원됩니다. 좌표는 분수도, 분 및 분,도, 분 및 초로 입력 할 수 있습니다. 마침표(.)는 소수 구분 기호로 사용해야합니다.° ''기호는도, 분 및 초를 구분하는 데 사용됩니다.<br><br>예를 들어 다음 좌표는 유효하며 모두 동일한 위치를 나타냅니다.<br><br>40.78, -73.96715<br>40.78°, -73.96715°<br>40° 46.8 ', -73° 58.029'<br>40° 46'48 &quot;, -73° 58'01&quot;<br><br>좌표를 찾는 한 가지 방법은 <a href=\"https://maps.google.com/\">Google지도</a> 로 이동하여 위치를 클릭하는 것입니다. 팝업 창에 GPS 좌표가 표시됩니다."
+			"morehelptext": "<br><br>위치는 항상 위도와 경도가 쉼표로 구분되어 입력되어야합니다. 음의 좌표는 남반구와 서쪽 경도에 사용됩니다. 모든 공통 좌표 형식이 지원됩니다. 좌표는 분수도, 분 및 분,도, 분 및 초로 입력 할 수 있습니다. 마침표(.)는 소수 구분 기호로 사용해야 합니다. 기호 ° &apos; &quot;는 도, 분, 초를 구분하는 데 사용됩니다.<br><br>예를 들어 다음 좌표는 유효하며 모두 동일한 위치를 나타냅니다.<br><br>40.78, -73.96715<br>40.78°, -73.96715°<br>40°46.8&apos;, -73°58.029&apos;<br>40°46&apos;48&quot;, -73°58&apos;01&quot;<br><br>좌표를 찾는 한 가지 방법은 <a href=\"https://maps.google.com/\">Google지도</a> 로 이동하여 위치를 클릭하는 것입니다. 팝업 창에 GPS 좌표가 표시됩니다."
 		},
 		{
 			"id": "metadatatab.useorientationofsourceimages",
 			"machinetranslated": true,
-			"helptext": "원본 이미지의 EXIF ​​나침반 데이터를 사용하여 파노라마 중앙의 나침반 각도를 계산합니다."
+			"helptext": "원본 이미지의 EXIF 나침반 데이터를 사용하여 파노라마 중앙의 나침반 각도를 계산합니다."
 		},
 		{
 			"id": "metadatatab.imagedirection",
@@ -9447,7 +9447,7 @@
 		{
 			"id": "metadatatab.resolution",
 			"machinetranslated": true,
-			"helptext": "파노라마의 EXIF ​​데이터에 삽입되는 해상도 값(인치당 픽셀 수).",
+			"helptext": "파노라마의 EXIF 데이터에 삽입되는 해상도 값(인치당 픽셀 수).",
 			"morehelptext": "<br><br>해상도 값은 1인치로 인쇄할 픽셀의 수를 나타내는 지표 값입니다. 결과 이미지의 실제 크기 또는 세부 수준은 변경되지 않지만 결과물을 인쇄할 이미지의 물리적 크기를 제어해야 하는 작업 과정에서 유용할 수 있습니다."
 		},
 		{
@@ -9471,7 +9471,7 @@
 			"id": "createpanoramatab.ldrfileformat",
 			"machinetranslated": true,
 			"helptext": "스티칭된 파노라마에 사용할 파일 형식입니다. <optional product='pro'>HDR 파노라마의 경우 톤 매핑된 출력에 사용할 파일 형식입니다.</optional>",
-			"morehelptext": "<br><br>PTGui는 다음 파일 형식을 지원합니다.<br><br><b>JPEG :</b> 가장 일반적으로 사용되는 이미지 형식입니다. 제한된 다이나믹 레인지(채널 당 8 비트). 투명도는 지원되지 않습니다. 파노라마의 빈 부분은 검은 색으로 렌더링됩니다. 65000 픽셀 너비와 높이로 제한됩니다. 구성 가능한 품질의 손실 압축. 웹 게시에 적합합니다. 이미지를 인쇄하거나 포토샵과 같은 이미지 에디터에서 후보정 처리할 경우에는 다른 형식 중 하나를 선택하고 채널 당 16 비트로 사용하는 것이 좋습니다.<br><br><b>TIFF :</b> 다양한 옵션을 지원하는 다용도 이미지 형식입니다. PTGui는 채널당 8비트 또는 16비트로 TIFF 파일을 출력할 수 있습니다. <optional product='pro'>HDR 파노라마의 경우 32 비트 부동 소수점(floating point) TIFF도 지원됩니다.</optional> 압축은 파일 크기를 줄이고 무손실입니다(이미지 품질이 저하되지 않음). 전통적인 TIFF는 파일 당 4GB로 제한되어 있지만, PTGui는 파일이 커질 때마다 자동으로 BigTIFF 언어를 사용합니다. 이러한 대용량 파일은 BigTIFF를 지원하는 응용 프로그램에서만 읽을 수 있습니다. TIFF 형식은 투명도를 지원합니다.<br><br><b>Photoshop(.psd 및 .psb) :</b> TIFF와 마찬가지로 채널당 8 비트 및 16 비트 출력을 지원합니다. <optional product='pro'>(HDR의 경우 32 비트 부동 소수점)</optional> 투명도와 무손실 압축. 포토샵 형식의 주요 이점은 레이어 출력입니다. PTGui는 블렌드 파노라마 및 파노라마에 맞춰 변형된 소스 이미지가 포함된 단일 파일을 별도의 레이어에 출력할 수 있습니다. 이렇게하면 Photoshop에서 파노라마를 쉽게 보정할 수 있습니다. .psd 형식은 30000 픽셀로 너비와 높이로 제한된 클래식 포토샵 파일 형식입니다. 이전 버전과의 호환성을 위해 제공됩니다. 일반적으로 크기 제한이 없는 .psb를 사용해야합니다(Photoshop 자체는 600000 픽셀보다 큰 파일을 열수 없음).<br><br><b>QuickTime VR :</b> QTVR은 애플사의 퀵타임 .mov 비디오 형식으로 구형 파노라마를 대화형으로 재생할 수 있는 특별한 형식이었습니다. 수년 동안 웹 페이지에 파노라마를 삽입하기 위해 선택된 형식이었습니다. 퀵타임 플러그인은 모든 맥 및 윈도우용 아이튠즈(윈도우용 아이튠즈에 포함되어 있음)에 설치되었습니다. 불행히도 애플은 퀵타임에서 QTVR 지원을 완전히 제거했으며 퀵타임 브라우저 플러그인은 버려졌습니다. 따라서 QTVR은 이전 형식으로 간주되어야 합니다. 웹에서 파노라마를 게시하기 위한 현재의 대안은 HTML5입니다. PTGui는 @menubar.tools@ &#62; @menubar.tools.publishtowebsite@를 사용하여 스티칭된 파노라마를 HTML5 웹 페이지에 게시할 수 있습니다."
+			"morehelptext": "<br><br>PTGui는 다음 파일 형식을 지원합니다.<br><br><b>JPEG :</b> 가장 일반적으로 사용되는 이미지 형식입니다. 제한된 다이나믹 레인지(채널 당 8 비트). 투명도는 지원되지 않습니다. 파노라마의 빈 부분은 검은 색으로 렌더링됩니다. 65500 픽셀 너비와 높이로 제한됩니다. 구성 가능한 품질의 손실 압축. 웹 게시에 적합합니다. 이미지를 인쇄하거나 포토샵과 같은 이미지 에디터에서 후보정 처리할 경우에는 다른 형식 중 하나를 선택하고 채널 당 16 비트로 사용하는 것이 좋습니다.<br><br><b>JPEG 2000 :</b> 채널당 8비트 및 16비트와 투명도를 지원합니다. 품질을 설정할 수 있는 압축이며, 품질 100%에서는 무손실 압축입니다. 매우 큰 파노라마에 효율적입니다.<br><br><b>TIFF :</b> 다양한 옵션을 지원하는 다용도 이미지 형식입니다. PTGui는 채널당 8비트 또는 16비트로 TIFF 파일을 출력할 수 있습니다. <optional product='pro'>HDR 파노라마의 경우 32 비트 부동 소수점(floating point) TIFF도 지원됩니다. </optional>PackBits, LZW, ZIP 압축은 파일 크기를 줄이며 무손실입니다(이미지 품질이 저하되지 않음). JPEG XL 압축은 품질을 설정할 수 있으며 파일을 더 작게 만들지만, 품질 100%에서만 무손실입니다. 전통적인 TIFF는 파일 당 4GB로 제한되어 있지만, PTGui는 파일이 커질 때마다 자동으로 BigTIFF 언어를 사용합니다. 이러한 대용량 파일은 BigTIFF를 지원하는 응용 프로그램에서만 읽을 수 있습니다. TIFF 형식은 투명도를 지원합니다.<br><br><b>Photoshop(.psd 및 .psb) :</b> TIFF와 마찬가지로 채널당 8 비트 및 16 비트 출력을 지원합니다.<optional product='pro'> (HDR의 경우 32 비트 부동 소수점)</optional> 투명도와 무손실 압축. 포토샵 형식의 주요 이점은 레이어 출력입니다. PTGui는 블렌드 파노라마 및 파노라마에 맞춰 변형된 소스 이미지가 포함된 단일 파일을 별도의 레이어에 출력할 수 있습니다. 이렇게하면 Photoshop에서 파노라마를 쉽게 보정할 수 있습니다. .psd 형식은 30000 픽셀로 너비와 높이로 제한된 클래식 포토샵 파일 형식입니다. 이전 버전과의 호환성을 위해 제공됩니다. 일반적으로 크기 제한이 없는 .psb를 사용해야합니다(Photoshop 자체는 너비나 높이가 300000 픽셀보다 큰 파일을 열 수 없음).<br><br><b>DNG :</b> 채널당 16비트의 선형 RAW 유사 이미지로 투명도를 지원하며, Lightroom, Camera Raw, Capture One 같은 RAW 편집기에서 추가로 현상하기 위한 형식입니다. RAW 또는 DNG 이미지로 스티칭한 파노라마에 적합합니다. 토닝 커브, 채도, 톤 매핑 및 노출 융합은 적용되지 않습니다.<br><br><b>QuickTime VR :</b> QTVR은 애플사의 퀵타임 .mov 비디오 형식으로 구형 파노라마를 대화형으로 재생할 수 있는 특별한 형식이었습니다. 수년 동안 웹 페이지에 파노라마를 삽입하기 위해 선택된 형식이었습니다. 퀵타임 플러그인은 모든 맥 및 윈도우용 아이튠즈(윈도우용 아이튠즈에 포함되어 있음)에 설치되었습니다. 불행히도 애플은 퀵타임에서 QTVR 지원을 완전히 제거했으며 퀵타임 브라우저 플러그인은 버려졌습니다. 따라서 QTVR은 이전 형식으로 간주되어야 합니다. 웹에서 파노라마를 게시하기 위한 현재의 대안은 HTML5입니다. PTGui는 @menubar.tools@ &#62; @menubar.tools.publishtowebsite@를 사용하여 스티칭된 파노라마를 HTML5 웹 페이지에 게시할 수 있습니다."
 		},
 		{
 			"id": "createpanoramatab.ldrfileformatsettings",
@@ -9482,7 +9482,7 @@
 			"id": "createpanoramatab.hdrfileformat",
 			"machinetranslated": true,
 			"helptext": "HDR 출력에 사용할 파일 형식입니다.",
-			"morehelptext": "<br><br>PTGui에 의해 생성된 HDR 파일은 장면의 광도의 전체 다이나믹 레인지를 지원할 수 있습니다. PTGui는 HDR 출력을 위해 다음 파일 형식을 지원합니다.<br><br><b>TIFF :</b> 32 비트 부동 소수점, 무손실 압축 및 투명도 지원 전통적인 TIFF는 파일 당 4GB로 제한되어 있지만, PTGui는 파일이 커질 때마다 자동으로 BigTIFF 언어를 사용합니다. 모든 TIFF 가능 응용 프로그램이 32 비트 부동 소수점 이미지 또는 BigTIFF 파일을 지원하는 것은 아닙니다.<br><br><b>Photoshop(.psd 및 .psb) :</b> 무손실 압축 및 투명도 지원 기능이있는 채널 별 32 비트 부동 소수점 TIFF와 같습니다. 포토샵 형식의 주요 이점은 레이어 출력입니다. PTGui는 블렌드 HDR 파노라마, 뒤틀린 HDR 소스 이미지 및 HDR 블렌드 플레인을 각각 별도의 레이어에 포함하는 단일 파일을 출력 할 수 있습니다. 이렇게하면 Photoshop에서 파노라마를 손쉽게 수정하고 HDR을 제거 할 수 있습니다. .psd는 4GB의 파일 크기와 30000 픽셀의 너비와 높이로 제한되기 때문에 일반적으로 .psb 형식을 사용해야합니다.<br><br><b>OpenEXR :</b> 이 형식은 원래 시각 효과 업계에서 Industrial Light and Magic(LucasFilm)이 개발했습니다. PTGui는 16 비트 '반 부동'및 32 비트 부동 소수점 이미지를 생성 할 수 있습니다. 투명성이 지원되며 여러 가지 무손실 및 손실 압축 알고리즘이 지원됩니다. 이것은 HDR 이미지의 업계 표준 형식입니다.<br><br><b>HDR Radiance :</b> Radiance 소프트웨어 제품군에서 HDR 지원을 위해 Greg Ward가 처음 생각했습니다. 픽셀은 공통 지수가있는 빨강 / 녹색 / 파랑 삼중 항으로 저장되므로 형식을 RGBE라고도합니다. 투명성은 지원되지 않습니다. 일반적인 지수 인코딩은 특정 포화 색상을 나타낼 수 없기 때문에 손실 압축 형식으로 간주해야합니다."
+			"morehelptext": "<br><br>PTGui에 의해 생성된 HDR 파일은 장면의 광도의 전체 다이나믹 레인지를 지원할 수 있습니다. PTGui는 HDR 출력을 위해 다음 파일 형식을 지원합니다.<br><br><b>TIFF :</b> 채널당 16비트 '반 부동' 또는 32비트 부동 소수점, 압축 및 투명도 지원. 전통적인 TIFF는 파일 당 4GB로 제한되어 있지만, PTGui는 파일이 커질 때마다 자동으로 BigTIFF 언어를 사용합니다. 모든 TIFF 가능 응용 프로그램이 32 비트 부동 소수점 이미지 또는 BigTIFF 파일을 지원하는 것은 아닙니다.<br><br><b>Photoshop(.psd 및 .psb) :</b> 채널당 32비트 부동 소수점, 압축 없음, 투명도 지원. 포토샵 형식의 주요 이점은 레이어 출력입니다. PTGui는 블렌드 HDR 파노라마, 뒤틀린 HDR 소스 이미지 및 HDR 블렌드 플레인을 각각 별도의 레이어에 포함하는 단일 파일을 출력 할 수 있습니다. 이렇게하면 Photoshop에서 파노라마를 손쉽게 수정하고 HDR을 제거 할 수 있습니다. .psd는 4GB의 파일 크기와 30000 픽셀의 너비와 높이로 제한되기 때문에 일반적으로 .psb 형식을 사용해야합니다.<br><br><b>OpenEXR :</b> 이 형식은 원래 시각 효과 업계에서 Industrial Light and Magic(LucasFilm)이 개발했습니다. PTGui는 16 비트 '반 부동'및 32 비트 부동 소수점 이미지를 생성 할 수 있습니다. 투명성이 지원되며 여러 가지 무손실 및 손실 압축 알고리즘이 지원됩니다. 이것은 HDR 이미지의 업계 표준 형식입니다.<br><br><b>HDR Radiance :</b> Radiance 소프트웨어 제품군에서 HDR 지원을 위해 Greg Ward가 처음 생각했습니다. 픽셀은 공통 지수가있는 빨강 / 녹색 / 파랑 삼중 항으로 저장되므로 형식을 RGBE라고도합니다. 투명성은 지원되지 않습니다. 일반적인 지수 인코딩은 특정 포화 색상을 나타낼 수 없기 때문에 손실 압축 형식으로 간주해야합니다.<br><br><b>DNG :</b> 채널당 16비트 '반 부동' 또는 32비트 부동 소수점, 투명도 지원. HDR DNG 파일을 지원하는 RAW 편집기를 위한 선형 RAW 유사 파일입니다."
 		},
 		{
 			"id": "createpanoramatab.hdrfileformatsettings",
@@ -9493,7 +9493,7 @@
 			"id": "createpanoramatab.outputfile",
 			"machinetranslated": true,
 			"helptext": "파노라마가 저장될 파일 이름입니다.",
-			"morehelptext": "<br><br>회색으로 표시되면 기본 파일 이름이 사용됩니다. 기본 파일 이름으로 다시 전환하려면 '@mainwindow.createpanoramatab.usedefault@'를 선택하십시오. <optional product='pro'>기본 파일 이름은 @mainwindow.tabs.projectsettings@ 탭 섹션 '@mainwindow.projectsettings.filenaming@'에서 구성 할 수 있습니다.</optional> 파일 이름의 확장명은 위에서 선택한 파일 형식에 따라 자동으로 업데이트됩니다.<br><br>상대 경로(또는 폴더 이름 없이 파일 이름)를 입력하면 현재 프로젝트 파일의 위치를 ​​기준으로 해석됩니다.<br><br>대화식으로 출력 파일 이름을 선택하려면 @browse@를 클릭하십시오.<br><br>여러 개의 출력 파일(예 : 합성 파노라마 및 개별 레이어)이 작성되면 파일 이름에 각기 다른 접미사가 추가됩니다."
+			"morehelptext": "<br><br>회색으로 표시되면 기본 파일 이름이 사용됩니다. 기본 파일 이름으로 다시 전환하려면 '@mainwindow.createpanoramatab.usedefault@'를 선택하십시오. <optional product='pro'>기본 파일 이름은 @mainwindow.tabs.projectsettings@ 탭 섹션 '@mainwindow.projectsettings.filenaming@'에서 구성 할 수 있습니다. </optional>파일 이름의 확장명은 위에서 선택한 파일 형식에 따라 자동으로 업데이트됩니다.<br><br>상대 경로(또는 폴더 이름 없이 파일 이름)를 입력하면 현재 프로젝트 파일의 위치를 기준으로 해석됩니다.<br><br>대화식으로 출력 파일 이름을 선택하려면 @browse@를 클릭하십시오.<br><br>여러 개의 출력 파일(예 : 합성 파노라마 및 개별 레이어)이 작성되면 파일 이름에 각기 다른 접미사가 추가됩니다."
 		},
 		{
 			"id": "createpanoramatab.outputfiledefault",
@@ -9509,7 +9509,7 @@
 			"id": "createpanoramatab.viewoutputfile",
 			"machinetranslated": true,
 			"helptext": "생성된 출력 파일을 엽니다.",
-			"morehelptext": "<br><br>PTGui는 미리보기에 사용할 응용 프로그램을 묻습니다. 미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.foldersandfileshtml@에서 구성 할 수 있습니다."
+			"morehelptext": "<br><br>PTGui는 미리보기에 사용할 응용 프로그램을 묻습니다. 미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.viewers@에서 구성 할 수 있습니다."
 		},
 		{
 			"id": "createpanoramatab.dragoutputfile",
@@ -9618,14 +9618,14 @@
 			"machinetranslated": true,
 			"label": "개별 이미지 편집",
 			"helptext": "이 모드를 사용하여 개별 이미지를 이동하거나 회전할 수 있습니다.",
-			"morehelptext": "<br><br>마우스 왼쪽 버튼으로 끌어서 이미지를 미리보기 영역에서 이동할 수 있습니다. 끄는 동안에 이미지의 @yaw@ 및 @pitch@ 각도가 변경됩니다.<br><br>마우스 오른쪽 버튼으로 끌어서 <optional platform='mac'>(또는 Ctrl + 드래그)</optional> 이미지를 회전시킬 수 있습니다. 이렇게 하면 이미지의 @roll@ 각도가 수정됩니다.<br><br>툴바의 왼쪽에있는 '@panoeditor.menubar.mouseover@'버튼은 이미지를 선택하는 방식을 활성 또는 비활성 합니다. 이 옵션은 이미지 위로 마우스를 가져 가면 이미지가 선택되게 해줍니다. 비활성한  경우에는 파노라마 위에있는 이미지 아이콘을 클릭하여 이미지를 선택할 수 있습니다."
+			"morehelptext": "<br><br>마우스 왼쪽 버튼으로 끌어서 이미지를 미리보기 영역에서 이동할 수 있습니다. 끄는 동안에 이미지의 @yaw@ 및 @pitch@ 각도가 변경됩니다.<br><br>마우스 오른쪽 버튼으로 끌어서 <optional platform='mac'>(또는 Ctrl + 드래그) </optional>이미지를 회전시킬 수 있습니다. 이렇게 하면 이미지의 @roll@ 각도가 수정됩니다.<br><br>툴바의 왼쪽에있는 '@panoeditor.menubar.mouseover@'버튼은 이미지를 선택하는 방식을 활성 또는 비활성 합니다. 이 옵션은 이미지 위로 마우스를 가져 가면 이미지가 선택되게 해줍니다. 비활성한  경우에는 파노라마 위에있는 이미지 아이콘을 클릭하여 이미지를 선택할 수 있습니다."
 		},
 		{
 			"id": "panoeditor.toolbar.editpano",
 			"machinetranslated": true,
 			"label": "파노라마 수정",
 			"helptext": "이 모드를 사용하여 파노라마 전체를 이동하거나 회전 할 수 있습니다.",
-			"morehelptext": "<br><br>마우스 왼쪽 버튼으로 끌어서 전체 파노라마를 이동시킵니다. 마우스 오른쪽 버튼으로 끌어서 <optional platform='mac'>(또는 Ctrl + 드래그)</optional> 마우스 포인트를 중심으로 전체 파노라마를 회전시킵니다.<br><br>PTGui는 모든 이미지의 @yaw@, @pitch@ 및 @roll@ 각도를 수정하여 편집할 수 있습니다."
+			"morehelptext": "<br><br>마우스 왼쪽 버튼으로 끌어서 전체 파노라마를 이동시킵니다. 마우스 오른쪽 버튼으로 끌어서 <optional platform='mac'>(또는 Ctrl + 드래그) </optional>마우스 포인트를 중심으로 전체 파노라마를 회전시킵니다.<br><br>PTGui는 모든 이미지의 @yaw@, @pitch@ 및 @roll@ 각도를 수정하여 편집할 수 있습니다."
 		},
 		{
 			"id": "panoeditor.toolbar.setcenter",
@@ -9679,14 +9679,14 @@
 			"machinetranslated": true,
 			"label": "상세 뷰어 표시",
 			"helptext": "상세 뷰어를 사용하여 파노라마를 확대 / 축소 할 수 있습니다.",
-			"morehelptext": "<br><br>파노라마 편집기의 미리보기 영역에 돋보기가 표시되어 상세 뷰어의 위치를 ​​나타냅니다. 이 아이콘을 이동하여 특정 위치에서 확대 / 축소 할 수 있습니다.<br><br>구형 파노라마의 경우 상세 뷰어는 왜곡이 수정된 뷰를 표시하기 때문에 파노라마의 천정 및 바닥을 검사하는 데 유용합니다."
+			"morehelptext": "<br><br>파노라마 편집기의 미리보기 영역에 돋보기가 표시되어 상세 뷰어의 위치를 나타냅니다. 이 아이콘을 이동하여 특정 위치에서 확대 / 축소 할 수 있습니다.<br><br>구형 파노라마의 경우 상세 뷰어는 왜곡이 수정된 뷰를 표시하기 때문에 파노라마의 천정 및 바닥을 검사하는 데 유용합니다."
 		},
 		{
 			"id": "panoeditor.toolbar.preview",
 			"machinetranslated": true,
 			"label": "외부 뷰어에서 열기",
 			"helptext": "파노라마 편집기의 미리보기 영역을 스크린 샷으로 캡쳐해서 외부 뷰어로 엽니다.",
-			"morehelptext": "<br><br>구형 파노라마를 PTGui 뷰어에서 대화식으로 미리 볼 때 유용합니다. 파노라마 편집기의 스크린 샷이 현재 표시된 크기로 나타납니다. PTGui는 이미지를 열어야하는 응용 프로그램을 묻습니다. 추가 응용 프로그램은 @optionspreferences@ | @options.foldersandfileshtml@에서 구성할 수 있습니다.<br><br>이 기능은 빠르고 낮은 해상도로 미리보기를 제공합니다. 더 높은 품질의 미리보기를 사용하려면 기본창의 @menubar.project.preview@ 탭을 사용하십시오."
+			"morehelptext": "<br><br>구형 파노라마를 PTGui 뷰어에서 대화식으로 미리 볼 때 유용합니다. 파노라마 편집기의 스크린 샷이 현재 표시된 크기로 나타납니다. PTGui는 이미지를 열어야하는 응용 프로그램을 묻습니다. 추가 응용 프로그램은 @optionspreferences@ | @options.viewers@에서 구성할 수 있습니다.<br><br>이 기능은 빠르고 낮은 해상도로 미리보기를 제공합니다. 더 높은 품질의 미리보기를 사용하려면 기본창의 @menubar.project.preview@ 탭을 사용하십시오."
 		},
 		{
 			"id": "panoeditor.toolbar.blended",
@@ -9908,7 +9908,7 @@
 		{
 			"id": "panoramapreviewsettingspanel.exposure",
 			"machinetranslated": true,
-			"helptext": "미리보기의 밝기를 높이거나 낮춥니다. @mainwindow.tabs.crop@ 탭의 이미지에 영향을 주며, <optional product='pro'>@mainwindow.tabs.mask@ 탭,</optional> @mainwindow.tabs.controlpoints@ 탭 및 상세보기용 뷰어에도 이 기능이 있습니다. 스티칭된 파노라마에는 영향을 주지않습니다.<br><br>슬라이더를 마우스 오른쪽 버튼으로 클릭하면 0으로 재설정할 수 있습니다."
+			"helptext": "미리보기의 밝기를 높이거나 낮춥니다. @mainwindow.tabs.crop@ 탭의 이미지에 영향을 주며,<optional product='pro'> @mainwindow.tabs.mask@ 탭,</optional> @mainwindow.tabs.controlpoints@ 탭 및 상세보기용 뷰어에도 이 기능이 있습니다. 스티칭된 파노라마에는 영향을 주지않습니다.<br><br>슬라이더를 마우스 오른쪽 버튼으로 클릭하면 0으로 재설정할 수 있습니다."
 		},
 		{
 			"id": "panoramapreviewsettingspanel.blendplane",
@@ -9918,7 +9918,7 @@
 		{
 			"id": "publishtoweb.sourcefiles",
 			"machinetranslated": true,
-			"helptext": "변환할 파노라마입니다. 여러 파노라마를 일괄적으로 처리할 수 ​​있습니다.",
+			"helptext": "변환할 파노라마입니다. 여러 파노라마를 일괄적으로 처리할 수 있습니다.",
 			"morehelptext": "<br><br>아래의 + 버튼을 클릭하거나 파일을 끌어다 목록에 떨어트려 파노라마를 추가하십시오. 자세한 내용은 <a href='helppage:publishtowebsite'>웹 사이트에 게시 사용을</a> 참조하십시오."
 		},
 		{
@@ -10056,7 +10056,7 @@
 		{
 			"id": "publishtowebsettings.webpage.customtemplate.filename",
 			"machinetranslated": true,
-			"helptext": "사용할 HTML 템플릿의 파일 이름<br> <b>@publishtowebsite.createtemplate@</b>버튼을 눌러 편집할 수있는 것을 작성하십시오.",
+			"helptext": "사용할 HTML 템플릿의 파일 이름<br> <b>@publishtowebsite.createtemplate@</b> 버튼을 눌러 편집할 수있는 것을 작성하십시오.",
 			"morehelptext": "<br><br>자세한 내용은 <a href='helppage:publishtowebsite'>웹 사이트에 게시 사용을</a> 참조하십시오."
 		},
 		{
@@ -10074,7 +10074,7 @@
 		{
 			"id": "converttocubic.sourcefiles",
 			"machinetranslated": true,
-			"helptext": "변환할 파노라마입니다. 여러 파노라마를 일괄적으로 처리할 수 ​​있습니다.",
+			"helptext": "변환할 파노라마입니다. 여러 파노라마를 일괄적으로 처리할 수 있습니다.",
 			"morehelptext": "<br><br>아래의 + 버튼을 클릭하거나 파일을 끌어다 목록에 떨어트려 파노라마를 추가하십시오. 자세한 내용은 <a href='helppage:converttocubic'>@menubar.tools.converttocubic@를</a> 참조하십시오 <a href='helppage:converttocubic'>.</a>"
 		},
 		{
@@ -10467,8 +10467,8 @@
 		{
 			"id": "lensdatabase.mappings",
 			"machinetranslated": true,
-			"helptext": "선택한 렌즈 데이터베이스 레코드에 대한 EXIF ​​연결.",
-			"morehelptext": "<br><br>렌즈 데이터베이스 레코드를 EXIF ​​데이터와 연결하여 특정 카메라 / 렌즈 조합의 이미지에 사용자 정의 설정을 자동으로 적용 할 수 있습니다. 참조 : <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용하기</a>"
+			"helptext": "선택한 렌즈 데이터베이스 레코드에 대한 EXIF 연결.",
+			"morehelptext": "<br><br>렌즈 데이터베이스 레코드를 EXIF 데이터와 연결하여 특정 카메라 / 렌즈 조합의 이미지에 사용자 정의 설정을 자동으로 적용 할 수 있습니다. 참조 : <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용하기</a>"
 		},
 		{
 			"id": "lensdatabase.mappings.add",
@@ -10525,7 +10525,7 @@
 		{
 			"id": "focallengthdialog.alwaysuse",
 			"machinetranslated": true,
-			"helptext": "이 렌즈 설정 및 이미지의 EXIF ​​데이터에 대한 렌즈 데이터베이스에 연결을 추가하십시오.",
+			"helptext": "이 렌즈 설정 및 이미지의 EXIF 데이터에 대한 렌즈 데이터베이스에 연결을 추가하십시오.",
 			"morehelptext": "<br><br>렌즈 데이터베이스에 연결을 설정하면 다음에 같은 렌즈 / 카메라의 이미지가로드 될 때 자동으로이 설정이로드됩니다. 자세한 내용 <a href='helppage:lensdatabase'>은 렌즈 데이터베이스 사용을</a> 참조하십시오."
 		},
 		{
@@ -10542,7 +10542,7 @@
 		{
 			"id": "sensorsizedialog.alwaysuse",
 			"machinetranslated": true,
-			"helptext": "주어진 센서 크기와 이미지의 EXIF ​​데이터에 대한 레코드를 카메라 데이터베이스에 추가하십시오.",
+			"helptext": "주어진 센서 크기와 이미지의 EXIF 데이터에 대한 레코드를 카메라 데이터베이스에 추가하십시오.",
 			"morehelptext": "<br><br>카메라 데이터베이스에 레코드를 추가하면 다음 번에 동일한 카메라의 이미지가로드 될 때이 설정이 자동으로로드됩니다. 자세한 내용 <a href='helppage:cameradatabase'>은 카메라 데이터베이스 사용을</a> 참조하십시오."
 		},
 		{
@@ -10601,8 +10601,8 @@
 		{
 			"id": "options.mousewheelaction",
 			"machinetranslated": true,
-			"helptext": "@mainwindow.tabs.controlpoints@ 탭에서 마우스 휠 동작을 제어합니다. <optional product='pro'>@mainwindow.tabs.mask@ 탭,</optional> @mainwindow.tabs.crop@ 탭 및 상세 뷰어",
-			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> 마우스 휠 사용 <optional platform='mac'>(또는 두 손가락 터치 패드 스 와이프)</optional> 모든 방향으로 이미지를 이동하는 방법<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> 마우스 휠 사용 <optional platform='mac'>(또는 두 손가락 터치 패드 스 와이프)</optional> 확대 또는 축소합니다.<br><br><optional platform='windows linux'>Ctrl 키</optional><optional platform='mac'>Cmd 키</optional>를 누르고 있으면 다른 동작을 수행합니다."
+			"helptext": "@mainwindow.tabs.controlpoints@ 탭에서 마우스 휠 동작을 제어합니다.<optional product='pro'> @mainwindow.tabs.mask@ 탭,</optional> @mainwindow.tabs.crop@ 탭 및 상세 뷰어",
+			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>:</b> 마우스 휠 사용<optional platform='mac'> (또는 두 손가락 터치 패드 스 와이프)</optional> 모든 방향으로 이미지를 이동하는 방법<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>:</b> 마우스 휠 사용<optional platform='mac'> (또는 두 손가락 터치 패드 스 와이프)</optional> 확대 또는 축소합니다.<br><br><optional platform='windows linux'>Ctrl 키</optional><optional platform='mac'>Cmd 키</optional>를 누르고 있으면 다른 동작을 수행합니다."
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -10740,7 +10740,7 @@
 			"id": "options.advanced.gpuacceleration.enabled",
 			"machinetranslated": true,
 			"helptext": "PTGui는 가능한 경우 이미지 처리에 그래픽 카드(GPU)를 사용합니다.",
-			"morehelptext": "<br><br>강력한 GPU를 사용하면 여러 번 스티칭 속도를 높일 수 있습니다. OpenCL 1.1을 지원하는 비디오 카드의 GPU를 스티칭할 때 사용하려면 최소 512MB 비디오 RAM이 필요합니다. 최소 2GB의 비디오 RAM을 권장합니다. AMD와 NVIDIA의 모든 최신 GPU가 지원됩니다. 통합 그래픽(CPU에 통합된 그래픽 프로세서)은 지원되지 않습니다; 일반적으로 이러한 그래픽 프로세서는 CPU에서 스티칭하는 것보다 느립니다."
+			"morehelptext": "<br><br>강력한 GPU를 사용하면 여러 번 스티칭 속도를 높일 수 있습니다. OpenCL 1.1을 지원하는 비디오 카드의 GPU를 스티칭할 때 사용하려면 최소 512MB 비디오 RAM이 필요합니다. 최소 2GB의 비디오 RAM을 권장합니다. AMD, NVIDIA, Intel 및 Apple의 최신 GPU가 지원되며, 통합 그래픽(CPU에 통합된 그래픽 프로세서)도 지원됩니다. 최신 그래픽 드라이버가 설치되어 있는지 확인하십시오."
 		},
 		{
 			"id": "options.advanced.gpuacceleration.enableforpreview",
@@ -10874,7 +10874,7 @@
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
 			"machinetranslated": true,
 			"helptext": "생성 된 파노라마에 대한 ICC 색상 프로파일을 선택하십시오.",
-			"morehelptext": "<br><br>디지털 이미지의 색상은 일반적으로 다른 양의 빨강, 녹색 및 파랑 색상을 결합하여 생성됩니다. 그러나 주어진 빨강, 녹색 및 파랑 값 조합은 실제 색상을 고유하게 설명하지는 않습니다. 실제 재생되는 색상은 디스플레이의 물리적 속성에 따라 다릅니다. 다시 말해, 디스플레이 장치마다 약간 다른 종류의 빨강, 녹색 및 파랑 기본 색상이 사용됩니다. 추가 정보가 없으면 이미지가 화면마다 다르게 보일 수 있습니다. 색상 프로파일을 포함하면 이미지의 픽셀 값이 실제 물리적 색상과 일치합니다. PTGui는 모든 색상을 선택한 색상 공간으로 변환하고 이미지 파일에 ICC 색상 프로파일을 포함시킵니다.<br><br>일반적인 색상 프로파일은 다음과 같습니다.<br><br><b>sRGB</b> : 이것은 사실상 디지털 이미지의 표준 색 공간입니다. 보정되지 않은 디스플레이와 색상 관리되지 않은 응용 프로그램에서는 이미지가 합리적으로 보입니다. 파노라마가 인터넷에 게시되는 경우 sRGB를 사용하는 것이 좋습니다. 반면에 sRGB는 비교적 좁은 색 공간입니다. 종이에 인쇄 할 수있는 특정 색상은 sRGB 색상 공간에 포함되지 않습니다.<br><br><b>Adobe RGB (1998)</b> :이 색 공간은 sRGB보다 넓은 색 영역을 가지며 용지에 인쇄 할 수있는 거의 모든 색을 포함합니다. 파노라마를 인쇄하려는 경우이 방법을 사용하는 것이 좋습니다.<br><br><b>ProPhoto RGB</b> 및 <b>Wide Gamut RGB</b> :이 색상 공간은 사람이 인식 할 수있는 거의 모든 색상을 포함하는 매우 넓은 범위를 가지고 있습니다. 그러나 sRGB보다 훨씬 넓은 색상 범위를 다루기 때문에 결과 이미지를 색상 관리 응용 프로그램에서보아야합니다. 그렇지 않으면 색상이 매우 흐릿하게 보입니다.<br><br>넓은 색 영역은 일반적으로 16 비트 출력과 함께 사용해야합니다. 8 비트 해상도로는 사용 가능한 모든 색상을 처리하기에 충분하지 않으며 부드러운 색상 그라디언트는 '포스터 화 된'모양을 가질 수 있습니다. 따라서 JPEG는 8 비트로 제한되므로 적합한 형식이 아닙니다.<br><br>소스 이미지의 색 공간보다 넓은 색 공간으로 출력하면 아무런 이점이 없습니다. sRGB 이미지를 넓은 색 영역으로 변환해도 이미지가 향상되지 않습니다. 따라서 PTGui는 소스 이미지와 동일한 색상 프로파일을 사용하는 옵션을 제공합니다. 파노라마의 모든 이미지의 색상 프로파일이 동일한 경우 기본적으로 수행됩니다.<br><br>RAW 이미지의 경우 색상 공간을 명시 적으로 선택해야합니다. 이 색 공간은 원시 변환 중에 사용됩니다."
+			"morehelptext": "<br><br>디지털 이미지의 색상은 일반적으로 다른 양의 빨강, 녹색 및 파랑 색상을 결합하여 생성됩니다. 그러나 주어진 빨강, 녹색 및 파랑 값 조합은 실제 색상을 고유하게 설명하지는 않습니다. 실제 재생되는 색상은 디스플레이의 물리적 속성에 따라 다릅니다. 다시 말해, 디스플레이 장치마다 약간 다른 종류의 빨강, 녹색 및 파랑 기본 색상이 사용됩니다. 추가 정보가 없으면 이미지가 화면마다 다르게 보일 수 있습니다. 색상 프로파일을 포함하면 이미지의 픽셀 값이 실제 물리적 색상과 일치합니다. PTGui는 모든 색상을 선택한 색상 공간으로 변환하고 이미지 파일에 ICC 색상 프로파일을 포함시킵니다.<br><br>일반적인 색상 프로파일은 다음과 같습니다.<br><br><b>sRGB</b> : 이것은 사실상 디지털 이미지의 표준 색 공간입니다. 보정되지 않은 디스플레이와 색상 관리되지 않은 응용 프로그램에서는 이미지가 합리적으로 보입니다. 파노라마가 인터넷에 게시되는 경우 sRGB를 사용하는 것이 좋습니다. 반면에 sRGB는 비교적 좁은 색 공간입니다. 종이에 인쇄 할 수있는 특정 색상은 sRGB 색상 공간에 포함되지 않습니다.<br><br><b>Adobe RGB (1998)</b> :이 색 공간은 sRGB보다 넓은 색 영역을 가지며 용지에 인쇄 할 수있는 거의 모든 색을 포함합니다. 파노라마를 인쇄하려는 경우이 방법을 사용하는 것이 좋습니다.<br><br><b>ProPhoto RGB</b> 및 <b>Wide Gamut RGB</b> :이 색상 공간은 사람이 인식 할 수있는 거의 모든 색상을 포함하는 매우 넓은 범위를 가지고 있습니다. 그러나 sRGB보다 훨씬 넓은 색상 범위를 다루기 때문에 결과 이미지를 색상 관리 응용 프로그램에서보아야합니다. 그렇지 않으면 색상이 매우 흐릿하게 보입니다.<br><br>넓은 색 영역은 일반적으로 16 비트 출력과 함께 사용해야합니다. 8 비트 해상도로는 사용 가능한 모든 색상을 처리하기에 충분하지 않으며 부드러운 색상 그라디언트는 '포스터 화 된'모양을 가질 수 있습니다. 따라서 JPEG는 8 비트로 제한되므로 적합한 형식이 아닙니다.<br><br>소스 이미지의 색 공간보다 넓은 색 공간으로 출력하면 아무런 이점이 없습니다. sRGB 이미지를 넓은 색 영역으로 변환해도 이미지가 향상되지 않습니다. '@options.automatic@'(기본값)을 선택하면 PTGui는 sRGB, Adobe RGB (1998), ProPhoto RGB 중 모든 소스 이미지의 색상 프로파일을 포함하는 가장 작은 색 공간을 사용합니다. RAW 이미지는 Adobe RGB (1998)로 간주되므로 RAW 이미지가 있는 프로젝트는 Adobe RGB (1998)가 됩니다."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
@@ -10892,7 +10892,7 @@
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
 			"machinetranslated": true,
 			"helptext": "브라켓 노출을 결합하는 방법을 구성합니다.",
-			"morehelptext": "브라켓 노출 (HDR의 경우)은 단일 이미지로 결합됩니다. PTGui는 두 가지 방법으로이를 수행 할 수 있습니다.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@ : 브라케팅</b> 노출은 먼저 진정한 높은 다이내믹 레인지 이미지로 결합됩니다. 이 HDR 이미지는 가장 어두운 이미지에서 가장 밝은 이미지까지 모든 소스 이미지의 전체 동적 범위를 포괄합니다. 그런 다음 일반적으로 톤 매핑을 사용하여이를 표시하거나 인쇄하기에 적합한 낮은 동적 범위 이미지로 변환합니다.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@ :</b> 브라케팅 노출은 톤 매핑 된 낮은 동적 범위 이미지로 직접 결합됩니다. 이것은 톤 매핑을위한 높은 다이내믹 레인지 이미지를 생성하는 단계를 우회합니다.<br><br>톤 매핑 및 노출 퓨전 설정은 파노라마 편집기의 사이드 바에서 조정할 수 있습니다."
+			"morehelptext": "브라켓 노출 (HDR의 경우)은 단일 이미지로 결합됩니다. PTGui는 두 가지 방법으로이를 수행 할 수 있습니다.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@ :</b> 브라케팅 노출은 먼저 진정한 높은 다이내믹 레인지 이미지로 결합됩니다. 이 HDR 이미지는 가장 어두운 이미지에서 가장 밝은 이미지까지 모든 소스 이미지의 전체 동적 범위를 포괄합니다. 그런 다음 일반적으로 톤 매핑을 사용하여이를 표시하거나 인쇄하기에 적합한 낮은 동적 범위 이미지로 변환합니다.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@ :</b> 브라케팅 노출은 톤 매핑 된 낮은 동적 범위 이미지로 직접 결합됩니다. 이것은 톤 매핑을위한 높은 다이내믹 레인지 이미지를 생성하는 단계를 우회합니다.<br><br>톤 매핑 및 노출 퓨전 설정은 파노라마 편집기의 사이드 바에서 조정할 수 있습니다."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
@@ -11095,7 +11095,7 @@
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
 			"machinetranslated": true,
 			"helptext": "이음새를 가려진 부분에서 멀리 떨어 뜨립니다.",
-			"morehelptext": "<br><br>활성화하면 이음새가 빨간색 또는 녹색 마스크 영역에서 멀리 떨어진 곳에 라우팅됩니다. 비활성화하면 마스크가 근처에 배치 되더라도 이음새가 겹침 영역의 중앙에 가깝게 유지됩니다.<br><br>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@ 블렌더 및 @panoramaeditor.sidebar.blendsettings.seamfinding@가 비활성화 된 경우에만 사용할 수 있습니다."
+			"morehelptext": "<br><br>활성화하면 이음새가 빨간색 또는 녹색 마스크 영역에서 멀리 떨어진 곳에 라우팅됩니다. 비활성화하면 마스크가 근처에 배치 되더라도 이음새가 겹침 영역의 중앙에 가깝게 유지됩니다.<br><br>@panoramaeditor.sidebar.blendsettings.seamfinding@가 비활성화된 경우에만 사용할 수 있으며, @panoramaeditor.sidebar.blendsettings.blender.multiband@ 블렌더에서는 사용할 수 없습니다."
 		},
 		{
 			"id": "options.monitorcolorprofile",
@@ -11186,7 +11186,7 @@
 			"id": "detailviewer.sidebar.patch.format",
 			"machinetranslated": true,
 			"helptext": "이미지에 사용할 파일 형식입니다.",
-			"morehelptext": "<br><br>이미지는 JPEG, TIFF 또는 JPEG2000 형식으로 저장할 수 있습니다.<br><br>최고의 이미지 품질을 위해서는 <b>TIFF가</b> 권장되지만 파일 크기가 매우 커질 수 있습니다. 소스 이미지가 채널당 8비트로 제한되고 노출이 동일한 경우 8비트 TIFF를 사용할 수 있습니다. 그렇지 않으면 전체 동적 범위를 보존하기 위해 16비트 TIFF를 사용해야 합니다.<br><br><b>JPEG는</b> 픽셀당 8비트로 제한되어 있으며 투명도를 지원하지 않지만 패치 이미지의 파일 크기는 훨씬 작아집니다.<br><br><b>JPEG2000은</b> 투명도와 채널당 8비트 및 16비트를 모두 지원합니다. 손실 압축으로 인해 파일 크기가 TIFF보다 훨씬 작습니다."
+			"morehelptext": "<br><br>이미지는 JPEG, TIFF<optional product='pro'>, OpenEXR</optional> 또는 JPEG2000 형식으로 저장할 수 있습니다.<br><br>최고의 이미지 품질을 위해서는 <b>TIFF가</b> 권장되지만 파일 크기가 매우 커질 수 있습니다. 소스 이미지가 채널당 8비트로 제한되고 노출이 동일한 경우 8비트 TIFF를 사용할 수 있습니다. 그렇지 않으면 전체 동적 범위를 보존하기 위해 16비트 TIFF를 사용해야 합니다.<br><br><b>JPEG는</b> 채널당 8비트로 제한되어 있으며 투명도를 지원하지 않지만 패치 이미지의 파일 크기는 훨씬 작아집니다.<br><br><b>JPEG2000은</b> 투명도와 채널당 8비트 및 16비트를 모두 지원합니다. 손실 압축으로 인해 파일 크기가 TIFF보다 훨씬 작습니다.<optional product='pro'><br><br><b>OpenEXR은</b> 이미지를 부동 소수점 HDR 데이터로 저장하여 파노라마의 전체 동적 범위를 보존합니다. 투명도를 지원합니다.</optional>"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
@@ -11277,7 +11277,7 @@
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance",
 			"machinetranslated": true,
 			"helptext": "파노라마의 화이트 밸런스를 조정합니다.",
-			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@:</b> 선택하면 평균 소스 이미지의 화이트 밸런스로 파노라마가 생성됩니다. 모든 이미지의 화이트 밸런스가 동일한 경우 화이트 밸런스 변환이 수행되지 않습니다.<br><br>@panoramaeditor.sidebar.postprocess.whitebalance.auto@를 선택하지 않은 경우 원하는 파노라마 색온도(켈빈 단위)를 선택할 수 있습니다. 화이트 밸런스는 원래 색온도에서 선택한 색온도로 조정됩니다. 각 소스 이미지의 원래 색온도는 @mainwindow.tabs.imageparameters@ 탭의 '@mainwindow.imageparameters.whitebalance@' 열에서 구성됩니다. 소스 이미지의 색온도를 알 수 없는 경우 5000K로 가정됩니다."
+			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@:</b> 선택하면 평균 소스 이미지의 화이트 밸런스로 파노라마가 생성됩니다. 모든 이미지의 화이트 밸런스가 동일한 경우 화이트 밸런스 변환이 수행되지 않습니다.<br><br>@panoramaeditor.sidebar.postprocess.whitebalance.auto@를 선택하지 않은 경우 원하는 파노라마 색온도(켈빈 단위)를 선택할 수 있습니다. 화이트 밸런스는 원래 색온도에서 선택한 색온도로 조정됩니다. 각 소스 이미지의 원래 색온도와 틴트는 @mainwindow.tabs.imageparameters@ 탭의 '@mainwindow.imageparameters.whitepoint.temperature@' 및 '@mainwindow.imageparameters.whitepoint.tint@' 열에서 구성됩니다. 소스 이미지의 색온도를 알 수 없는 경우 5000K로 가정됩니다."
 		},
 		{
 			"id": "preprocesstab.noisereduction.chromaamount",
@@ -11292,7 +11292,7 @@
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
 			"machinetranslated": true,
-			"helptext": "ZIP 압축에 사용할 압축 수준입니다. 0(낮은 압축 및 높은 이미지 품질)과 9(높은 압축 및 낮은 품질) 사이입니다."
+			"helptext": "ZIP 압축에 사용할 압축 수준입니다. 0(가장 빠름, 가장 큰 파일)과 9(가장 느림, 가장 작은 파일) 사이입니다. ZIP 압축은 무손실이므로 압축 수준은 이미지 품질에 영향을 주지 않습니다."
 		},
 		{
 			"id": "preprocesstab.careduction",
@@ -11371,7 +11371,7 @@
 		{
 			"id": "batchstitcher",
 			"machinetranslated": true,
-			"helptext": "<b>@batchstitcher@</b><br><br>큰 파노라마를 스티칭하는 데는 상당한 시간이 걸릴 수 있습니다. 배치 스티쳐를 사용하면 여러 프로젝트를 준비하고 일괄 처리할 수 ​​있습니다. 프로젝트를 배치 스티쳐에 대기시키려면  @mainwindow.tabs.createpanorama@ 탭의 '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' 버튼을 사용하거나 @menubar.project@ 메뉴의 '@menubar.project.sendtemporarycopytobatchstitcher@' 메뉴를 사용합니다. @menubar.tools@ &#62; @batchstitcher@를 클릭하여 배치 스티쳐를 시작하고 프로젝트를 수동으로 대기열에 추가할 수도 있습니다.<br><br><b>배치 스티쳐 사용</b><br><br>배치 스티쳐의 주요 부분(도구 모음 바로 아래)은 작업 대기열입니다. 여기에는 처리할 작업과 완료된 작업이 나열됩니다. 성공적으로 완료된 작업은 오른쪽에 녹색 확인 표시가 표시됩니다. 오류로 중단된 모든 작업은 빨간색 느낌표로 표시됩니다. 오류 메시지는 하단의 로그 창에 표시됩니다. 작업이 현재 처리 중이면 진행률 막대가 표시됩니다.<br><br>작업 파일은 @menubar.file@ &#62; @batchstitcher.menubar.addprojects@ 메뉴를 사용하거나 도구 모음 아이콘의 @batchstitcher.menubar.addprojects@ 버튼을 사용 또는 .pts 파일을 배치 스티칭 창으로 끌어서 추가할 수 있습니다. 메인 창의 파노라마 만들기 탭에서 '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' 버튼을 사용하여 작업을 추가할 수도 있습니다. 하나 이상의 프로젝트는 마우스로 드래그하여 선택할 수 있습니다. 선택한 프로젝트는 Del 키를 사용하여 제거할 수 있습니다. 행 헤더(왼쪽)를 위 또는 아래로 끌어서 프로젝트 목록을 다시 정렬할 수 있습니다.<br><br>마우스 오른쪽 버튼으로 클릭 <optional platform='mac'>(또는 Ctrl + 클릭)</optional> 컨텍스트 메뉴에 대한 목록에서. '@batchstitcher.contextmenu.markasdone@'및 '@batchstitcher.contextmenu.markasnotdone@'를 사용하여 프로젝트 상태를 변경합니다. 프로젝트가 '@batchstitcher.contextmenu.deletewhendone@'로 표시된 경우 해당 프로젝트 파일(.pts)은 완료시 삭제됩니다(물론 생성된 파노라마는 유지됩니다). 이것은 @menubar.project@ &#62; @menubar.project.sendtemporarycopytobatchstitcher@에서 사용됩니다.<br><br>배치 스티쳐는 @batchstitcher.menubar.process@ 메뉴 또는 도구 모음의 아이콘을 사용하여 시작하고 중지할 수 있습니다. 작업 목록을 두 번 클릭하거나 Enter 키를 눌러 새 PTGui 창에서 프로젝트를 엽니다. <optional product='pro'><br><br><b>배치 스티쳐 프로젝트 설정</b><br><br>배치 스티쳐는 파노라마를 스티칭 할 수 있을 뿐만 아니라 컨트롤 포인트를 생성하고 이미지도 정렬할 수 있습니다. 이 동작은 프로젝트의 @mainwindow.tabs.projectsettings@ 탭에 있는 @mainwindow.projectsettings.batchstitcheractions@ 섹션의 설정에 의해 제어됩니다. <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> 항목을 선택하면 배치 스티쳐는 컨트롤 포인트를 생성하고 파노라마를 설정합니다. <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> 항목을 선택하면 배치 스티쳐가 파노라마를 스티칭합니다.</optional><br><br><b>배치 목록</b><br><br>배치 목록에는 각 작업의 완료 / 완료되지 않음 상태로 처리되는 작업 목록이 저장됩니다. 배치 목록을 사용하면 배치 스티쳐를 닫고 중단한 부분부터 계속할 수 있습니다. 배치 스티쳐는 부분적으로 완료된 작업을 재개할 수 없으며(전체 작업을 다시 시작해야 함) 배치 목록의 어떤 프로젝트가 이미 완료되었고 완료되지 않았는지를 기억합니다.<br><br>배치 스티쳐에 하나 이상의 작업을 불러온 후 @menubar.file@ &#62; @batchstitcher.menubar.savebatchlistas@ 메뉴를 선택하여 배치 목록을 저장하십시오. 기존 배치 목록은 파일 &#62; @batchstitcher.menubar.openbatchlist@... 또는 파일 &#62; @batchstitcher.menubar.recentbatchlists@ 메뉴를 사용하여 열 수 있습니다. <optional product='pro'>배치 빌더 도구(아래 참조)는 배치 스티쳐에 불러 올 수 있는 배치 목록을 작성합니다.</optional><br><br>언제든지 배치 목록을 하나만 활성화할 수 있습니다. 배치 목록이 활성화되어 있고 파일 &#62; '@batchstitcher.menubar.autosavebatchlist@'이 선택되 있으면 프로젝트 목록(예 : 프로젝트가 완료되거나 프로젝트가 목록에 추가된 경우)에 대한 변경 사항이 즉시 배치 목록에 저장됩니다. 배치 목록이 매우 큰 경우(수천 개의 프로젝트 이상) 배치할 때마다 배치 목록을 저장하는 데 상당한 시간이 걸립니다. 이 경우 '@batchstitcher.menubar.autosavebatchlist@' 메뉴를 비활성화하고 '@batchstitcher.menubar.savebatchlist@' 메뉴를 수동으로 수행하여 수정된 배치 목록을 매번 디스크에 기록하는 것이 좋습니다.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>배치 빌더</b><br><br>배치 스티쳐와 배치 빌더의 결합으로 PTGui Pro는 수백 개의 파노라마를 거의 자동으로 빠르게 정렬하고 스티칭할 수있는 강력한 도구입니다. 더 자세한 정보는 @menubar.tools@ &#62; @batchbuilder@에서 @help@ 버튼을 누르십시오.</optional>"
+			"helptext": "<b>@batchstitcher@</b><br><br>큰 파노라마를 스티칭하는 데는 상당한 시간이 걸릴 수 있습니다. 배치 스티쳐를 사용하면 여러 프로젝트를 준비하고 일괄 처리할 수 있습니다. 프로젝트를 배치 스티쳐에 대기시키려면  @mainwindow.tabs.createpanorama@ 탭의 '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' 버튼을 사용하거나 @menubar.project@ 메뉴의 '@menubar.project.sendtemporarycopytobatchstitcher@' 메뉴를 사용합니다. @menubar.tools@ &#62; @batchstitcher@를 클릭하여 배치 스티쳐를 시작하고 프로젝트를 수동으로 대기열에 추가할 수도 있습니다.<br><br><b>배치 스티쳐 사용</b><br><br>배치 스티쳐의 주요 부분(도구 모음 바로 아래)은 작업 대기열입니다. 여기에는 처리할 작업과 완료된 작업이 나열됩니다. 성공적으로 완료된 작업은 오른쪽에 녹색 확인 표시가 표시됩니다. 오류로 중단된 모든 작업은 빨간색 느낌표로 표시됩니다. 오류 메시지는 하단의 로그 창에 표시됩니다. 작업이 현재 처리 중이면 진행률 막대가 표시됩니다.<br><br>작업 파일은 @menubar.file@ &#62; @batchstitcher.menubar.addprojects@ 메뉴를 사용하거나 도구 모음 아이콘의 @batchstitcher.menubar.addprojects@ 버튼을 사용 또는 .pts 파일을 배치 스티칭 창으로 끌어서 추가할 수 있습니다. 메인 창의 파노라마 만들기 탭에서 '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@' 버튼을 사용하여 작업을 추가할 수도 있습니다. 하나 이상의 프로젝트는 마우스로 드래그하여 선택할 수 있습니다. 선택한 프로젝트는 Del 키를 사용하여 제거할 수 있습니다. 행 헤더(왼쪽)를 위 또는 아래로 끌어서 프로젝트 목록을 다시 정렬할 수 있습니다.<br><br>마우스 오른쪽 버튼으로 클릭<optional platform='mac'> (또는 Ctrl + 클릭)</optional> 컨텍스트 메뉴에 대한 목록에서. '@batchstitcher.contextmenu.markasdone@'및 '@batchstitcher.contextmenu.markasnotdone@'를 사용하여 프로젝트 상태를 변경합니다. 프로젝트가 '@batchstitcher.contextmenu.deletewhendone@'로 표시된 경우 해당 프로젝트 파일(.pts)은 완료시 삭제됩니다(물론 생성된 파노라마는 유지됩니다). 이것은 @menubar.project@ &#62; @menubar.project.sendtemporarycopytobatchstitcher@에서 사용됩니다.<br><br>배치 스티쳐는 @batchstitcher.menubar.process@ 메뉴 또는 도구 모음의 아이콘을 사용하여 시작하고 중지할 수 있습니다. 작업 목록을 두 번 클릭하거나 Enter 키를 눌러 새 PTGui 창에서 프로젝트를 엽니다. <optional product='pro'><br><br><b>배치 스티쳐 프로젝트 설정</b><br><br>배치 스티쳐는 파노라마를 스티칭 할 수 있을 뿐만 아니라 컨트롤 포인트를 생성하고 이미지도 정렬할 수 있습니다. 이 동작은 프로젝트의 @mainwindow.tabs.projectsettings@ 탭에 있는 @mainwindow.projectsettings.batchstitcheractions@ 섹션의 설정에 의해 제어됩니다. <b>@mainwindow.projectsettings.batchstitcheractions.align@</b> 항목을 선택하면 배치 스티쳐는 컨트롤 포인트를 생성하고 파노라마를 설정합니다. <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> 항목을 선택하면 배치 스티쳐가 파노라마를 스티칭합니다.</optional><br><br><b>배치 목록</b><br><br>배치 목록에는 각 작업의 완료 / 완료되지 않음 상태로 처리되는 작업 목록이 저장됩니다. 배치 목록을 사용하면 배치 스티쳐를 닫고 중단한 부분부터 계속할 수 있습니다. 배치 스티쳐는 부분적으로 완료된 작업을 재개할 수 없으며(전체 작업을 다시 시작해야 함) 배치 목록의 어떤 프로젝트가 이미 완료되었고 완료되지 않았는지를 기억합니다.<br><br>배치 스티쳐에 하나 이상의 작업을 불러온 후 @menubar.file@ &#62; @batchstitcher.menubar.savebatchlistas@ 메뉴를 선택하여 배치 목록을 저장하십시오. 기존 배치 목록은 파일 &#62; @batchstitcher.menubar.openbatchlist@... 또는 파일 &#62; @batchstitcher.menubar.recentbatchlists@ 메뉴를 사용하여 열 수 있습니다. <optional product='pro'>배치 빌더 도구(아래 참조)는 배치 스티쳐에 불러 올 수 있는 배치 목록을 작성합니다.</optional><br><br>언제든지 배치 목록을 하나만 활성화할 수 있습니다. 배치 목록이 활성화되어 있고 파일 &#62; '@batchstitcher.menubar.autosavebatchlist@'이 선택되 있으면 프로젝트 목록(예 : 프로젝트가 완료되거나 프로젝트가 목록에 추가된 경우)에 대한 변경 사항이 즉시 배치 목록에 저장됩니다. 배치 목록이 매우 큰 경우(수천 개의 프로젝트 이상) 배치할 때마다 배치 목록을 저장하는 데 상당한 시간이 걸립니다. 이 경우 '@batchstitcher.menubar.autosavebatchlist@' 메뉴를 비활성화하고 '@batchstitcher.menubar.savebatchlist@' 메뉴를 수동으로 수행하여 수정된 배치 목록을 매번 디스크에 기록하는 것이 좋습니다.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>배치 빌더</b><br><br>배치 스티쳐와 배치 빌더의 결합으로 PTGui Pro는 수백 개의 파노라마를 거의 자동으로 빠르게 정렬하고 스티칭할 수있는 강력한 도구입니다. 더 자세한 정보는 @menubar.tools@ &#62; @batchbuilder@에서 @help@ 버튼을 누르십시오.</optional>"
 		},
 		{
 			"id": "aligntogrid",
@@ -11381,7 +11381,7 @@
 		{
 			"id": "batchbuilder",
 			"machinetranslated": true,
-			"helptext": "<b>@batchbuilder@</b><br><br>배치 스티쳐와 함께 배치 빌더는 많은 파노라마를 일괄적으로 스티칭하는 도구입니다. 일반적으로 배치 빌더는 소스 이미지가 포함된 하나 이상의 폴더와 옵션으로 템플릿 프로젝트를 제공합니다. 소스 이미지 폴더를 분석하여 파노라마를 구성하는 이미지 그룹을 찾습니다. 각 이미지 그룹에 대해 프로젝트 파일이 생성됩니다. 그런 다음 생성된 프로젝트 파일을 배치 스티쳐로 전송하여 처리할 수 있습니다.<br><br><b>용법</b><br><br>파노라마용 소스 이미지가 있는 폴더를 스캔하려면 <b>@batchbuilder.detectpanoramas@</b>을 누릅니다. 그러면 배치 빌더는 프로젝트 목록을 제안합니다. 여기서 실제로 프로젝트 파일을 생성하지는 않습니다. 이미지 그룹도 ​​수정할 수 있습니다. 검은 십자 버튼을 눌러 프로젝트에서 이미지를 제거할 수 있습니다. 가위 아이콘을 눌러 프로젝트를 두 개의 개별 프로젝트로 분리할 수 있습니다. 하나 이상의 프로젝트를 선택하고 마우스 오른쪽 버튼을 클릭하십시오. <optional platform='mac'>(또는 Ctrl + 클릭)</optional> 추가 옵션이 있는 컨텍스트 메뉴의 경우 : 선택한 프로젝트를 단일 프로젝트로 결합하거나 목록에서 제거할 수 있습니다. 또한 이미지 파일을 프로젝트에 수동으로 추가할 수 있습니다.<br><br>각 프로젝트의 이미지가 올바르게 설정되면 사용할 템플릿을 선택하고 <b>@batchbuilder.generateprojects@을</b> 누릅니다. 이렇게하면 각 이미지 그룹에 하나씩 PTGui 프로젝트 파일이 만들어지며 작업을 위해 배치 스티쳐로 전송됩니다.<br><br><b>템플릿</b><br><br>일반적으로 배치 빌더는 템플릿과 함께 사용됩니다. 템플릿은 출력 크기, 파일 형식 및 프로젝트 파일과 스티칭된 파노라마를 저장할 위치 등을 구성합니다. 템플릿은 기본 렌즈 설정보다 우선 적용되거나 파노라마에서 소스 이미지의 정확한 위치를 구성 할 수도 있습니다.<br><br>템플릿을 만들려면 새로운 PTGui Pro 프로젝트를 만들고 원하는 특성 계수를 설정한 다음 @menubar.file@ &#62; @menubar.file.saveastemplate@을 선택하십시오.<br>배치 빌더와 함께 사용할 템플릿을 생성하기위한 몇 가지 지침 :<br><br>• @mainwindow.tabs.createpanorama@ 탭에 출력 파일 이름을 입력하지 마십시오. 대신 출력 파일 이름으로 '@mainwindow.createpanoramatab.usedefault@'을 선택하고 @mainwindow.tabs.projectsettings@탭의 @mainwindow.projectsettings.filenaming@ 섹션에 원하는 출력 파일 이름을 설정하십시오. 그렇지 않으면 생성된 모든 프로젝트가 동일한 파노라마 파일에 기록됩니다.<br><br>• @mainwindow.tabs.projectsettings@탭의 @mainwindow.projectsettings.filenaming@ 섹션에서 '@panorama@ : @mainwindow.projectsettings.filenaming.saveas@ : @mainwindow.projectsettings.filenaming.sameasprojectname@'을 선택하십시오. 배치 빌더는 이름에(1),(2) 등을 선택적으로 추가하여 프로젝트 이름이 고유한지 확인합니다. 고유한 프로젝트 파일 이름을 생성하므로 스티칭된 파노라마에 고유한 파일 이름이 적용됩니다.<br><br>• 대체로 동일한 파노라마 렌즈를 사용하여 모든 파노라마 사진을 촬영합니다. 그렇다면 PTGui Pro가 EXIF ​​데이터를 기반으로 자동 렌즈 설정을 선택하는 대신 미리 정의된 렌즈 설정을 사용하는 것이 바람직할 수 있습니다. 이는 @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchbuilder@ &#62; '@mainwindow.projectsettings.batchbuilder.useexifshort@'의 선택을 해제하여 수행할 수 있습니다.<br><br>• 원형 어안 렌즈 이미지는 주변 검은 영역을 잘라야하지만 각 카메라 및 렌즈마다 잘라내는 원의 크기가 다를 수 있습니다. 자르기 동그라미를 미리 정의하려면,<br>- 템플릿 프로젝트에서 원본 이미지 중 하나를 불러옵니다(프로젝트에서 자르기를 조정하려면 하나 이상의 이미지가 있어야합니다)<br>- @mainwindow.tabs.crop@ 탭에서 자르기 동그라미 조정<br>- 프로젝트에서 소스 이미지를 다시 제거하십시오. 자르기 설정은 이미지가 제거 되더라도 유지됩니다.<br>- @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchbuilder@ &#62; '@mainwindow.projectsettings.batchbuilder.useexifshort@'의 선택을 해제하십시오(그렇지 않으면 자르기 설정이 EXIF ​​데이터를 기반으로 무시됩니다)<br><br>• 사전 정의된 투영법과 화각을 사용하여 파노라마를 출력하려면 @mainwindow.tabs.projectsettings@ 탭에서 '@mainwindow.projectsettings.alignimagesbehavior.fit@'및 '@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@'의 선택을 해제하십시오. 파노라마 편집기에서 원하는 투영 및 화각로 만드십시오.<br><br>• 특정 픽셀 크기의 파노라마를 출력하려면 : @mainwindow.tabs.createpanorama@ 탭으로 이동하여 '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'을 선택하십시오. 그렇지 않으면 PTGui가 최적화된 렌즈 특성 계수의 작은 변화로 인해 각 파노라마마다 다를 수 있는 최적의 크기를 선택합니다.<br><br>• @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchstitcheractions@ &#62; @mainwindow.projectsettings.batchstitcheractions.align@의 적절한 값을 선택하십시오. 자세한 정보는 해당 툴팁을 참조하십시오.<br><br>• 실제로 생성하기 전에 생성된 프로젝트를 검사하려면 @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchstitcheractions@ &#62; '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'의 선택을 해제하십시오. 이렇게 하면 배치 스티쳐는 컨트롤 포인트만 생성하고 파노라마를 설정한 후 수정된 프로젝트를 저장합니다. 프로젝트를 검사하고 조정한 후에 최종 스티칭을 위해 배치 스티쳐로 다시 보내십시오.<br><br>템플릿이 설정되면 @menubar.file@ &#62; @menubar.file.saveastemplate@을 선택하여 저장하십시오. 그러면 배치 빌더의 '@batchbuilder.usetemplate@'목록에 나타납니다.<br><br>참조 : <a href='helppage:workingwithtemplates'>템플릿 작업</a><br><br>"
+			"helptext": "<b>@batchbuilder@</b><br><br>배치 스티쳐와 함께 배치 빌더는 많은 파노라마를 일괄적으로 스티칭하는 도구입니다. 일반적으로 배치 빌더는 소스 이미지가 포함된 하나 이상의 폴더와 옵션으로 템플릿 프로젝트를 제공합니다. 소스 이미지 폴더를 분석하여 파노라마를 구성하는 이미지 그룹을 찾습니다. 각 이미지 그룹에 대해 프로젝트 파일이 생성됩니다. 그런 다음 생성된 프로젝트 파일을 배치 스티쳐로 전송하여 처리할 수 있습니다.<br><br><b>용법</b><br><br>파노라마용 소스 이미지가 있는 폴더를 스캔하려면 <b>@batchbuilder.detectpanoramas@</b>을 누릅니다. 그러면 배치 빌더는 프로젝트 목록을 제안합니다. 여기서 실제로 프로젝트 파일을 생성하지는 않습니다. 이미지 그룹도 수정할 수 있습니다. 검은 십자 버튼을 눌러 프로젝트에서 이미지를 제거할 수 있습니다. 가위 아이콘을 눌러 프로젝트를 두 개의 개별 프로젝트로 분리할 수 있습니다. 하나 이상의 프로젝트를 선택하고 마우스 오른쪽 버튼을 클릭하십시오.<optional platform='mac'> (또는 Ctrl + 클릭)</optional> 추가 옵션이 있는 컨텍스트 메뉴의 경우 : 선택한 프로젝트를 단일 프로젝트로 결합하거나 목록에서 제거할 수 있습니다. 또한 이미지 파일을 프로젝트에 수동으로 추가할 수 있습니다.<br><br>각 프로젝트의 이미지가 올바르게 설정되면 사용할 템플릿을 선택하고 <b>@batchbuilder.generateprojects@을</b> 누릅니다. 이렇게하면 각 이미지 그룹에 하나씩 PTGui 프로젝트 파일이 만들어지며 작업을 위해 배치 스티쳐로 전송됩니다.<br><br><b>템플릿</b><br><br>일반적으로 배치 빌더는 템플릿과 함께 사용됩니다. 템플릿은 출력 크기, 파일 형식 및 프로젝트 파일과 스티칭된 파노라마를 저장할 위치 등을 구성합니다. 템플릿은 기본 렌즈 설정보다 우선 적용되거나 파노라마에서 소스 이미지의 정확한 위치를 구성 할 수도 있습니다.<br><br>템플릿을 만들려면 새로운 PTGui Pro 프로젝트를 만들고 원하는 특성 계수를 설정한 다음 @menubar.file@ &#62; @menubar.file.saveastemplate@을 선택하십시오.<br>배치 빌더와 함께 사용할 템플릿을 생성하기위한 몇 가지 지침 :<br><br>• @mainwindow.tabs.createpanorama@ 탭에 출력 파일 이름을 입력하지 마십시오. 대신 출력 파일 이름으로 '@mainwindow.createpanoramatab.usedefault@'을 선택하고 @mainwindow.tabs.projectsettings@탭의 @mainwindow.projectsettings.filenaming@ 섹션에 원하는 출력 파일 이름을 설정하십시오. 그렇지 않으면 생성된 모든 프로젝트가 동일한 파노라마 파일에 기록됩니다.<br><br>• @mainwindow.tabs.projectsettings@탭의 @mainwindow.projectsettings.filenaming@ 섹션에서 '@panorama@ : @mainwindow.projectsettings.filenaming.saveas@ : @mainwindow.projectsettings.filenaming.sameasprojectname@'을 선택하십시오. 배치 빌더는 이름에(1),(2) 등을 선택적으로 추가하여 프로젝트 이름이 고유한지 확인합니다. 고유한 프로젝트 파일 이름을 생성하므로 스티칭된 파노라마에 고유한 파일 이름이 적용됩니다.<br><br>• 대체로 동일한 파노라마 렌즈를 사용하여 모든 파노라마 사진을 촬영합니다. 그렇다면 PTGui Pro가 EXIF 데이터를 기반으로 자동 렌즈 설정을 선택하는 대신 미리 정의된 렌즈 설정을 사용하는 것이 바람직할 수 있습니다. 이는 @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchbuilder@ &#62; '@mainwindow.projectsettings.batchbuilder.useexifshort@'의 선택을 해제하여 수행할 수 있습니다.<br><br>• 원형 어안 렌즈 이미지는 주변 검은 영역을 잘라야하지만 각 카메라 및 렌즈마다 잘라내는 원의 크기가 다를 수 있습니다. 자르기 동그라미를 미리 정의하려면,<br>- 템플릿 프로젝트에서 원본 이미지 중 하나를 불러옵니다(프로젝트에서 자르기를 조정하려면 하나 이상의 이미지가 있어야합니다)<br>- @mainwindow.tabs.crop@ 탭에서 자르기 동그라미 조정<br>- 프로젝트에서 소스 이미지를 다시 제거하십시오. 자르기 설정은 이미지가 제거 되더라도 유지됩니다.<br>- @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchbuilder@ &#62; '@mainwindow.projectsettings.batchbuilder.useexifshort@'의 선택을 해제하십시오(그렇지 않으면 자르기 설정이 EXIF 데이터를 기반으로 무시됩니다)<br><br>• 사전 정의된 투영법과 화각을 사용하여 파노라마를 출력하려면 @mainwindow.tabs.projectsettings@ 탭에서 '@mainwindow.projectsettings.alignimagesbehavior.fit@'및 '@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@'의 선택을 해제하십시오. 파노라마 편집기에서 원하는 투영 및 화각로 만드십시오.<br><br>• 특정 픽셀 크기의 파노라마를 출력하려면 : @mainwindow.tabs.createpanorama@ 탭으로 이동하여 '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'을 선택하십시오. 그렇지 않으면 PTGui가 최적화된 렌즈 특성 계수의 작은 변화로 인해 각 파노라마마다 다를 수 있는 최적의 크기를 선택합니다.<br><br>• @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchstitcheractions@ &#62; @mainwindow.projectsettings.batchstitcheractions.align@의 적절한 값을 선택하십시오. 자세한 정보는 해당 툴팁을 참조하십시오.<br><br>• 실제로 생성하기 전에 생성된 프로젝트를 검사하려면 @mainwindow.tabs.projectsettings@ &#62; @mainwindow.projectsettings.batchstitcheractions@ &#62; '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'의 선택을 해제하십시오. 이렇게 하면 배치 스티쳐는 컨트롤 포인트만 생성하고 파노라마를 설정한 후 수정된 프로젝트를 저장합니다. 프로젝트를 검사하고 조정한 후에 최종 스티칭을 위해 배치 스티쳐로 다시 보내십시오.<br><br>템플릿이 설정되면 @menubar.file@ &#62; @menubar.file.saveastemplate@을 선택하여 저장하십시오. 그러면 배치 빌더의 '@batchbuilder.usetemplate@'목록에 나타납니다.<br><br>참조 : <a href='helppage:workingwithtemplates'>템플릿 작업</a><br><br>"
 		},
 		{
 			"id": "workingwithtemplates",
@@ -11401,32 +11401,32 @@
 		{
 			"id": "converttocubic",
 			"machinetranslated": true,
-			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>이 도구를 사용하여 기존 파노라마를 6개의 큐브 면 또는 QuickTime VR 형식으로 변환합니다.<br><br>큐브 면은 큐브의 6면에 파노라마를 투영한 것입니다. 많은 파노라마 뷰어가 큐브 면 형식을 소스 이미지로 사용합니다. 또한, 큐브 면은 스티칭 파노라마의 천정 및 바닥을 보정하는 데 유용할 수 있습니다.<br><br>QTVR은 구형 파노라마의 대화식 재생을 지원하는 QuickTime .mov 비디오의 특수한 형식입니다. 수년 동안 웹 페이지에 파노라마를 삽입하기 위해 채택한 형식이었습니다. QuickTime 플러그인은 모든 Mac 및 Windows 용 iTunes(Windows 용 iTunes에 포함되어 있음)에 설치되었습니다. 2009년에 Apple은 QuickTime에서 QTVR에 대한 지원을 중단 했으므로 이제는 이전 형식으로 간주되어야 합니다.<br><br><b>파노라마 스티칭</b><br><br>큐브 면을 생성하려면 먼저 파노라마를 단일 평면 이미지로 스티칭해야 합니다. 완전 구형 파노라마를 지원할 수 있기 때문에 일반적으로 등장방 투영법을 사용해야 합니다. 파노라마로 스티칭할 때 파노라마 편집기 창에서 파노라마 형식을 선택할 수 있습니다. 파노라마가 전체 캔버스를 채울 때까지 두 개의 슬라이더를 사용하여 화각을 조정합니다. 완전한 구형 파노라마인 경우 360° x 180°를 사용하십시오. 파노라마 편집기에서 노란색 크롭 선을 사용하지 마십시오. 변환 도구에서 지원하지 않는 비대칭 크롭이 발생합니다.<br><br>파노라마의 수평 화각을 적어 둡니다. 파노라마 편집기 오른쪽 도구의 파노라마 형식 도구에 표시됩니다. 넓은 또는 구형 파노라마에만 이 도구를 사용하는 것이 좋습니다. 그렇지 않으면 큐브 면의 대부분이 검은 색이 되고 많은 공간이 파노라마의 해상도를 얻기 위해 낭비됩니다. 마지막으로 @mainwindow.tabs.createpanorama@ 탭으로 이동하여 TIFF 또는 JPEG 형식으로 파노라마를 만듭니다.<br><br><b>바닥 / 천정 보정</b><br><br>큐브 면은 바닥 또는 천정을 보정하기 위한 이상적인 형식이며 PTGui는 쉽게 이 기능을 지원합니다. 등장방형 360° x 180° 파노라마를 큐브 면(6개의 개별 파일)으로 변환하면 됩니다. 큐브 면 이미지에서 필요한 수정 작업을 수행하십시오. 등장방형 이미지로 재구성하려면 새 PTGui 프로젝트를 시작하고 소스 이미지로 6개의 큐브 면 이미지를 추가한 다음 @mainwindow.tabs.createpanorama@ 탭으로 바로 이동하십시오. PTGui는 파일 ​​이름을 보고 어떤 이미지가 어떤 큐브 면과 일치하는지 파악합니다. 파일 이름 접미사(예 : panorama.left.jpg, panorama.top.jpg)는 이 창에서 '@cubicconverter.cubefacenaming@'에 구성된 접미사와 일치해야 합니다."
+			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>이 도구를 사용하여 기존 파노라마를 6개의 큐브 면 또는 QuickTime VR 형식으로 변환합니다.<br><br>큐브 면은 큐브의 6면에 파노라마를 투영한 것입니다. 많은 파노라마 뷰어가 큐브 면 형식을 소스 이미지로 사용합니다. 또한, 큐브 면은 스티칭 파노라마의 천정 및 바닥을 보정하는 데 유용할 수 있습니다.<br><br>QTVR은 구형 파노라마의 대화식 재생을 지원하는 QuickTime .mov 비디오의 특수한 형식입니다. 수년 동안 웹 페이지에 파노라마를 삽입하기 위해 채택한 형식이었습니다. QuickTime 플러그인은 모든 Mac 및 Windows 용 iTunes(Windows 용 iTunes에 포함되어 있음)에 설치되었습니다. 2009년에 Apple은 QuickTime에서 QTVR에 대한 지원을 중단 했으므로 이제는 이전 형식으로 간주되어야 합니다.<br><br><b>파노라마 스티칭</b><br><br>큐브 면을 생성하려면 먼저 파노라마를 단일 평면 이미지로 스티칭해야 합니다. 완전 구형 파노라마를 지원할 수 있기 때문에 일반적으로 등장방 투영법을 사용해야 합니다. 파노라마로 스티칭할 때 파노라마 편집기 창에서 파노라마 형식을 선택할 수 있습니다. 파노라마가 전체 캔버스를 채울 때까지 두 개의 슬라이더를 사용하여 화각을 조정합니다. 완전한 구형 파노라마인 경우 360° x 180°를 사용하십시오. 파노라마 편집기에서 노란색 크롭 선을 사용하지 마십시오. 변환 도구에서 지원하지 않는 비대칭 크롭이 발생합니다.<br><br>파노라마의 수평 화각을 적어 둡니다. 파노라마 편집기 오른쪽 도구의 파노라마 형식 도구에 표시됩니다. 넓은 또는 구형 파노라마에만 이 도구를 사용하는 것이 좋습니다. 그렇지 않으면 큐브 면의 대부분이 검은 색이 되고 많은 공간이 파노라마의 해상도를 얻기 위해 낭비됩니다. 마지막으로 @mainwindow.tabs.createpanorama@ 탭으로 이동하여 TIFF 또는 JPEG 형식으로 파노라마를 만듭니다.<br><br><b>바닥 / 천정 보정</b><br><br>큐브 면은 바닥 또는 천정을 보정하기 위한 이상적인 형식이며 PTGui는 쉽게 이 기능을 지원합니다. 등장방형 360° x 180° 파노라마를 큐브 면(6개의 개별 파일)으로 변환하면 됩니다. 큐브 면 이미지에서 필요한 수정 작업을 수행하십시오. 등장방형 이미지로 재구성하려면 새 PTGui 프로젝트를 시작하고 소스 이미지로 6개의 큐브 면 이미지를 추가한 다음 @mainwindow.tabs.createpanorama@ 탭으로 바로 이동하십시오. PTGui는 파일 이름을 보고 어떤 이미지가 어떤 큐브 면과 일치하는지 파악합니다. 파일 이름 접미사(예 : panorama.left.jpg, panorama.top.jpg)는 이 창에서 '@cubicconverter.cubefacenaming@'에 구성된 접미사와 일치해야 합니다."
 		},
 		{
 			"id": "panoramaeditor",
 			"machinetranslated": true,
-			"helptext": "<b>@panoramaeditor@</b><br><br>파노라마 편집기는 파노라마의 실시간 미리보기를 표시합니다. 파노라마의 투영 형식을 변경하고 파노라마를 잘라내고 개별 이미지를 파노라마 내에서 이동할 수 있습니다. 파노라마 편집기는 @menubar.tools@ &#62; @panoramaeditor@에서 열거나 <optional platform='windows linux'>Ctrl + E 키를 눌러서 </optional><optional platform='mac'>Cmd + E 키를 눌러서</optional> 열수 있습니다.<br><br>파노라마 편집기는 세 가지 모드로 작동할 수 있으며, 도구 모음 아이콘에서  해당 아이콘을 눌러 활성화할 수 있습니다.<br><br><b>@panoramaeditor.menubar.editindividualimages@ :</b> 파노라마 내에서 개별적으로 이미지의 위치를 ​​변경합니다.<br><b>@panoramaeditor.menubar.editpano@ :</b> 전체적으로 파노라마를 이동하거나 회전합니다.<br><b>@panoeditor.menubar.setcenter@ :</b> 특정 지점을 중심으로 파노라마를 중앙에 배치합니다.<br><br>선택한 모드에 따라 전체 파노라마 또는 개별 이미지를 이동할 수 있습니다. 마우스 왼쪽 버튼으로 끌어서 이동합니다. 마우스 오른쪽 버튼으로 끌어서 <optional platform='mac'>(또는 Ctrl + 드래그)</optional> 회전합니다.<br><br>파노라마 미리 보기 영역에서 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>해서 마우스 포인터 아래의 개별 이미지에 수행할 작업 메뉴를 불러옵니다.<br><br>왼쪽과 아래쪽에는 두 개의 <b>화각 슬라이더가 있습니다.</b> 이 <b>슬라이더를</b> 사용하여 파노라마를 넓히거나 좁힙니다.<br><br>오른쪽에는 추가 편집 옵션을 제공하는 <b>사이드 바가</b> 있습니다. 화살표 버튼을 클릭하여 사이드 바를 숨기거나 잠글수 있습니다.<br><br>돋보기 아이콘을 클릭하여 <b>상세보기용 뷰어</b>를 불러오면 파노라마의 특정 부분을 확대 / 축소할 수 있습니다.<br><br><b>그리드</b>는 작은 삼각형 버튼(아래쪽)을 오른쪽으로 끌어서 보이게 할 수 있습니다.<br><br>도구 모음에서 @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ 및 @panoeditor.menubar.showseams@의 세 가지 <b>합성 모드</b> 중 하나를 <b>선택할</b> 수 있습니다. 자세한 내용은 툴팁을 참조하십시오."
+			"helptext": "<b>@panoramaeditor@</b><br><br>파노라마 편집기는 파노라마의 실시간 미리보기를 표시합니다. 파노라마의 투영 형식을 변경하고 파노라마를 잘라내고 개별 이미지를 파노라마 내에서 이동할 수 있습니다. 파노라마 편집기는 @menubar.tools@ &#62; @panoramaeditor@에서 열거나 <optional platform='windows linux'>Ctrl + E 키를 눌러서 </optional><optional platform='mac'>Cmd + E 키를 눌러서</optional> 열수 있습니다.<br><br>파노라마 편집기는 네 가지 모드로 작동할 수 있으며, 도구 모음 아이콘에서  해당 아이콘을 눌러 활성화할 수 있습니다.<br><br><b>@panoramaeditor.menubar.editindividualimages@ :</b> 파노라마 내에서 개별적으로 이미지의 위치를 변경합니다.<br><b>@panoramaeditor.menubar.editpano@ :</b> 전체적으로 파노라마를 이동하거나 회전합니다.<br><b>@panoeditor.menubar.setcenter@ :</b> 특정 지점을 중심으로 파노라마를 중앙에 배치합니다.<br><b>@panoramaeditor.toolbar.dropper@ :</b> 회색 영역을 클릭하여 화이트 밸런스를 조정합니다.<optional product='pro'> 밝기를 알고 있는 지점을 클릭하여 HDR 노출을 조정할 수도 있습니다.</optional><br><br>선택한 모드에 따라 전체 파노라마 또는 개별 이미지를 이동할 수 있습니다. 마우스 왼쪽 버튼으로 끌어서 이동합니다. 마우스 오른쪽 버튼으로 끌어서<optional platform='mac'> (또는 Ctrl + 드래그)</optional> 회전합니다.<br><br>파노라마 미리 보기 영역에서 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>해서 마우스 포인터 아래의 개별 이미지에 수행할 작업 메뉴를 불러옵니다.<br><br>왼쪽과 아래쪽에는 두 개의 <b>화각 슬라이더가 있습니다.</b> 이 <b>슬라이더를</b> 사용하여 파노라마를 넓히거나 좁힙니다.<br><br>오른쪽에는 추가 편집 옵션을 제공하는 <b>사이드 바가</b> 있습니다. 화살표 버튼을 클릭하여 사이드 바를 숨기거나 잠글수 있습니다.<br><br>돋보기 아이콘을 클릭하여 <b>상세보기용 뷰어</b>를 불러오면 파노라마의 특정 부분을 확대 / 축소할 수 있습니다.<br><br><b>그리드</b>는 작은 삼각형 버튼(아래쪽)을 오른쪽으로 끌어서 보이게 할 수 있습니다.<br><br>도구 모음에서 @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ 및 @panoeditor.menubar.showseams@의 세 가지 <b>합성 모드</b> 중 하나를 <b>선택할</b> 수 있습니다. 자세한 내용은 툴팁을 참조하십시오."
 		},
 		{
 			"id": "detailviewer",
 			"machinetranslated": true,
-			"helptext": "<b>@detailviewer@</b><br><br>상세 뷰어에는 파노라마의 특정 부분에 대한 실시간 미리보기가 표시됩니다. 상세 뷰어를 사용하여 파노라마를 확대하면 스티칭 또는 합성 오류를 찾아 낼 수 있습니다. 또한, 원근 모드에서 상세 뷰어는 출력하기 전에 구형 파노라마의 천정 및 바닥을 검사하는 데 유용할 수 있습니다.<br><br>상세 뷰어를 열려면 @menubar.project@ &#62; @detailviewer@를 클릭하거나 파노라마 편집창에서 돋보기 아이콘을 누릅니다.<br><br>상세 뷰어 탐색은 마우스 왼쪽 버튼으로 끌어서 둘러볼 수 있습니다. 두 가지 탐색 모드를 지원합니다(아래 참조). 또는 키보드의 방향키를 사용할 수 있습니다. 파노라마 편집기의 미리 보기 영역에 나타난 돋보기를 원하는 위치로 드래그하여 상세 뷰어상의 중심을 특정 지점의 중앙에 배치할 수도 있습니다.<br><br><optional platform='windows linux'>확대 / 축소는 Ctrl 키를 누른 상태에서 마우스 휠을 굴려서 수행합니다.</optional><optional platform='mac'>확대 / 축소는 두 손가락 집게 트랙 패드 제스처를 사용하여 수행할 수 있습니다.</optional> 또는 왼쪽 슬라이더를 위아래로 끌어서 수행할 수 있습니다. 키보드의 + 및 - 키를 사용하여 확대 및 축소할 수도 있습니다.<br><br>상세 뷰어 위에서 오른쪽 마우스 버튼 클릭시 <optional platform='mac'>(또는 Ctrl + 클릭)</optional> 컨텍스트 메뉴가 나타납니다. 이 컨텍스트 메뉴에서 @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ 및 @mainwindow.tabs.controlpoints@ 탭의 특정 이미지로 빠르게 이동할 수 있습니다.<br><br>툴바 아이콘을 사용하여 두 가지 화각 모드를 선택할 수 있습니다.<br><b>확대 / 축소 모드 :</b> 이 모드에서 상세 뷰어는 파노라마 편집기 창의 미리 보기 영역의 파노라마를 그대로 확대해서 표시합니다. 파노라마가 실제 투영에 표시됩니다.<br><b>원근 모드 :</b> 이 모드에서 현재 파노라마 보기는 대화형 파노라마 뷰어와 비슷한 평면(직선) 투영으로 전환하여 표시됩니다.<br><br>도구 모음 아이콘을 사용하여 마우스로 탐색하는 두 가지 방법을 지원합니다.<br><b>끌어서 이동 :</b> 이미지를 모든 방향으로 끌어서 둘러볼 수 있습니다.<br><b>끌어다 놓기 :</b> 마우스 버튼을 클릭한 상태로 원하는 방향으로 끌으십시오. 마우스 버튼을 놓을 때까지 뷰가 계속 이동합니다. <optional platform='mac'>어느 모드에서도 두 손가락 스 와이프 트랙 패드 제스처를 사용하여 탐색을 실행할 수 있습니다.</optional><br><br>도구 모음에서 @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ 및 @panoeditor.menubar.showseams@의 세 가지 <b>합성 모드</b> 중 하나를 <b>선택할</b> 수 있습니다. 자세한 내용은 툴팁을 참조하십시오."
+			"helptext": "<b>@detailviewer@</b><br><br>상세 뷰어에는 파노라마의 특정 부분에 대한 실시간 미리보기가 표시됩니다. 상세 뷰어를 사용하여 파노라마를 확대하면 스티칭 또는 합성 오류를 찾아 낼 수 있습니다. 또한, 원근 모드에서 상세 뷰어는 출력하기 전에 구형 파노라마의 천정 및 바닥을 검사하는 데 유용할 수 있습니다.<br><br>상세 뷰어를 열려면 @menubar.tools@ &#62; @detailviewer@를 클릭하거나 파노라마 편집창에서 돋보기 아이콘을 누릅니다.<br><br>상세 뷰어 탐색은 마우스 왼쪽 버튼으로 끌어서 둘러볼 수 있습니다. 두 가지 탐색 모드를 지원합니다(아래 참조). 또는 키보드의 방향키를 사용할 수 있습니다. 파노라마 편집기의 미리 보기 영역에 나타난 돋보기를 원하는 위치로 드래그하여 상세 뷰어상의 중심을 특정 지점의 중앙에 배치할 수도 있습니다.<br><br><optional platform='windows linux'>확대 / 축소는 마우스 휠을 굴려서 수행합니다.</optional><optional platform='mac'>확대 / 축소는 두 손가락 집게 트랙 패드 제스처를 사용하여 수행할 수 있습니다.</optional> 또는 왼쪽 슬라이더를 위아래로 끌어서 수행할 수 있습니다. 키보드의 + 및 - 키를 사용하여 확대 및 축소할 수도 있습니다.<br><br>상세 뷰어 위에서 오른쪽 마우스 버튼 클릭시<optional platform='mac'> (또는 Ctrl + 클릭)</optional> 컨텍스트 메뉴가 나타납니다. 이 컨텍스트 메뉴에서 @mainwindow.tabs.crop@, @mainwindow.tabs.mask@ 및 @mainwindow.tabs.controlpoints@ 탭의 특정 이미지로 빠르게 이동할 수 있습니다.<br><br>툴바 아이콘을 사용하여 두 가지 화각 모드를 선택할 수 있습니다.<br><b>확대 / 축소 모드 :</b> 이 모드에서 상세 뷰어는 파노라마 편집기 창의 미리 보기 영역의 파노라마를 그대로 확대해서 표시합니다. 파노라마가 실제 투영에 표시됩니다.<br><b>원근 모드 :</b> 이 모드에서 현재 파노라마 보기는 대화형 파노라마 뷰어와 비슷한 평면(직선) 투영으로 전환하여 표시됩니다.<br><br>도구 모음 아이콘을 사용하여 마우스로 탐색하는 두 가지 방법을 지원합니다.<br><b>끌어서 이동 :</b> 이미지를 모든 방향으로 끌어서 둘러볼 수 있습니다.<br><b>끌어다 놓기 :</b> 마우스 버튼을 클릭한 상태로 원하는 방향으로 끌으십시오. 마우스 버튼을 놓을 때까지 뷰가 계속 이동합니다. <optional platform='mac'>어느 모드에서도 두 손가락 스와이프 트랙 패드 제스처를 사용하여 탐색을 실행할 수 있습니다.</optional><br><br>도구 모음에서 @panoeditor.menubar.blended@, @panoeditor.menubar.unblended@ 및 @panoeditor.menubar.showseams@의 세 가지 <b>합성 모드</b> 중 하나를 <b>선택할</b> 수 있습니다. 자세한 내용은 툴팁을 참조하십시오."
 		},
 		{
 			"id": "mainwindow.projectassistant",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>PTGui에 오신 것을 환영합니다! 현재 @mainwindow.tabs.projectassistant@ 탭에 있습니다. @mainwindow.tabs.projectassistant@는 세 단계로 파노라마를 만드는 과정을 안내합니다.<br><br>창의 왼쪽에는 탭 표시 줄이 있습니다. 각 탭은 파노라마 설정이 다른 페이지를 엽니다. 처음에는 @mainwindow.tabs.projectassistant@ 탭만 표시됩니다. 작업이 진행되는 동안 관련성이 있을 때 다른 탭이 표시됩니다. <b>@advanced@</b> 버튼을 눌러 모든 탭을 표시 할 수도 있지만 대부분 파노라마 사진 작업에서 꼭 필요한 것은 아닙니다.<br><br>파노라마를 스티칭하려면 다음 세 단계를 따르십시오.<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>소스 이미지를 선택하려면 이 버튼을 누릅니다. 한 번에 여러 개의 파일을 열 수 있습니다. <optional platform='windows linux'>Ctrl 키</optional><optional platform='mac'>Cmd 키</optional> 를 누른상태로 여러개의 파일을 선택할 수 있습니다. 또는 파일을 끌어서(예 : @txt.finderorexplorer@) PTGui 창에 떨어트려 불러올 수 있습니다<br><br>이미지의 순서는 중요하지 않습니다. 다음 단계에서 PTGui는 이미지가 겹치는 방식을 결정합니다. PTGui는 동일한 파노라마에서 여러 행의 이미지를 처리​​할 수 ​​있으며 모든 이미지를 한 번에 불러 올 수 있습니다.<br><br>이미지는 두 개의 회전 버튼을 사용하여 회전할 수 있습니다. 파노라마를 정렬한 후에 이렇게하면 전체 파노라마가 회전되고 이미지는 정렬된 상태를 유지합니다.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>이 단계에서 PTGui는 이미지를 정렬합니다. 정렬 작업은 두 단계로 진행됩니다. 첫 번째 PTGui는 이미지를 분석하고 이미지가 겹치는 부분에서 일치하는 영역을 찾습니다. 그런다음 일치하는 영역에 '컨트롤 포인트'를 추가합니다. 다음으로 최적화가 실행됩니다. 최적화는 컨트롤 포인트가 가능한 한 일치하도록 이미지 배치를 시도합니다.<br><br>이미지가 정렬되면 파노라마 편집창을 열어 스티칭된 파노라마의 미리보기를 살펴 보십시오. 정렬 불량이 있는 경우 @mainwindow.tabs.controlpoints@ 탭으로 이동하여 컨트롤 포인트를 추가하거나 편집한 다음 최적화를 다시 실행하십시오. <optional product='pro'>움직이는 물체는 @mainwindow.tabs.mask@ 탭을 사용하여 제거할 수 있습니다.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>마지막으로 @mainwindow.tabs.createpanorama@ 버튼을 눌러 @mainwindow.tabs.createpanorama@ 탭으로 이동하십시오. 여기서 출력 옵션을 구성하고 파노라마를 스티칭할 수 있습니다."
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>PTGui에 오신 것을 환영합니다! 현재 @mainwindow.tabs.projectassistant@ 탭에 있습니다. @mainwindow.tabs.projectassistant@는 세 단계로 파노라마를 만드는 과정을 안내합니다.<br><br>창의 왼쪽에는 탭 표시 줄이 있습니다. 각 탭은 파노라마 설정이 다른 페이지를 엽니다. 처음에는 @mainwindow.tabs.projectassistant@ 탭만 표시됩니다. 작업이 진행되는 동안 관련성이 있을 때 다른 탭이 표시됩니다. <b>@advanced@</b> 버튼을 눌러 모든 탭을 표시 할 수도 있지만 대부분 파노라마 사진 작업에서 꼭 필요한 것은 아닙니다.<br><br>파노라마를 스티칭하려면 다음 세 단계를 따르십시오.<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>소스 이미지를 선택하려면 이 버튼을 누릅니다. 한 번에 여러 개의 파일을 열 수 있습니다. <optional platform='windows linux'>Ctrl 키</optional><optional platform='mac'>Cmd 키</optional> 를 누른상태로 여러개의 파일을 선택할 수 있습니다. 또는 파일을 끌어서(예 : @txt.finderorexplorer@) PTGui 창에 떨어트려 불러올 수 있습니다.<br><br>이미지의 순서는 중요하지 않습니다. 다음 단계에서 PTGui는 이미지가 겹치는 방식을 결정합니다. PTGui는 동일한 파노라마에서 여러 행의 이미지를 처리할 수 있으며 모든 이미지를 한 번에 불러 올 수 있습니다.<br><br>이미지는 두 개의 회전 버튼을 사용하여 회전할 수 있습니다. 파노라마를 정렬한 후에 이렇게하면 전체 파노라마가 회전되고 이미지는 정렬된 상태를 유지합니다.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>이 단계에서 PTGui는 이미지를 정렬합니다. 정렬 작업은 두 단계로 진행됩니다. 첫 번째 PTGui는 이미지를 분석하고 이미지가 겹치는 부분에서 일치하는 영역을 찾습니다. 그런다음 일치하는 영역에 '컨트롤 포인트'를 추가합니다. 다음으로 최적화가 실행됩니다. 최적화는 컨트롤 포인트가 가능한 한 일치하도록 이미지 배치를 시도합니다.<br><br>이미지가 정렬되면 파노라마 편집창을 열어 스티칭된 파노라마의 미리보기를 살펴 보십시오. 정렬 불량이 있는 경우 @mainwindow.tabs.controlpoints@ 탭으로 이동하여 컨트롤 포인트를 추가하거나 편집한 다음 최적화를 다시 실행하십시오. <optional product='pro'>움직이는 물체는 @mainwindow.tabs.mask@ 탭을 사용하여 제거할 수 있습니다.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>마지막으로 @mainwindow.tabs.createpanorama@ 버튼을 눌러 @mainwindow.tabs.createpanorama@ 탭으로 이동하십시오. 여기서 출력 옵션을 구성하고 파노라마를 스티칭할 수 있습니다."
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.sourceimages@</b><br><br>이 탭에서 파노라마에 사용할 소스 이미지를 선택, 삭제 및 다시 정렬할 수 있습니다. 마우스를 끌어서 하나 이상의 이미지를 선택하거나 키보드의 Shift 키를 누른 상태로 클릭하여 여러개의 이미지를 선택할 수 있습니다. 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>하면 선택한 이미지에 팝업 메뉴를 표시합니다. 선택한 이미지를 제거하려면 키보드의 Delete 키를 누릅니다. 이렇게 하는 것은 프로젝트에서 이미지를 제거하는 것이며 실제 이미지 파일은 삭제되지 않습니다.<br><br>끌어서 떨어트려 이미지를 재정렬할 수 있습니다. 먼저 소스 이미지 목록에서 하나 이상의 이미지를 선택하십시오. 그런 다음 왼쪽 테두리(이미지 번호가 표시된)를 마우스로 끌어서 위 또는 아래의 원하는 위치로 이동한 후 마우스를 놓아 위치시킵니다.<br><br>더 많은 이미지를 추가하려면 @menubar.images@ &#62; @addimages@를 선택하거나 파일을 PTGui 창으로 끌어다 놓습니다. <optional product='pro'><br><br>HDR 파노라마의 경우 PTGui는 브래킷 노출을 연결할 수 있습니다. 연결된 이미지는 동일한 @yaw@, @pitch@, @roll@ 및 기타 특성 계수를 갖도록 강제 지정되므로 정확하게 겹칩니 다. 연결된 브래킷 노출은 대부분 단일 이미지로 표시되고 처리됩니다. 오른쪽 클릭 컨텍스트 메뉴를 사용하거나 @menubar.images@ &#62; @menubar.images.linkbracketed@를 사용하여 이미지를 연결할 수 있습니다.</optional>"
+			"helptext": "<b>@mainwindow.tabs.sourceimages@</b><br><br>이 탭에서 파노라마에 사용할 소스 이미지를 선택, 삭제 및 다시 정렬할 수 있습니다. 마우스를 끌어서 하나 이상의 이미지를 선택하거나 키보드의 Shift 키를 누른 상태로 클릭하여 여러개의 이미지를 선택할 수 있습니다. 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl + 클릭)</optional>하면 선택한 이미지에 팝업 메뉴를 표시합니다. 선택한 이미지를 제거하려면 키보드의 Delete 키를 누릅니다. 이렇게 하는 것은 프로젝트에서 이미지를 제거하는 것이며 실제 이미지 파일은 삭제되지 않습니다.<br><br>끌어서 떨어트려 이미지를 재정렬할 수 있습니다. 먼저 소스 이미지 목록에서 하나 이상의 이미지를 선택하십시오. 그런 다음 왼쪽 테두리(이미지 번호가 표시된)를 마우스로 끌어서 위 또는 아래의 원하는 위치로 이동한 후 마우스를 놓아 위치시킵니다.<br><br>더 많은 이미지를 추가하려면 @menubar.images@ &#62; @addimages@를 선택하거나 파일을 PTGui 창으로 끌어다 놓습니다. <optional product='pro'><br><br>HDR 파노라마의 경우 PTGui는 브래킷 노출을 세트로 연결할 수 있습니다. 연결된 세트는 대부분 단일 이미지로 표시되고 처리됩니다. @menubar.images@ &#62; @menubar.images.linkbracketed@를 사용하거나, 이미지를 선택한 후 오른쪽 클릭 컨텍스트 메뉴에서 '@menubar.images.link@'을 선택하거나, 이미지를 다른 이미지 위로 끌어다 놓아 이미지를 연결할 수 있습니다. 기본적으로 연결된 세트의 이미지는 동일한 @yaw@, @pitch@, @roll@ 및 @viewpoint@ 특성 계수를 가지므로 정확하게 겹칩니다. 삼각대를 사용하지 않고 촬영한 브래킷 노출의 경우 @mainwindow.tabs.imageparameters@ 탭에서 해당 세트의 @mainwindow.imageparameters.linked@ 확인란을 해제하십시오. 그러면 각 이미지가 개별적으로 정렬됩니다.</optional>"
 		},
 		{
 			"id": "mainwindow.lensparamstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>정확한 스티칭을 위해 PTGui는 이미지 생성에 사용된 카메라 및 렌즈의 속성을 알아야 합니다. 대부분의 경우 PTGui는 이미지의 EXIF ​​데이터를 검사하여 렌즈 설정을 자동으로 결정할 수 있기 때문에 이러한 설정을 조정할 필요가 거의 없습니다. EXIF 데이터가 발견되지 않은 경우에만(예: 수동 초점 렌즈를 사용한 경우) 적절한 렌즈 설정을 여기에 입력해야 합니다. 그렇다 하더라도, PTGui는 렌즈의 종류와 대략적인 초점 거리를 알아야합니다. 최적화는 이곳의 모든 설정을 미세 조절할 수 있습니다.<br><br>프로젝트는 하나 이상의 렌즈 데이터베이스 파일을 포함할 수 있습니다. 이를 통해 서로 다른 렌즈 또는 카메라의 이미지를 동일한 프로젝트에서 사용할 수 있습니다. 처음에는 모든 이미지에 적용할 '@txt.globallensprofile@'라는 단일 렌즈 데이터베이스 파일이 준비되어 있습니다. 다른 EXIF ​​렌즈 데이터가 있는 이미지가 프로젝트에 추가되면 다중 렌즈 데이터베이스 파일이 자동으로 생성됩니다. 각 렌즈 데이터베이스에는 자체 렌즈 설정이 있습니다. <optional product='pro'>비네팅 및 카메라 커브 설정,</optional> 시프트 및 @shear@ 특성 계수 및 크롭 설정 등.<br><br>렌즈 데이터베이스를 사용하여 렌즈의 특성 계수를 저장하고 나중에 가져올 수 있습니다. 렌즈 데이터베이스는 처음에는 비어 있으며 사용자 데이터에만 사용됩니다. @menubar.tools@ &#62; @lensdatabase@ 메뉴를 사클릭하여 열 수 있습니다. 렌즈 데이터베이스 레코드는 특정 EXIF ​​데이터와 연관될 수 있으므로 특정 렌즈의 이미지를 불러올 때마다 설정이 자동으로 불러와집니다. 자세한 내용은 <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용</a>을 참조하십시오.<br><br><b>렌즈 왜곡 보정</b><br>모든 렌즈는 일정한 수준의 왜곡(예 : 볼록 왜곡 또는 오목 왜곡)이 나타납니다. 정확한 스티칭을 하려면 이 왜곡을 수정해야 합니다. 이것은 스티칭하는 동안 함께 수행됩니다. PTGui는 왜곡 보정을 위해 PanoTools 렌즈 모델을 사용합니다. 이것은 a, b 및 c라는 세 개의 특성 계수가 있는 3차 다항식 함수를 사용합니다. 다시 말하면, 렌즈 왜곡은 최적화 도구에 의해 정확하게 결정되므로 이 값을 조정할 필요는 거의 없습니다.<br><br>PTGui는 이미지 센터(시프트)에서 렌즈 중심의 오프셋을 보정합니다. 플랫 베드 스캐너의 경우 PTGui는 @shear@를 보정할 수도 있습니다.<br><br><b>개별 설정</b><br>기본적으로 동일한 렌즈, 시프트, @shear@ 및 크봅 설정이 프로젝트의 모든 이미지에 사용됩니다. 특정 이미지에 대한 특정 설정은 '@mainwindow.lensparams.useindividual@' 목록에서 선택하여 재정의할 수 있습니다."
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>정확한 스티칭을 위해 PTGui는 이미지 생성에 사용된 카메라 및 렌즈의 속성을 알아야 합니다. 대부분의 경우 PTGui는 이미지의 EXIF 데이터를 검사하여 렌즈 설정을 자동으로 결정할 수 있기 때문에 이러한 설정을 조정할 필요가 거의 없습니다. EXIF 데이터가 발견되지 않은 경우에만(예: 수동 초점 렌즈를 사용한 경우) 적절한 렌즈 설정을 여기에 입력해야 합니다. 그렇다 하더라도, PTGui는 렌즈의 종류와 대략적인 초점 거리를 알아야합니다. 최적화는 이곳의 모든 설정을 미세 조절할 수 있습니다.<br><br>프로젝트는 하나 이상의 렌즈 데이터베이스 파일을 포함할 수 있습니다. 이를 통해 서로 다른 렌즈 또는 카메라의 이미지를 동일한 프로젝트에서 사용할 수 있습니다. 처음에는 모든 이미지에 적용할 '@txt.globallensprofile@'라는 단일 렌즈 데이터베이스 파일이 준비되어 있습니다. 다른 EXIF 렌즈 데이터가 있는 이미지가 프로젝트에 추가되면 다중 렌즈 데이터베이스 파일이 자동으로 생성됩니다. 각 렌즈 데이터베이스 파일에는 자체 렌즈 설정, 비네팅 커브, 시프트 및 @shear@ 특성 계수, 크롭 설정이 있습니다.<br><br>렌즈 데이터베이스를 사용하여 렌즈의 특성 계수를 저장하고 나중에 가져올 수 있습니다. 렌즈 데이터베이스는 처음에는 비어 있으며 사용자 데이터에만 사용됩니다. @menubar.tools@ &#62; @lensdatabase@ 메뉴를 사클릭하여 열 수 있습니다. 렌즈 데이터베이스 레코드는 특정 EXIF 데이터와 연관될 수 있으므로 특정 렌즈의 이미지를 불러올 때마다 설정이 자동으로 불러와집니다. 자세한 내용은 <a href='helppage:lensdatabase'>렌즈 데이터베이스 사용</a>을 참조하십시오.<br><br><b>렌즈 왜곡 보정</b><br>모든 렌즈는 일정한 수준의 왜곡(예 : 볼록 왜곡 또는 오목 왜곡)이 나타납니다. 정확한 스티칭을 하려면 이 왜곡을 수정해야 합니다. 이것은 스티칭하는 동안 함께 수행됩니다. PTGui는 왜곡 보정을 위해 PanoTools 렌즈 모델을 사용합니다. 이것은 a, b 및 c라는 세 개의 특성 계수가 있는 3차 다항식 함수를 사용합니다. 다시 말하면, 렌즈 왜곡은 최적화 도구에 의해 정확하게 결정되므로 이 값을 조정할 필요는 거의 없습니다.<br><br>PTGui는 이미지 센터(시프트)에서 렌즈 중심의 오프셋을 보정합니다. 플랫 베드 스캐너의 경우 PTGui는 @shear@를 보정할 수도 있습니다.<br><br><b>개별 설정</b><br>기본적으로 동일한 렌즈, 시프트, @shear@ 및 크봅 설정이 프로젝트의 모든 이미지에 사용됩니다. 특정 이미지에 대한 특정 설정은 '@mainwindow.lensparams.useindividual@' 목록에서 선택하여 재정의할 수 있습니다."
 		},
 		{
 			"id": "mainwindow.croptab",
@@ -11436,17 +11436,17 @@
 		{
 			"id": "mainwindow.masktab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>파노라마를 합성할 때 PTGui는 기본적으로 두 원본 이미지 사이의 겹침 영역 중간에 이음새를 배치합니다. 특히 파노라마에 움직이는 물체나 사람이 포함되어 있는 경우, 이로 인해 간혹 부분적으로 절단된 물체나 스티칭된 파노라마에 팔다리가 없는 사람이 나타날 수 있습니다. 이러한 현상은 마스크를 사용하여 방지할 수 있습니다. 마스크를 사용해서 원본 이미지의 어느 부분을 최종 파노라마에 표시할 것인지 블렌더에게 알릴 수 있습니다. 또한 마스크를 사용하여 특정 영역에서 컨트롤 포인트가 생성되지 않도록 할 수 있습니다.<br><br>두 가지 유형의 마스크를 사용할 수 있습니다. <b>빨간색</b> 마스크는 소스 이미지에서 최종 파노라마에는 보이지 않아야 하는 부분을 표시합니다. 블렌더는 마스크로 제외된 부분을 덮기 위해 다른 원본 이미지의 겹치는 영역을 사용합니다. <b>녹색</b> 마스크는 합성된 파노라마에 특정 부분이 포함되어야 한다는 것을 블렌더에게 알립니다. 즉, 녹색 마스크가 적용된 픽셀은 다른 이미지의 픽셀보다 우선합니다.<br><br>컨트롤 포인트 생성기(및 '@alignimages@')는 컨트롤 포인트를 빨간 마스크 영역에 배치하지 않습니다. 이 기능은 하늘에서 움직이는 구름 위의 컨트롤 포인트 또는 삼각대에 잘못 찍히는 컨트롤 포인트를 방지하는 데 유용할 수 있습니다.<br><br>블렌드된 파노라마에 대한 마스크 페인팅의 효과는 파노라마 편집기 및 상세 뷰어에서 실시간으로 볼 수 있습니다. @panoeditor.menubar.blended@가 선택되면 마스크가 고려됩니다. @panoeditor.menubar.showseams@ 모드에서 빨간색 선은 마스킹으로 인한 이음선이 변경된 상태로 표시합니다.<br><br>마스크를 페인팅하려면 마우스 왼쪽 버튼을 사용하여 이미지를 그립니다. 직선을 그리려면 Shift키 + 클릭을 사용하십시오. 페인트 도구의 크기는 아래 슬라이더를 사용하거나 키보드의 K 및 L 키를 사용하여 변경할 수 있습니다. 닫힌 영역은 @mainwindow.maskmenu.fill@ 도구를 사용하여 채울 수 있습니다.<br><br>마스크는 복사, 붙여 넣기, 불러오기 및 저장할 수 있습니다. 한 번에 여러 이미지에 마스크를 복사하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하여 이미지를 선택하고 마우스 오른쪽 버튼을 클릭한 다음 @pastemask@를 선택하십시오.<br><br>이전 또는 다음 이미지로 이동하려면 주메뉴의 @menubar.view@ &#62; @menubar.view.previousimage@ / @menubar.view.nextimage@ 메뉴를 클릭하거나 지정된 단축키를 사용하십시오.<br><br>단일 이미지 또는 두 이미지를 나란히 표시할 것인지를 선택할 수 있습니다."
+			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>파노라마를 합성할 때 PTGui는 기본적으로 겹치는 이미지 간의 차이가 가장 적은 곳에 이음새를 배치하며(@panoramaeditor@의 @panoramaeditor.sidebar.blendsettings@ 패널에 있는 @panoramaeditor.sidebar.blendsettings.seamfinding@), 가능하면 움직이는 물체를 피해 갑니다. 그래도 특히 파노라마에 움직이는 물체나 사람이 포함되어 있는 경우, 이로 인해 간혹 부분적으로 절단된 물체나 스티칭된 파노라마에 팔다리가 없는 사람이 나타날 수 있습니다. 이러한 현상은 마스크를 사용하여 방지할 수 있습니다. 마스크를 사용해서 원본 이미지의 어느 부분을 최종 파노라마에 표시할 것인지 블렌더에게 알릴 수 있습니다. 또한 마스크를 사용하여 특정 영역에서 컨트롤 포인트가 생성되지 않도록 할 수 있습니다.<br><br>두 가지 유형의 마스크를 사용할 수 있습니다. <b>빨간색</b> 마스크는 소스 이미지에서 최종 파노라마에는 보이지 않아야 하는 부분을 표시합니다. 블렌더는 마스크로 제외된 부분을 덮기 위해 다른 원본 이미지의 겹치는 영역을 사용합니다. <b>녹색</b> 마스크는 합성된 파노라마에 특정 부분이 포함되어야 한다는 것을 블렌더에게 알립니다. 즉, 녹색 마스크가 적용된 픽셀은 다른 이미지의 픽셀보다 우선합니다.<br><br>컨트롤 포인트 생성기(및 '@alignimages@')는 컨트롤 포인트를 빨간 마스크 영역에 배치하지 않습니다. 이 기능은 하늘에서 움직이는 구름 위의 컨트롤 포인트 또는 삼각대에 잘못 찍히는 컨트롤 포인트를 방지하는 데 유용할 수 있습니다.<br><br>블렌드된 파노라마에 대한 마스크 페인팅의 효과는 파노라마 편집기 및 상세 뷰어에서 실시간으로 볼 수 있습니다. @panoeditor.menubar.blended@가 선택되면 마스크가 고려됩니다. @panoeditor.menubar.showseams@ 모드에서 빨간색 선은 마스킹으로 인한 이음선이 변경된 상태로 표시합니다.<br><br>마스크를 페인팅하려면 마우스 왼쪽 버튼을 사용하여 이미지를 그립니다. 직선을 그리려면 Shift키 + 클릭을 사용하십시오. 페인트 도구의 크기는 아래 슬라이더를 사용하거나 키보드의 K 및 L 키를 사용하여 변경할 수 있습니다. 닫힌 영역은 @mainwindow.maskmenu.fill@ 도구를 사용하여 채울 수 있습니다.<br><br>마스크는 복사, 붙여 넣기, 불러오기 및 저장할 수 있습니다. 한 번에 여러 이미지에 마스크를 복사하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하여 이미지를 선택하고 마우스 오른쪽 버튼을 클릭한 다음 @pastemask@를 선택하십시오.<br><br>이전 또는 다음 이미지로 이동하려면 주메뉴의 @menubar.view@ &#62; @menubar.view.previousimage@ / @menubar.view.nextimage@ 메뉴를 클릭하거나 지정된 단축키를 사용하십시오.<br><br>단일 이미지 또는 두 이미지를 나란히 표시할 것인지를 선택할 수 있습니다."
 		},
 		{
 			"id": "mainwindow.imageparamstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>이 탭에는 각 이미지의 특성 계수를 수치로 편집할 수 있는 표가 있습니다. 일반적으로 여기에서 설정을 변경할 필요는 거의 없으며 대개 이러한 특성 계수는 최적화 도구에 의해 결정됩니다.<br><br>한 번에 여러 개의 이미지에 대해 특성 계수를 변경할 수 있습니다. 마우스를 끌어 셀을 선택하십시오. 그런 다음 선택한 모든 셀에 입력할 필수 값을 입력하십시오.<br><br><b>@mainwindow.imageparameters.image@ :</b> 원본 이미지의 축소판을 표시합니다.<br><br><b>@mainwindow.imageparameters.warped@ :</b> 파노라마에 맞춰 형태가 변형된 축소판 이미지로 최종 파노라마에서 각 이미지가 어떤 위치에 표시되는 지 보여줍니다. 미리보기 이미지는 실시간으로 업데이트됩니다.<optional product='pro'><br><br><b>@mainwindow.imageparameters.linked@:</b>@mainwindow.imageparamstab.linkedhelptxt@</optional><br><br><b>@+yaw@, @pitch@ 및 @roll@ :</b> 사진을 촬영한 시점의 방향을 나타내며 최종 파노라마에서 이미지의 위치를 각도로 ​​나타냅니다. <b>@+yaw@</b>는 카메라를 수평으로 회전한 값이며, <b>@+pitch@</b>는 위 / 아래로 회전한 값에 해당하고 <b>@+roll@</b>은 렌즈 축을 중심으로 카메라가 회전한 값입니다. <optional product='pro'><br><br><b>@mainwindow.imageparameters.exposure@, @mainwindow.imageparameters.aperture@, @mainwindow.imageparameters.iso@ :</b> 노출 시간, 렌즈 조리개 및 ISO 감도. 기본적으로 이 값은 이미지 파일의 EXIF ​​헤더에서 읽어 오지만 다른 값으로 수정할 수 있습니다. 이 값은 HDR 파노라마에 사용되는 @mainwindow.imageparameters.ev@ 값을 계산하는 데 사용됩니다.<br><br><b>@mainwindow.imageparameters.ev@ :</b> 이미지의 상대 노출값. 이 값은 다른 이미지와 비교하여 계산한 빛의 양을 나타냅니다. +1의 @mainwindow.imageparameters.ev@값은 @mainwindow.imageparameters.ev@값이 0인 이미지와 비교하여 2배의 밝기로 노출되었음을 나타냅니다. 이는 노출 시간(셔터 스피드)을 두 배로 늘리거나 ISO 감도를 두 배로 높이거나 조리개 값을 1.4배 줄이거나 또는 이 세 가지를 조합으로 결정됩니다. @mainwindow.imageparameters.ev@ 열의 수치는 @mainwindow.imageparameters.exposure@, @mainwindow.imageparameters.aperture@ 및 @mainwindow.imageparameters.iso@ 열의 수치를 바탕으로 자동 계산되며 직접 편집할 수 없습니다. 이 값은 HDR 파노라마를 생성하는 데 사용됩니다. PTGui는 이미지를 동일한 @mainwindow.imageparameters.ev@값을 갖는 그룹으로 분리하고 각 그룹마다 완전한 파노라마를 스티칭합니다. 이 중간 파노라마, 소위 '블렌드 플레인'은 HDR 파노라마로 병합됩니다.<br><br><b>@mainwindow.imageparameters.expoffset@ :</b> 단일 이미지의 밝기를 조정하는 데 사용할 수 있습니다. 예를 들어 -1값을 입력하면 이미지가 1노출 값만큼 어두워집니다(이는 2의 밝기 감소에 해당함). 이 열은 @mainwindow.tabs.exposurehdr@ 탭에서 노출 최적화가 활성화된 경우 자동으로 조정됩니다.<br><br><b>@mainwindow.imageparameters.flare@ :</b> 이 열의 양수 값은 대비를 증가시켜 이미지에서 @lensflare@를 제거합니다. @mainwindow.tabs.exposurehdr@ 탭에서 @flare@ 최적화가 활성화된 경우 자동으로 조정됩니다.<br><br><b>@mainwindow.imageparameters.blendpriority@ :</b> PTGui 블렌더에 대해 각 이미지의 '중요도'를 설정합니다. 블렌딩할 때 블렌드 우선순위가 높은 이미지가 블렌드 반경이 낮은 이미지보다 우선합니다. 이미지의 블렌드 우선순위가 매우 낮으면(예 : 0.001) 블렌더는 다른 이미지를 합성한 후에 남을 간격을 채우기 위해 필요한 이미지 부분만 사용합니다. 블렌드 우선순위를 약간 높이면 이미지의 작은 부분만 사용하면서 보다 매끄러운 오버랩을 얻을 수 있습니다. 블렌드 우선순위는 상대값입니다. 블렌딩할 때 블렌더는 이미지의 블렌드 우선순위 값을 비교하고 가장 높은 값의 이미지에 우선순위를 부여합니다. 절대 값은 중요하지 않습니다. 블렌드 우선순위 특성 계수는 바닥 사진에 특히 유용합니다. 구형 파노라마의 바닥 이미지가 일반적으로 잘못 정렬되고 사진 작가의 발이 이미지에 찍힐 수 있습니다. 바닥 이미지에 낮은 블렌드 우선순위를 사용하면 이미지의 가운데 부분만 사용됩니다. 바닥 이미지에 블렌드 우선순위 10을 사용하고 다른 이미지에 100을 사용하십시오.<br><br><b>@mainwindow.imageparameters.vpprefix@ 특성 계수 :</b> 이 5가지 특성 계수는 다른 이미지의 카메라 위치를 기준으로 해당 이미지의 카메라 위치에 의한 시점 차이를 보정하여 적용합니다. 수동으로 여기에 값을 입력할 필요는 없습니다. @mainwindow.tabs.optimizer@ 탭에서 최적화를 위해 @+viewpoint@을 선택하면 최적화 도구가 실제 값을 계산합니다. 시점 보정을 재설정 하려면 각 @mainwindow.imageparameters.vpprefix@ 특성 계수에 0값을 입력하십시오. 시점 차이 보정은 평평한 표면의 사진에만 적용됩니다. 이 과정은 시점 보정 자습서(PTGui 웹 사이트 참조)에서 자세히 설명합니다.</optional><br><br>이미지에 개별 렌즈, 시프트 또는 @shear@ 특성 계수를 사용하도록 구성한 경우 이러한 값이 표에 나타납니다. <optional product='pro'><br><br>HDR 파노라마의 경우 PTGui는 브래킷 노출을 연결할 수 있습니다. 연결된 이미지를 이 테이블에 단일 행으로 축소하여 표시하거나 작은 삼각형 버튼을 클릭하여 목록을 확장해서 연결된 세트의 개별 이미지를 표시할 수 있습니다.</optional><br><br>오른쪽 클릭 컨텍스트 메뉴에서 @fillyaw@ 기능을 사용하여 일련의 이미지에 대한 @yaw@ 각도를 일정하게 증가시킵니다. 예를 들어, 10 개의 이미지로 구성된 360° 파노라마의 경우 @yaw@ 값은이 함수를 사용하여 0°, 36°, 72°, ...로 초기화됩니다.<br><br>@mainwindow.imageparamstab.helptext2@"
+			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>이 탭에는 각 이미지의 특성 계수를 수치로 편집할 수 있는 표가 있습니다. 일반적으로 여기에서 설정을 변경할 필요는 거의 없으며 대개 이러한 특성 계수는 최적화 도구에 의해 결정됩니다.<br><br>한 번에 여러 개의 이미지에 대해 특성 계수를 변경할 수 있습니다. 마우스를 끌어 셀을 선택하십시오. 그런 다음 선택한 모든 셀에 입력할 필수 값을 입력하십시오.<br><br><b>@mainwindow.imageparameters.image@ :</b> 원본 이미지의 축소판을 표시합니다.<br><br><b>@mainwindow.imageparameters.warped@ :</b> 파노라마에 맞춰 형태가 변형된 축소판 이미지로 최종 파노라마에서 각 이미지가 어떤 위치에 표시되는 지 보여줍니다. 미리보기 이미지는 실시간으로 업데이트됩니다.<br><br><b>@+yaw@, @pitch@ 및 @roll@ :</b> 사진을 촬영한 시점의 방향을 나타내며 최종 파노라마에서 이미지의 위치를 각도로 나타냅니다. <b>@+yaw@</b>는 카메라를 수평으로 회전한 값이며, <b>@+pitch@</b>는 위 / 아래로 회전한 값에 해당하고 <b>@+roll@</b>은 렌즈 축을 중심으로 카메라가 회전한 값입니다. <br><br><b>@mainwindow.imageparameters.exposure@, @mainwindow.imageparameters.aperture@, @mainwindow.imageparameters.iso@ :</b> 노출 시간, 렌즈 조리개 및 ISO 감도. 기본적으로 이 값은 이미지 파일의 EXIF 헤더에서 읽어 오지만 다른 값으로 수정할 수 있습니다. 이 값은 @mainwindow.imageparameters.ev@ 값을 계산하는 데 사용됩니다.<br><br><b>@mainwindow.imageparameters.ev@ :</b> 이미지의 상대 노출값. 이 값은 다른 이미지와 비교하여 계산한 빛의 양을 나타냅니다. +1의 @mainwindow.imageparameters.ev@값은 @mainwindow.imageparameters.ev@값이 0인 이미지와 비교하여 2배의 밝기로 노출되었음을 나타냅니다. 이는 노출 시간(셔터 스피드)을 두 배로 늘리거나 ISO 감도를 두 배로 높이거나 조리개 값을 1.4배 줄이거나 또는 이 세 가지를 조합으로 결정됩니다. @mainwindow.imageparameters.ev@ 열의 수치는 @mainwindow.imageparameters.exposure@, @mainwindow.imageparameters.aperture@ 및 @mainwindow.imageparameters.iso@ 열의 수치를 바탕으로 자동 계산되며 직접 편집할 수 없습니다. PTGui는 이 값을 사용하여 자동 노출 모드 등에서 서로 다른 노출로 촬영한 이미지 간의 밝기 차이를 보정합니다(@panoramaeditor@의 @panoramaeditor.sidebar.blendsettings@ 패널에 있는 @panoramaeditor.sidebar.blendsettings.exposurecompensation@). <optional product='pro'>HDR 파노라마의 경우 @mainwindow.imageparameters.ev@ 값은 브래킷 노출을 감지하고 HDR로 병합하는 데에도 사용됩니다.</optional><br><br><b>@mainwindow.imageparameters.expoffset@ :</b> 단일 이미지의 밝기를 조정하는 데 사용할 수 있습니다. 예를 들어 -1값을 입력하면 이미지가 1노출 값만큼 어두워집니다(이는 2의 밝기 감소에 해당함). 이 열은 @mainwindow.tabs.exposurehdr@ 탭에서 노출 최적화가 활성화된 경우 자동으로 조정됩니다.<br><br><b>@mainwindow.imageparameters.flare@ :</b> 이 열의 양수 값은 대비를 증가시켜 이미지에서 @lensflare@를 제거합니다. @mainwindow.tabs.exposurehdr@ 탭에서 @flare@ 최적화가 활성화된 경우 자동으로 조정됩니다.<optional product='pro'><br><br><b>@mainwindow.imageparameters.vpprefix@ 특성 계수 :</b> 이 5가지 특성 계수는 다른 이미지의 카메라 위치를 기준으로 해당 이미지의 카메라 위치에 의한 시점 차이를 보정하여 적용합니다. 수동으로 여기에 값을 입력할 필요는 없습니다. @mainwindow.tabs.optimizer@ 탭에서 최적화를 위해 @+viewpoint@을 선택하면 최적화 도구가 실제 값을 계산합니다. 시점 보정을 재설정 하려면 각 @mainwindow.imageparameters.vpprefix@ 특성 계수에 0값을 입력하십시오. 시점 차이 보정은 평평한 표면의 사진에만 적용됩니다. 이 과정은 시점 보정 자습서(PTGui 웹 사이트 참조)에서 자세히 설명합니다.</optional><br><br>이미지에 개별 렌즈, 시프트 또는 @shear@ 특성 계수를 사용하도록 구성한 경우 이러한 값이 표에 나타납니다. <optional product='pro'><br><br>HDR 파노라마의 경우 PTGui는 브래킷 노출을 연결할 수 있습니다. 연결된 이미지를 이 테이블에 단일 행으로 축소하여 표시하거나 작은 삼각형 버튼을 클릭하여 목록을 확장해서 연결된 세트의 개별 이미지를 표시할 수 있습니다.</optional><br><br>오른쪽 클릭 컨텍스트 메뉴에서 @fillyaw@ 기능을 사용하여 일련의 이미지에 대한 @yaw@ 각도를 일정하게 증가시킵니다. 예를 들어, 10 개의 이미지로 구성된 360° 파노라마의 경우 @yaw@ 값은이 함수를 사용하여 0°, 36°, 72°, ...로 초기화됩니다.<br><br>@mainwindow.imageparamstab.helptext2@"
 		},
 		{
 			"id": "mainwindow.controlpointstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>컨트롤 포인트는 소스 이미지의 어느 위치가 일치하는지 나타내는 데 사용됩니다. 컨트롤 포인트는 최적화 도구에서 이미지를 정렬하기 위해 사용됩니다. 최적화는 이미지 위치와 렌즈 특성 계수를 수정하여 모든 컨트롤 포인트가 최대한 일치하도록 합니다.<br><br>PTGui는 자동으로 컨트롤 포인트를 입력할 수 있습니다 : 컨트롤 포인트는 '@alignimages@'의 일부로 생성됩니다(@mainwindow.tabs.projectassistant@ 탭에서). 컨트롤 포인트는 @menubar.controlpoints@ &#62; @menubar.controlpoints.generate@ 메뉴를 사용하여 생성할 수도 있습니다. 그리고 @mainwindow.cptab.generatecphere@(아래 참조) 메뉴를 사용하여 특정 영역에 컨트롤 포인트를 생성할 수 있습니다.<br><br>때로는 PTGui가 자동으로 컨트롤 포인트를 생성할 수 없기 때문에 몇 가지 컨트롤 포인트를 수동으로 추가해야 합니다. @controlpointassistant@ 창(@menubar.tools@ &#62; @controlpointassistant@ 참조)은 추가 컨트롤 포인트가 필요한 이미지를 결정하는 데 도움이 됩니다.<br><br>일반적으로 겹치는 이미지의 각 쌍에는 적어도 4개 이상의 컨트롤 포인트가 있어야 합니다. 가능하면 이미지 쌍의 겹침 영역에 컨트롤 포인트를 넓게 분산해서 추가하십시오.<br><br>컨트롤 포인트 편집은 어렵지 않습니다.<br><br>컨트롤 포인트를 <b>추가</b>하려면 각 창 위의 작은 소스 이미지를 클릭하여 두 개의 겹치는 이미지를 선택하십시오. 그런 다음 왼쪽 이미지의 한 점을 클릭하고 오른쪽 이미지의 해당 점을 클릭하십시오. PTGui는 각 컨트롤 포인트에 번호가 매겨진 마커를 추가합니다. @menubar.controlpoints.autojump@ 옵션이 활성화된 경우(하단 툴바 참조) 첫 번째 점을 클릭하면 마우스 포인터가 다른 이미지의 예상 위치로 점프해서 이동합니다.<br><br>특정 영역에 컨트롤 포인트를 <b>생성</b>하려면 Shift 키를 누른 상태에서 마우스를 끌어 이미지 중 하나에 사각형 선택 영역을 표시합니다. 그런 다음 선택한 영역에서 마우스 오른쪽 버튼을 클릭한 후 <optional platform='mac'>(또는 Ctrl + 클릭)</optional> @mainwindow.cptab.generatecphere@ 메뉴를 클릭합니다. PTGui는 다른 이미지에서 일치하는 세부 사항을 찾아 컨트롤 포인트를 추가합니다. 이 기능을 사용하려면 이미지가 이미 정렬되어 있어야 합니다. 즉, 파노라마 편집기의 파노라마는 이미 적절하게 정렬된 미리보기로 표시되어 있어야 합니다.<br><br>컨트롤 포인트를 <b>이동</b>하려면 마우스로 잡아서 원하는 위치로 끕니다. 컨트롤 포인트를 <b>삭제</b>하거나 유형을 변경하려면 : 마커를 마우스 오른쪽 버튼으로 클릭하거나 컨트롤 포인트 목록에서 마우스 오른쪽 버튼을 클릭하여 오른쪽 마우스 메뉴에서 원하는 메뉴를 선택합니다.<br><br>여러 컨트롤 포인트를 동시에 삭제하려면 Shift 키를 누른 상태로 마우스를 끌어서 사각형 선택 영역으로 컨트롤 포인트를 선택합니다. 선택된 컨트롤 포인트가 깜박이기 시작합니다. 그런 다음 Delete 키를 누르거나 또는 선택한 컨트롤 포인트 마커 중 한개 위에서 마우스 오른쪽 버튼을 클릭하여<optional platform='mac'>(또는 Ctrl + 클릭)</optional> 나타나는 메뉴에서 삭제를 선택합니다.<br><br>@mainwindow.tabs.controlpoints@ 탭의 유용한 마우스 및 키보드 명령 :<br>• 마우스 오른쪽 버튼을 사용하십시오. <optional platform='mac'>(또는 Ctrl + 드래그 또는 두 손가락 스 와이프)</optional> 끌어서 이미지를 스크롤할 수 있습니다. 또한 빠르게 끌려면 Alt 키를 누르고 계십시오. <optional platform='windows linux'><br>• 컨트롤 포인트를 이동하는 동안 Ctrl 키를 누르면 8배로 감속된 속도로 미세하게 움직일 수 있습니다.<br>• 마우스 스크롤 버튼을 클릭하면 100 % 확대 / 창에 맞추기를 전환할 수 있고  스크롤하면 확대 / 축소가 가능합니다.</optional><br>• 컨트롤 포인트는 키보드를 사용하여 이동할 수 있습니다 : 컨트롤 포인트 마커를 클릭하고 화살표 키를 사용하여 마커를 이동하십시오.<br><br>창의 오른쪽에는 컨트롤 포인트 표가 있습니다. 선택한 이미지 쌍에 대한 모든 컨트롤 포인트 목록이 표시됩니다. '@cptable.dist@'열에는 컨트롤 포인트 거리가 표시됩니다. 컨트롤 포인트 거리는 파노라마가 얼마나 잘 정렬되었는지 나타내는 지표입니다. 거리가 낮을수록 더 좋은 정렬을 의미합니다. 거리는 소스 이미지 픽셀에서 측정됩니다. 표 위의 헤더를 클릭하여 표를 정렬할 수 있습니다.<br><br>일반적으로 5보다 낮은 거리가 좋습니다. 거리가 20 이상인 포인트는 주의가 필요합니다. 이것들은 예를 들어 움직이는 물체와 같이 정렬되지 않은 위치의 컨트롤 포인트일 수 있습니다.<br><br>거리가 높은 컨트롤 포인트가 많은 경우 일반적으로 이미지에 시차가 있는 징조입니다. 시차가 있는 이미지는 완벽하게 스티칭할 수 없습니다. 촬영 시점을 동일하게 유지해서 사진에 시차가 생기지 않도록 해야합니다. 특히 실내에서는 파노라마 삼각대 헤드를 사용해야 합니다."
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>컨트롤 포인트는 소스 이미지의 어느 위치가 일치하는지 나타내는 데 사용됩니다. 컨트롤 포인트는 최적화 도구에서 이미지를 정렬하기 위해 사용됩니다. 최적화는 이미지 위치와 렌즈 특성 계수를 수정하여 모든 컨트롤 포인트가 최대한 일치하도록 합니다.<br><br>PTGui는 자동으로 컨트롤 포인트를 입력할 수 있습니다 : 컨트롤 포인트는 '@alignimages@'의 일부로 생성됩니다(@mainwindow.tabs.projectassistant@ 탭에서). 컨트롤 포인트는 @menubar.controlpoints@ &#62; @menubar.controlpoints.generate@ 메뉴를 사용하여 생성할 수도 있습니다. 그리고 @mainwindow.cptab.generatecphere@(아래 참조) 메뉴를 사용하여 특정 영역에 컨트롤 포인트를 생성할 수 있습니다.<br><br>때로는 PTGui가 자동으로 컨트롤 포인트를 생성할 수 없기 때문에 몇 가지 컨트롤 포인트를 수동으로 추가해야 합니다. @controlpointassistant@ 창(@menubar.tools@ &#62; @controlpointassistant@ 참조)은 추가 컨트롤 포인트가 필요한 이미지를 결정하는 데 도움이 됩니다.<br><br>일반적으로 겹치는 이미지의 각 쌍에는 적어도 4개 이상의 컨트롤 포인트가 있어야 합니다. 가능하면 이미지 쌍의 겹침 영역에 컨트롤 포인트를 넓게 분산해서 추가하십시오.<br><br>컨트롤 포인트 편집은 어렵지 않습니다.<br><br>컨트롤 포인트를 <b>추가</b>하려면 각 창 위의 작은 소스 이미지를 클릭하여 두 개의 겹치는 이미지를 선택하십시오. 그런 다음 왼쪽 이미지의 한 점을 클릭하고 오른쪽 이미지의 해당 점을 클릭하십시오. PTGui는 각 컨트롤 포인트에 번호가 매겨진 마커를 추가합니다. @menubar.controlpoints.autojump@ 옵션이 활성화된 경우(하단 툴바 참조) 첫 번째 점을 클릭하면 마우스 포인터가 다른 이미지의 예상 위치로 점프해서 이동합니다.<br><br>특정 영역에 컨트롤 포인트를 <b>생성</b>하려면 Shift 키를 누른 상태에서 마우스를 끌어 이미지 중 하나에 사각형 선택 영역을 표시합니다. 그런 다음 선택한 영역에서 마우스 오른쪽 버튼을 클릭한 후<optional platform='mac'> (또는 Ctrl + 클릭)</optional> @mainwindow.cptab.generatecphere@ 메뉴를 클릭합니다. PTGui는 다른 이미지에서 일치하는 세부 사항을 찾아 컨트롤 포인트를 추가합니다. 이 기능을 사용하려면 이미지가 이미 정렬되어 있어야 합니다. 즉, 파노라마 편집기의 파노라마는 이미 적절하게 정렬된 미리보기로 표시되어 있어야 합니다.<br><br>컨트롤 포인트를 <b>이동</b>하려면 마우스로 잡아서 원하는 위치로 끕니다. 컨트롤 포인트를 <b>삭제</b>하거나 유형을 변경하려면 : 마커를 마우스 오른쪽 버튼으로 클릭하거나 컨트롤 포인트 목록에서 마우스 오른쪽 버튼을 클릭하여 오른쪽 마우스 메뉴에서 원하는 메뉴를 선택합니다.<br><br>여러 컨트롤 포인트를 동시에 삭제하려면 Shift 키를 누른 상태로 마우스를 끌어서 사각형 선택 영역으로 컨트롤 포인트를 선택합니다. 선택된 컨트롤 포인트가 깜박이기 시작합니다. 그런 다음 Delete 키를 누르거나 또는 선택한 컨트롤 포인트 마커 중 한개 위에서 마우스 오른쪽 버튼을 클릭하여<optional platform='mac'>(또는 Ctrl + 클릭)</optional> 나타나는 메뉴에서 삭제를 선택합니다.<br><br>@mainwindow.tabs.controlpoints@ 탭의 유용한 마우스 및 키보드 명령 :<br>• 마우스 오른쪽 버튼을 사용하십시오.<optional platform='mac'> (또는 Ctrl + 드래그 또는 두 손가락 스와이프)</optional> 끌어서 이미지를 스크롤할 수 있습니다. 또한 빠르게 끌려면 Alt 키를 누르고 계십시오. <optional platform='windows linux'><br>• 컨트롤 포인트를 이동하는 동안 Ctrl 키를 누르면 8배로 감속된 속도로 미세하게 움직일 수 있습니다.<br>• 마우스 스크롤 버튼을 클릭하면 100 % 확대 / 창에 맞추기를 전환할 수 있고  스크롤하면 확대 / 축소가 가능합니다.</optional><br>• 컨트롤 포인트는 키보드를 사용하여 이동할 수 있습니다 : 컨트롤 포인트 마커를 클릭하고 화살표 키를 사용하여 마커를 이동하십시오.<br><br>창의 오른쪽에는 컨트롤 포인트 표가 있습니다. 선택한 이미지 쌍에 대한 모든 컨트롤 포인트 목록이 표시됩니다. '@cptable.dist@'열에는 컨트롤 포인트 거리가 표시됩니다. 컨트롤 포인트 거리는 파노라마가 얼마나 잘 정렬되었는지 나타내는 지표입니다. 거리가 낮을수록 더 좋은 정렬을 의미합니다. 거리는 소스 이미지 픽셀에서 측정됩니다. 표 위의 헤더를 클릭하여 표를 정렬할 수 있습니다.<br><br>일반적으로 5보다 낮은 거리가 좋습니다. 거리가 20 이상인 포인트는 주의가 필요합니다. 이것들은 예를 들어 움직이는 물체와 같이 정렬되지 않은 위치의 컨트롤 포인트일 수 있습니다.<br><br>거리가 높은 컨트롤 포인트가 많은 경우 일반적으로 이미지에 시차가 있는 징조입니다. 시차가 있는 이미지는 완벽하게 스티칭할 수 없습니다. 촬영 시점을 동일하게 유지해서 사진에 시차가 생기지 않도록 해야합니다. 특히 실내에서는 파노라마 삼각대 헤드를 사용해야 합니다."
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",
@@ -11466,12 +11466,12 @@
 		{
 			"id": "mainwindow.previewtab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.preview@</b><br><br>파노라마의 미리보기를 만들어 최종 파노라마의 모습을 확인합니다. 결과는 특정 크기의 jpeg 파일입니다. 그렇지 않으면 @mainwindow.tabs.createpanorama@ 탭에서 생성되는 파노라마와 동일합니다. 스티칭하기 전에 PTGui는 미리보기에 사용할 응용 프로그램을 묻습니다.<br><br>미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.foldersandfileshtml@에서 구성할 수 있습니다. <optional product='pro'><br><br>HDR 파노라마의 경우 톤 매핑 또는 노출 융합 파노라마만 생성됩니다.</optional>"
+			"helptext": "<b>@mainwindow.tabs.preview@</b><br><br>파노라마의 미리보기를 만들어 최종 파노라마의 모습을 확인합니다. 결과는 특정 크기의 jpeg 파일입니다. 그렇지 않으면 @mainwindow.tabs.createpanorama@ 탭에서 생성되는 파노라마와 동일합니다. 스티칭하기 전에 PTGui는 미리보기에 사용할 응용 프로그램을 묻습니다.<br><br>미리보기를 위한 추가 응용 프로그램은 @optionspreferences@ &#62; @options.viewers@에서 구성할 수 있습니다. <optional product='pro'><br><br>HDR 파노라마의 경우 톤 매핑 또는 노출 융합 파노라마만 생성됩니다.</optional>"
 		},
 		{
 			"id": "mainwindow.metadatatab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>이미지에는 각종 데이터가 포함되어 이미지에 대한 추가 정보를 제공할 수 있습니다. 이를 @mainwindow.tabs.metadata@라고 합니다. 기본적으로 PTGui는 원본 이미지의 특정 메타 데이터를 생성된 파노라마로 복사합니다.<br><br>• 파노라마 촬영 날짜 : PTGui는 파노라마의 모든 원본 이미지에서 발견된 가장 빠른 타임 스탬프를 사용합니다.<br><br>• 노출 데이터 : 노출 시간, 조리개 및 ISO 감도. 모든 노출이 동일한 경우에만 이 데이터가 포함됩니다. <optional product='pro'>별도의 HDR 블렌드 플레인이 출력되면 블렌드 플레인은 해당 블렌드 플레인에 사용한 소스 이미지의 노출 데이터를 갖게됩니다.</optional><br><br>• ICC 색상 프로필 파일 : 원본 프로필 파일에서 색상 프로필 파일이 복사되지만 모든 화상의 프로필 파일이 동일한 경우에만 색상 프로필 파일이 복사됩니다.<br><br>• GPS 위치 : 사용 가능한 경우 카메라 GPS 좌표가 원본 이미지에서 복사됩니다. 소스 이미지의 좌표가 다른 경우 평균값이 사용됩니다. 소스 이미지에서 GPS 데이터를 사용할 수 없으면 이 탭에 좌표를 입력할 수 있습니다.<br><br>• 이미지 방향 : 하나 이상의 원본 이미지에서 촬영 방향(나침반 각도)을 사용할 수 있으면 이 이미지가 파노라마에 포함됩니다. PTGui는 각 소스 이미지의 편차 오프셋을 보정하므로 이미지 방향 메타 데이터는 파노라마 중앙의 뷰 방향을 나타냅니다. 원본 이미지에서 방향 데이터를 사용할 수없는 경우 이 탭에 값을 입력할 수 있습니다.<br><br>• Google PhotoSphere 메타 데이터 : PTGui는 등장방형 프로젝션의 파노라마용 'gpano'xmp 메타 데이터를 포함합니다. 이렇게 하면 Facebook, Google 및 다른 웹 사이트에서 이미지를 구형 파노라마로 인식할 수 있습니다.<br><br>• 등장방형 파노라마의 경우 PTGui는 FocalLength 및 FocalLengthIn35mm 태그를 내장합니다.<br><br>PTGui는 현재 JPEG 및 TIFF 파일에만 메타 데이터를 씁니다. 다른 형식에 대한 메타 데이터 지원이 계획되어 있습니다."
+			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>이미지에는 각종 데이터가 포함되어 이미지에 대한 추가 정보를 제공할 수 있습니다. 이를 @mainwindow.tabs.metadata@라고 합니다. 기본적으로 PTGui는 원본 이미지의 특정 메타 데이터를 생성된 파노라마로 복사합니다.<br><br>• 파노라마 촬영 날짜 : PTGui는 파노라마의 모든 원본 이미지에서 발견된 가장 빠른 타임 스탬프를 사용합니다.<br><br>• 노출 데이터 : 노출 시간, 조리개 및 ISO 감도. 모든 노출이 동일한 경우에만 이 데이터가 포함됩니다. <optional product='pro'>별도의 HDR 블렌드 플레인이 출력되면 블렌드 플레인은 해당 블렌드 플레인에 사용한 소스 이미지의 노출 데이터를 갖게됩니다.</optional><br><br>• ICC 색상 프로필 파일 : 파노라마에는 @mainwindow.tabs.createpanorama@ 탭의 '@mainwindow.createpanoramatab.outputcolorprofile@'에서 선택한 색상 프로필이 적용됩니다. 기본적으로 PTGui는 모든 원본 이미지의 색상을 담을 수 있는 색 공간을 선택합니다.<br><br>• GPS 위치 : 사용 가능한 경우 카메라 GPS 좌표가 원본 이미지에서 복사됩니다. 소스 이미지의 좌표가 다른 경우 평균값이 사용됩니다. 소스 이미지에서 GPS 데이터를 사용할 수 없으면 이 탭에 좌표를 입력할 수 있습니다.<br><br>• 이미지 방향 : 하나 이상의 원본 이미지에서 촬영 방향(나침반 각도)을 사용할 수 있으면 이 이미지가 파노라마에 포함됩니다. PTGui는 각 소스 이미지의 편차 오프셋을 보정하므로 이미지 방향 메타 데이터는 파노라마 중앙의 뷰 방향을 나타냅니다. 원본 이미지에서 방향 데이터를 사용할 수없는 경우 이 탭에 값을 입력할 수 있습니다.<br><br>• Google PhotoSphere 메타 데이터 : PTGui는 등장방형 프로젝션의 파노라마용 'gpano'xmp 메타 데이터를 포함합니다. 이렇게 하면 Facebook, Google 및 다른 웹 사이트에서 이미지를 구형 파노라마로 인식할 수 있습니다.<br><br>• 직선형 파노라마의 경우 PTGui는 FocalLength 및 FocalLengthIn35mm 태그를 내장합니다.<br><br>PTGui는 JPEG, TIFF, DNG, Photoshop(.psd 및 .psb) 및 JPEG 2000 파일에 메타 데이터를 씁니다. <optional product='pro'>OpenEXR 파일에는 촬영 날짜, 노출 데이터, 카메라 데이터 및 GPS 위치가 표준 OpenEXR 속성으로 기록됩니다. HDR Radiance(.hdr) 파일에는 메타 데이터가 포함되지 않습니다.</optional>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab",
@@ -11496,12 +11496,12 @@
 		{
 			"id": "lensdatabase",
 			"machinetranslated": true,
-			"helptext": "<b>@lensdatabase@</b><br><br>렌즈 데이터베이스를 사용하여 렌즈 정보를 저장하고 검색할 수 있습니다. 렌즈 데이터베이스는 처음에는 비어 있으며 사용자 데이터에서만 사용됩니다. @menubar.tools@ &#62; @lensdatabase@를 클릭하여 열 수 있습니다. 렌즈 데이터베이스 레코드는 특정 EXIF ​​데이터와 연관될 수 있으며 특정 렌즈의 이미지를 불러올 때마다 해당 렌즈의 설정을 자동으로 적용하도록 PTGui를 구성합니다.<br><br>렌즈 데이터베이스는 두 개의 창으로 구성됩니다. 왼쪽 창에는 렌즈 데이터베이스 레코드 목록이 있습니다. 레코드를 선택하면 오른쪽 창에 선택한 렌즈 데이터베이스 레코드의 속성이 표시됩니다.<br><br><b>렌즈 데이터베이스 사용</b><br><br>렌즈 데이터베이스 창은 @menubar.tools@ &#62; @lensdatabase@를 클릭해서 열 수 있습니다. 레코드는 로드되지 않고 Lens 데이터베이스 창에 직접 저장됩니다. 대신 메인 창에 있는 @mainwindow.tabs.lenssettings@ 탭에서 이 작업을 수행합니다. @mainwindow.tabs.lenssettings@ 탭이 표시되지 않으면 메인 창의 사이드 바에서 @advanced@ 버튼을 누릅니다. @mainwindow.tabs.lenssettings@ 탭에서 @lensdatabase@ 버튼을 눌러 렌즈 데이터베이스 목록에서 렌즈 데이터베이스에 현재 렌즈 설정을 불러오거나 저장합니다.<br><br>다음 수치가 렌즈 데이터베이스에 저장됩니다.<br>• 렌즈 영사(직선, 어안 렌즈 등)<br>• 초점 거리(직선 및 어안 방향 투영) 또는 수평 화각(등장방 투영 및 원통 투영)<br>• 어안(fisheye) 계수(어안 렌즈 용)<br>• 크롭 설정<br>• 렌즈 왜곡 보정<br>• 렌즈 시프트<br>• @shear@ 보정<br><br><b>EXIF 정보</b><br><br>렌즈 데이터베이스 레코드는 특정 EXIF ​​데이터와 연관될 수 있습니다. 특정 카메라 / 렌즈 조합의 이미지를 불러오면 렌즈 데이터베이스의 설정이 자동으로 적용됩니다. 정보는 두 가지 방법으로 만들 수 있습니다.<br><br>인식할 수없는 카메라 / 렌즈의 이미지를 불러오면 PTGui는 렌즈의 종류와 초점 거리를 입력하라는 메시지를 표시합니다. 같은 창에 '항상이 데이터를 ... [카메라 / 렌즈 조합]으로 사용'이라는 확인란이 있습니다. 이 옵션을 선택하면 새 렌즈 데이터베이스 레코드가 만들어지고 이미지의 EXIF ​​데이터와 연결됩니다.<br><br>그리고 @mainwindow.tabs.lenssettings@ 탭에서 수동으로 연결할 수 있습니다 : 이미지를 불러온 후 EXIF ​​버튼을 클릭하여 '@mainwindow.lensparams.makeexifassociation@'을 선택하여 연결하십시오.<br><br>연결을 제거하려면 렌즈 데이터베이스 창을 열고 오른쪽 테이블에서 제거하려는 항목을 선택한 다음 제거 버튼을 누릅니다."
+			"helptext": "<b>@lensdatabase@</b><br><br>렌즈 데이터베이스를 사용하여 렌즈 정보를 저장하고 검색할 수 있습니다. 렌즈 데이터베이스는 처음에는 비어 있으며 사용자 데이터에서만 사용됩니다. @menubar.tools@ &#62; @lensdatabase@를 클릭하여 열 수 있습니다. 렌즈 데이터베이스 레코드는 특정 EXIF 데이터와 연관될 수 있으며 특정 렌즈의 이미지를 불러올 때마다 해당 렌즈의 설정을 자동으로 적용하도록 PTGui를 구성합니다.<br><br>렌즈 데이터베이스는 두 개의 창으로 구성됩니다. 왼쪽 창에는 렌즈 데이터베이스 레코드 목록이 있습니다. 레코드를 선택하면 오른쪽 창에 선택한 렌즈 데이터베이스 레코드의 속성이 표시됩니다.<br><br><b>렌즈 데이터베이스 사용</b><br><br>렌즈 데이터베이스 창은 @menubar.tools@ &#62; @lensdatabase@를 클릭해서 열 수 있습니다. 레코드는 로드되지 않고 Lens 데이터베이스 창에 직접 저장됩니다. 대신 메인 창에 있는 @mainwindow.tabs.lenssettings@ 탭에서 이 작업을 수행합니다. @mainwindow.tabs.lenssettings@ 탭이 표시되지 않으면 메인 창의 사이드 바에서 @advanced@ 버튼을 누릅니다. @mainwindow.tabs.lenssettings@ 탭에서 @lensdatabase@ 버튼을 눌러 렌즈 데이터베이스 목록에서 렌즈 데이터베이스에 현재 렌즈 설정을 불러오거나 저장합니다.<br><br>다음 수치가 렌즈 데이터베이스에 저장됩니다.<br>• 렌즈 영사(직선, 어안 렌즈 등)<br>• 초점 거리(직선 및 어안 방향 투영) 또는 수평 화각(등장방 투영 및 원통 투영)<br>• 어안(fisheye) 계수(어안 렌즈 용)<br>• 크롭 설정<br>• 렌즈 왜곡 보정<br>• 렌즈 시프트<br>• @shear@ 보정<br><br><b>EXIF 정보</b><br><br>렌즈 데이터베이스 레코드는 특정 EXIF 데이터와 연관될 수 있습니다. 특정 카메라 / 렌즈 조합의 이미지를 불러오면 렌즈 데이터베이스의 설정이 자동으로 적용됩니다. 정보는 두 가지 방법으로 만들 수 있습니다.<br><br>인식할 수없는 카메라 / 렌즈의 이미지를 불러오면 PTGui는 렌즈의 종류와 초점 거리를 입력하라는 메시지를 표시합니다. 같은 창에 '항상이 데이터를 ... [카메라 / 렌즈 조합]으로 사용'이라는 확인란이 있습니다. 이 옵션을 선택하면 새 렌즈 데이터베이스 레코드가 만들어지고 이미지의 EXIF 데이터와 연결됩니다.<br><br>그리고 @mainwindow.tabs.lenssettings@ 탭에서 수동으로 연결할 수 있습니다 : 이미지를 불러온 후 EXIF 버튼을 클릭하여 '@mainwindow.lensparams.makeexifassociation@'을 선택하여 연결하십시오.<br><br>연결을 제거하려면 렌즈 데이터베이스 창을 열고 오른쪽 테이블에서 제거하려는 항목을 선택한 다음 제거 버튼을 누릅니다."
 		},
 		{
 			"id": "cameradatabase",
 			"machinetranslated": true,
-			"helptext": "<b>@cameradatabase@</b><br><br>렌즈의 화각을 계산하려면 PTGui는 초점 거리뿐만 아니라 카메라의 센서 크기도 알아야 합니다. 센서 크기를 모르는 상태에서 초점 거리는 의미 없는 값입니다. PTGui는 2000개가 넘는 카메라의 센서 크기를 알고 있지만 간혹 포함되어 있지 않은 카메라도 있을 수 있습니다. 이 경우 해당 카메라의 데이터를 카메라 데이터베이스에 추가할 수 있습니다.<br><br><b>카메라 데이터베이스 사용하기</b><br><br>카메라 데이터베이스 창은 @menubar.tools@ &#62; @cameradatabase@를 클릭해서 열 수 있습니다. 레코드는 여기에서 직접 불러오거나 저장하지 않습니다. 대신 메인 윈도우의 @mainwindow.tabs.lenssettings@ 탭에서 이 작업을 수행합니다. @mainwindow.tabs.lenssettings@ 탭이 표시되지 않으면 @advanced@ 버튼을 눌러 메인 창의 사이드 바를 누르십시오.<br><br>@mainwindow.tabs.lenssettings@ 탭에서 @cameradatabase@ 버튼을 눌러 렌즈 데이터베이스에서 현재 센서 크기를 불러오거나 또는 저장하고 이 데이터를 EXIF ​​'카메라 모델'필드에 있는 카메라 모델과 연결 시키십시오. 다음에 이미지를 이 EXIF ​​카메라 모델로 불러오면 PTGui는 카메라 센서 크기 데이터를 자동으로 초기화 합니다."
+			"helptext": "<b>@cameradatabase@</b><br><br>렌즈의 화각을 계산하려면 PTGui는 초점 거리뿐만 아니라 카메라의 센서 크기도 알아야 합니다. 센서 크기를 모르는 상태에서 초점 거리는 의미 없는 값입니다. PTGui는 2000개가 넘는 카메라의 센서 크기를 알고 있지만 간혹 포함되어 있지 않은 카메라도 있을 수 있습니다. 이 경우 해당 카메라의 데이터를 카메라 데이터베이스에 추가할 수 있습니다.<br><br><b>카메라 데이터베이스 사용하기</b><br><br>카메라 데이터베이스 창은 @menubar.tools@ &#62; @cameradatabase@를 클릭해서 열 수 있습니다. 레코드는 여기에서 직접 불러오거나 저장하지 않습니다. 대신 메인 윈도우의 @mainwindow.tabs.lenssettings@ 탭에서 이 작업을 수행합니다. @mainwindow.tabs.lenssettings@ 탭이 표시되지 않으면 메인 창의 사이드 바에 있는 @advanced@ 버튼을 누르십시오.<br><br>@mainwindow.tabs.lenssettings@ 탭에서 @cameradatabase@ 버튼을 눌러 카메라 데이터베이스에서 현재 센서 크기를 불러오거나 또는 저장하고 이 데이터를 EXIF '카메라 모델'필드에 있는 카메라 모델과 연결 시키십시오. 다음에 이미지를 이 EXIF 카메라 모델로 불러오면 PTGui는 카메라 센서 크기 데이터를 자동으로 초기화 합니다."
 		},
 		{
 			"id": "patchwindow",

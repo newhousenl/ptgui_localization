@@ -2272,7 +2272,7 @@
 		},
 		{
 			"id": "mainwindow.metadata.cameralocation",
-			"txt": "相机位置"
+			"txt": "相机位置："
 		},
 		{
 			"id": "mainwindow.metadata.useexiflocation",
@@ -2987,7 +2987,7 @@
 		},
 		{
 			"id": "options.cpeditor.magnifier.magnification",
-			"txt": "放大"
+			"txt": "放大倍率："
 		},
 		{
 			"id": "options.cpeditor.magnifier.autocontrast",
@@ -4908,7 +4908,7 @@
 		},
 		{
 			"id": "err.nobracketedfound",
-			"txt": "未找到 HDR 曝光集。\n\n要使用此功能，项目中的图像应具有重复的包围曝光序列。欲了解更多信息，请参阅：www.ptgui.com/kb/101"
+			"txt": "未找到 HDR 曝光集。\n\n要使用此功能，项目中的图像应具有重复的包围曝光序列。要以自选的每组图像数量链接包围曝光图像，请使用@menubar.images@ | @menubar.images.linkbracketed@。"
 		},
 		{
 			"id": "txt.confirmoverwrite.one",
@@ -5479,11 +5479,11 @@
 		},
 		{
 			"id": "gridsetup.errwiderthan360byoverlap",
-			"txt": "您的设置将导致全景宽度超过 360°。如果这是 360°全景，请启用“@gridsetup.stretch360@”复选框。否则，增加水平重叠百分比，使图像更加靠近。"
+			"txt": "您的设置将导致全景宽度超过 360°。如果这是 360°全景，请选择“@gridsetup.stretch360@”选项。否则，增加水平重叠百分比，使图像更加靠近。"
 		},
 		{
 			"id": "gridsetup.errwiderthan360byspacing",
-			"txt": "您的设置将导致全景宽度超过 360°。如果这是 360°全景，请启用“@gridsetup.stretch360@”复选框。否则，减小水平间隔角度，使图像更加靠近。"
+			"txt": "您的设置将导致全景宽度超过 360°。如果这是 360°全景，请选择“@gridsetup.stretch360@”选项。否则，减小水平间隔角度，使图像更加靠近。"
 		},
 		{
 			"id": "gridsetup.errhigherthan180byoverlap",
@@ -5491,7 +5491,7 @@
 		},
 		{
 			"id": "gridsetup.errhigherthan180byspacing",
-			"txt": "您的设置将导致全景宽度超过 180°。减小垂直间隔角度，使图像更加靠近。"
+			"txt": "您的设置将导致全景高度超过 180°。减小垂直间隔角度，使图像更加靠近。"
 		},
 		{
 			"id": "qtvrsettings.cubefacesize",
@@ -7105,7 +7105,7 @@
 			"id": "lensparams.globallens",
 			"label": "镜头配置文件",
 			"helptext": "项目可以包含一个或多个镜头配置文件。最初，所有图像共用一个名为“@txt.globallensprofile@”的镜头配置文件。",
-			"morehelptext": "<br><br>单击下面的+按钮可添加镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。如果有超过1个镜头配置文件，则可以在下面的“@mainwindow.lensparams.useindividual@”列表中为每个图像分配镜头配置文件。<br><br>每个镜头配置文件都有自己的镜头设置， <optional product='pro'>渐变和相机曲线设置，</optional> shift和@shear@参数和裁剪设置。"
+			"morehelptext": "<br><br>单击下面的+按钮可添加镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。如果有超过1个镜头配置文件，则可以在下面的“@mainwindow.lensparams.useindividual@”列表中为每个图像分配镜头配置文件。<br><br>每个镜头配置文件都有自己的镜头设置、渐晕曲线、shift和@shear@参数和裁剪设置。"
 		},
 		{
 			"id": "lensparams.globallens.add",
@@ -7140,7 +7140,7 @@
 		{
 			"id": "lensparams.fisheyefactor",
 			"helptext": "鱼眼镜头投影有多种类型；此参数设置使用的特定鱼眼投影。PTGui 可通过 EXIF 数据识别许多常见镜头模型并自动设置该值。如有疑问，请输入 -0.5，它对应于大多数鱼眼镜头的等距投影。",
-			"morehelptext": "<br><br>常见价值观是：<br>等距：0<br>立体摄影：0.5<br>正交：-1.0<br>Equisolid：-0.5<br>直线（非鱼眼）：1.0<br>市场上大多数鱼眼镜头都具有大致相等的投影。价值并不重要；自动镜头失真校正（a / b / c）将补偿任何错误..<br><br>此值可由优化器计算：为此，将a / b / c镜头失真参数设置为零。将@mainwindow.tabs.optimizer@选项卡切换到高级模式，启用鱼眼因子的优化并停用a / b / c镜头失真参数的优化。使用没有视差的图像，并确保控制点分布在整个重叠区域。<br><br>数学背景： PTGui 对鱼眼镜头使用以下投影功能：<br>R = f / k tan（kθ）[0 &lt；k≤1]<br>R =fθ[对于k = 0]<br>R = f / k sin（kθ）[对于-1≤k&lt；0]<br>R是投影半径，f焦距，θ入射光线角度，k是鱼眼因子。"
+			"morehelptext": "<br><br>常见价值观是：<br>等距：0<br>立体摄影：0.5<br>正交：-1.0<br>Equisolid：-0.5<br>直线（非鱼眼）：1.0<br>市场上大多数鱼眼镜头都具有大致相等的投影。价值并不重要；自动镜头失真校正（a / b / c）将补偿任何错误。<br><br>此值可由优化器计算：为此，将a / b / c镜头失真参数设置为零。将@mainwindow.tabs.optimizer@选项卡切换到高级模式，启用鱼眼因子的优化并停用a / b / c镜头失真参数的优化。使用没有视差的图像，并确保控制点分布在整个重叠区域。<br><br>数学背景： PTGui 对鱼眼镜头使用以下投影功能：<br>R = f / k tan（kθ）[0 &lt;k≤1]<br>R =fθ[对于k = 0]<br>R = f / k sin（kθ）[对于-1≤k&lt;0]<br>R是投影半径，f焦距，θ入射光线角度，k是鱼眼因子。"
 		},
 		{
 			"id": "lensparams.abc",
@@ -7237,7 +7237,7 @@
 		{
 			"id": "masktoolbar.red",
 			"label": "@mainwindow.maskmenu.red@ [R]",
-			"helptext": "画红色蒙版。红色蒙版用于从全景图中删除图像中不需要的部分。被蒙版覆盖的区域将变得透明。<br><br>拼接全景时，混合器将使用其他图像的重叠部分。"
+			"helptext": "画红色蒙版。红色蒙版用于从全景图中删除图像中不需要的部分。拼接全景时，混合器将使用其他图像的重叠部分。<br><br>默认情况下，被蒙版覆盖的区域将变得透明：如果没有其他图像覆盖这些区域，全景图中会出现空洞。如果在@panoramaeditor@的@panoramaeditor.sidebar.blendsettings@面板中为红色蒙版选择了“@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@”，蒙版仅用于移动接缝：没有其他图像覆盖的蒙版区域仍会出现在全景图中。"
 		},
 		{
 			"id": "masktoolbar.green",
@@ -7565,7 +7565,7 @@
 		{
 			"id": "projectsettingstab.templatebehavior.linkimages",
 			"helptext": "控制将此项目用作模板时是否以及如何影响图像的链接。",
-			"morehelptext": "<br><br>对于 HDR 全景图，可以链接包围曝光的曝光。链接的图像被迫具有相同的图像参数，因此它们被有效地视为单个图像。在应用模板时，目标项目中的方包围曝光可能尚未链接，或者目标项目与模板项目相比具有不同数量的方包围曝光。<br><br>因此，PTGui Pro可以在应用模板时更改图像的链接。此设置还会影响批生成器：生成项目文件时，图像将根据此设置进行链接。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@：</b>完全按照模板项目链接目标项目中的图像（即假设目标项目中的图像具有相同数量的包围曝光）。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@：</b>通过查找源图像曝光参数中的重复串行来检测包围曝光。运行功能@menubar.images.linkbracketed@ - @menubar.images.linkbracketed@。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@：</b>保持目标项目不变。<br><br>链接图像后，模板的设置将应用于每个链接图像组的目标项目。在模板和目标项目中，括号内曝光的数量可能不同。"
+			"morehelptext": "<br><br>对于 HDR 全景图，可以链接包围曝光的曝光。链接的图像被视为一组包围曝光。组内图像是否同时共享相同的位置，由@mainwindow.tabs.imageparameters@选项卡中的@mainwindow.imageparameters.linked@复选框控制。在应用模板时，目标项目中的包围曝光可能尚未链接，或者目标项目与模板项目相比具有不同数量的包围曝光。<br><br>因此，PTGui Pro可以在应用模板时更改图像的链接。此设置还会影响批生成器：生成项目文件时，图像将根据此设置进行链接。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@：</b>完全按照模板项目链接目标项目中的图像（即假设目标项目中的图像具有相同数量的包围曝光）。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@：</b>通过查找源图像曝光参数中的重复串行来检测包围曝光。运行功能@menubar.images@ | @menubar.images.linkbracketed@。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@：</b>保持目标项目不变。<br><br>链接图像后，模板的设置将应用于每个链接图像组的目标项目。在模板和目标项目中，包围曝光的数量可能不同。"
 		},
 		{
 			"id": "projectsettingstab.batchbuilder.useexif",
@@ -7589,7 +7589,7 @@
 		{
 			"id": "projectsettingstab.misc.supportduallenscameras",
 			"helptext": "配置单镜头 360° 相机的支持。",
-			"morehelptext": "<br><br>存在几种类别的360°一次全景相机，生成包含两个并排的圆形鱼眼图像的单个图像文件。对于拼接，图像的每一半都需要作为单独的源图像加载到项目中。<br><br>如果启用，当 PTGui 检测到双镜头鱼眼图像添加到项目中时，它将加载相同的图像文件两次。两个副本中的每一个将具有单独的掩模和裁剪圆，以从组合图像中提取相应的部分。副本将位于-90°和+ 90°@yaw@。<br><br>批处理文件生成器支持相同的行为。<br><br>仍然需要微调：由于制造公差，相同类别的各个相机之间将存在小的差异，导致图像圆的偏移略微不同。可以通过拍摄照片（外部，没有物体靠近相机），添加控制点和优化来为每个单独的相机创建模板。然后做@menubar.file@ | @menubar.file.saveastemplate@。此模板可以通过@menubar.file@ | @menubar.file.applytemplate@使用，也可以在批处理文件生成器中使用。"
+			"morehelptext": "<br><br>存在几种类别的360°一次全景相机，生成包含两个并排的圆形鱼眼图像的单个图像文件。对于拼接，图像的每一半都需要作为单独的源图像加载到项目中。<br><br>如果启用，当 PTGui 检测到双镜头鱼眼图像添加到项目中时，它将加载相同的图像文件两次。两个副本中的每一个将具有单独的掩模和裁剪圆，以从组合图像中提取相应的部分。两个副本背对背放置（@yaw@相差180°）：第一个位于全景图中央，第二个位于其后方。Insta360 X3、X4、X5 和 X6 则相反。<br><br>批处理文件生成器支持相同的行为。<br><br>仍然需要微调：由于制造公差，相同类别的各个相机之间将存在小的差异，导致图像圆的偏移略微不同。可以通过拍摄照片（外部，没有物体靠近相机），添加控制点和优化来为每个单独的相机创建模板。然后做@menubar.file@ | @menubar.file.saveastemplate@。此模板可以通过@menubar.file@ | @menubar.file.applytemplate@使用，也可以在批处理文件生成器中使用。"
 		},
 		{
 			"id": "projectsettingstab.misc.switchtoequirectforwideanglesourceimages",
@@ -7602,7 +7602,7 @@
 		{
 			"id": "previewtab.previewbutton",
 			"helptext": "拼接并显示预览。拼接之前，PTGui 会询问您使用哪个应用程序进行预览。",
-			"morehelptext": "<br><br>预览始终生成为 JPEG 图像。对于其他格式，请使用常规@mainwindow.createpanoramatab.createpanorama@功能。<br><br>可以在@optionspreferences@ | @options.foldersandfileshtml@中配置其他预览应用程序。"
+			"morehelptext": "<br><br>预览始终生成为 JPEG 图像。对于其他格式，请使用常规@mainwindow.createpanoramatab.createpanorama@功能。<br><br>可以在@optionspreferences@ | @options.viewers@中配置其他预览应用程序。"
 		},
 		{
 			"id": "previewtab.includeimages",
@@ -7615,7 +7615,7 @@
 		{
 			"id": "metadatatab.latlon",
 			"helptext": "输入拍摄全景图的 GPS 坐标。",
-			"morehelptext": "<br><br>应始终输入位置作为纬度，后跟经度，用逗号分隔。负坐标用于南半球和东经。支持所有常用坐标格式：坐标可以作为小数度度，度数和小数分数，或度数，分锺和秒输入。句点（。）应该用作小数分隔符。符号°''用于分隔度，分和秒。<br><br>例如，以下坐标有效，并且所有坐标都指向相同的位置：<br><br>40.78，-73.96715<br>40.78°， - 73.96715°<br>40°46.8'， - 73°58.029'<br>40°46'48“， - 73°58'01”<br><br>查找坐标的一种方法是转到<a href=\"https://maps.google.com/\">Google地图</a>并单击某个位置。弹出窗口将显示GPS坐标。"
+			"morehelptext": "<br><br>应始终输入位置作为纬度，后跟经度，用逗号分隔。负坐标用于南半球和西经。支持所有常用坐标格式：坐标可以作为小数度度，度数和小数分数，或度数，分锺和秒输入。应使用句点（.）作为小数分隔符。符号 ° &apos; &quot; 用于分隔度、分和秒。<br><br>例如，以下坐标有效，并且所有坐标都指向相同的位置：<br><br>40.78, -73.96715<br>40.78°, -73.96715°<br>40°46.8&apos;, -73°58.029&apos;<br>40°46&apos;48&quot;, -73°58&apos;01&quot;<br><br>查找坐标的一种方法是转到<a href=\"https://maps.google.com/\">Google地图</a>并单击某个位置。弹出窗口将显示GPS坐标。"
 		},
 		{
 			"id": "metadatatab.useorientationofsourceimages",
@@ -7647,7 +7647,7 @@
 		{
 			"id": "createpanoramatab.ldrfileformat",
 			"helptext": "拼接全景图使用的文件格式。<optional product='pro'>对于 HDR 全景图，这是色调映射输出使用的文件格式。</optional>",
-			"morehelptext": "<br><br> PTGui 支持以下文件格式：<br><br><b> JPEG ：</b>最常用的图像格式。动态范围有限（每通道8位）。不支持透明度：全景图的空白部分将呈现为黑色。宽度和高度限制为 65000 像素。具有可配置质量的有损压缩。适合网络出版。如果要在图像编辑器中打印或后处理图像，最好使用每个通道 16 位的其他格式之一。<br><br><b> TIFF ：</b>支持多种选项的多功能图像格式。PTGui 可以输出每通道 8 或 16 位的 TIFF 文件。 <optional product='pro'>对于 HDR 全景图，还支持 32 位浮点 TIFF 。</optional>压缩会缩小文件大小并且无损耗（图像质量不会降低）。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 Big TIFF 语言。这些大文件只能在支持 Big TIFF 的应用程序中读取。 TIFF 格式支持透明度。<br><br><b> Photoshop （.psd 和 .psb）：</b>与 TIFF 一样，它支持每通道8位和16位输出<optional product='pro'>（和 HDR 的 32 位浮点）</optional>具有透明度和无损压缩。 photoshop格式的主要优点是分层输出： PTGui 可以在单独的图层中输出包含混合全景图和扭曲源图像的单个文件。这样可以在 Photoshop 中轻松修饰全景图。 .psd 格式是经典的 photoshop 文件格式，宽度和高度限制为 30000 像素。这是为了向后兼容而提供的。通常应使用 .psb ，它没有任何大小限制（尽管 Photoshop 本身无法打开超过600000像素的文件）。<br><br><b> QuickTime VR：</b> QTVR 是 Apple QuickTime .mov 视频格式的一种特殊方言，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多 Windows 计算机上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了 QuickTime 的 QTVR 支持，并且 QuickTime 浏览器插件已被放弃。因此 QTVR 应被视为传统格式。在网络上发布全景图的现代替代方案是 HTML5 。PTGui 可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@将拼接的全景图发布到 HTML5 网页。"
+			"morehelptext": "<br><br> PTGui 支持以下文件格式：<br><br><b> JPEG ：</b>最常用的图像格式。动态范围有限（每通道8位）。不支持透明度：全景图的空白部分将呈现为黑色。宽度和高度限制为 65500 像素。具有可配置质量的有损压缩。适合网络出版。如果要在图像编辑器中打印或后处理图像，最好使用每个通道 16 位的其他格式之一。<br><br><b>JPEG 2000：</b>支持每通道 8 位和 16 位以及透明度。压缩质量可配置；质量为 100% 时为无损压缩。适合非常大的全景图。<br><br><b> TIFF ：</b>支持多种选项的多功能图像格式。PTGui 可以输出每通道 8 或 16 位的 TIFF 文件。 <optional product='pro'>对于 HDR 全景图，还支持 32 位浮点 TIFF 。</optional>PackBits、LZW 和 ZIP 压缩会缩小文件大小并且无损（图像质量不会降低）。JPEG XL 压缩可生成更小的文件，质量可配置；仅在质量为 100% 时才是无损的。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 Big TIFF 语言。这些大文件只能在支持 Big TIFF 的应用程序中读取。 TIFF 格式支持透明度。<br><br><b> Photoshop （.psd 和 .psb）：</b>与 TIFF 一样，它支持每通道8位和16位输出<optional product='pro'>（和 HDR 的 32 位浮点）</optional>具有透明度和无损压缩。 photoshop格式的主要优点是分层输出： PTGui 可以在单独的图层中输出包含混合全景图和扭曲源图像的单个文件。这样可以在 Photoshop 中轻松修饰全景图。 .psd 格式是经典的 photoshop 文件格式，宽度和高度限制为 30000 像素。这是为了向后兼容而提供的。通常应使用 .psb ，它没有任何大小限制（尽管 Photoshop 本身无法打开宽度或高度超过 300000 像素的文件）。<br><br><b>DNG：</b>每通道 16 位、支持透明度的线性类 RAW 图像，用于在 Lightroom、Camera Raw 或 Capture One 等 RAW 编辑器中进一步处理。适用于由 RAW 或 DNG 图像拼接的全景图。不应用色调曲线、饱和度、色调映射和曝光融合。<br><br><b> QuickTime VR：</b> QTVR 是 Apple QuickTime .mov 视频格式的一种特殊方言，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多 Windows 计算机上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了 QuickTime 的 QTVR 支持，并且 QuickTime 浏览器插件已被放弃。因此 QTVR 应被视为传统格式。在网络上发布全景图的现代替代方案是 HTML5 。PTGui 可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@将拼接的全景图发布到 HTML5 网页。"
 		},
 		{
 			"id": "createpanoramatab.ldrfileformatsettings",
@@ -7656,7 +7656,7 @@
 		{
 			"id": "createpanoramatab.hdrfileformat",
 			"helptext": "用于 HDR 输出的文件格式。",
-			"morehelptext": "<br><br>由 PTGui 生成的 HDR 文件能够支持场景中光强度的整个动态范围。PTGui 支持 HDR 输出的以下文件格式：<br><br><b> TIFF ：</b>每通道浮点 32 位，具有无损压缩和透明支持。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 Big TIFF 方言。请注意，并非所有支持 TIFF 的应用程序都支持 32 位浮点图像或 Big TIFF 文件。<br><br><b> Photoshop （.psd 和 .psb）：</b>与 TIFF 一样，每通道浮点数为 32 位，具有无损压缩和透明支持。 photoshop 格式的主要优点是分层输出： PTGui 可以输出包含混合 HDR 全景的单个文件，扭曲的 HDR 源图像和 HDR 混合平面在不同的层中。这样可以在 Photoshop 中轻松修饰全景图并进行 HDR 反虚反射。通常应使用 .psb 格式，因为 .psd 限制为 4GB 文件大小和30000 像素宽度和高度。<br><br><b>OpenEXR：</b>这种格式最初由 Industrial Light and Magic（LucasFilm）为视觉效果行业开发。PTGui 可以创建16位“半浮点”和每通道 32 位浮点图像。支持透明度，以及几种不同的无损和有损压缩算法。这是 HDR 图像的行业标准格式。<br><br><b> HDR Radiance：</b>最初由 Greg Ward 在他的 Radiance 软件套件中为 HDR 提供支持。像素保存为具有公共指数的红色/绿色/蓝色三元组，因此该格式也称为 RGBE。不支持透明度。公共指数编码无法表示某些饱和色，因此应将其视为有损压缩格式。"
+			"morehelptext": "<br><br>由 PTGui 生成的 HDR 文件能够支持场景中光强度的整个动态范围。PTGui 支持 HDR 输出的以下文件格式：<br><br><b> TIFF ：</b>每通道 16 位“半浮点”或 32 位浮点，支持压缩和透明度。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 Big TIFF 方言。请注意，并非所有支持 TIFF 的应用程序都支持 32 位浮点图像或 Big TIFF 文件。<br><br><b> Photoshop （.psd 和 .psb）：</b>每通道 32 位浮点，不压缩，支持透明度。 photoshop 格式的主要优点是分层输出： PTGui 可以输出包含混合 HDR 全景的单个文件，扭曲的 HDR 源图像和 HDR 混合平面在不同的层中。这样可以在 Photoshop 中轻松修饰全景图并进行 HDR 反虚反射。通常应使用 .psb 格式，因为 .psd 限制为 4GB 文件大小和30000 像素宽度和高度。<br><br><b>OpenEXR：</b>这种格式最初由 Industrial Light and Magic（LucasFilm）为视觉效果行业开发。PTGui 可以创建16位“半浮点”和每通道 32 位浮点图像。支持透明度，以及几种不同的无损和有损压缩算法。这是 HDR 图像的行业标准格式。<br><br><b> HDR Radiance：</b>最初由 Greg Ward 在他的 Radiance 软件套件中为 HDR 提供支持。像素保存为具有公共指数的红色/绿色/蓝色三元组，因此该格式也称为 RGBE。不支持透明度。公共指数编码无法表示某些饱和色，因此应将其视为有损压缩格式。<br><br><b>DNG：</b>每通道 16 位“半浮点”或 32 位浮点，支持透明度。一种线性的类 RAW 文件，适用于支持 HDR DNG 文件的 RAW 编辑器。"
 		},
 		{
 			"id": "createpanoramatab.hdrfileformatsettings",
@@ -7665,7 +7665,7 @@
 		{
 			"id": "createpanoramatab.outputfile",
 			"helptext": "全景图的保存文件名。",
-			"morehelptext": "<br><br>如果显示为灰色，将使用默认文件名。选择“@mainwindow.createpanoramatab.usedefault@”切换回默认文件名。 <optional product='pro'>可以在@mainwindow.tabs.projectsettings@选项卡的“@mainwindow.projectsettings.filenaming@”部分中配置默认​​文件命名。</optional>文件名的扩展名将根据上面选择的文件格式自动更新。<br><br>如果输入了相对路径（或没有文件夹名称的文件名），则相对于当前项目文件的位置进行解释。<br><br>单击@browse@以交互方式选择输出文件名。<br><br>如果将创建多个输出文件（例如，混合全景图和单个图层），则会在文件名中添加不同的后缀。"
+			"morehelptext": "<br><br>如果显示为灰色，将使用默认文件名。选择“@mainwindow.createpanoramatab.usedefault@”切换回默认文件名。 <optional product='pro'>可以在@mainwindow.tabs.projectsettings@选项卡的“@mainwindow.projectsettings.filenaming@”部分中配置默认文件命名。</optional>文件名的扩展名将根据上面选择的文件格式自动更新。<br><br>如果输入了相对路径（或没有文件夹名称的文件名），则相对于当前项目文件的位置进行解释。<br><br>单击@browse@以交互方式选择输出文件名。<br><br>如果将创建多个输出文件（例如，混合全景图和单个图层），则会在文件名中添加不同的后缀。"
 		},
 		{
 			"id": "createpanoramatab.outputfiledefault",
@@ -7678,7 +7678,7 @@
 		{
 			"id": "createpanoramatab.viewoutputfile",
 			"helptext": "打开生成的输出文件。",
-			"morehelptext": "<br><br> PTGui 会询问您使用哪个应用程序进行预览。可以在@optionspreferences@ | @options.foldersandfileshtml@中配置其他预览应用程序。"
+			"morehelptext": "<br><br> PTGui 会询问您使用哪个应用程序进行预览。可以在@optionspreferences@ | @options.viewers@中配置其他预览应用程序。"
 		},
 		{
 			"id": "createpanoramatab.dragoutputfile",
@@ -7824,7 +7824,7 @@
 			"id": "panoeditor.toolbar.preview",
 			"label": "在外部查看器中打开",
 			"helptext": "对全景编辑器截图，并在外部查看器中打开。",
-			"morehelptext": "<br><br>用于在 PTGui Viewer 中以交互方式预览球形全景图。将以当前显示的尺寸拍摄全景编辑器的屏幕截屏。PTGui 将询问您必须在哪个应用程序中打开图像。可以在@optionspreferences@ | @options.foldersandfileshtml@中配置其他应用程序。<br><br>请注意，这提供了快速但低分辨率的预览。要获得更高质量的预览，请使用主窗口中的@menubar.project.preview@选项卡。"
+			"morehelptext": "<br><br>用于在 PTGui Viewer 中以交互方式预览球形全景图。将以当前显示的尺寸拍摄全景编辑器的屏幕截屏。PTGui 将询问您必须在哪个应用程序中打开图像。可以在@optionspreferences@ | @options.viewers@中配置其他应用程序。<br><br>请注意，这提供了快速但低分辨率的预览。要获得更高质量的预览，请使用主窗口中的@menubar.project.preview@选项卡。"
 		},
 		{
 			"id": "panoeditor.toolbar.blended",
@@ -8687,7 +8687,7 @@
 		{
 			"id": "options.advanced.gpuacceleration.enabled",
 			"helptext": "启用后，PTGui 将尽可能使用显卡（GPU）进行图像处理。",
-			"morehelptext": "<br><br>强大的 GPU 可以多次加速拼接。要使用 GPU 缝合支持 OpenCL 1.1的视频卡，至少需要512 MB视频RAM。建议至少使用2 GB的视频RAM。支持AMD和NVIDIA最新的 GPU 。不支持整合图形（整合在CPU中的图形处理器）；一般来说，这些比在CPU上缝合要慢。"
+			"morehelptext": "<br><br>强大的 GPU 可以多次加速拼接。要使用 GPU 缝合支持 OpenCL 1.1的视频卡，至少需要512 MB视频RAM。建议至少使用2 GB的视频RAM。支持AMD、NVIDIA、Intel和Apple的最新GPU，包括整合图形（整合在CPU中的图形处理器）。请确保安装了最新的显卡驱动程序。"
 		},
 		{
 			"id": "options.advanced.gpuacceleration.enableforpreview",
@@ -8806,7 +8806,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
 			"helptext": "为生成的全景图选择 ICC 颜色配置文件。",
-			"morehelptext": "<br><br>通常通过组合不同数量的红色，绿色和蓝色来产生数字图像中的颜色。但是，红色，绿色和蓝色值的给定组合并不能唯一地描述物理颜色：实际再现的颜色取决于显示器的物理属性。换句话说：不同的显示设备使用略有不同的红色，绿色和蓝色基色。没有更多信息，图像在每个屏幕上看起来可能会有所不同。通过包括颜色配置文件，图像中的像素值与实际的物理颜色匹配。 PTGui会将所有颜色转换为选定的颜色空间，并将ICC颜色配置文件包含在图像文件中。<br><br>常见的颜色配置文件是：<br><br><b>sRGB</b> ：这是数字图像的实际标准色彩空间。该图像在未校准的显示器上以及未进行颜色管理的应用程序中将显得合理。如果您的全景图将发布在Internet上，则sRGB是一个不错的选择。另一方面，sRGB是相对狭窄的色彩空间。某些可以打印在纸上的颜色不属于sRGB颜色空间。<br><br><b>Adobe RGB（1998）</b> ：此颜色空间具有比sRGB更大的色域，并且涵盖了几乎所有可以在纸上打印的颜色。如果要打印全景图，这是一个不错的选择。<br><br><b>ProPhoto RGB</b>和<b>宽色域RGB</b> ：这些色域具有很大的色域，涵盖了人类可以感知的几乎所有可能的颜色。但是，由于它们覆盖的颜色范围比sRGB大得多，因此必须在颜色管理的应用程序中查看生成的图像，否则颜色将显得很暗淡。<br><br>宽色域色彩空间通常应与16位输出一起使用。 8位分辨率不足以覆盖所有可用的颜色，并且平滑的颜色渐变可能具有“后置”外观。因此，JPEG是不合适的格式，因为它被限制为8位。<br><br>请记住，输出到比源图像的色彩空间更宽的色彩空间没有任何好处。将sRGB图像转换为宽色域色彩空间不会改善图像。因此，PTGui提供了使用与源图像相同的颜色配置文件的选项。如果全景图中的所有图像都具有相同的颜色配置文件，则默认情况下会执行此操作。<br><br>对于RAW图像，必须明确选择色彩空间。此颜色空间将在原始转换期间使用。"
+			"morehelptext": "<br><br>通常通过组合不同数量的红色，绿色和蓝色来产生数字图像中的颜色。但是，红色，绿色和蓝色值的给定组合并不能唯一地描述物理颜色：实际再现的颜色取决于显示器的物理属性。换句话说：不同的显示设备使用略有不同的红色，绿色和蓝色基色。没有更多信息，图像在每个屏幕上看起来可能会有所不同。通过包括颜色配置文件，图像中的像素值与实际的物理颜色匹配。 PTGui会将所有颜色转换为选定的颜色空间，并将ICC颜色配置文件包含在图像文件中。<br><br>常见的颜色配置文件是：<br><br><b>sRGB</b> ：这是数字图像的实际标准色彩空间。该图像在未校准的显示器上以及未进行颜色管理的应用程序中将显得合理。如果您的全景图将发布在Internet上，则sRGB是一个不错的选择。另一方面，sRGB是相对狭窄的色彩空间。某些可以打印在纸上的颜色不属于sRGB颜色空间。<br><br><b>Adobe RGB（1998）</b> ：此颜色空间具有比sRGB更大的色域，并且涵盖了几乎所有可以在纸上打印的颜色。如果要打印全景图，这是一个不错的选择。<br><br><b>ProPhoto RGB</b>和<b>宽色域RGB</b> ：这些色域具有很大的色域，涵盖了人类可以感知的几乎所有可能的颜色。但是，由于它们覆盖的颜色范围比sRGB大得多，因此必须在颜色管理的应用程序中查看生成的图像，否则颜色将显得很暗淡。<br><br>宽色域色彩空间通常应与16位输出一起使用。 8位分辨率不足以覆盖所有可用的颜色，并且平滑的颜色渐变可能具有“后置”外观。因此，JPEG是不合适的格式，因为它被限制为8位。<br><br>请记住，输出到比源图像的色彩空间更宽的色彩空间没有任何好处。将sRGB图像转换为宽色域色彩空间不会改善图像。选择“@options.automatic@”（默认）时，PTGui会在sRGB、Adobe RGB (1998)和ProPhoto RGB中选用能覆盖所有源图像颜色配置文件的最小色彩空间。RAW图像按Adobe RGB (1998)计算，因此包含RAW图像的项目会使用Adobe RGB (1998)。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
@@ -8821,7 +8821,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
 			"helptext": "配置如何合并包围曝光。",
-			"morehelptext": "包围曝光（用于HDR）将合并为一张图像。 PTGui可以通过两种不同的方式执行此操作：<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@：先将包围</b>曝光的图像合成为真正的高动态范围图像。此HDR图像涵盖了所有源图像的整个动态范围，从最暗的图像到最亮的图像。然后，通常将使用色调映射将其转换为适合显示或打印的低动态范围图像。<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@：</b>包围曝光直接组合为色调映射的低动态范围图像。这跳过了首先创建用于色调映射的高动态范围图像的步骤。<br><br>可以在Panorama Editor的侧边栏中调整色调映射和曝光融合的设置。"
+			"morehelptext": "包围曝光（用于HDR）将合并为一张图像。 PTGui可以通过两种不同的方式执行此操作：<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@：</b>先将包围曝光的图像合成为真正的高动态范围图像。此HDR图像涵盖了所有源图像的整个动态范围，从最暗的图像到最亮的图像。然后，通常将使用色调映射将其转换为适合显示或打印的低动态范围图像。<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@：</b>包围曝光直接组合为色调映射的低动态范围图像。这跳过了首先创建用于色调映射的高动态范围图像的步骤。<br><br>可以在Panorama Editor的侧边栏中调整色调映射和曝光融合的设置。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
@@ -8913,7 +8913,7 @@
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
 			"helptext": "要使用的混合算法。",
-			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@：</b>此混合算法适用于两个图像之间的接缝。亮度和色差分布在整个图像上，以使图像在接缝处汇合的任何差异最小化。图像不必重叠；接缝外不使用像素。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@：</b>这是经典的全景混合算法（在以前的PTGui版本中使用）。通过平滑图像重叠区域中的颜色和亮度差异来完成融合。精细的细节在狭窄的重叠带中融合，纯色与渐进的重叠融合。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@：完全</b>不要混合。颜色和亮度差异将保持可见。<br><br>通常，“ @panoramaeditor.sidebar.blendsettings.blender.zerooverlap@”将提供最佳结果，尤其是如果使用“ @panoramaeditor.sidebar.blendsettings.seamfinding@”（仅适用于PTGui Pro）。接缝外部的所有对象都将被完全隐藏，而“ @panoramaeditor.sidebar.blendsettings.blender.multiband@”可能会导致接缝外部的对象出现重影，因为整个重叠区域都用于混合。另一方面，“ @panoramaeditor.sidebar.blendsettings.blender.multiband@”在混合非常精细的重复图案（例如在天花板或地毯中）时可能会产生更好的结果，并且如果将移动物体通过接缝切成两半，则可能会产生更好的结果。<br><br>“ @panoramaeditor.sidebar.blendsettings.blender.none@”可用于不需要融合的情况，例如，从（非重叠）立方体面重建全景时。"
+			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@：</b>此混合算法适用于两个图像之间的接缝。亮度和色差分布在整个图像上，以使图像在接缝处汇合的任何差异最小化。图像不必重叠；接缝外不使用像素。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@：</b>这是经典的全景混合算法（在以前的PTGui版本中使用）。通过平滑图像重叠区域中的颜色和亮度差异来完成融合。精细的细节在狭窄的重叠带中融合，纯色与渐进的重叠融合。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@：</b>完全不要混合。颜色和亮度差异将保持可见。<br><br>通常，“ @panoramaeditor.sidebar.blendsettings.blender.zerooverlap@”将提供最佳结果，尤其是如果使用“ @panoramaeditor.sidebar.blendsettings.seamfinding@”（仅适用于PTGui Pro）。接缝外部的所有对象都将被完全隐藏，而“ @panoramaeditor.sidebar.blendsettings.blender.multiband@”可能会导致接缝外部的对象出现重影，因为整个重叠区域都用于混合。另一方面，“ @panoramaeditor.sidebar.blendsettings.blender.multiband@”在混合非常精细的重复图案（例如在天花板或地毯中）时可能会产生更好的结果，并且如果将移动物体通过接缝切成两半，则可能会产生更好的结果。<br><br>“ @panoramaeditor.sidebar.blendsettings.blender.none@”可用于不需要融合的情况，例如，从（非重叠）立方体面重建全景时。"
 		},
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
@@ -8977,7 +8977,7 @@
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
 			"helptext": "将接缝放置在远离蒙版区域的地方。",
-			"morehelptext": "<br><br>如果启用，则接缝将与任何红色或绿色蒙版区域保持一定距离。如果禁用，则即使在附近放置遮罩，接缝也将保持在重叠区域的中间。<br><br>仅适用于@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@混合器，并且如果禁用了@panoramaeditor.sidebar.blendsettings.seamfinding@。"
+			"morehelptext": "<br><br>如果启用，则接缝将与任何红色或绿色蒙版区域保持一定距离。如果禁用，则即使在附近放置遮罩，接缝也将保持在重叠区域的中间。<br><br>仅在禁用了@panoramaeditor.sidebar.blendsettings.seamfinding@时可用，且不适用于@panoramaeditor.sidebar.blendsettings.blender.multiband@混合器。"
 		},
 		{
 			"id": "options.monitorcolorprofile",
@@ -9055,7 +9055,7 @@
 		{
 			"id": "detailviewer.sidebar.patch.format",
 			"helptext": "用于图像的文件格式。",
-			"morehelptext": "<br><br>图像可以保存为 JPEG、TIFF 或 JPEG2000 格式：<br><br>建议使用<b>TIFF</b>以获得最高图像质量，但文件可能非常大。如果源图像限制为每通道 8 位且具有相同的曝光，则可以使用 8 位 TIFF。否则，应使用 16 位 TIFF 来保留完整的动态范围。<br><br><b>JPEG</b>限制为每像素8位，并且不支持透明度，但补丁图像的文件大小会小得多。<br><br><b>JPEG2000</b>支持透明度以及每通道 8 和 16 位。由于有损压缩，文件大小比 TIFF 小得多。"
+			"morehelptext": "<br><br>图像可以保存为 JPEG、TIFF<optional product='pro'>、OpenEXR</optional> 或 JPEG2000 格式：<br><br>建议使用<b>TIFF</b>以获得最高图像质量，但文件可能非常大。如果源图像限制为每通道 8 位且具有相同的曝光，则可以使用 8 位 TIFF。否则，应使用 16 位 TIFF 来保留完整的动态范围。<br><br><b>JPEG</b>限制为每通道 8 位，并且不支持透明度，但补丁图像的文件大小会小得多。<br><br><b>JPEG2000</b>支持透明度以及每通道 8 和 16 位。由于有损压缩，文件大小比 TIFF 小得多。<optional product='pro'><br><br><b>OpenEXR</b>以浮点 HDR 数据保存图像，保留全景图的完整动态范围。支持透明度。</optional>"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
@@ -9131,7 +9131,7 @@
 		{
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance",
 			"helptext": "调整全景的白平衡。",
-			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@：</b>如果选择，将以平均源图像的白平衡创建全景图。如果所有图像具有相同的白平衡，则不进行白平衡转换。<br><br>如果未选择 @panoramaeditor.sidebar.postprocess.whitebalance.auto@，则可以选择全景图所需的色温（以开氏度为单位）。白平衡将从原始色温调整为所选色温。每个源图像的原始色温在 @mainwindow.tabs.imageparameters@ 选项卡的“@mainwindow.imageparameters.whitebalance@”列中配置。如果任何源图像的色温均未知，则假定为 5000K。"
+			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@：</b>如果选择，将以平均源图像的白平衡创建全景图。如果所有图像具有相同的白平衡，则不进行白平衡转换。<br><br>如果未选择 @panoramaeditor.sidebar.postprocess.whitebalance.auto@，则可以选择全景图所需的色温（以开氏度为单位）。白平衡将从原始色温调整为所选色温。每个源图像的原始色温和色调在 @mainwindow.tabs.imageparameters@ 选项卡的“@mainwindow.imageparameters.whitepoint.temperature@”和“@mainwindow.imageparameters.whitepoint.tint@”列中配置。如果任何源图像的色温均未知，则假定为 5000K。"
 		},
 		{
 			"id": "preprocesstab.noisereduction.chromaamount",
@@ -9143,7 +9143,7 @@
 		},
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
-			"helptext": "ZIP 压缩使用的压缩级别。介于 0（低压缩、高图像质量）和 9（高压缩、较低质量）之间。"
+			"helptext": "ZIP 压缩使用的压缩级别。介于 0（最快、文件最大）和 9（最慢、文件最小）之间。ZIP 压缩是无损的：压缩级别不影响图像质量。"
 		},
 		{
 			"id": "preprocesstab.careduction",
@@ -9236,11 +9236,11 @@
 		},
 		{
 			"id": "panoramaeditor",
-			"helptext": "<b>@panoramaeditor@</b><br><br>全景编辑器显示全景的实时预览。可以更改全景图的投影，可以裁剪全景图并且可以在全景图中移动单个图像。可通过@menubar.tools@ | @panoramaeditor@打开全景编辑器，或者由<optional platform='windows linux'>按Ctrl + E.</optional><optional platform='mac'>按下Cmd + E.</optional> 。<br><br>全景编辑器可以在三种模式下操作，通过按相应的工具栏按钮启用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景图中单独重新定位图像。<br><b>@panoramaeditor.menubar.editpano@：</b>整体移动或旋转全景图。<br><b>@panoeditor.menubar.setcenter@：</b>将全景图围绕某个点居中。<br><br>根据所选模式，可以移动整个全景图或单个图像。用鼠标左键拖动移动。用鼠标右键拖动<optional platform='mac'>（或Ctrl +拖动）</optional>旋转。<br><br>右键点击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在全景图中调出上下文菜单，对鼠标指针下方的图像运行操作。<br><br>在左侧和底部是两个<b>视野滑块：</b>使用这些<b>滑块</b>加宽或缩小全景。<br><br>在右侧有一个<b>侧栏</b>提供进一步的编辑选项。可以使用箭头按钮隐藏或锁定侧边栏。<br><br>单击放大镜以显示<b>详细信息查看器</b> ，这可用于放大全景图的特定部分。<br><br>通过向右拖动小三角形按钮（在底部）可以覆盖<b>网格</b> 。<br><br>在工具栏中，可以选择三种<b>混合模式中的</b>一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
+			"helptext": "<b>@panoramaeditor@</b><br><br>全景编辑器显示全景的实时预览。可以更改全景图的投影，可以裁剪全景图并且可以在全景图中移动单个图像。可通过@menubar.tools@ | @panoramaeditor@打开全景编辑器，或者<optional platform='windows linux'>按Ctrl+E</optional><optional platform='mac'>按Cmd+E</optional>。<br><br>全景编辑器可以在四种模式下操作，通过按相应的工具栏按钮启用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景图中单独重新定位图像。<br><b>@panoramaeditor.menubar.editpano@：</b>整体移动或旋转全景图。<br><b>@panoeditor.menubar.setcenter@：</b>将全景图围绕某个点居中。<br><b>@panoramaeditor.toolbar.dropper@：</b>单击灰色区域以调整白平衡<optional product='pro'>，或单击已知亮度的点以调整 HDR 曝光</optional>。<br><br>根据所选模式，可以移动整个全景图或单个图像。用鼠标左键拖动移动。用鼠标右键拖动<optional platform='mac'>（或Ctrl +拖动）</optional>旋转。<br><br>右键点击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在全景图中调出上下文菜单，对鼠标指针下方的图像运行操作。<br><br>在左侧和底部是两个<b>视野滑块：</b>使用这些<b>滑块</b>加宽或缩小全景。<br><br>在右侧有一个<b>侧栏</b>提供进一步的编辑选项。可以使用箭头按钮隐藏或锁定侧边栏。<br><br>单击放大镜以显示<b>详细信息查看器</b> ，这可用于放大全景图的特定部分。<br><br>通过向右拖动小三角形按钮（在底部）可以覆盖<b>网格</b> 。<br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
 		},
 		{
 			"id": "detailviewer",
-			"helptext": "<b>@detailviewer@</b><br><br>详细信息查看器显示全景图特定部分的实时预览。使用细节查看器可放大全景图以发现可能的拼接或混合故障。此外，在“透视”模式下，细节查看器可用于在拼接之前检查球形全景图的最低点和天顶点。<br><br>要打开详细信息查看器，请选择@menubar.project@ | @detailviewer@，或按全景编辑窗口中的放大镜按钮。<br><br>通过单击并使用鼠标左键拖动来完成导航细节查看器。支持两种导航模式，请参见下文。或者，可以使用光标键。通过将全景编辑窗口中的放大镜拖动到所需位置，细节查看器也可以居中到特定点。<br><br><optional platform='windows linux'>通过在按住Control键的同时滚动鼠标滚轮来完成缩放，</optional><optional platform='mac'>使用两个手指捏触控板手势完成缩放，</optional>或者通过拖动左侧的滑块。您还可以使用+和 - 键盘键进行放大和缩小。<br><br>右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在详细信息查看器中显示上下文菜单。在此上下文菜单中，可以快速跳转到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@选项卡中的特定图像。<br><br>可以使用工具栏按钮选择两种投影模式：<br><b>缩放模式：</b>在此模式下，细节查看器显示全景的矩形裁剪。全景显示在实际投影中。<br><b>透视模式：</b>在此模式下，全景的当前查看将重新投影到平面（直线）投影，类似于交互式全景查看器。<br><br>使用工具栏按钮选择两种使用鼠标导航的方法：<br><b>拖动移动：</b>可以在每个方向拖动图像。<br><b>拖放：</b>单击并按住鼠标按钮。拖动到所需的方向；查看将持续移动，直到释放鼠标按钮。 <optional platform='mac'>在任一模式中，也可以使用两个手指轻扫触控板手势来完成导航。</optional><br><br>在工具栏中，可以选择三种<b>混合模式中的</b>一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
+			"helptext": "<b>@detailviewer@</b><br><br>详细信息查看器显示全景图特定部分的实时预览。使用细节查看器可放大全景图以发现可能的拼接或混合故障。此外，在“透视”模式下，细节查看器可用于在拼接之前检查球形全景图的最低点和天顶点。<br><br>要打开详细信息查看器，请选择@menubar.tools@ | @detailviewer@，或按全景编辑窗口中的放大镜按钮。<br><br>通过单击并使用鼠标左键拖动来完成导航细节查看器。支持两种导航模式，请参见下文。或者，可以使用光标键。通过将全景编辑窗口中的放大镜拖动到所需位置，细节查看器也可以居中到特定点。<br><br><optional platform='windows linux'>通过滚动鼠标滚轮来完成缩放，</optional><optional platform='mac'>使用两个手指捏触控板手势完成缩放，</optional>或者通过拖动左侧的滑块。您还可以使用+和 - 键盘键进行放大和缩小。<br><br>右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在详细信息查看器中显示上下文菜单。在此上下文菜单中，可以快速跳转到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@选项卡中的特定图像。<br><br>可以使用工具栏按钮选择两种投影模式：<br><b>缩放模式：</b>在此模式下，细节查看器显示全景的矩形裁剪。全景显示在实际投影中。<br><b>透视模式：</b>在此模式下，全景的当前查看将重新投影到平面（直线）投影，类似于交互式全景查看器。<br><br>使用工具栏按钮选择两种使用鼠标导航的方法：<br><b>拖动移动：</b>可以在每个方向拖动图像。<br><b>拖放：</b>单击并按住鼠标按钮。拖动到所需的方向；查看将持续移动，直到释放鼠标按钮。 <optional platform='mac'>在任一模式中，也可以使用两个手指轻扫触控板手势来完成导航。</optional><br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
 		},
 		{
 			"id": "mainwindow.projectassistant",
@@ -9248,11 +9248,11 @@
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
-			"helptext": "<b>@mainwindow.tabs.sourceimages@</b><br><br>在此页面上，您可以选择，删除和重新排列全景图的源图像。通过拖动鼠标选择一个或多个图像，或按住 Shift 并单击选择连续图像。右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在弹出菜单的选定图像上。按Delete键删除所选图像。这仅从项目中删除图像，不删除图像文件。<br><br>可以通过拖放重新排列图像：首先在源图像列表中选择一个或多个图像。然后单击左侧边框（包含图像编号），按住鼠标按钮并向上或向下拖动到所需位置。<br><br>要添加更多图像，请选择@menubar.images@ | @addimages@，或将文件拖放到 PTGui 窗口。 <optional product='pro'><br><br>对于 HDR 全景图，PTGui 可以链接包围曝光。链接的图像被迫具有相同的@yaw@，@pitch@，@roll@和其他参数，因此它们将完全重叠。链接的包围曝光显示并主要作为单个图像处理。可以使用右键单击上下文菜单或使用@menubar.images@ | @menubar.images.linkbracketed@链接图像。</optional>"
+			"helptext": "<b>@mainwindow.tabs.sourceimages@</b><br><br>在此页面上，您可以选择，删除和重新排列全景图的源图像。通过拖动鼠标选择一个或多个图像，或按住 Shift 并单击选择连续图像。在选定的图像上右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>可打开弹出菜单。按Delete键删除所选图像。这仅从项目中删除图像，不删除图像文件。<br><br>可以通过拖放重新排列图像：首先在源图像列表中选择一个或多个图像。然后单击左侧边框（包含图像编号），按住鼠标按钮并向上或向下拖动到所需位置。<br><br>要添加更多图像，请选择@menubar.images@ | @addimages@，或将文件拖放到 PTGui 窗口。 <optional product='pro'><br><br>对于 HDR 全景图，PTGui 可以将包围曝光链接成组。链接的组在显示和处理时基本上被视为单个图像。可以使用@menubar.images@ | @menubar.images.linkbracketed@链接图像，也可以选择图像后在右键单击上下文菜单中选择@menubar.images.link@，或将图像拖动到另一个图像上。默认情况下，链接组中的图像共享相同的@yaw@、@pitch@、@roll@和@viewpoint@参数，因此它们会完全重叠。对于不是使用三脚架拍摄的包围曝光，请在@mainwindow.tabs.imageparameters@选项卡中取消选中该组的@mainwindow.imageparameters.linked@复选框：这样每个图像都会单独对齐。</optional>"
 		},
 		{
 			"id": "mainwindow.lensparamstab",
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>为了精确拼接，PTGui 需要知道用于创建图像的相机和镜头的属性。在大多数情况下，PTGui 能够通过检查图像的 EXIF 数据自动确定镜头设置，然后几乎不需要触摸这些设置。仅当未找到 EXIF 数据时（例如，使用手动对焦镜头时），必须在此处输入相应的镜头设置。即便如此，PTGui 只需要知道镜头的类别和焦距的粗略猜测。优化器将能够在此处微调所有设置。<br><br>项目可以包含一个或多个镜头配置文件。这允许来自不同镜头或相机的图像在同一项目中使用。最初，所有图像都有一个名为“@txt.globallensprofile@”的镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。每个镜头配置文件都有自己的镜头设置， <optional product='pro'>渐变和相机曲线设置，</optional> shift和@shear@参数和裁剪设置。<br><br>您可以使用镜头数据库保存并稍后检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，因此只要加载某个镜头的图像，您的设置就会自动加载。有关更多信息，请参阅： <a href='helppage:lensdatabase'>使用镜头数据库</a><br><br><b>镜头失真校正</b><br>所有镜头都会出现一定程度的失真（例如桶形失真或枕形失真）。为了精确拼接，必须纠正这种失真；这是在拼接时即时完成的。PTGui 使用PanoTools镜头模型进行失真校正。这使用具有三个参数a，b和c的三阶多项式函数。同样，镜头失真由优化器精确确定，因此几乎不需要触摸这些值。<br><br> PTGui 还将补偿镜头中心与图像中心的任何偏移（Shift）。对于平板扫描仪，PTGui 还可以补偿@shear@。<br><br><b>个人设置</b><br>默认情况下，相同的镜头，移位，@shear@和裁剪设置用于项目中的所有图像。通过在“@mainwindow.lensparams.useindividual@”列表中选择特定图像，可以覆盖特定图像的特定设置。"
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>为了精确拼接，PTGui 需要知道用于创建图像的相机和镜头的属性。在大多数情况下，PTGui 能够通过检查图像的 EXIF 数据自动确定镜头设置，然后几乎不需要触摸这些设置。仅当未找到 EXIF 数据时（例如，使用手动对焦镜头时），必须在此处输入相应的镜头设置。即便如此，PTGui 只需要知道镜头的类别和焦距的粗略猜测。优化器将能够在此处微调所有设置。<br><br>项目可以包含一个或多个镜头配置文件。这允许来自不同镜头或相机的图像在同一项目中使用。最初，所有图像都有一个名为“@txt.globallensprofile@”的镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。每个镜头配置文件都有自己的镜头设置、渐晕曲线、移位和@shear@参数和裁剪设置。<br><br>您可以使用镜头数据库保存并稍后检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，因此只要加载某个镜头的图像，您的设置就会自动加载。有关更多信息，请参阅： <a href='helppage:lensdatabase'>使用镜头数据库</a><br><br><b>镜头失真校正</b><br>所有镜头都会出现一定程度的失真（例如桶形失真或枕形失真）。为了精确拼接，必须纠正这种失真；这是在拼接时即时完成的。PTGui 使用PanoTools镜头模型进行失真校正。这使用具有三个参数a，b和c的三阶多项式函数。同样，镜头失真由优化器精确确定，因此几乎不需要触摸这些值。<br><br> PTGui 还将补偿镜头中心与图像中心的任何偏移（Shift）。对于平板扫描仪，PTGui 还可以补偿@shear@。<br><br><b>个人设置</b><br>默认情况下，相同的镜头，移位，@shear@和裁剪设置用于项目中的所有图像。通过在“@mainwindow.lensparams.useindividual@”列表中选择特定图像，可以覆盖特定图像的特定设置。"
 		},
 		{
 			"id": "mainwindow.croptab",
@@ -9260,11 +9260,11 @@
 		},
 		{
 			"id": "mainwindow.masktab",
-			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>混合全景图时，PTGui 默认情况下将接缝大致放置在两个源图像之间的重叠区域的中间。特别是当全景图包含移动的物体或人时，这可能偶尔导致部分切断的物体，或拼接的全景图中没有肢体的人。这可以通过使用蒙版来防止：蒙版告诉混合器源图像的哪些部分应该或不应该在最终的全景中可见。此外，可以使用掩模来防止在某些区域中生成控制点。<br><br>有两种类别的掩模： <b>红色</b>掩模表示源图像的一部分，在最终的全景图中应该是不可见的；混合器将使用其他源图像的重叠区域来覆盖缺失的部分。 <b>绿色</b>蒙版告诉搅拌器在混合全景图中必须显示某个部分，即它将优先于其他图像像素上的绿色蒙版像素。<br><br>控制点生成器（和“@alignimages@”）不会将控制点放在红色蒙版区域中。这对于防止天空中移动的云上的控制点或放置在三脚架上的控制点是有用的。<br><br>可以在全景编辑窗口和细节查看器中实时观察蒙版绘画对混合全景的影响。如果选择@panoeditor.menubar.blended@，则会考虑掩模。在@panoeditor.menubar.showseams@模式下，红线将显示由于蒙版而导致的接缝位置变化。<br><br>要绘制蒙版，请使用鼠标左键在图像中绘制。使用Shift +单击绘制直线。可以使用下面的滑块或使用K和L键更改绘画工具的大小。可以使用@mainwindow.maskmenu.fill@工具填充封闭区域。<br><br>可以复制，粘贴，加载和保存蒙版。要一次将蒙版复制到多个图像，请转到@mainwindow.tabs.sourceimages@选项卡，选择图像，右键单击并选择@pastemask@。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@快捷方式切换到上一个或下一个图像。<br><br>可以在显示单个图像或两个图像并排显示之间切换。"
+			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>混合全景图时，PTGui 默认情况下将接缝放置在重叠图像差异最小的位置（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的“@panoramaeditor.sidebar.blendsettings.seamfinding@”），并尽可能让接缝绕开移动的物体。尽管如此，特别是当全景图包含移动的物体或人时，这仍可能偶尔导致部分切断的物体，或拼接的全景图中没有肢体的人。这可以通过使用蒙版来防止：蒙版告诉混合器源图像的哪些部分应该或不应该在最终的全景中可见。此外，可以使用掩模来防止在某些区域中生成控制点。<br><br>有两种类别的掩模： <b>红色</b>掩模表示源图像的一部分，在最终的全景图中应该是不可见的；混合器将使用其他源图像的重叠区域来覆盖缺失的部分。 <b>绿色</b>蒙版告诉搅拌器在混合全景图中必须显示某个部分，即它将优先于其他图像像素上的绿色蒙版像素。<br><br>控制点生成器（和“@alignimages@”）不会将控制点放在红色蒙版区域中。这对于防止天空中移动的云上的控制点或放置在三脚架上的控制点是有用的。<br><br>可以在全景编辑窗口和细节查看器中实时观察蒙版绘画对混合全景的影响。如果选择@panoeditor.menubar.blended@，则会考虑掩模。在@panoeditor.menubar.showseams@模式下，红线将显示由于蒙版而导致的接缝位置变化。<br><br>要绘制蒙版，请使用鼠标左键在图像中绘制。使用Shift +单击绘制直线。可以使用下面的滑块或使用K和L键更改绘画工具的大小。可以使用@mainwindow.maskmenu.fill@工具填充封闭区域。<br><br>可以复制，粘贴，加载和保存蒙版。要一次将蒙版复制到多个图像，请转到@mainwindow.tabs.sourceimages@选项卡，选择图像，右键单击并选择@pastemask@。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@快捷方式切换到上一个或下一个图像。<br><br>可以在显示单个图像或两个图像并排显示之间切换。"
 		},
 		{
 			"id": "mainwindow.imageparamstab",
-			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>该页面包含一个表格，其中每个图像的参数可以用数字编辑。通常，此处无需更改任何设置，通常这些参数由优化程序确定。<br><br>可以一次更改多个图像的参数：通过拖动鼠标选择单元格。然后键入所需的值，该值将在所有选定的单元格中输入。<br><br><b>@mainwindow.imageparameters.image@：</b>显示源图像的缩略图。<br><br><b>@mainwindow.imageparameters.warped@：</b>这是一个变形的缩略图图像，显示图像在最终全景图中的外观。缩略图图像实时更新。<optional product='pro'><br><br><b>@mainwindow.imageparameters.linked@:</b>@mainwindow.imageparamstab.linkedhelptxt@</optional><br><br><b>@+yaw@，@pitch@和@roll@：</b>指示拍摄照片的查看方向，以及最终全景图像的位置。 <b>@+yaw@</b>是相机在水平面上的旋转， <b>@+pitch@</b>对应于上/下倾斜角度， <b>@+roll@</b>是相机绕镜头轴旋转。 <optional product='pro'><br><br><b>@mainwindow.imageparameters.exposure@，@mainwindow.imageparameters.aperture@，@mainwindow.imageparameters.iso@：</b>曝光时间，镜头光圈和ISO感光度。默认情况下，这些值是从图像文件的 EXIF 标头中读取的，但它们可能会被其他值覆盖。这些值用于计算用于 HDR 全景图的@mainwindow.imageparameters.ev@色谱柱。<br><br><b>@mainwindow.imageparameters.ev@：</b>图像的曝光值。该值表示相对于其他图像捕获的光量。 @mainwindow.imageparameters.ev@值为+1表示与@mainwindow.imageparameters.ev@值为0的图像相比，捕获的光量是其两倍。这可以通过将曝光时间加倍，ISO感光度加倍，将光圈值减小1.4倍来实现，或者通过这三者的组合。 @mainwindow.imageparameters.ev@色谱柱是根据@mainwindow.imageparameters.exposure@，@mainwindow.imageparameters.aperture@和@mainwindow.imageparameters.iso@色谱柱中的值计算得出的，不能直接编辑。此值用于生成 HDR 全景图： PTGui 将图像分成具有相同@mainwindow.imageparameters.ev@值的组，并从每个组中拼接完整的全景图。然后将这些中间全景图（所谓的“混合平面”）合并为 HDR 全景图。<br><br><b>@mainwindow.imageparameters.expoffset@：</b>可用于调整单个图像的亮度。例如，输入-1的值使图像变暗1曝光值（其对应于亮度减少2倍）。如果在@mainwindow.tabs.exposurehdr@选项卡中启用了曝光优化，则会自动调整此列。<br><br><b>@mainwindow.imageparameters.flare@：</b>此字段中的正值通过增加对比度从图像中删除@lensflare@。如果在@mainwindow.tabs.exposurehdr@选项卡中启用了@flare@优化，则会自动调整。<br><br><b>@mainwindow.imageparameters.vpprefix@参数：</b>这5个参数应用相对于其他图像的相机位置的图像的相机位置的视点偏移的校正。没有必要在这里手动输入值；在@mainwindow.tabs.optimizer@选项卡中选择@+viewpoint@进行优化时，优化程序会确定实际值。要重置视点校正，请为每个@mainwindow.imageparameters.vpprefix@参数输入值0。视点偏移校正仅适用于平面照片；在优化相机的视点教程中详细解释了该过程（参见 PTGui 网站）。</optional><br><br>如果图像配置为使用单个镜头，移位或@shear@参数，则这些值也会显示在表格中。 <optional product='pro'><br><br>对于 HDR 全景图，PTGui 可以链接包围曝光。链接的图像可以在此表格中显示，也可以折叠为单行，也可以使用小三角形按钮展开列表，以显示每个链接集合中的各个图像。</optional><br><br>使用@fillyaw@功能（在右键单击上下文菜单中）将一系列图像的@yaw@角度初始化为恒定增量。例如，对于由10个图像组成的360°全景图，@yaw@值将使用此功能初始化为0°，36°，72°......<br><br>@mainwindow.imageparamstab.helptext2@"
+			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>该页面包含一个表格，其中每个图像的参数可以用数字编辑。通常，此处无需更改任何设置，通常这些参数由优化程序确定。<br><br>可以一次更改多个图像的参数：通过拖动鼠标选择单元格。然后键入所需的值，该值将在所有选定的单元格中输入。<br><br><b>@mainwindow.imageparameters.image@：</b>显示源图像的缩略图。<br><br><b>@mainwindow.imageparameters.warped@：</b>这是一个变形的缩略图图像，显示图像在最终全景图中的外观。缩略图图像实时更新。<br><br><b>@+yaw@，@pitch@和@roll@：</b>指示拍摄照片的查看方向，以及最终全景图像的位置。 <b>@+yaw@</b>是相机在水平面上的旋转， <b>@+pitch@</b>对应于上/下倾斜角度， <b>@+roll@</b>是相机绕镜头轴旋转。 <br><br><b>@mainwindow.imageparameters.exposure@，@mainwindow.imageparameters.aperture@，@mainwindow.imageparameters.iso@：</b>曝光时间，镜头光圈和ISO感光度。默认情况下，这些值是从图像文件的 EXIF 标头中读取的，但它们可能会被其他值覆盖。这些值用于计算@mainwindow.imageparameters.ev@列。<br><br><b>@mainwindow.imageparameters.ev@：</b>图像的曝光值。该值表示相对于其他图像捕获的光量。 @mainwindow.imageparameters.ev@值为+1表示与@mainwindow.imageparameters.ev@值为0的图像相比，捕获的光量是其两倍。这可以通过将曝光时间加倍，ISO感光度加倍，将光圈值减小1.4倍来实现，或者通过这三者的组合。 @mainwindow.imageparameters.ev@列是根据@mainwindow.imageparameters.exposure@、@mainwindow.imageparameters.aperture@和@mainwindow.imageparameters.iso@列中的值计算得出的，不能直接编辑。PTGui 使用此值来补偿以不同曝光拍摄的图像之间的亮度差异，例如在自动曝光模式下拍摄的图像（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的“@panoramaeditor.sidebar.blendsettings.exposurecompensation@”）。<optional product='pro'>对于 HDR 全景图，@mainwindow.imageparameters.ev@值还用于检测包围曝光并将其合并为 HDR。</optional><br><br><b>@mainwindow.imageparameters.expoffset@：</b>可用于调整单个图像的亮度。例如，输入-1的值使图像变暗1曝光值（其对应于亮度减少2倍）。如果在@mainwindow.tabs.exposurehdr@选项卡中启用了曝光优化，则会自动调整此列。<br><br><b>@mainwindow.imageparameters.flare@：</b>此字段中的正值通过增加对比度从图像中删除@lensflare@。如果在@mainwindow.tabs.exposurehdr@选项卡中启用了@flare@优化，则会自动调整。<optional product='pro'><br><br><b>@mainwindow.imageparameters.vpprefix@参数：</b>这5个参数应用相对于其他图像的相机位置的图像的相机位置的视点偏移的校正。没有必要在这里手动输入值；在@mainwindow.tabs.optimizer@选项卡中选择@+viewpoint@进行优化时，优化程序会确定实际值。要重置视点校正，请为每个@mainwindow.imageparameters.vpprefix@参数输入值0。视点偏移校正仅适用于平面照片；在优化相机的视点教程中详细解释了该过程（参见 PTGui 网站）。</optional><br><br>如果图像配置为使用单个镜头，移位或@shear@参数，则这些值也会显示在表格中。 <optional product='pro'><br><br>对于 HDR 全景图，PTGui 可以链接包围曝光。链接的图像可以在此表格中显示，也可以折叠为单行，也可以使用小三角形按钮展开列表，以显示每个链接集合中的各个图像。</optional><br><br>使用@fillyaw@功能（在右键单击上下文菜单中）将一系列图像的@yaw@角度初始化为恒定增量。例如，对于由10个图像组成的360°全景图，@yaw@值将使用此功能初始化为0°，36°，72°......<br><br>@mainwindow.imageparamstab.helptext2@"
 		},
 		{
 			"id": "mainwindow.controlpointstab",
@@ -9284,11 +9284,11 @@
 		},
 		{
 			"id": "mainwindow.previewtab",
-			"helptext": "<b>@mainwindow.tabs.preview@</b><br><br>创建全景预览以查看最终全景图的外观。结果是一个特定大小的 JPEG 文件，否则与在@mainwindow.tabs.createpanorama@选项卡中生成的全景图相同。拼接前，PTGui 会询问您使用哪个应用程序进行预览。<br><br>可以在@optionspreferences@ | @options.foldersandfileshtml@中配置其他预览应用程序。 <optional product='pro'><br><br>对于 HDR 全景图，仅生成色调映射或曝光融合全景图。</optional>"
+			"helptext": "<b>@mainwindow.tabs.preview@</b><br><br>创建全景预览以查看最终全景图的外观。结果是一个特定大小的 JPEG 文件，否则与在@mainwindow.tabs.createpanorama@选项卡中生成的全景图相同。拼接前，PTGui 会询问您使用哪个应用程序进行预览。<br><br>可以在@optionspreferences@ | @options.viewers@中配置其他预览应用程序。 <optional product='pro'><br><br>对于 HDR 全景图，仅生成色调映射或曝光融合全景图。</optional>"
 		},
 		{
 			"id": "mainwindow.metadatatab",
-			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>图像可以包含嵌入的数据，提供有关图像的附加信息，这称为@mainwindow.tabs.metadata@。默认情况下，PTGui 会将源图像中的某些元数据复制到生成的全景图：<br><br>•全景拍摄日期： PTGui 将使用全景图的所有源图像中找到的最早时间戳。<br><br>•曝光数据：曝光时间，光圈和ISO感光度。仅当所有图像具有相同曝光时才会嵌入此数据。 <optional product='pro'>如果输出单独的 HDR 混合平面，则混合平面将具有用于该混合平面的源图像的曝光数据。</optional><br><br>•ICC颜色配置文件：将从源图像复制颜色配置文件，但前提是所有图像具有相同的配置文件。<br><br>•GPS位置：如果可用，则从源图像复制相机GPS坐标。如果源图像具有不同的坐标，则取平均值。如果源图像中没有可用的GPS数据，则可以在此选项卡中输入坐标。<br><br>•图像方向：如果一个或多个源图像中有拍摄方向（罗盘角度），则会将其嵌入全景中。PTGui 将校正每个源图像的X 轴偏移，因此图像方向元数据指的是全景中心的观察方向。如果源图像中没有可用的方向数据，则可以在此选项卡中输入值。<br><br>•Google PhotoSphere元数据：对于equirectangular投影中的全景图，PTGui 将嵌入'gpano'xmp元数据。这将确保Facebook，Google和其他网站将图像识别为球形全景图。<br><br>•对于直线全景图，PTGui 将嵌入FocalLength和FocalLengthIn35mm标记。<br><br> PTGui 当前只将元数据写入 JPEG 和 TIFF 文件。计划对其他格式的元数据支持。"
+			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>图像可以包含嵌入的数据，提供有关图像的附加信息，这称为@mainwindow.tabs.metadata@。默认情况下，PTGui 会将源图像中的某些元数据复制到生成的全景图：<br><br>•全景拍摄日期： PTGui 将使用全景图的所有源图像中找到的最早时间戳。<br><br>•曝光数据：曝光时间，光圈和ISO感光度。仅当所有图像具有相同曝光时才会嵌入此数据。 <optional product='pro'>如果输出单独的 HDR 混合平面，则混合平面将具有用于该混合平面的源图像的曝光数据。</optional><br><br>•ICC颜色配置文件：全景图将使用在@mainwindow.tabs.createpanorama@选项卡的“@mainwindow.createpanoramatab.outputcolorprofile@”中选择的颜色配置文件。默认情况下，PTGui 会选择一个能够容纳所有源图像颜色的色彩空间。<br><br>•GPS位置：如果可用，则从源图像复制相机GPS坐标。如果源图像具有不同的坐标，则取平均值。如果源图像中没有可用的GPS数据，则可以在此选项卡中输入坐标。<br><br>•图像方向：如果一个或多个源图像中有拍摄方向（罗盘角度），则会将其嵌入全景中。PTGui 将校正每个源图像的X 轴偏移，因此图像方向元数据指的是全景中心的观察方向。如果源图像中没有可用的方向数据，则可以在此选项卡中输入值。<br><br>•Google PhotoSphere元数据：对于equirectangular投影中的全景图，PTGui 将嵌入'gpano'xmp元数据。这将确保Facebook，Google和其他网站将图像识别为球形全景图。<br><br>•对于直线全景图，PTGui 将嵌入FocalLength和FocalLengthIn35mm标记。<br><br> PTGui 会将元数据写入 JPEG、TIFF、DNG、Photoshop（.psd 和 .psb）以及 JPEG 2000 文件。<optional product='pro'>OpenEXR 文件会以标准 OpenEXR 属性的形式写入拍摄日期、曝光数据、相机数据和 GPS 位置。HDR Radiance（.hdr）文件不包含元数据。</optional>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab",
@@ -9308,11 +9308,11 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "<b>@lensdatabase@</b><br><br>您可以使用镜头数据库来保存和检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，这可以配置 PTGui  ，以便在加载某个镜头的图像时自动加载特定的镜头设置。<br><br>镜头数据库由两个窗格组成：左侧窗格是镜头数据库记录列表。选择记录后，右侧窗格将显示所选镜头数据库记录的属性。<br><br><b>使用镜头数据库</b><br><br>镜头数据库窗口可以通过@menubar.tools@ | @lensdatabase@打开。记录不会直接从“镜头数据库”窗口加载和保存；相反，这是通过主窗口中的@mainwindow.tabs.lenssettings@选项卡完成的。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏上的@advanced@按钮。在@mainwindow.tabs.lenssettings@选项卡中，按@lensdatabase@按钮从镜头数据库加载或保存当前镜头设置。<br><br>以下参数保存在镜头数据库中：<br>•镜头投影（直线，鱼眼等）<br>•焦距（用于直线和鱼眼投影）或水平视场（用于等距矩形和圆柱投影）<br>•鱼眼镜头（用于鱼眼镜头）<br>•裁剪设置<br>•镜头失真校正<br>•镜头位移<br>•@shear@校正<br><br><b> EXIF 协会</b><br><br>镜头数据库记录可以与特定的 EXIF 数据相关联。当关联时，当加载来自该特定特定相机/镜头组合的图像时，自动应用来自镜头数据库的设置。协会可以通过两种方式进行：<br><br>如果加载了无法识别的相机/镜头的图像，PTGui 将要求您输入镜头类别和焦距。在同一个窗口中有一个复选框'始终将此数据用于... [相机/镜头组合]。如果选择，将创建新的镜头数据库记录并与图像的 EXIF 数据相关联。<br><br>并且可以从@mainwindow.tabs.lenssettings@选项卡手动进行关联：加载图像后，单击 EXIF 按钮并选择“@mainwindow.lensparams.makeexifassociation@”进行关联。<br><br>要删除关联，请打开“镜头数据库”窗口，在右侧表中选择关联，然后按“删除”按钮。"
+			"helptext": "<b>@lensdatabase@</b><br><br>您可以使用镜头数据库来保存和检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，这可以配置 PTGui  ，以便在加载某个镜头的图像时自动加载特定的镜头设置。<br><br>镜头数据库由两个窗格组成：左侧窗格是镜头数据库记录列表。选择记录后，右侧窗格将显示所选镜头数据库记录的属性。<br><br><b>使用镜头数据库</b><br><br>镜头数据库窗口可以通过@menubar.tools@ | @lensdatabase@打开。记录不会直接从“镜头数据库”窗口加载和保存；相反，这是通过主窗口中的@mainwindow.tabs.lenssettings@选项卡完成的。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏上的@advanced@按钮。在@mainwindow.tabs.lenssettings@选项卡中，按@lensdatabase@按钮从镜头数据库加载或保存当前镜头设置。<br><br>以下参数保存在镜头数据库中：<br>•镜头投影（直线，鱼眼等）<br>•焦距（用于直线和鱼眼投影）或水平视场（用于等距矩形和圆柱投影）<br>•鱼眼镜头（用于鱼眼镜头）<br>•裁剪设置<br>•镜头失真校正<br>•镜头位移<br>•@shear@校正<br><br><b> EXIF 协会</b><br><br>镜头数据库记录可以与特定的 EXIF 数据相关联。当关联时，当加载来自该特定特定相机/镜头组合的图像时，自动应用来自镜头数据库的设置。协会可以通过两种方式进行：<br><br>如果加载了无法识别的相机/镜头的图像，PTGui 将要求您输入镜头类别和焦距。在同一个窗口中有一个复选框'始终将此数据用于... [相机/镜头组合]'。如果选择，将创建新的镜头数据库记录并与图像的 EXIF 数据相关联。<br><br>并且可以从@mainwindow.tabs.lenssettings@选项卡手动进行关联：加载图像后，单击 EXIF 按钮并选择“@mainwindow.lensparams.makeexifassociation@”进行关联。<br><br>要删除关联，请打开“镜头数据库”窗口，在右侧表中选择关联，然后按“删除”按钮。"
 		},
 		{
 			"id": "cameradatabase",
-			"helptext": "<b>@cameradatabase@</b><br><br>要计算镜头的投影，PTGui 不仅需要知道焦距，还需要知道相机的传感器尺寸。不知道传感器尺寸，焦距就是无意义的值。PTGui 知道超过 2000 台相机的传感器尺寸，但可能不包括您的相机。在这种情况下，您可以将此数据添加到相机数据库。<br><br><b>使用相机数据库</b><br><br>可通过@menubar.tools@ | @cameradatabase@打开相机数据库窗口。记录不是直接从这里加载和保存的；而是在主窗口的@mainwindow.tabs.lenssettings@选项卡中操作。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏中的@advanced@按钮。<br><br>在@mainwindow.tabs.lenssettings@选项卡中，按@cameradatabase@按钮可从镜头数据库加载或保存当前传感器尺寸，并将此数据与 EXIF“相机型号”字段中的相机型号关联。下次加载具有此 EXIF 相机型号的图像时，PTGui 将自动初始化相机传感器尺寸数据。"
+			"helptext": "<b>@cameradatabase@</b><br><br>要计算镜头的投影，PTGui 不仅需要知道焦距，还需要知道相机的传感器尺寸。不知道传感器尺寸，焦距就是无意义的值。PTGui 知道超过 2000 台相机的传感器尺寸，但可能不包括您的相机。在这种情况下，您可以将此数据添加到相机数据库。<br><br><b>使用相机数据库</b><br><br>可通过@menubar.tools@ | @cameradatabase@打开相机数据库窗口。记录不是直接从这里加载和保存的；而是在主窗口的@mainwindow.tabs.lenssettings@选项卡中操作。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏中的@advanced@按钮。<br><br>在@mainwindow.tabs.lenssettings@选项卡中，按@cameradatabase@按钮可从相机数据库加载或保存当前传感器尺寸，并将此数据与 EXIF“相机型号”字段中的相机型号关联。下次加载具有此 EXIF 相机型号的图像时，PTGui 将自动初始化相机传感器尺寸数据。"
 		},
 		{
 			"id": "patchwindow",

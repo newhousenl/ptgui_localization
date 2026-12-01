@@ -1083,7 +1083,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"txt": "鏈接HDR範圍曝光"
+			"txt": "鏈接HDR包圍曝光"
 		},
 		{
 			"id": "menubar.images.unlinkall",
@@ -1309,7 +1309,7 @@
 		{
 			"id": "mainwindow.projectassistant.bracketedexposuresmessage",
 			"format": "html",
-			"txt": "檢測到範圍曝光： <a href=0>啟用HDR模式</a>或<a href=1>不</a> <a href=0>啟用</a> <a href=1>HDR</a>"
+			"txt": "檢測到包圍曝光：<a href=0>啟用HDR模式</a>或<a href=1>不使用HDR</a>"
 		},
 		{
 			"id": "mainwindow.projectassistant.createpanorama",
@@ -1657,7 +1657,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrenabled",
-			"txt": "將範圍曝光組合成單獨的拼接平面（用於HDR全景圖）"
+			"txt": "將包圍曝光組合成單獨的拼接平面（用於HDR全景圖）"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
@@ -1762,21 +1762,21 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnsingleblendplane",
-			"txt": "所有源影像均採用相同的曝光設定拍攝。要建立HDR全景圖，請改為使用括號曝光（相同場景的影像，但具有不同的曝光時間）。"
+			"txt": "所有源影像均採用相同的曝光設定拍攝。要建立HDR全景圖，請改為使用包圍曝光（相同場景的影像，但具有不同的曝光時間）。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numbracketsinfo",
-			"txt": "該專案包含%0套%1括號曝光。"
+			"txt": "該專案包含%0組包圍曝光，每組%1張。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.infolinked",
 			"format": "html",
-			"txt": "方括號內的曝光是相互關聯的;鏈接的曝光將完全重疊。如果影像不是從三腳架拍攝的，最好<a href=0>取消鏈接</a>影像。在這種情況下，PTGui將嘗試對齊括號內的曝光。"
+			"txt": "包圍曝光已鏈接;鏈接的曝光將完全重疊。如果影像不是從三腳架拍攝的，最好<a href=0>取消鏈接</a>影像。在這種情況下，PTGui將嘗試對齊包圍曝光。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.infounlinked",
 			"format": "html",
-			"txt": "方括號內的曝光沒有聯繫; PTGui將嘗試對齊各個方括號內的曝光。如果影像是從三腳架拍攝的，您可能需要<a href=0>鏈接括號曝光</a> 。"
+			"txt": "包圍曝光未鏈接; PTGui將嘗試分別對齊各個包圍曝光。如果影像是從三腳架拍攝的，您可能需要<a href=0>鏈接包圍曝光</a> 。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numblendplanesinfo",
@@ -1785,7 +1785,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.warnautoexposure",
 			"format": "html",
-			"txt": "<red>影像似乎是在相機處於自動曝光模式下拍攝的：相機已調整每組範圍曝光的曝光。很可能PTGui無法將這些影像正確地拼接成HDR全景圖。</red>您可以在<a href=0>@mainwindow.tabs.imageparameters@</a>選項卡中檢視實際曝光數據。理想情況下，曝光時間應遵循重複模式（例如1 / 25,1 / 100,1 / 400,1 / 25,1 / 100,1 / 400等）。<br><br>拍攝HDR全景照片時，請將相機設定為手動曝光模式（相機轉盤上的「M」模式），以確保在兩次曝光方式曝光之間不會改變曝光。在每次曝光時間，應覆蓋完整的全景圖。"
+			"txt": "<red>影像似乎是在相機處於自動曝光模式下拍攝的：相機已調整每組包圍曝光的曝光。很可能PTGui無法將這些影像正確地拼接成HDR全景圖。</red>您可以在<a href=0>@mainwindow.tabs.imageparameters@</a>選項卡中檢視實際曝光數據。理想情況下，曝光時間應遵循重複模式（例如1 / 25,1 / 100,1 / 400,1 / 25,1 / 100,1 / 400等）。<br><br>拍攝HDR全景照片時，請將相機設定為手動曝光模式（相機轉盤上的「M」模式），以確保在兩次曝光方式曝光之間不會改變曝光。在每次曝光時間，應覆蓋完整的全景圖。"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior",
@@ -1837,7 +1837,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.subheading",
-			"txt": "檢測到範圍曝光："
+			"txt": "檢測到包圍曝光："
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link",
@@ -2577,7 +2577,7 @@
 		},
 		{
 			"id": "bracketedexposureswindow.title",
-			"txt": "範圍曝光"
+			"txt": "包圍曝光"
 		},
 		{
 			"id": "bracketedexposureswindow.linktxt",
@@ -2585,7 +2585,7 @@
 		},
 		{
 			"id": "bracketedexposureswindow.dontlinktxt",
-			"txt": "如果影像是手持拍攝的，請選擇此項。 將嘗試對齊範圍曝光。"
+			"txt": "如果影像是手持拍攝的，請選擇此項。 將嘗試對齊包圍曝光。"
 		},
 		{
 			"id": "bracketedexposureswindow.nohdr",
@@ -5139,12 +5139,12 @@
 		{
 			"id": "txt.confirmlinkhdrsets",
 			"machinetranslated": true,
-			"txt": "該專案似乎包含%0 %1套裝曝光。您想要將括號曝光的位置鏈接起來，並將每個集合視為單個影像嗎？\n\n這要求包圍曝光已經與像素精度對齊。只有在使用三腳架時才這樣做。如果不使用三腳架拍攝影像，請選擇@cancel@。"
+			"txt": "該專案似乎包含%0組包圍曝光，每組%1張。您想要將包圍曝光的位置鏈接起來，並將每個集合視為單個影像嗎？\n\n這要求包圍曝光已經與像素精度對齊。只有在使用三腳架時才這樣做。如果不使用三腳架拍攝影像，請選擇@cancel@。"
 		},
 		{
 			"id": "txt.confirmlinkhdrsetsshort",
 			"machinetranslated": true,
-			"txt": "該專案似乎包含%0套%1括號曝光。你想幹什麼？"
+			"txt": "該專案似乎包含%0組包圍曝光，每組%1張。您想如何處理？"
 		},
 		{
 			"id": "err.nobracketedfound",
@@ -5204,7 +5204,7 @@
 		{
 			"id": "papywizardimport.numimagesmismatchbracketed",
 			"machinetranslated": true,
-			"txt": "Papywizard數據檔案包含%0設定的範圍曝光，而目前的PTGui專案設定了%1。你確定這是對的嗎？"
+			"txt": "Papywizard數據檔案包含%0設定的包圍曝光，而目前的PTGui專案設定了%1。你確定這是對的嗎？"
 		},
 		{
 			"id": "papywizardimport.firstloadimages",
@@ -6524,7 +6524,7 @@
 		{
 			"id": "mainwindow.imageparamstab.linkedhelptxt",
 			"machinetranslated": true,
-			"txt": "控制一組包圍的圖像組中圖像的位置是獨立的還是鏈接的。選中此框可以強制括號內的圖像具有相同的@yaw@，@pitch@，@roll@和@viewpoint@參數。如果包圍曝光的圖像序列是從三腳架上拍攝的，並且圖像對齊正確，則可以使用此功能。取消選中此框可使組中的每個圖像具有不同的位置。在後一種情況下，必須在組中的圖像之間提供控制點，並且優化器將單獨對齊它們。具有鏈接位置的圖像也共享相同的蒙版。僅當項目包含鏈接的圖像組時，才會顯示@mainwindow.imageparameters.linked@複選框。"
+			"txt": "控制一組包圍的圖像組中圖像的位置是獨立的還是鏈接的。選中此框可以強制同一組包圍曝光的圖像具有相同的@yaw@，@pitch@，@roll@和@viewpoint@參數。如果包圍曝光的圖像序列是從三腳架上拍攝的，並且圖像對齊正確，則可以使用此功能。取消選中此框可使組中的每個圖像具有不同的位置。在後一種情況下，必須在組中的圖像之間提供控制點，並且優化器將單獨對齊它們。具有鏈接位置的圖像也共享相同的蒙版。僅當項目包含鏈接的圖像組時，才會顯示@mainwindow.imageparameters.linked@複選框。"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
@@ -7496,7 +7496,7 @@
 		{
 			"id": "menubar.images.linkbracketed",
 			"machinetranslated": true,
-			"helptext": "檢測括號內的曝光並將它們鏈接起來。"
+			"helptext": "檢測包圍曝光並將它們鏈接起來。"
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
@@ -7681,12 +7681,12 @@
 		{
 			"id": "menubar.view.previousblendplane",
 			"machinetranslated": true,
-			"helptext": "在一組括號曝光中切換到之前的曝光。"
+			"helptext": "在一組包圍曝光中切換到之前的曝光。"
 		},
 		{
 			"id": "menubar.view.nextblendplane",
 			"machinetranslated": true,
-			"helptext": "在一組括號曝光中切換到下一次曝光。"
+			"helptext": "在一組包圍曝光中切換到下一次曝光。"
 		},
 		{
 			"id": "mainwindow.file.import.papywizard",
@@ -8377,7 +8377,7 @@
 			"id": "projectsettingstab.filenaming.projectfile",
 			"machinetranslated": true,
 			"helptext": "此部分配置新專案檔案的預設名稱和位置。",
-			"morehelptext": "<br><br>這將在儲存新專案時確定預設建議的檔名。在儲存產生的專案時，批處理檔案產生器也將使用此命名。<br><br>如果產生的檔名已存在，則會自動附加括號中的數字，例如：Panorama（1）.pts"
+			"morehelptext": "<br><br>這將在儲存新專案時確定預設建議的檔名。在儲存產生的專案時，批處理檔案產生器也將使用此命名。<br><br>如果產生的檔名已存在，則會自動附加括號中的數字，例如：Panorama (1).pts"
 		},
 		{
 			"id": "projectsettingstab.filenaming.outputfile",
@@ -9731,8 +9731,8 @@
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
 			"machinetranslated": true,
-			"helptext": "啟用或停用將滑鼠懸停在@mainwindow.tabs.controlpoints@選項卡中縮圖上方時出現的彈出氣球，以進行括號曝光。",
-			"morehelptext": "<br><br>對於HDR專案，預設情況下PTGui將鏈接影像（包圍曝光）組合成單個合併影像。在@mainwindow.tabs.controlpoints@選項卡中，可能需要顯示單個影像而不是合併影像，因為控制點位於各個影像之間，而不是在鏈接影像組之間。因此，當滑鼠懸停在縮圖上時，PTGui會彈出一個氣球，顯示各個影像。<br><br>如果您發現氣球妨礙了您，可以在此處停用它。使用鍵盤快捷鍵仍可在@mainwindow.tabs.controlpoints@選項卡中選擇一組括號曝光中的單獨曝光<optional platform='windows'>Ctrl + Alt +向上和Ctrl + Alt +向下</optional><optional platform='linux'>Ctrl + Shift +向上和Ctrl + Shift +向下</optional><optional platform='mac'>Cmd + Alt + Up和Cmd + Alt + Down</optional> 。"
+			"helptext": "啟用或停用將滑鼠懸停在@mainwindow.tabs.controlpoints@選項卡中包圍曝光的縮圖上方時出現的彈出氣球。",
+			"morehelptext": "<br><br>對於HDR專案，預設情況下PTGui將鏈接影像（包圍曝光）組合成單個合併影像。在@mainwindow.tabs.controlpoints@選項卡中，可能需要顯示單個影像而不是合併影像，因為控制點位於各個影像之間，而不是在鏈接影像組之間。因此，當滑鼠懸停在縮圖上時，PTGui會彈出一個氣球，顯示各個影像。<br><br>如果您發現氣球妨礙了您，可以在此處停用它。使用鍵盤快捷鍵仍可在@mainwindow.tabs.controlpoints@選項卡中選擇一組包圍曝光中的單獨曝光<optional platform='windows'>Ctrl + Alt +向上和Ctrl + Alt +向下</optional><optional platform='linux'>Ctrl + Shift +向上和Ctrl + Shift +向下</optional><optional platform='mac'>Cmd + Alt + Up和Cmd + Alt + Down</optional> 。"
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -10167,7 +10167,7 @@
 			"id": "projectsettingstab.alignimages.hdrdefaultmode",
 			"machinetranslated": true,
 			"helptext": "檢測到包圍曝光時的默認設置。",
-			"morehelptext": "<br><br>控制在包圍式曝光中運行“@alignimages@”時出現的彈出窗口的默認設置。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@：</b>合併包圍曝光的圖像（形成 HDR 全景圖）。此外，通過選中 @mainwindow.tabs.imageparameters@ 選項卡中的 @mainwindow.imageparameters.linked@ 複選框，強制每個括號集中的圖像具有相同的 @yaw@ / @pitch@ / @roll@ 設置。如果拍攝時使用了穩定的三腳架，請使用此選項。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@：</b>組合包圍曝光的圖像以形成 HDR 全景圖，但未選中 @mainwindow.tabs.imageparameters@ 選項卡中的 @mainwindow.imageparameters.linked@ 複選框。這意味著每個圖像都有自己的 @yaw@ / @pitch@ / @roll@ 角度。如果包圍曝光不完全重疊，例如手持拍攝時，請使用此選項。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@：</b>忽略檢測到包圍曝光的事實。圖像沒有合併，也沒有生成 HDR 全景圖。"
+			"morehelptext": "<br><br>控制在包圍式曝光中運行“@alignimages@”時出現的彈出窗口的默認設置。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@：</b>合併包圍曝光的圖像（形成 HDR 全景圖）。此外，通過選中 @mainwindow.tabs.imageparameters@ 選項卡中的 @mainwindow.imageparameters.linked@ 複選框，強制每組包圍曝光中的圖像具有相同的 @yaw@ / @pitch@ / @roll@ 設置。如果拍攝時使用了穩定的三腳架，請使用此選項。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@：</b>組合包圍曝光的圖像以形成 HDR 全景圖，但未選中 @mainwindow.tabs.imageparameters@ 選項卡中的 @mainwindow.imageparameters.linked@ 複選框。這意味著每個圖像都有自己的 @yaw@ / @pitch@ / @roll@ 角度。如果包圍曝光不完全重疊，例如手持拍攝時，請使用此選項。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@：</b>忽略檢測到包圍曝光的事實。圖像沒有合併，也沒有生成 HDR 全景圖。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
@@ -10495,7 +10495,7 @@
 		{
 			"id": "mainwindow.imageparamstab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>該頁面包含一個表格，其中每個影像的參數可以用數字編輯。通常，此處無需更改任何設定，通常這些參數由優化程式確定。<br><br>可以一次更改多個影像的參數：通過拖動滑鼠選擇單元格。然後鍵入所需的值，該值將在所有選定的單元格中輸入。<br><br><b>@mainwindow.imageparameters.image@：</b>顯示源影像的縮圖。<br><br><b>@mainwindow.imageparameters.warped@：</b>這是一個扭曲的縮圖影像，顯示影像在最終全景圖中的外觀。縮圖影像實時更新。<br><br><b>@+yaw@，@pitch@和@roll@：</b>指示拍攝照片的檢視方向，以及最終全景影像的位置。 <b>@+yaw@</b>是攝像機在水平面上的旋轉， <b>@+pitch@</b>對應于上/下傾斜角度， <b>@+roll@</b>是攝像機繞鏡頭軸旋轉。 <br><br><b>@mainwindow.imageparameters.exposure@，@mainwindow.imageparameters.aperture@，@mainwindow.imageparameters.iso@：</b>曝光時間，鏡頭光圈和ISO感光度。預設情況下，這些值是從影像檔案的EXIF標頭中讀取的，但它們可能會被其他值覆蓋。這些值用於計算@mainwindow.imageparameters.ev@欄。<br><br><b>@mainwindow.imageparameters.ev@：</b>影像的曝光值。該值表示相對於其他影像捕獲的光量。 @mainwindow.imageparameters.ev@值為+1表示與@mainwindow.imageparameters.ev@值為0的影像相比，捕獲的光量是其兩倍。這可以通過將曝光時間加倍，ISO感光度加倍，將光圈值減小1.4倍來實現，或者通過這三者的組合。 @mainwindow.imageparameters.ev@欄是根據@mainwindow.imageparameters.exposure@、@mainwindow.imageparameters.aperture@和@mainwindow.imageparameters.iso@欄中的值計算得出的，不能直接編輯。PTGui使用此值來補償以不同曝光拍攝的影像之間的亮度差異，例如在自動曝光模式下拍攝的影像（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的「@panoramaeditor.sidebar.blendsettings.exposurecompensation@」）。<optional product='pro'>對於HDR全景圖，@mainwindow.imageparameters.ev@值還用於偵測包圍曝光並將其合併為HDR。</optional><br><br><b>@mainwindow.imageparameters.expoffset@：</b>可用於調整單個影像的亮度。例如，輸入-1的值使影像變暗1曝光值（其對應于亮度減少2倍）。如果在@mainwindow.tabs.exposurehdr@選項卡中啟用了曝光優化，則會自動調整此列。<br><br><b>@mainwindow.imageparameters.flare@：</b>此欄位中的正值通過增加對比度從影像中刪除@lensflare@。如果在@mainwindow.tabs.exposurehdr@選項卡中啟用了@flare@優化，則會自動調整。<optional product='pro'><br><br><b>@mainwindow.imageparameters.vpprefix@參數：</b>這5個參數應用相對於其他影像的攝像機位置的影像的攝像機位置的視點偏移的校正。沒有必要在這裡手動輸入值;在@mainwindow.tabs.optimizer@選項卡中選擇@+viewpoint@進行優化時，優化程式會確定實際值。要重置視點校正，請為每個@mainwindow.imageparameters.vpprefix@參數輸入值0。視點偏移校正僅適用於平面照片;在優化相機的視點教程中詳細解釋了該過程（參見PTGui網站）。</optional><br><br>如果影像配置為使用單個鏡頭，移位或@shear@參數，則這些值也會顯示在表格中。 <optional product='pro'><br><br>對於HDR全景圖，PTGui可以鏈接括號曝光。鏈接的影像可以在此表格中顯示，也可以摺疊爲單行，也可以使用小三角形按鈕展開列表，以顯示每個鏈接集合中的各個影像。</optional><br><br>使用@fillyaw@功能（在右鍵單擊上下文菜單中）將一系列影像的@yaw@角度初始化為恒定增量。例如，對於由10個影像組成的360°全景圖，@yaw@值將使用此功能初始化為0°，36°，72°......<br><br>@mainwindow.imageparamstab.helptext2@"
+			"helptext": "<b>@mainwindow.tabs.imageparameters@</b><br><br>該頁面包含一個表格，其中每個影像的參數可以用數字編輯。通常，此處無需更改任何設定，通常這些參數由優化程式確定。<br><br>可以一次更改多個影像的參數：通過拖動滑鼠選擇單元格。然後鍵入所需的值，該值將在所有選定的單元格中輸入。<br><br><b>@mainwindow.imageparameters.image@：</b>顯示源影像的縮圖。<br><br><b>@mainwindow.imageparameters.warped@：</b>這是一個扭曲的縮圖影像，顯示影像在最終全景圖中的外觀。縮圖影像實時更新。<br><br><b>@+yaw@，@pitch@和@roll@：</b>指示拍攝照片的檢視方向，以及最終全景影像的位置。 <b>@+yaw@</b>是攝像機在水平面上的旋轉， <b>@+pitch@</b>對應于上/下傾斜角度， <b>@+roll@</b>是攝像機繞鏡頭軸旋轉。 <br><br><b>@mainwindow.imageparameters.exposure@，@mainwindow.imageparameters.aperture@，@mainwindow.imageparameters.iso@：</b>曝光時間，鏡頭光圈和ISO感光度。預設情況下，這些值是從影像檔案的EXIF標頭中讀取的，但它們可能會被其他值覆蓋。這些值用於計算@mainwindow.imageparameters.ev@欄。<br><br><b>@mainwindow.imageparameters.ev@：</b>影像的曝光值。該值表示相對於其他影像捕獲的光量。 @mainwindow.imageparameters.ev@值為+1表示與@mainwindow.imageparameters.ev@值為0的影像相比，捕獲的光量是其兩倍。這可以通過將曝光時間加倍，ISO感光度加倍，將光圈值減小1.4倍來實現，或者通過這三者的組合。 @mainwindow.imageparameters.ev@欄是根據@mainwindow.imageparameters.exposure@、@mainwindow.imageparameters.aperture@和@mainwindow.imageparameters.iso@欄中的值計算得出的，不能直接編輯。PTGui使用此值來補償以不同曝光拍攝的影像之間的亮度差異，例如在自動曝光模式下拍攝的影像（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的「@panoramaeditor.sidebar.blendsettings.exposurecompensation@」）。<optional product='pro'>對於HDR全景圖，@mainwindow.imageparameters.ev@值還用於偵測包圍曝光並將其合併為HDR。</optional><br><br><b>@mainwindow.imageparameters.expoffset@：</b>可用於調整單個影像的亮度。例如，輸入-1的值使影像變暗1曝光值（其對應于亮度減少2倍）。如果在@mainwindow.tabs.exposurehdr@選項卡中啟用了曝光優化，則會自動調整此列。<br><br><b>@mainwindow.imageparameters.flare@：</b>此欄位中的正值通過增加對比度從影像中刪除@lensflare@。如果在@mainwindow.tabs.exposurehdr@選項卡中啟用了@flare@優化，則會自動調整。<optional product='pro'><br><br><b>@mainwindow.imageparameters.vpprefix@參數：</b>這5個參數應用相對於其他影像的攝像機位置的影像的攝像機位置的視點偏移的校正。沒有必要在這裡手動輸入值;在@mainwindow.tabs.optimizer@選項卡中選擇@+viewpoint@進行優化時，優化程式會確定實際值。要重置視點校正，請為每個@mainwindow.imageparameters.vpprefix@參數輸入值0。視點偏移校正僅適用於平面照片;在優化相機的視點教程中詳細解釋了該過程（參見PTGui網站）。</optional><br><br>如果影像配置為使用單個鏡頭，移位或@shear@參數，則這些值也會顯示在表格中。 <optional product='pro'><br><br>對於HDR全景圖，PTGui可以鏈接包圍曝光。鏈接的影像可以在此表格中顯示，也可以摺疊爲單行，也可以使用小三角形按鈕展開列表，以顯示每個鏈接集合中的各個影像。</optional><br><br>使用@fillyaw@功能（在右鍵單擊上下文菜單中）將一系列影像的@yaw@角度初始化為恒定增量。例如，對於由10個影像組成的360°全景圖，@yaw@值將使用此功能初始化為0°，36°，72°......<br><br>@mainwindow.imageparamstab.helptext2@"
 		},
 		{
 			"id": "mainwindow.controlpointstab",
@@ -10510,7 +10510,7 @@
 		{
 			"id": "mainwindow.exposuretab",
 			"machinetranslated": true,
-			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br>PTGui Pro可以從括號曝光中縫合HDR全景圖。這可以在HDR部分中啟用。<br><br>在底部，配置曝光校正，漸暈校正和顏色校正。<br><br>要了解更多資訊，請將滑鼠懸停在每個參數上方以檢視工具提示。"
+			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br>PTGui Pro可以從包圍曝光中縫合HDR全景圖。這可以在HDR部分中啟用。<br><br>在底部，配置曝光校正，漸暈校正和顏色校正。<br><br>要了解更多資訊，請將滑鼠懸停在每個參數上方以檢視工具提示。"
 		},
 		{
 			"id": "mainwindow.projectsettingstab",

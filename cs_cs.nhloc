@@ -1087,7 +1087,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"txt": "Odkaz HDR multiexpozic"
+			"txt": "Propojit expoziční řady HDR"
 		},
 		{
 			"id": "menubar.images.unlinkall",
@@ -1321,7 +1321,7 @@
 		{
 			"id": "mainwindow.projectassistant.bracketedexposuresmessage",
 			"format": "html",
-			"txt": "Zjištěny HDR multiexpozice: <a href=0>povolte režim HDR</a> nebo <a href=1>žádný HDR</a>"
+			"txt": "Zjištěny expoziční řady HDR: <a href=0>povolte režim HDR</a> nebo <a href=1>žádný HDR</a>"
 		},
 		{
 			"id": "mainwindow.projectassistant.createpanorama",
@@ -7536,7 +7536,7 @@
 		{
 			"id": "projectsettingstab.filenaming.projectfile",
 			"helptext": "Tato část konfiguruje výchozí název a umístění nových projektových souborů.",
-			"morehelptext": "<br><br>Toto určuje implicitní název souboru při ukládání nového projektu. Také Dávkového zpracování použije toto pojmenování při ukládání vygenerovaných projektů.<br><br>Pokud výsledný název souboru již existuje, číslo v závorkách je automaticky připojeno, například: Panorama (1) .pts"
+			"morehelptext": "<br><br>Toto určuje implicitní název souboru při ukládání nového projektu. Také Dávkového zpracování použije toto pojmenování při ukládání vygenerovaných projektů.<br><br>Pokud výsledný název souboru již existuje, číslo v závorkách je automaticky připojeno, například: Panorama (1).pts"
 		},
 		{
 			"id": "projectsettingstab.filenaming.outputfile",
@@ -8646,8 +8646,8 @@
 		},
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
-			"helptext": "Aktivujte nebo deaktivujte vyskakovací balón, který se zobrazí při podržení myši nad náhledy na kartě @mainwindow.tabs.controlpoints@ pro expozice v závorce.",
-			"morehelptext": "<br><br>U projektů HDR ve výchozím nastavení kombinuje PTGui propojené snímky (posunované expozice) do jediného sloučeného snímku. Na kartě @mainwindow.tabs.controlpoints@ může být nutné zobrazit jednotlivé snímky namísto sloučeného snímku, protože kontrolní body jsou umístěny mezi jednotlivými snímky, nikoliv mezi skupinami propojených snímků. Proto PTGui vyskočí balón, který bude zobrazovat jednotlivé snímky, když myší nad náhledy.<br><br>Pokud narazíte na balón, můžete ho zde zablokovat. Individuální expozice z množiny expozic s přerušenými úryvky lze ještě vybrat na kartě @mainwindow.tabs.controlpoints@ pomocí klávesových zkratek <optional platform='windows'>Ctrl + Alt + Nahoru a Ctrl + Alt + Dolů</optional><optional platform='linux'>Ctrl + Shift + Nahoru a Ctrl + Shift + Dolů</optional><optional platform='mac'>Cmd + Alt + Nahoru a Cmd + Alt + dolů</optional> ."
+			"helptext": "Aktivujte nebo deaktivujte vyskakovací balón, který se zobrazí při podržení myši nad náhledy expozičních řad na kartě @mainwindow.tabs.controlpoints@.",
+			"morehelptext": "<br><br>U projektů HDR ve výchozím nastavení kombinuje PTGui propojené snímky (expoziční řady) do jediného sloučeného snímku. Na kartě @mainwindow.tabs.controlpoints@ může být nutné zobrazit jednotlivé snímky namísto sloučeného snímku, protože kontrolní body jsou umístěny mezi jednotlivými snímky, nikoliv mezi skupinami propojených snímků. Proto PTGui vyskočí balón, který bude zobrazovat jednotlivé snímky, když myší nad náhledy.<br><br>Pokud narazíte na balón, můžete ho zde zablokovat. Individuální expozice z expoziční řady lze ještě vybrat na kartě @mainwindow.tabs.controlpoints@ pomocí klávesových zkratek <optional platform='windows'>Ctrl + Alt + Nahoru a Ctrl + Alt + Dolů</optional><optional platform='linux'>Ctrl + Shift + Nahoru a Ctrl + Shift + Dolů</optional><optional platform='mac'>Cmd + Alt + Nahoru a Cmd + Alt + dolů</optional> ."
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -8775,7 +8775,7 @@
 		{
 			"id": "exposurehdrtab.noisefloor",
 			"helptext": "Při sloučení s HDR kompenzujte šum obrazu ve zdrojových obrázcích.",
-			"morehelptext": "<br><br>Při kombinaci snímků v závorkách s HDR získává PTGui z každého překrývajícího se zdrojového obrazu „nejlepší“ pixely. U všech obrázků s výjimkou nejdéle exponovaného snímku jsou pixely pod určitým jasem ignorovány, protože tyto tmavé pixely mohou být obrazovým šumem. Tento posuvník nastavuje práh pro odstranění těchto hlučných pixelů. Pokud jsou zdrojové obrázky hlučné (např. Pořízené při vysoké citlivosti ISO) a šum se v panoramatu HDR stane viditelným, posuňte jezdec doprava, dokud šum nezmizí. Nezapomeňte však, že to může zvýšit artefakty HDR kolem pohybujících se objektů, takže pro dosažení nejlepších výsledků posuňte jezdec co nejvíce doleva, dokud se nezačne objevovat šum. Výsledek lze pozorovat v Prohlížeči podrobností.<br><br>Šum obrazu může být stále viditelný v částech panoramatu, které jsou černé i při nejjasnější expozici. Chcete-li snížit šum, je třeba při delších expozičních intervalech přidat více snímků s řadou snímků."
+			"morehelptext": "<br><br>Při slučování snímků expozičních řad do HDR získává PTGui z každého překrývajícího se zdrojového obrazu „nejlepší“ pixely. U všech obrázků s výjimkou nejdéle exponovaného snímku jsou pixely pod určitým jasem ignorovány, protože tyto tmavé pixely mohou být obrazovým šumem. Tento posuvník nastavuje práh pro odstranění těchto hlučných pixelů. Pokud jsou zdrojové obrázky hlučné (např. Pořízené při vysoké citlivosti ISO) a šum se v panoramatu HDR stane viditelným, posuňte jezdec doprava, dokud šum nezmizí. Nezapomeňte však, že to může zvýšit artefakty HDR kolem pohybujících se objektů, takže pro dosažení nejlepších výsledků posuňte jezdec co nejvíce doleva, dokud se nezačne objevovat šum. Výsledek lze pozorovat v Prohlížeči podrobností.<br><br>Šum obrazu může být stále viditelný v částech panoramatu, které jsou černé i při nejjasnější expozici. Chcete-li snížit šum, je třeba při delších expozičních intervalech přidat více snímků s řadou snímků."
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
@@ -8811,23 +8811,23 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
-			"helptext": "Konfiguruje způsob zpracování expozic v závorkách.",
-			"morehelptext": "<br><br>Expozice v závorkách lze zpracovat dvěma způsoby:<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@:</b> PTGui nejprve kombinuje každou sadu expozic v závorkách do obrazu HDR (nebo je kombinuje pomocí Exposure Fusion). Poté se kombinované obrázky spojí do panoramatu.<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@:</b> Nejprve se vytvoří takzvaná „<b>roviny prolnutí</b>“. Směšovací rovina je kompletní panorama na jedné expoziční úrovni (tj. Všechny snímky pořízené ve stejném čase expoury, clona a ISO). Nakonec se oddělené roviny prolnutí sloučí do obrazu HDR nebo do obrazu fúzovaného s expozicí. Tuto metodu byste měli použít pouze u panoramatických snímků pořízených v režimu manuální expozice. Vyžaduje, aby bylo celé panorama plně pokryto při každé úrovni expozice.<br><br><b>@options.automatic@:</b> Vybere nejlepší možnost pro aktuální projekt. Při sloučení metodou @mainwindow.exposurehdrpanel.mergemethod.exposurefusion@ se vytvoří roviny prolnutí, pokud byly snímky pořízeny v režimu manuální expozice; jinak se snímky z bracketingu nejprve zkombinují a poté prolnou. Při sloučení metodou @mainwindow.exposurehdrpanel.mergemethod.truehdr@ se snímky z bracketingu vždy nejprve sloučí do HDR a poté prolnou."
+			"helptext": "Konfiguruje způsob zpracování expozičních řad.",
+			"morehelptext": "<br><br>Expoziční řady lze zpracovat dvěma způsoby:<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@:</b> PTGui nejprve kombinuje každou expoziční řadu do obrazu HDR (nebo je kombinuje pomocí Exposure Fusion). Poté se kombinované obrázky spojí do panoramatu.<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@:</b> Nejprve se vytvoří takzvaná „<b>roviny prolnutí</b>“. Směšovací rovina je kompletní panorama na jedné expoziční úrovni (tj. Všechny snímky pořízené ve stejném čase expoury, clona a ISO). Nakonec se oddělené roviny prolnutí sloučí do obrazu HDR nebo do obrazu fúzovaného s expozicí. Tuto metodu byste měli použít pouze u panoramatických snímků pořízených v režimu manuální expozice. Vyžaduje, aby bylo celé panorama plně pokryto při každé úrovni expozice.<br><br><b>@options.automatic@:</b> Vybere nejlepší možnost pro aktuální projekt. Při sloučení metodou @mainwindow.exposurehdrpanel.mergemethod.exposurefusion@ se vytvoří roviny prolnutí, pokud byly snímky pořízeny v režimu manuální expozice; jinak se snímky z bracketingu nejprve zkombinují a poté prolnou. Při sloučení metodou @mainwindow.exposurehdrpanel.mergemethod.truehdr@ se snímky z bracketingu vždy nejprve sloučí do HDR a poté prolnou."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
-			"helptext": "Konfiguruje kombinaci expozic v závorkách.",
-			"morehelptext": "Expozice v závorkách (pro HDR) budou sloučeny do jednoho snímku. PTGui to může udělat dvěma různými způsoby:<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@:</b> Expozice v závorkách jsou nejprve sloučeny do skutečného obrazu s vysokým dynamickým rozsahem. Tento obraz HDR pokrývá celý dynamický rozsah všech zdrojových obrazů, od nejtmavších k nejjasnějším obrazům. Potom se obecně použije tónové mapování pro převod na obrázek s nízkým dynamickým rozsahem vhodný pro zobrazení nebo tisk.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@:</b> expozice v závorkách jsou kombinovány přímo do tónu mapovaného obrazu s nízkým dynamickým rozsahem. Tím se obchází krok prvního vytvoření obrazu s vysokým dynamickým rozsahem pro mapování tónů.<br><br>Nastavení pro mapování tónů a expoziční fúze lze upravit na postranním panelu Panorama Editoru."
+			"helptext": "Konfiguruje způsob slučování expozičních řad.",
+			"morehelptext": "Snímky expoziční řady (pro HDR) budou sloučeny do jednoho snímku. PTGui to může udělat dvěma různými způsoby:<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@:</b> Snímky expoziční řady jsou nejprve sloučeny do skutečného obrazu s vysokým dynamickým rozsahem. Tento obraz HDR pokrývá celý dynamický rozsah všech zdrojových obrazů, od nejtmavších k nejjasnějším obrazům. Potom se obecně použije tónové mapování pro převod na obrázek s nízkým dynamickým rozsahem vhodný pro zobrazení nebo tisk.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@:</b> snímky expoziční řady jsou kombinovány přímo do tónu mapovaného obrazu s nízkým dynamickým rozsahem. Tím se obchází krok prvního vytvoření obrazu s vysokým dynamickým rozsahem pro mapování tónů.<br><br>Nastavení pro mapování tónů a expoziční fúze lze upravit na postranním panelu Panorama Editoru."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"helptext": "Povolte Exposure Fusion pro snímky bez orámování",
-			"morehelptext": "<br><br>Exposure Fusion se obvykle používá ke sloučení několika brašovaných expsoures do jednoho snímku se sníženým dynamickým rozsahem. PTGui však může použít fúzi expozice také na jednotlivých snímcích vytvořením umělých tmavších a jasnějších kopií stejného snímku. Tím se zvětšuje viditelný detail ve stínech a světlech, podobně jako tónové mapování."
+			"helptext": "Povolte Exposure Fusion pro snímky bez expoziční řady",
+			"morehelptext": "<br><br>Exposure Fusion se obvykle používá ke sloučení několika expozic z expoziční řady do jednoho snímku se sníženým dynamickým rozsahem. PTGui však může použít fúzi expozice také na jednotlivých snímcích vytvořením umělých tmavších a jasnějších kopií stejného snímku. Tím se zvětšuje viditelný detail ve stínech a světlech, podobně jako tónové mapování."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"helptext": "Zkombinujte expozice v závorkách pomocí Exposure Fusion",
-			"morehelptext": "<br><br>Exposure Fusion se používá ke sloučení několika brašovaných expsoures do jediného snímku se sníženým dynamickým rozsahem. Exposure Fusion lze také použít na jednotlivé snímky bez orámování, a to vytvořením umělých tmavších a jasnějších kopií stejného snímku. Tím se zvětšuje viditelný detail ve stínech a světlech, podobně jako tónové mapování."
+			"helptext": "Zkombinujte expoziční řady pomocí Exposure Fusion",
+			"morehelptext": "<br><br>Exposure Fusion se používá ke sloučení několika expozic z expoziční řady do jediného snímku se sníženým dynamickým rozsahem. Exposure Fusion lze také použít na jednotlivé snímky bez expoziční řady, a to vytvořením umělých tmavších a jasnějších kopií stejného snímku. Tím se zvětšuje viditelný detail ve stínech a světlech, podobně jako tónové mapování."
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
@@ -8867,8 +8867,8 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendplanesnotavailableinfo",
-			"helptext": "Směšovací roviny nejsou generovány, protože závorkované zdrojové obrazy jsou nejprve sloučeny do HDR a poté sešity.",
-			"morehelptext": "<br><br>PTGui může zpracovávat expozici v závorkách dvěma různými způsoby. Směšovací roviny jsou generovány pouze v případě, že je na kartě @mainwindow.tabs.exposurehdr@ nakonfigurováno „@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@“. Další informace naleznete v nápovědě k tomuto nastavení na kartě @mainwindow.tabs.exposurehdr@."
+			"helptext": "Směšovací roviny nejsou generovány, protože zdrojové obrazy z expozičních řad jsou nejprve sloučeny do HDR a poté sešity.",
+			"morehelptext": "<br><br>PTGui může zpracovávat expoziční řady dvěma různými způsoby. Směšovací roviny jsou generovány pouze v případě, že je na kartě @mainwindow.tabs.exposurehdr@ nakonfigurováno „@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@“. Další informace naleznete v nápovědě k tomuto nastavení na kartě @mainwindow.tabs.exposurehdr@."
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
@@ -8913,7 +8913,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
-			"helptext": "Určuje chování při kliknutí na „@alignimages@“ na kartě @mainwindow.tabs.projectassistant@, pokud jsou detekovány snímky v závorkách.",
+			"helptext": "Určuje chování při kliknutí na „@alignimages@“ na kartě @mainwindow.tabs.projectassistant@, pokud jsou detekovány expoziční řady.",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@:</b> Zobrazí se dialogové okno s dotazem, zda mají být obrázky propojeny či nikoli.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@:</b> Nastavení nakonfigurovaná výše (po „@mainwindow.projectsettings.hdrdefaults.subheading_v2@“) bude použita automaticky.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@:</b> Nedělat nic; pokračuje s @alignimages@ jako obvykle."
 		},
 		{
@@ -8924,7 +8924,7 @@
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
 			"helptext": "Křivka odezvy kamery",
-			"morehelptext": "<br><br>Tato křivka zobrazuje mapování od skutečné intenzity světla k hodnotám pixelů. Vodorovná osa představuje světelnou instanci (jas scény). Svislá osa je intenzita pixelu v lineárním barevném prostoru (před použitím gama křivky profilu ICC). Obecně PTGui použije křivku dvakrát: před sprolínáním se použije inverzní křivka k převodu hodnot pixelů na lineární intenzitu světla. Poté se v lineárním barevném prostoru provádí prolínání, korekce expozice / vinětace a sloučení HDR. Poté se křivka znovu aplikuje v opačném směru a převede se z lineární hodnoty jasu na hodnoty pixelů. Nakonec se při ukládání obrázku použije korekce gama podle barevného profilu ICC.<br><br>Projekt může obsahovat více křivek kamery: pro každý zdrojový obraz lze přiřadit jednu z křivek kamery ve sloupci „@mainwindow.imageparameters.cameracurve@“ na kartě @mainwindow.tabs.imageparameters@. Pole @mainwindow.imageparameters.cameracurve@ lze také nastavit na „@txt.cameracurve.linear@“, pokud je známo, že zdrojový obraz obsahuje lineární data. PTGui ve výchozím nastavení předpokládá, že zdrojové obrázky RAW a HDR jsou lineární. Pokud jsou všechny zdrojové obrázky lineární, nebude zde vidět žádná křivka kamery.<br><br>Pokud je nakonfigurováno více nebo nulová křivka kamery, lze křivku použitou pro výstup nakonfigurovat v panelu @panoramaeditor@ na panelu @panoramaeditor.sidebar.postprocess@.<br><br>PTGui může určit křivku odezvy kamery jako součást @mainwindow.exposurehdrpanel.autoexpadjustmentsection@. Stiskněte tlačítko @mainwindow.exposurehdrpanel.optimizenow@. To vyžaduje snímky v závorkách: křivka odezvy fotoaparátu se určí porovnáním stejného pixelu v různých exponovaných obrázcích. Pro jednotlivé (bez závorek) expozice použije PTGui výchozí křivku, která obvykle funguje dobře.<br><br>Pomocí tlačítek na panelu nástrojů výše můžete křivku upravit, načíst, uložit nebo odstranit nebo k projektu přidat další křivku kamery."
+			"morehelptext": "<br><br>Tato křivka zobrazuje mapování od skutečné intenzity světla k hodnotám pixelů. Vodorovná osa představuje světelnou instanci (jas scény). Svislá osa je intenzita pixelu v lineárním barevném prostoru (před použitím gama křivky profilu ICC). Obecně PTGui použije křivku dvakrát: před sprolínáním se použije inverzní křivka k převodu hodnot pixelů na lineární intenzitu světla. Poté se v lineárním barevném prostoru provádí prolínání, korekce expozice / vinětace a sloučení HDR. Poté se křivka znovu aplikuje v opačném směru a převede se z lineární hodnoty jasu na hodnoty pixelů. Nakonec se při ukládání obrázku použije korekce gama podle barevného profilu ICC.<br><br>Projekt může obsahovat více křivek kamery: pro každý zdrojový obraz lze přiřadit jednu z křivek kamery ve sloupci „@mainwindow.imageparameters.cameracurve@“ na kartě @mainwindow.tabs.imageparameters@. Pole @mainwindow.imageparameters.cameracurve@ lze také nastavit na „@txt.cameracurve.linear@“, pokud je známo, že zdrojový obraz obsahuje lineární data. PTGui ve výchozím nastavení předpokládá, že zdrojové obrázky RAW a HDR jsou lineární. Pokud jsou všechny zdrojové obrázky lineární, nebude zde vidět žádná křivka kamery.<br><br>Pokud je nakonfigurováno více nebo nulová křivka kamery, lze křivku použitou pro výstup nakonfigurovat v panelu @panoramaeditor@ na panelu @panoramaeditor.sidebar.postprocess@.<br><br>PTGui může určit křivku odezvy kamery jako součást @mainwindow.exposurehdrpanel.autoexpadjustmentsection@. Stiskněte tlačítko @mainwindow.exposurehdrpanel.optimizenow@. To vyžaduje expoziční řady: křivka odezvy fotoaparátu se určí porovnáním stejného pixelu v různých exponovaných obrázcích. Pro jednotlivé expozice (bez expoziční řady) použije PTGui výchozí křivku, která obvykle funguje dobře.<br><br>Pomocí tlačítek na panelu nástrojů výše můžete křivku upravit, načíst, uložit nebo odstranit nebo k projektu přidat další křivku kamery."
 		},
 		{
 			"id": "txt.addcameraresponsecurve",
@@ -8998,7 +8998,7 @@
 		{
 			"id": "projectsettingstab.alignimages.hdrdefaultmode",
 			"helptext": "Výchozí nastavení při detekci odstupňovaných expozic.",
-			"morehelptext": "<br><br>Řídí výchozí nastavení vyskakovacího okna, které se objeví při spuštění '@alignimages@' na odstupňované expozice.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b> snímky s různou expozicí se sloučí (k vytvoření panoramatu HDR). Snímky v každé oddělené sadě jsou také nuceny mít stejná nastavení @yaw@ / @pitch@ / @roll@ zaškrtnutím políček @mainwindow.imageparameters.linked@ na kartě @mainwindow.tabs.imageparameters@. Tuto možnost použijte, pokud byl při fotografování použit stabilní stativ.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b> snímky v závorkách se spojí do panoramatu HDR, ale zaškrtávací políčka @mainwindow.imageparameters.linked@ na kartě @mainwindow.tabs.imageparameters@ nejsou zaškrtnuta. To znamená, že každý snímek bude mít svůj vlastní úhel @yaw@ / @pitch@ / @roll@. Tuto možnost použijte, pokud se stupňované expozice přesně nepřekrývají, například při fotografování z ruky.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b> ignorujte skutečnost, že byly zjištěny odstupňované expozice. Snímky se nekombinují a negeneruje se žádné HDR panorama."
+			"morehelptext": "<br><br>Řídí výchozí nastavení vyskakovacího okna, které se objeví při spuštění '@alignimages@' na odstupňované expozice.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b> snímky s různou expozicí se sloučí (k vytvoření panoramatu HDR). Snímky v každé oddělené sadě jsou také nuceny mít stejná nastavení @yaw@ / @pitch@ / @roll@ zaškrtnutím políček @mainwindow.imageparameters.linked@ na kartě @mainwindow.tabs.imageparameters@. Tuto možnost použijte, pokud byl při fotografování použit stabilní stativ.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b> snímky expozičních řad se spojí do panoramatu HDR, ale zaškrtávací políčka @mainwindow.imageparameters.linked@ na kartě @mainwindow.tabs.imageparameters@ nejsou zaškrtnuta. To znamená, že každý snímek bude mít svůj vlastní úhel @yaw@ / @pitch@ / @roll@. Tuto možnost použijte, pokud se stupňované expozice přesně nepřekrývají, například při fotografování z ruky.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b> ignorujte skutečnost, že byly zjištěny odstupňované expozice. Snímky se nekombinují a negeneruje se žádné HDR panorama."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
@@ -9187,7 +9187,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.hdroutputnotavailablewithexpfuseinfo",
 			"helptext": "Výstup HDR není dostupný při použití funkce Exposure Fusion.",
-			"morehelptext": "<br><br>Pomocí funkce Exposure Fusion jsou snímky s posunem sloučeny do LDR, aniž by se nejprve vygeneroval snímek s vysokým dynamickým rozsahem. Chcete-li povolit výstup HDR, vypněte Exposure Fusion na postranním panelu @panoramaeditor@."
+			"morehelptext": "<br><br>Pomocí funkce Exposure Fusion jsou snímky expozičních řad sloučeny do LDR, aniž by se nejprve vygeneroval snímek s vysokým dynamickým rozsahem. Chcete-li povolit výstup HDR, vypněte Exposure Fusion na postranním panelu @panoramaeditor@."
 		},
 		{
 			"id": "panoramapreviewsettingspanel.hdrexposure",
@@ -9282,7 +9282,7 @@
 		},
 		{
 			"id": "mainwindow.exposuretab",
-			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br>PTGui Pro dokáže stitrovat HDR panorama z expozice v závorkách. To může být povoleno v sekci HDR.<br><br>Ve spodní části je nakonfigurována korekce expozice, korekce vignetování a korekce barev.<br><br>Chcete-li se dozvědět více, podržte kurzor myši nad každým parametrem, abyste viděli nápovědu."
+			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br>PTGui Pro dokáže sešít HDR panorama z expozičních řad. To může být povoleno v sekci HDR.<br><br>Ve spodní části je nakonfigurována korekce expozice, korekce vignetování a korekce barev.<br><br>Chcete-li se dozvědět více, podržte kurzor myši nad každým parametrem, abyste viděli nápovědu."
 		},
 		{
 			"id": "mainwindow.projectsettingstab",

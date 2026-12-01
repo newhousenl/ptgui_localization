@@ -1766,7 +1766,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnsingleblendplane",
-			"txt": "すべてのソース画像は、同じ露出設定で撮影されています。 HDRパノラマを作成するには、括弧内の露出（同じシーンの画像ですが、露出時間が変化する）を使用します。"
+			"txt": "すべてのソース画像は、同じ露出設定で撮影されています。 HDRパノラマを作成するには、ブラケット露出（露出時間を変えて撮影した同じシーンの画像）を撮影してください。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numbracketsinfo",
@@ -6098,12 +6098,12 @@
 		{
 			"id": "mainwindow.imageparamstab.linkedhelptxt",
 			"machinetranslated": true,
-			"txt": "括弧で囲まれた画像のグループ内の画像の位置が独立しているか、リンクされているかを制御します。括弧で囲まれたセット内の画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つようにするには、このボックスをチェックします。これは、括弧で囲まれた画像シーケンスが三脚から取得され、画像が完全に位置合わせされている場合に使用できます。このチェックボックスをオフにすると、グループ内の各画像の位置を変えることができます。後者の場合、コントロールポイントはグループ内の画像の間に提供する必要があり、オプティマイザーはそれらを個別に位置合わせします。リンクされた位置を持つ画像も同じマスクを共有します。 @mainwindow.imageparameters.linked@チェックボックスは、プロジェクトにリンクされた画像のグループが含まれている場合にのみ表示されます。"
+			"txt": "ブラケット画像のグループ内の画像の位置が独立しているか、リンクされているかを制御します。ブラケットセット内の画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つようにするには、このボックスをチェックします。これは、ブラケット画像のシーケンスが三脚から撮影され、画像が完全に位置合わせされている場合に使用できます。このチェックボックスをオフにすると、グループ内の各画像の位置を変えることができます。後者の場合、コントロールポイントはグループ内の画像の間に提供する必要があり、オプティマイザーはそれらを個別に位置合わせします。リンクされた位置を持つ画像も同じマスクを共有します。 @mainwindow.imageparameters.linked@チェックボックスは、プロジェクトにリンクされた画像のグループが含まれている場合にのみ表示されます。"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
 			"machinetranslated": true,
-			"txt": "「@alignimages@」をクリックすると、括弧で囲まれた画像が検出されます。"
+			"txt": "「@alignimages@」をクリックしてブラケット画像が検出された場合："
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ask",
@@ -6180,7 +6180,7 @@
 			"id": "mainwindow.imageparamstab.helptext2",
 			"machinetranslated": true,
 			"format": "html",
-			"txt": "<b>@mainwindow.imageparameters.blendpriority@：</b> （PTGui Proのみ）：@panoramaeditor.sidebar.blendsettings.seamfinding@（@panoramaeditor@の@mainwindow.createpanoramatab.blending@パネル内）が無効になっている場合、継ぎ目は通常、2つの画像間のオーバーラップの中央に配置されます。これは、ソースイメージの@mainwindow.imageparameters.blendpriority@を増減することで調整できます。これは相対値です。2つの画像のブレンド優先度が150と100の場合、最初の画像の大部分が使用されます。 @panoramaeditor.sidebar.blendsettings.seamfinding@が有効になっている場合、この値は無視されます。<br><br><b>@mainwindow.imageparameters.cameracurve@：</b>プロジェクトに複数のカメラ応答曲線が含まれる場合があります。このフィールドは、各ソース画像に使用されるカメラ応答曲線を構成します。カメラの応答曲線は、@mainwindow.tabs.exposurehdr@タブで構成されます。プロジェクトにカメラ応答曲線が1つしかない場合は、「@txt.globalcameracurve@」という名前になります。 <b>@txt.cameracurve.linear@</b>が選択されている場合、画像には線形データが含まれていると見<b>なされ</b>、曲線は適用されません。詳細については、@mainwindow.tabs.exposurehdr@タブのツールチップを参照してください。<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@：</b> （PTGui Proのみ）：ブラケットされたソース画像からHDRパノラマをステッチする場合、このチェックボックスは、ブラケットされた画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つかどうかを構成します。括弧で囲まれた画像が三脚から撮影されたものではなく、独立した@yaw@、@pitch@、@roll@、および@viewpoint@パラメータが必要な場合は、このチェックボックスをオフにします。ブラケット画像を位置合わせするためのコントロールポイントを提供する必要があります。"
+			"txt": "<b>@mainwindow.imageparameters.blendpriority@：</b> （PTGui Proのみ）：@panoramaeditor.sidebar.blendsettings.seamfinding@（@panoramaeditor@の@mainwindow.createpanoramatab.blending@パネル内）が無効になっている場合、継ぎ目は通常、2つの画像間のオーバーラップの中央に配置されます。これは、ソースイメージの@mainwindow.imageparameters.blendpriority@を増減することで調整できます。これは相対値です。2つの画像のブレンド優先度が150と100の場合、最初の画像の大部分が使用されます。 @panoramaeditor.sidebar.blendsettings.seamfinding@が有効になっている場合、この値は無視されます。<br><br><b>@mainwindow.imageparameters.cameracurve@：</b>プロジェクトに複数のカメラ応答曲線が含まれる場合があります。このフィールドは、各ソース画像に使用されるカメラ応答曲線を構成します。カメラの応答曲線は、@mainwindow.tabs.exposurehdr@タブで構成されます。プロジェクトにカメラ応答曲線が1つしかない場合は、「@txt.globalcameracurve@」という名前になります。 <b>@txt.cameracurve.linear@</b>が選択されている場合、画像には線形データが含まれていると見<b>なされ</b>、曲線は適用されません。詳細については、@mainwindow.tabs.exposurehdr@タブのツールチップを参照してください。<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@：</b> （PTGui Proのみ）：ブラケットされたソース画像からHDRパノラマをステッチする場合、このチェックボックスは、ブラケットされた画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つかどうかを構成します。ブラケット画像が三脚から撮影されたものではなく、独立した@yaw@、@pitch@、@roll@、および@viewpoint@パラメータが必要な場合は、このチェックボックスをオフにします。ブラケット画像を位置合わせするためのコントロールポイントを提供する必要があります。"
 		},
 		{
 			"id": "proxysettings.button",
@@ -8798,7 +8798,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"helptext": "括弧で括られた曝露を検出してリンクする。"
+			"helptext": "ブラケット露出を検出してリンクする。"
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
@@ -8947,11 +8947,11 @@
 		},
 		{
 			"id": "menubar.view.previousblendplane",
-			"helptext": "カッコで囲んだ一連の露出で前の露出に切り替えます。"
+			"helptext": "ブラケット露出のセット内で前の露出に切り替えます。"
 		},
 		{
 			"id": "menubar.view.nextblendplane",
-			"helptext": "括弧で括られた一連の露出で次の露出に切り替えます。"
+			"helptext": "ブラケット露出のセット内で次の露出に切り替えます。"
 		},
 		{
 			"id": "mainwindow.file.import.papywizard",
@@ -9089,13 +9089,13 @@
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
 			"machinetranslated": true,
 			"helptext": "ブラケットなしの画像に対してExposure Fusionを有効にする",
-			"morehelptext": "<br><br>通常、Exposure Fusionは、ブラケット化された複数のexpsouresを、ダイナミックレンジを縮小した単一の画像に結合するために使用されます。ただし、PTGuiは、同じ画像の人工的な暗くて明るいコピーを作成することにより、単一の画像にも露出融合を使用できます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
+			"morehelptext": "<br><br>通常、Exposure Fusionは、ブラケット化された複数の露出を、ダイナミックレンジを縮小した単一の画像に結合するために使用されます。ただし、PTGuiは、同じ画像の人工的な暗くて明るいコピーを作成することにより、単一の画像にも露出融合を使用できます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
 			"machinetranslated": true,
 			"helptext": "Exposure Fusionを使用してブラケット露光を組み合わせる",
-			"morehelptext": "<br><br>Exposure Fusionは、ブラケット化された複数のexpsouresを、ダイナミックレンジが低減された単一の画像に結合するために使用されます。同じ画像の暗い部分と明るい部分の人工的なコピーを作成することにより、ブラケットなしの単一の画像にもExposure Fusionを使用することもできます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
+			"morehelptext": "<br><br>Exposure Fusionは、ブラケット化された複数の露出を、ダイナミックレンジが低減された単一の画像に結合するために使用されます。同じ画像の暗い部分と明るい部分の人工的なコピーを作成することにより、ブラケットなしの単一の画像にもExposure Fusionを使用することもできます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
@@ -9201,7 +9201,7 @@
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
 			"machinetranslated": true,
-			"helptext": "括弧で囲まれた画像が検出された場合に、@mainwindow.tabs.projectassistant@タブで[@alignimages@]をクリックしたときの動作を決定します。",
+			"helptext": "ブラケット画像が検出された場合に、@mainwindow.tabs.projectassistant@タブで[@alignimages@]をクリックしたときの動作を決定します。",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@：</b>画像をリンクするかどうかを尋ねるダイアログボックスが表示されます。<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@：</b>上記で構成された設定（「@mainwindow.projectsettings.hdrdefaults.subheading_v2@」の後）が自動的に適用されます。<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@：</b>何もしません。通常どおり@alignimages@を続行します。"
 		},
 		{

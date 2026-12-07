@@ -6240,11 +6240,11 @@
 },
 {
     "id": "detailviewer.sidebar.view.yaw",
-    "txt": "@+yaw@:"
+    "txt": "@+pan@:"
 },
 {
     "id": "detailviewer.sidebar.view.pitch",
-    "txt": "@+pitch@:"
+    "txt": "@+tilt@:"
 },
 {
     "id": "detailviewer.sidebar.view.fov",
@@ -9132,7 +9132,7 @@
         },
         {
             "id": "detailviewer.sidebar.view.yaw",
-            "helptext": "Horizontal viewing direction of the @detailviewer@, in degrees (-180° to 180°). Yaw 0° with pitch 0° is the center of the panorama."
+            "helptext": "Horizontal viewing direction of the @detailviewer@, in degrees (-180° to 180°). Pan 0° with tilt 0° is the center of the panorama."
         },
         {
             "id": "detailviewer.sidebar.view.pitch",
@@ -9187,15 +9187,15 @@
         },
         {
             "id": "detailviewer.sidebar.view.pitch.down",
-            "helptext": "Set the pitch to -90°, to view the nadir."
+            "helptext": "Set the tilt to -90°, to view the nadir."
         },
         {
             "id": "detailviewer.sidebar.view.pitch.middle",
-            "helptext": "Set the pitch to 0°."
+            "helptext": "Set the tilt to 0°."
         },
         {
             "id": "detailviewer.sidebar.view.pitch.up",
-            "helptext": "Set the pitch to 90°, to view the zenith."
+            "helptext": "Set the tilt to 90°, to view the zenith."
         },
         {
             "id": "patchwindow.file.openimage",

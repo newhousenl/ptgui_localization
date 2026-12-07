@@ -6335,12 +6335,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -9336,7 +9336,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "@detailviewer@ の水平方向の視線方向（度、-180°～180°）。ヨー 0°、ピッチ 0° がパノラマの中心です。"
+			"helptext": "@detailviewer@ の水平方向の視線方向（度、-180°～180°）。パン 0°、チルト 0° がパノラマの中心です。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -9403,17 +9403,17 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
 			"machinetranslated": true,
-			"helptext": "天底を表示するには、ピッチを -90° に設定します。"
+			"helptext": "天底を表示するには、チルトを -90° に設定します。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
 			"machinetranslated": true,
-			"helptext": "ピッチを0°に設定します。"
+			"helptext": "チルトを0°に設定します。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
 			"machinetranslated": true,
-			"helptext": "天頂を表示するには、ピッチを 90° に設定します。"
+			"helptext": "天頂を表示するには、チルトを 90° に設定します。"
 		},
 		{
 			"id": "patchwindow.file.openimage",

@@ -6761,12 +6761,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@："
+			"txt": "@+pan@："
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@："
+			"txt": "@+tilt@："
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -10199,7 +10199,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "@detailviewer@的水平觀察方向，以度為單位（-180° 至 180°）。偏航 0° 和俯仰 0° 是全景圖的中心。"
+			"helptext": "@detailviewer@的水平觀察方向，以度為單位（-180° 至 180°）。平移 0° 和傾斜 0° 是全景圖的中心。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -10266,17 +10266,17 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
 			"machinetranslated": true,
-			"helptext": "將俯仰角設定為 -90°，以查看最低點。"
+			"helptext": "將傾斜角設定為 -90°，以查看最低點。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
 			"machinetranslated": true,
-			"helptext": "將俯仰角設定為 0°。"
+			"helptext": "將傾斜角設定為 0°。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
 			"machinetranslated": true,
-			"helptext": "將俯仰角設定為 90°，以查看天頂。"
+			"helptext": "將傾斜角設定為 90°，以查看天頂。"
 		},
 		{
 			"id": "patchwindow.file.openimage",

@@ -7686,12 +7686,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -11124,7 +11124,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Горизонтальное направление взгляда в окне «@detailviewer@», в градусах (от -180° до 180°). Yaw 0° и pitch 0° соответствуют центру панорамы."
+			"helptext": "Горизонтальное направление взгляда в окне «@detailviewer@», в градусах (от -180° до 180°). Панорамирование 0° и наклон 0° соответствуют центру панорамы."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -11191,7 +11191,7 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
 			"machinetranslated": true,
-			"helptext": "Установите шаг на -90°, чтобы увидеть надир."
+			"helptext": "Установите наклон на -90°, чтобы увидеть надир."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",

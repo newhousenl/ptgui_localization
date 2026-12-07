@@ -158,11 +158,11 @@
 		},
 		{
 			"id": "pan",
-			"txt": "pan"
+			"txt": "otočení"
 		},
 		{
 			"id": "tilt",
-			"txt": "natočení"
+			"txt": "naklopení"
 		},
 		{
 			"id": "viewpoint",
@@ -6203,11 +6203,11 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -9025,7 +9025,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Vodorovný směr pohledu v okně @detailviewer@ ve stupních (-180° až 180°). Natočení 0° a sklon 0° odpovídají středu panoramatu."
+			"helptext": "Vodorovný směr pohledu v okně @detailviewer@ ve stupních (-180° až 180°). Otočení 0° a naklopení 0° odpovídají středu panoramatu."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -9083,15 +9083,15 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
-			"helptext": "Nastavte sklon na -90°, abyste viděli nadir."
+			"helptext": "Nastavte naklopení na -90°, abyste viděli nadir."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
-			"helptext": "Nastavte sklon na 0°."
+			"helptext": "Nastavte naklopení na 0°."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
-			"helptext": "Nastavte sklon na 90°, abyste viděli zenit."
+			"helptext": "Nastavte naklopení na 90°, abyste viděli zenit."
 		},
 		{
 			"id": "patchwindow.file.openimage",

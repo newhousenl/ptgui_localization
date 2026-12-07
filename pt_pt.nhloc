@@ -7697,12 +7697,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -11135,7 +11135,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Direção horizontal de visualização do @detailviewer@, em graus (de -180° a 180°). Yaw 0° e pitch 0° correspondem ao centro do panorama."
+			"helptext": "Direção horizontal de visualização do @detailviewer@, em graus (de -180° a 180°). Pan 0° e tilt 0° correspondem ao centro do panorama."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -11207,7 +11207,7 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
 			"machinetranslated": true,
-			"helptext": "Defina o tom para 0°."
+			"helptext": "Defina a inclinação para 0°."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",

@@ -6331,12 +6331,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -9333,7 +9333,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Horizontale kijkrichting van de @detailviewer@, in graden (-180° tot 180°). Yaw 0° en pitch 0° is het midden van het panorama."
+			"helptext": "Horizontale kijkrichting van de @detailviewer@, in graden (-180° tot 180°). Pan 0° en tilt 0° is het midden van het panorama."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -9400,17 +9400,17 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
 			"machinetranslated": true,
-			"helptext": "Stel de pitch in op -90° om het nadir te bekijken."
+			"helptext": "Stel de tilt in op -90° om het nadir te bekijken."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
 			"machinetranslated": true,
-			"helptext": "Stel de pitch in op 0°."
+			"helptext": "Stel de tilt in op 0°."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
 			"machinetranslated": true,
-			"helptext": "Stel de pitch in op 90° om het zenit te bekijken."
+			"helptext": "Stel de tilt in op 90° om het zenit te bekijken."
 		},
 		{
 			"id": "patchwindow.file.openimage",

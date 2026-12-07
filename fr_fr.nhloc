@@ -7711,12 +7711,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@ :"
+			"txt": "@+pan@ :"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@ :"
+			"txt": "@+tilt@ :"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -11148,7 +11148,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Direction horizontale de la vue dans la @detailviewer@, en degrés (de -180° à 180°). Un lacet de 0° et un tangage de 0° correspondent au centre du panorama."
+			"helptext": "Direction horizontale de la vue dans la @detailviewer@, en degrés (de -180° à 180°). Un lacet de 0° et une inclinaison de 0° correspondent au centre du panorama."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
@@ -11220,7 +11220,7 @@
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
 			"machinetranslated": true,
-			"helptext": "Réglez le pas sur 0°."
+			"helptext": "Réglez l'inclinaison à 0°."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",

@@ -6329,12 +6329,12 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"txt": "@+yaw@:"
+			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
 			"machinetranslated": true,
-			"txt": "@+pitch@:"
+			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
@@ -9746,7 +9746,7 @@
 		{
 			"id": "detailviewer.sidebar.view.yaw",
 			"machinetranslated": true,
-			"helptext": "Horizontale Blickrichtung im @detailviewer@ in Grad (-180° bis 180°). Gierwinkel 0° und Nickwinkel 0° entsprechen der Mitte des Panoramas."
+			"helptext": "Horizontale Blickrichtung im @detailviewer@ in Grad (-180° bis 180°). Schwenk 0° und Neigung 0° entsprechen der Mitte des Panoramas."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",

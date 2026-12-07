@@ -657,7 +657,7 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.projectionpanel.fov",
-			"txt": "Sichtfeld:"
+			"txt": "Bildwinkel:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.projectionpanel.compression",
@@ -5592,7 +5592,7 @@
 		},
 		{
 			"id": "qtvrsettings.fov",
-			"txt": "Blickwinkel:"
+			"txt": "Bildwinkel:"
 		},
 		{
 			"id": "jpegquality",
@@ -8606,7 +8606,7 @@
 			"id": "publishtowebsettings.angles",
 			"machinetranslated": false,
 			"helptext": "Start- und Grenzwerte der Anzeigeparameter",
-			"morehelptext": "<br><br><b>@+pan@:</b> Legt die horizontale Blickrichtung fest und begrenzt sie. 0° ist der Mittelpunkt des Panoramas, -180° ist die linke Seite und 180° ist die rechte Seite.<br><br><b>@+tilt@:</b> Legt die vertikale Blickrichtung fest und begrenzt sie. 0° ist der Horizont, 90° der Zenit und -90° der Nadir.<br><br>Wählen Sie '@options.automatic@', um die Grenzwerte für @pan@ und @tilt@ automatisch so festzulegen, dass der sichtbare Bereich auf die Grenzen des Panoramas beschränkt ist.<br><br><b>Blickwinkel:</b> Legt den Blickwinkel fest und begrenzt ihn. Niedrigere Werte vergrößern, höhere Werte zoomen heraus. In der Praxis ist 90° ein guter Blickwinkel und 120° ist ein geeigneter Maximalwert."
+			"morehelptext": "<br><br><b>@+pan@:</b> Legt die horizontale Blickrichtung fest und begrenzt sie. 0° ist der Mittelpunkt des Panoramas, -180° der äußerste linke und 180° der äußerste rechte Rand.<br><br><b>@+tilt@:</b> Legt die vertikale Blickrichtung fest und begrenzt sie. 0° ist der Horizont, 90° der Zenit und -90° der Nadir.<br><br>Wählen Sie '@options.automatic@', um die Grenzwerte für @pan@ und @tilt@ automatisch so festzulegen, dass der sichtbare Bereich auf die Grenzen des Panoramas beschränkt ist.<br><br><b>@qtvrsettings.fov@:</b> Legt den Bildwinkel fest und begrenzt ihn. Niedrigere Werte zoomen hinein, höhere Werte zoomen heraus. In der Praxis sind 90° ein guter Startpunkt und 120° ein geeigneter Maximalwert."
 		},
 		{
 			"id": "publishtowebsettings.autorotate.enabled",
@@ -8770,7 +8770,7 @@
 			"id": "converttocubicsettings.angles",
 			"machinetranslated": false,
 			"helptext": "Start- und Grenzwerte der Anzeigeparameter",
-			"morehelptext": "<br><br><b>@+pan@:</b> Legt die horizontale Blickrichtung fest und begrenzt sie: 0° ist der Mittelpunkt des Panoramas, -180° ist die linke Seite und 180° ist die rechte Seite.<br><br><b>@+tilt@:</b> Setzt und begrenzt die vertikale Blickrichtung: 0° ist der Horizont, 90° der Zenit und -90° der Nadir.<br><br>Wählen Sie '@options.automatic@', um die Grenzwerte für @pan@ und @tilt@ automatisch so festzulegen, dass der sichtbare Bereich auf die Grenzen des Panoramas beschränkt ist.<br><br><b>Blickwinkel:</b> Legt den Zoom fest und begrenzt ihn. Niedrigere Werte vergrößern, während höhere Werte herauszoomen. In der Praxis ist 90° ein guter Anfangswert für den Blickwinkel und 120° ist ein geeigneter Maximalwert."
+			"morehelptext": "<br><br><b>@+pan@:</b> Legt die horizontale Blickrichtung fest und begrenzt sie: 0° ist der Mittelpunkt des Panoramas, -180° der äußerste linke und 180° der äußerste rechte Rand.<br><br><b>@+tilt@:</b> Setzt und begrenzt die vertikale Blickrichtung: 0° ist der Horizont, 90° der Zenit und -90° der Nadir.<br><br>Wählen Sie '@options.automatic@', um die Grenzwerte für @pan@ und @tilt@ automatisch so festzulegen, dass der sichtbare Bereich auf die Grenzen des Panoramas beschränkt ist.<br><br><b>@qtvrsettings.fov@:</b> Legt den Zoom fest und begrenzt ihn. Niedrigere Werte zoomen hinein, höhere Werte zoomen heraus. In der Praxis sind 90° ein guter Startpunkt und 120° ein geeigneter Maximalwert."
 		},
 		{
 			"id": "cptable.filterimage",
@@ -9736,7 +9736,7 @@
 		{
 			"id": "detailviewer.sidebar.view",
 			"machinetranslated": true,
-			"helptext": "Überprüft oder bearbeitet die Blickwinkel des @detailviewer@"
+			"helptext": "Blickrichtung und Bildwinkel des @detailviewer@ ansehen oder bearbeiten"
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",

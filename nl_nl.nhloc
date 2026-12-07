@@ -1805,6 +1805,11 @@
 			"txt": "Afbeeldingen eerst rangschikken"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "Verwijder controlepunten tussen niet-aangrenzende afbeeldingen"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "Panorama recht maken"
 		},
@@ -7478,7 +7483,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "Zoomniveau",
 			"helptext": "Voer een percentage in (100% is de originele grootte), of '@zoomfit@' om volledig uit te zoomen.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional> En er zijn verschillende sneltoetsen voor het zoomen (zie het @menubar.view@-menu)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Zoomen kan ook met het muiswiel.</optional><optional platform='mac'>Zoomen kan ook met twee vingers op het trackpad.</optional> En er zijn verschillende sneltoetsen voor het zoomen (zie het @menubar.view@-menu)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

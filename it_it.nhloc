@@ -1823,6 +1823,10 @@
 			"txt": "Sistemare prima immagini"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"txt": "Eliminare punti controllo tra immagini non adiacenti"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "Raddrizzare panorama"
 		},
@@ -7227,7 +7231,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "Livello di zoom",
 			"helptext": "Immettere una percentuale (100% è la dimensione originale) o '@zoomfit@' per rimpicciolire completamente.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Lo zoom può essere fatto anche usando la rotellina del mouse.</optional><optional platform='mac'>Lo zoom può essere eseguito anche facendo scorrere due dita sul trackpad.</optional> E ci sono diverse scorciatoie da tastiera per lo zoom (vedi il menu @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Lo zoom può essere fatto anche usando la rotellina del mouse.</optional><optional platform='mac'>Lo zoom può essere eseguito anche facendo scorrere due dita sul trackpad.</optional> E ci sono diverse scorciatoie da tastiera per lo zoom (vedi il menu @menubar.view@)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

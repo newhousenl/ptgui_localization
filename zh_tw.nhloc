@@ -1812,6 +1812,11 @@
 			"txt": "首先大致排列影像"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "刪除不相鄰影像之間的控制點"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "拉直全景"
 		},
@@ -8015,7 +8020,7 @@
 			"machinetranslated": true,
 			"label": "縮放級別",
 			"helptext": "輸入百分比（100％是原始大小），或「@zoomfit@」完全縮小。",
-			"morehelptext": "<br><br><optional platform='windows linux'>也可以使用滑鼠滾輪進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指輕掃來完成縮放。</optional>並且有幾個用於縮放的鍵盤快捷鍵（參見@menubar.view@菜單）"
+			"morehelptext": "<br><br><optional platform='windows linux'>也可以使用滑鼠滾輪進行縮放。</optional><optional platform='mac'>也可以使用觸控板上的兩個手指輕掃來完成縮放。</optional>並且有幾個用於縮放的鍵盤快捷鍵（參見@menubar.view@菜單）。"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

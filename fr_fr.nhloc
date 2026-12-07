@@ -2272,6 +2272,11 @@
 			"txt": "Arranger les images en premier"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "Supprimer les points de contrôle entre les images non adjacentes"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"machinetranslated": true,
 			"txt": "Redresser le panorama"
@@ -8965,7 +8970,7 @@
 			"machinetranslated": false,
 			"label": "Le niveau de zoom",
 			"helptext": "Entrez un pourcentage (100% représente la taille d'origine) ou '@zoomfit@' pour effectuer un zoom arrière complet.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Le zoom peut également être effectué à l'aide de la molette de la souris.</optional><optional platform='mac'>Le zoom peut également être effectué en faisant glisser deux doigts sur le trackpad.</optional> Et il existe plusieurs raccourcis clavier pour zoomer (voir le menu @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Le zoom peut également être effectué à l'aide de la molette de la souris.</optional><optional platform='mac'>Le zoom peut également être effectué en faisant glisser deux doigts sur le trackpad.</optional> Et il existe plusieurs raccourcis clavier pour zoomer (voir le menu @menubar.view@)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

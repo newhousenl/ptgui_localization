@@ -2242,6 +2242,11 @@
 			"txt": "Organize as imagens primeiro"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "Exclua pontos de controle entre imagens não adjacentes"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"machinetranslated": true,
 			"txt": "Endireitar panorama"
@@ -8951,7 +8956,7 @@
 			"machinetranslated": true,
 			"label": "Nível de zoom",
 			"helptext": "Digite uma porcentagem (100% é o tamanho original) ou '@zoomfit@' para reduzir completamente o zoom.",
-			"morehelptext": "<br><br><optional platform='windows linux'>O zoom também pode ser feito usando a roda do mouse.</optional><optional platform='mac'>O zoom também pode ser feito usando dois dedos no trackpad.</optional> E existem vários atalhos de teclado para zoom (consulte o menu @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>O zoom também pode ser feito usando a roda do mouse.</optional><optional platform='mac'>O zoom também pode ser feito usando dois dedos no trackpad.</optional> E existem vários atalhos de teclado para zoom (consulte o menu @menubar.view@)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

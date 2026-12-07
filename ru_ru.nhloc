@@ -2252,6 +2252,11 @@
 			"txt": "Предварительно располагать изображения относительно друг друга "
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "Удаление контрольных точек между несмежными изображениями"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"machinetranslated": true,
 			"txt": "Выровнять панораму"
@@ -8940,7 +8945,7 @@
 			"machinetranslated": true,
 			"label": "Уровень масштабирования",
 			"helptext": "Введите процент (100% - оригинальный размер), или «@zoomfit@», чтобы полностью уменьшить масштаб.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Масштабирование также можно выполнить с помощью колеса мыши.</optional><optional platform='mac'>Масштабирование также можно выполнить, используя два пальца на сенсорной панели.</optional> И есть несколько сочетаний клавиш для масштабирования (см. Меню @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Масштабирование также можно выполнить с помощью колеса мыши.</optional><optional platform='mac'>Масштабирование также можно выполнить, используя два пальца на сенсорной панели.</optional> И есть несколько сочетаний клавиш для масштабирования (см. меню @menubar.view@)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

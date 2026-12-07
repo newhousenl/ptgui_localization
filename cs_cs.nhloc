@@ -1824,6 +1824,10 @@
 			"txt": "Nejprve přibližně uspořádat snímky"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"txt": "Odstraňte kontrolní body mezi nesousedícími snímky"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "Narovnat panorama"
 		},
@@ -7232,7 +7236,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "Úroveň zvětšení",
 			"helptext": "Zadejte procento (100% je původní velikost) nebo '@zoomfit@' pro úplné oddálení.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Zoomování lze také provést pomocí kolečka myši.</optional><optional platform='mac'>Přiblížení lze provádět také pomocí dvou prstů přes trackpad.</optional> Existuje také několik klávesových zkratek pro přiblížení (viz menu @menubar.view@)"
+			"morehelptext": "<br><br><optional platform='windows linux'>Zoomování lze také provést pomocí kolečka myši.</optional><optional platform='mac'>Přiblížení lze provádět také pomocí dvou prstů přes trackpad.</optional> Existuje také několik klávesových zkratek pro přiblížení (viz menu @menubar.view@)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

@@ -1816,6 +1816,11 @@
 			"txt": "最初に画像を大まかに配置する"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "隣接しない画像間のコントロール ポイントを削除する"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "パノラマをまっすぐにする"
 		},
@@ -7249,7 +7254,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "ズームレベル",
 			"helptext": "パーセンテージ（100％はオリジナルサイズ）を入力するか、 「Fit」を押して完全に縮小します。 ",
-			"morehelptext": "<br><br><optional platform='windows linux'>ズームは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>また、 トラックパッド上の2本の指でスワイプすることでズームを行うこともできます。 </optional>また、 ズームのためのキーボードショートカットがいくつかあります（「View」メニューを参照）"
+			"morehelptext": "<br><br><optional platform='windows linux'>ズームは、 マウスホイールを使用して行うこともできます。 </optional><optional platform='mac'>また、 トラックパッド上の2本の指でスワイプすることでズームを行うこともできます。 </optional>また、 ズームのためのキーボードショートカットがいくつかあります（「@menubar.view@」メニューを参照）。"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

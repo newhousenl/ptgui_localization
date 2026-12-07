@@ -450,11 +450,11 @@
 },
 {
     "id": "menubar.view.previousblendplane",
-    "txt": "Previous blend plane"
+    "txt": "Previous Blend Plane"
 },
 {
     "id": "menubar.view.nextblendplane",
-    "txt": "Next blend plane"
+    "txt": "Next Blend Plane"
 },
 {
     "id": "menubar.view.enterfullscreen",
@@ -563,11 +563,11 @@
 },
 {
     "id": "panoramaeditor.menubar.editindividualimages",
-    "txt": "Edit individual images"
+    "txt": "Edit Individual Images"
 },
 {
     "id": "panoramaeditor.menubar.editpano",
-    "txt": "Edit entire panorama"
+    "txt": "Edit Entire Panorama"
 },
 {
     "id": "panoramaeditor.imagexandy",
@@ -723,12 +723,12 @@
 
 {
     "id": "panoeditor.menubar.setcenter",
-    "txt": "Set center point",
+    "txt": "Set Center Point",
     "txtfortranslate": "Re-center"
 },
 {
     "id": "panoeditor.menubar.mouseover",
-    "txt": "Select image under mouse pointer"
+    "txt": "Select Image Under Mouse Pointer"
 },
 {
     "id": "panoeditor.menubar.blended",
@@ -799,7 +799,7 @@
 },
 {
     "id": "menubar.help.helpforthiswindow",
-    "txt": "Help for this window"
+    "txt": "Help for This Window"
 },
 {
     "id": "menubar.help.videotutorial",
@@ -819,7 +819,7 @@
 },
 {
     "id": "menubar.help.licenseinfo",
-    "txt": "License info"
+    "txt": "License Info"
 },
 {
     "id": "menubar.help.systeminfo",
@@ -864,7 +864,7 @@
 },
 {
     "id": "menubar.controlpoints.generateforoverlapping",
-    "txt": "Generate Control Points for all overlapping images"
+    "txt": "Generate Control Points for All Overlapping Images"
 },
 {
     "id": "menubar.controlpoints.deleteall",
@@ -876,7 +876,7 @@
 },
 {
     "id": "menubar.controlpoints.generateforselectedimages",
-    "txt": "Generate Control Points for selected images"
+    "txt": "Generate Control Points for Selected Images"
 },
 {
     "id": "menubar.controlpoints.generatefor",
@@ -949,7 +949,7 @@
 },
 {
     "id": "menubar.tools.converttocubic",
-    "txt": "Convert to cube faces"
+    "txt": "Convert to Cube Faces"
 },
 {
     "id": "menubar.tools.philosphere",
@@ -1055,19 +1055,19 @@
 },
 {
     "id": "menubar.images.select.outside",
-    "txt": "All images outside the visible area of the panorama"
+    "txt": "All Images Outside the Visible Area of the Panorama"
 },
 {
     "id": "menubar.images.select.inside",
-    "txt": "All images inside the visible area of the panorama"
+    "txt": "All Images Inside the Visible Area of the Panorama"
 },
 {
     "id": "menubar.images.select.excluded",
-    "txt": "Images excluded from the panorama"
+    "txt": "Images Excluded from the Panorama"
 },
 {
     "id": "menubar.images.select.included",
-    "txt": "Images included in the panorama"
+    "txt": "Images Included in the Panorama"
 },
 {
     "id": "menubar.images.select.all",
@@ -1147,7 +1147,7 @@
 },
 {
     "id": "batchstitcher.contextmenu.deletewhendone",
-    "txt": "Delete project when done"
+    "txt": "Delete Project When Done"
 },
 {
     "id": "mainwindow.maskmenu.fillhere",
@@ -1249,7 +1249,7 @@
 },
 {
     "id": "batchstitcher.menubar.closebatchstitcherwhenfinished",
-    "txt": "Close @batchstitcher@ when Finished"
+    "txt": "Close @batchstitcher@ When Finished"
 },
 {
     "id": "mainwindow.projectassistant.loadimages",
@@ -1877,6 +1877,10 @@
 {
     "id": "mainwindow.projectsettings.alignimagesbehavior.roughlyarrange",
     "txt": "Roughly arrange images first"
+},
+{
+    "id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+    "txt": "Delete control points between non-adjacent images"
 },
 {
     "id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
@@ -6393,7 +6397,7 @@
 },
 {
     "id": "menubar.controlpoints.deletenonadjacent",
-    "txt": "Delete control points between non-adjacent images"
+    "txt": "Delete Control Points Between Non-Adjacent Images"
 },
 {
     "id": "err.controlpoints.deletenonadjacent.didnothing",
@@ -6566,7 +6570,7 @@
 },
 {
     "id": "menubar.view.togglesimpleadvanced",
-    "txt": "Toggle Simple / Advanced mode"
+    "txt": "Toggle Simple / Advanced Mode"
 },
 {
     "id": "fileformatsettings.exrzipcompressionlevel",
@@ -7340,7 +7344,7 @@
             "id": "zoomtoolbar.zoomlevel",
             "label": "Zoom level",
             "helptext": "Enter a percentage (100 % is original size), or '@zoomfit@' to zoom out completely.",
-            "morehelptext": "<br><br><optional platform='windows linux'>Zooming can also be done using the mouse wheel.</optional><optional platform='mac'>Zooming can also be done using two finger swipe on the trackpad.</optional> And there are several keyboard shortcuts for zooming (see the @menubar.view@ menu)"
+            "morehelptext": "<br><br><optional platform='windows linux'>Zooming can also be done using the mouse wheel.</optional><optional platform='mac'>Zooming can also be done using two finger swipe on the trackpad.</optional> And there are several keyboard shortcuts for zooming (see the @menubar.view@ menu)."
         },
         {
             "id": "previewexposuretoolbar.exposure",

@@ -2258,6 +2258,11 @@
 			"txt": "먼저 이미지를 대략 정렬하십시오"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "인접하지 않은 이미지 사이의 제어점 삭제"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"machinetranslated": true,
 			"txt": "파노라마 바로잡기"
@@ -8961,7 +8966,7 @@
 			"machinetranslated": true,
 			"label": "확대 / 축소 수준",
 			"helptext": "백분율(100 % 원래 크기)을 입력하거나 완전히 축소하려면 '@zoomfit@'를 입력하십시오.",
-			"morehelptext": "<br><br><optional platform='windows linux'>확대 / 축소는 마우스 휠을 사용하여 실행할 수도 있습니다.</optional><optional platform='mac'>확대 / 축소는 트랙 패드에서 두 손가락을 스 와이프하여 실행할 수도 있습니다.</optional> 확대 / 축소를 위한 몇 가지 키보드 단축키가 있습니다(@menubar.view@ 메뉴 참조)"
+			"morehelptext": "<br><br><optional platform='windows linux'>확대 / 축소는 마우스 휠을 사용하여 실행할 수도 있습니다.</optional><optional platform='mac'>확대 / 축소는 트랙 패드에서 두 손가락을 스 와이프하여 실행할 수도 있습니다.</optional> 확대 / 축소를 위한 몇 가지 키보드 단축키가 있습니다(@menubar.view@ 메뉴 참조)."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

@@ -1813,6 +1813,10 @@
 			"txt": "首先大致排列图像"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"txt": "删除不相邻图像之间的控制点"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "拉直全景"
 		},
@@ -7227,7 +7231,7 @@
 			"id": "zoomtoolbar.zoomlevel",
 			"label": "缩放级别",
 			"helptext": "输入百分比（100％是原始大小），或“@zoomfit@”完全缩小。",
-			"morehelptext": "<br><br><optional platform='windows linux'>也可以使用鼠标滚轮进行缩放。</optional><optional platform='mac'>也可以使用触控板上的两个手指轻扫来完成缩放。</optional>并且有几个用于缩放的键盘快捷键（参见@menubar.view@菜单）"
+			"morehelptext": "<br><br><optional platform='windows linux'>也可以使用鼠标滚轮进行缩放。</optional><optional platform='mac'>也可以使用触控板上的两个手指轻扫来完成缩放。</optional>并且有几个用于缩放的键盘快捷键（参见@menubar.view@菜单）。"
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

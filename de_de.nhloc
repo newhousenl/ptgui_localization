@@ -1814,6 +1814,11 @@
 			"txt": "Bilder zuerst grob anordnen"
 		},
 		{
+			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
+			"machinetranslated": true,
+			"txt": "Kontrollpunkte zwischen nicht benachbarten Bildern löschen"
+		},
+		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.straighten",
 			"txt": "Panorama begradigen"
 		},
@@ -7565,7 +7570,7 @@
 			"machinetranslated": false,
 			"label": "Zoomstufe",
 			"helptext": "Geben Sie einen Prozentwert ein (100% entspricht der Originalgröße) oder passen Sie das Bild mit '@zoomfit@' an das Fenster an.",
-			"morehelptext": "<br><br><optional platform='windows linux'>Sie können auch mit dem Mausrad zoomen.</optional><optional platform='mac'>Sie können auch mit Zweifingerbewegungen auf dem Trackpad zoomen.</optional> Zudem gibt es zum Zoomen mehrere Tastenkombinationen (siehe Menü '@menubar.view@')"
+			"morehelptext": "<br><br><optional platform='windows linux'>Sie können auch mit dem Mausrad zoomen.</optional><optional platform='mac'>Sie können auch mit Zweifingerbewegungen auf dem Trackpad zoomen.</optional> Zudem gibt es zum Zoomen mehrere Tastenkombinationen (siehe Menü '@menubar.view@')."
 		},
 		{
 			"id": "previewexposuretoolbar.exposure",

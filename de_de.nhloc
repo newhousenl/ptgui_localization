@@ -261,11 +261,11 @@
 		},
 		{
 			"id": "txt.savecameraresponsecurve",
-			"txt": "Kamera-Kurve speichern"
+			"txt": "Kamerakurve speichern"
 		},
 		{
 			"id": "txt.loadcameraresponsecurve",
-			"txt": "Kamera-Kurve laden"
+			"txt": "Kamerakurve laden"
 		},
 		{
 			"id": "txt.savevignettingcurve",
@@ -981,11 +981,11 @@
 		},
 		{
 			"id": "lensdatabase",
-			"txt": "Objektiv-Datenbank"
+			"txt": "Objektivdatenbank"
 		},
 		{
 			"id": "cameradatabase",
-			"txt": "Kamera-Datenbank"
+			"txt": "Kameradatenbank"
 		},
 		{
 			"id": "fillyaw",
@@ -1339,7 +1339,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.lensdatabasebutton",
-			"txt": "Objektiv-Datenbank"
+			"txt": "Objektivdatenbank"
 		},
 		{
 			"id": "mainwindow.lensparams.focallength",
@@ -1411,7 +1411,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.camera.cameradatabase",
-			"txt": "Kamera-Datenbank"
+			"txt": "Kameradatenbank"
 		},
 		{
 			"id": "mainwindow.lensparams.noexifdata",
@@ -1443,7 +1443,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.lensdatabase.show",
-			"txt": "Objektiv-Datenbank öffnen"
+			"txt": "Objektivdatenbank öffnen"
 		},
 		{
 			"id": "mainwindow.lensparams.initializefromexif",
@@ -1455,19 +1455,19 @@
 		},
 		{
 			"id": "mainwindow.lensparams.loadfromlensdatabase",
-			"txt": "Aus der Objektiv-Datenbank laden: "
+			"txt": "Aus der Objektivdatenbank laden: "
 		},
 		{
 			"id": "mainwindow.lensparams.makeexifassociation",
-			"txt": "EXIF einem Datensatz der Objektiv-Datenbank zuordnen"
+			"txt": "EXIF einem Datensatz der Objektivdatenbank zuordnen"
 		},
 		{
 			"id": "mainwindow.lensparams.showlensdatabase",
-			"txt": "Objektiv-Datenbank öffnen"
+			"txt": "Objektivdatenbank öffnen"
 		},
 		{
 			"id": "mainwindow.lensparams.confirmoverwritelensdatabaserecord",
-			"txt": "Den vorhandenen Objektiv-Datenbankeeintrag überschreiben? Dies kann nicht rückgängig gemacht werden."
+			"txt": "Den vorhandenen Objektivdatenbankeintrag überschreiben? Dies kann nicht rückgängig gemacht werden."
 		},
 		{
 			"id": "mainwindow.lensparams.lensdatabase.newentry",
@@ -1475,11 +1475,11 @@
 		},
 		{
 			"id": "mainwindow.lensparams.setsensorsizefromdb",
-			"txt": "Sensorgröße auf %0 = %1 setzen (aus der Kamera-Datenbank)"
+			"txt": "Sensorgröße auf %0 = %1 setzen (aus der Kameradatenbank)"
 		},
 		{
 			"id": "mainwindow.lensparams.savetocameradatabase",
-			"txt": "In der Kamera-Datenbank speichern"
+			"txt": "In der Kameradatenbank speichern"
 		},
 		{
 			"id": "mainwindow.lensparams.confirmmakecameradbassociationforimageswithoutexif",
@@ -1487,7 +1487,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.cameradatabase.show",
-			"txt": "Kamera-Datenbank öffnen"
+			"txt": "Kameradatenbank öffnen"
 		},
 		{
 			"id": "mainwindow.croptab.cropping",
@@ -1707,7 +1707,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.cameracurve",
-			"txt": "Kamera-Kurve:"
+			"txt": "Kamerakurve:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.finetune",
@@ -2755,7 +2755,7 @@
 		},
 		{
 			"id": "photometricsettings.cameraresponsecurve",
-			"txt": "Kamera-Kurve:"
+			"txt": "Kamerakurve:"
 		},
 		{
 			"id": "photometricsettings.cameraresponsecurve.automatic",
@@ -2763,7 +2763,7 @@
 		},
 		{
 			"id": "photometricsettings.cameraresponsecurve.generate",
-			"txt": "Neue Kamera-Kurve erstellen"
+			"txt": "Neue Kamerakurve erstellen"
 		},
 		{
 			"id": "photometricsettings.cameraresponsecurve.usedefault",
@@ -4106,7 +4106,7 @@
 		},
 		{
 			"id": "focallengthdialog.loadfromdb",
-			"txt": "Aus der Objektiv-Datenbank laden:"
+			"txt": "Aus der Objektivdatenbank laden:"
 		},
 		{
 			"id": "focallengthdialog.choosepreset",
@@ -4278,7 +4278,7 @@
 		{
 			"id": "err.oldcameraresponsecurve",
 			"machinetranslated": true,
-			"txt": "Diese Kamera-Kurve wurde mit einer früheren Version von PTGui Pro erstellt. Das Format der Kamera-Kurven wurde geändert, alte Kurven sind mit der aktuellen Version nicht kompatibel. Bitte erstellen Sie eine neue Kamera-Kurve."
+			"txt": "Diese Kamerakurve wurde mit einer früheren Version von PTGui Pro erstellt. Das Format der Kamerakurven wurde geändert, alte Kurven sind mit der aktuellen Version nicht kompatibel. Bitte erstellen Sie eine neue Kamerakurve."
 		},
 		{
 			"id": "err.lensparamsincompatiblewithv10",
@@ -4294,11 +4294,11 @@
 		},
 		{
 			"id": "err.noptguilensdbfile",
-			"txt": "Dies scheint keine PTGui-Objektiv-Datenbankdatei zu sein"
+			"txt": "Dies scheint keine PTGui-Objektivdatenbankdatei zu sein"
 		},
 		{
 			"id": "err.lensdbfileincompatible",
-			"txt": "Diese Objektiv-Datenbank wurde mit einer neueren Version von PTGui erstellt und ist nicht mit dieser PTGui-Version kompatibel. Das Öffnen dieser Objektiv-Datenbank erfordert %0 oder höher."
+			"txt": "Diese Objektivdatenbank wurde mit einer neueren Version von PTGui erstellt und ist nicht mit dieser PTGui-Version kompatibel. Das Öffnen dieser Objektivdatenbank erfordert %0 oder höher."
 		},
 		{
 			"id": "err.unexpectedendoffile",
@@ -4322,7 +4322,7 @@
 		},
 		{
 			"id": "err.couldnotreadlensdbfile",
-			"txt": "Diese PTGui-Objektiv-Datenbankdatei konnte nicht gelesen werden:"
+			"txt": "Diese PTGui-Objektivdatenbankdatei konnte nicht gelesen werden:"
 		},
 		{
 			"id": "warn.compat.newerandpro",
@@ -4395,7 +4395,7 @@
 		{
 			"id": "txt.cameraresponsecurves",
 			"machinetranslated": true,
-			"txt": "Kamera-Kurven"
+			"txt": "Kamerakurven"
 		},
 		{
 			"id": "txt.vignettingcurves",
@@ -4804,7 +4804,7 @@
 		},
 		{
 			"id": "err.levelingrequireshvcps",
-			"txt": "Um das Panorama auszurichten, muss Ihr Projekt mindestens zwei Kontrollpunkte vom Typ '@cptable.horizontalline@' oder '@cptable.verticalline@' enthalten (in manchen Projektionen drei, ebenso in der rectilinearen Projektion, wenn beide Typen verwendet werden)."
+			"txt": "Um das Panorama zu begradigen, muss Ihr Projekt mindestens 2 Kontrollpunkte vom Typ '@cptable.horizontalline@' oder '@cptable.verticalline@' enthalten (manche Projektionen erfordern 3 Kontrollpunkte – speziell die rektilineare Projektion, wenn beide Typen verwendet werden)."
 		},
 		{
 			"id": "err.need2imagesforstraighten",
@@ -5943,17 +5943,17 @@
 		{
 			"id": "mainwindow.imageparameters.cameracurve",
 			"machinetranslated": false,
-			"txt": "Kamera-Kurve"
+			"txt": "Kamerakurve"
 		},
 		{
 			"id": "txt.globalcameracurve",
 			"machinetranslated": false,
-			"txt": "Globale Kamera-Kurve"
+			"txt": "Globale Kamerakurve"
 		},
 		{
 			"id": "txt.cameracurve_n",
 			"machinetranslated": false,
-			"txt": "Kamera-Kurve #%0"
+			"txt": "Kamerakurve #%0"
 		},
 		{
 			"id": "txt.cameracurve.linear",
@@ -5963,7 +5963,7 @@
 		{
 			"id": "err.deletecameracurve_inuse",
 			"machinetranslated": false,
-			"txt": "Diese Kamera-Kurve kann nicht gelöscht werden, da sie von einem oder mehreren Bildern verwendet wird. Auf der Registerkarte '@mainwindow.tabs.imageparameters@' wählen Sie pro Bild eine Kamera-Kurve aus."
+			"txt": "Diese Kamerakurve kann nicht gelöscht werden, da sie von einem oder mehreren Bildern verwendet wird. Auf der Registerkarte '@mainwindow.tabs.imageparameters@' wählen Sie pro Bild eine Kamerakurve aus."
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess",
@@ -6179,7 +6179,7 @@
 		{
 			"id": "mainwindow.imageparamstab.helptext2",
 			"format": "html",
-			"txt": "<b>@mainwindow.imageparameters.blendpriority@:</b> (nur PTGui Pro): Wenn '@panoramaeditor.sidebar.blendsettings.seamfinding@' (im @panoramaeditor@ im Bedienfeld '@panoramaeditor.sidebar.blendsettings@') deaktiviert ist, werden Schnittkanten normalerweise in der Mitte der Überlappung zwischen zwei Bildern platziert. Dies passen Sie durch Erhöhen oder Verringern der @mainwindow.imageparameters.blendpriority@ eines Quellbilds an. Die @mainwindow.imageparameters.blendpriority@ ist ein relativer Wert. Wenn zwei Bilder eine Überblendpriorität von 150 und 100 haben, wird ein größerer Teil des ersten Bildes verwendet. Dieser Wert wird ignoriert, wenn '@panoramaeditor.sidebar.blendsettings.seamfinding@' aktiviert ist.<br><br><b>@mainwindow.imageparameters.cameracurve@:</b> Ein Projekt kann mehrere Kamera-Kurven enthalten. In diesem Feld wird für jedes Quellbild die Kamera-Kurve festgelegt. Kamera-Kurven legen Sie auf der Registerkarte '@mainwindow.tabs.exposurehdr@' an. Wenn das Projekt nur eine Kamera-Kurve enthält, wird sie als '@txt.globalcameracurve@' bezeichnet. Wenn '@txt.cameracurve.linear@' ausgewählt ist, wird angenommen, dass das Bild lineare Daten enthält und es wird keine Kamera-Kurve angewendet. Weitere Informationen erhalten Sie in den Tooltips auf der Registerkarte '@mainwindow.tabs.exposurehdr@'.<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@:</b> (nur PTGui Pro): Wenn Sie HDR-Panoramen aus Belichtungsreihen zusammenfügen, wird mit diesem Kontrollkästchen definiert, ob die Bilder einer Belichtungsreihe dieselben Parameter für @yaw@, @pitch@, @roll@ und @viewpoint@ haben. Deaktivieren Sie dieses Kontrollkästchen, wenn Sie die Belichtungsreihen nicht von einem Stativ aufgenommen haben und die Bilder unabhängige @yaw@-, @pitch@-, @roll@- und @viewpoint@-Parameter haben sollen. Für die Ausrichtung der Belichtungsreihen müssen Kontrollpunkte erstellt werden."
+			"txt": "<b>@mainwindow.imageparameters.blendpriority@:</b> (nur PTGui Pro): Wenn '@panoramaeditor.sidebar.blendsettings.seamfinding@' (im @panoramaeditor@ im Bedienfeld '@panoramaeditor.sidebar.blendsettings@') deaktiviert ist, werden Schnittkanten normalerweise in der Mitte der Überlappung zwischen zwei Bildern platziert. Dies passen Sie durch Erhöhen oder Verringern der @mainwindow.imageparameters.blendpriority@ eines Quellbilds an. Die @mainwindow.imageparameters.blendpriority@ ist ein relativer Wert. Wenn zwei Bilder eine Überblendpriorität von 150 und 100 haben, wird ein größerer Teil des ersten Bildes verwendet. Dieser Wert wird ignoriert, wenn '@panoramaeditor.sidebar.blendsettings.seamfinding@' aktiviert ist.<br><br><b>@mainwindow.imageparameters.cameracurve@:</b> Ein Projekt kann mehrere Kamerakurven enthalten. In diesem Feld wird für jedes Quellbild die Kamerakurve festgelegt. Kamerakurven legen Sie auf der Registerkarte '@mainwindow.tabs.exposurehdr@' an. Wenn das Projekt nur eine Kamerakurve enthält, wird sie als '@txt.globalcameracurve@' bezeichnet. Wenn '@txt.cameracurve.linear@' ausgewählt ist, wird angenommen, dass das Bild lineare Daten enthält und es wird keine Kamerakurve angewendet. Weitere Informationen erhalten Sie in den Tooltips auf der Registerkarte '@mainwindow.tabs.exposurehdr@'.<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@:</b> (nur PTGui Pro): Wenn Sie HDR-Panoramen aus Belichtungsreihen zusammenfügen, wird mit diesem Kontrollkästchen definiert, ob die Bilder einer Belichtungsreihe dieselben Parameter für @yaw@, @pitch@, @roll@ und @viewpoint@ haben. Deaktivieren Sie dieses Kontrollkästchen, wenn Sie die Belichtungsreihen nicht von einem Stativ aufgenommen haben und die Bilder unabhängige @yaw@-, @pitch@-, @roll@- und @viewpoint@-Parameter haben sollen. Für die Ausrichtung der Belichtungsreihen müssen Kontrollpunkte erstellt werden."
 		},
 		{
 			"id": "proxysettings.button",
@@ -6229,7 +6229,7 @@
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
 			"machinetranslated": false,
-			"txt": "Kamera-Kurve kopieren:"
+			"txt": "Kamerakurve kopieren:"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.yes",
@@ -7126,12 +7126,12 @@
 		{
 			"id": "lensdatabase",
 			"machinetranslated": false,
-			"helptext": "Die Objektiv-Datenbank dient zum Speichern und Laden benutzerdefinierter Objektivparameter."
+			"helptext": "Die Objektivdatenbank dient zum Speichern und Laden benutzerdefinierter Objektivparameter."
 		},
 		{
 			"id": "cameradatabase",
 			"machinetranslated": false,
-			"helptext": "Die Kamera-Datenbank speichert Sensorgrößen von Kameras, die PTGui nicht automatisch erkennt."
+			"helptext": "Die Kameradatenbank speichert Sensorgrößen von Kameras, die PTGui nicht automatisch erkennt."
 		},
 		{
 			"id": "ptguiviewer",
@@ -7443,8 +7443,8 @@
 		{
 			"id": "lensparams.lensdatabasebutton",
 			"machinetranslated": false,
-			"helptext": "Objektivparameter für die zukünftige Verwendung in der Objektiv-Datenbank speichern",
-			"morehelptext": "<br><br>Die Objektiv-Datenbank ist zunächst leer und wird nur für Ihre eigenen Einstellungen verwendet. Jeder Datensatz besteht aus den Objektiv-, Verschiebung-, @shear@- und Crop-Parametern. Verwenden Sie '@save@', um die aktuell ausgewählten Einstellungen in der Objektiv-Datenbank zu speichern, oder '@load@', um die Einstellungen aus der Objektiv-Datenbank zu laden.<br><br>Mit der Schaltfläche 'EXIF' ordnen Sie eine Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt), einem Objektiv-Datenbankeintrag zu. Diese Objektiveinstellungen werden später automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde.<br><br>Die Objektiv-Datenbank öffnen Sie über das Menü '@menubar.tools@'. Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"helptext": "Objektivparameter für die zukünftige Verwendung in der Objektivdatenbank speichern",
+			"morehelptext": "<br><br>Die Objektivdatenbank ist zunächst leer und wird nur für Ihre eigenen Einstellungen verwendet. Jeder Datensatz besteht aus den Objektiv-, Verschiebung-, @shear@- und Crop-Parametern. Verwenden Sie '@save@', um die aktuell ausgewählten Einstellungen in der Objektivdatenbank zu speichern, oder '@load@', um die Einstellungen aus der Objektivdatenbank zu laden.<br><br>Mit der Schaltfläche 'EXIF' ordnen Sie eine Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt), einem Objektivdatenbankeintrag zu. Diese Objektiveinstellungen werden später automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde.<br><br>Die Objektivdatenbank öffnen Sie über das Menü '@menubar.tools@'. Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "lensparams.focallength",
@@ -7499,14 +7499,14 @@
 		{
 			"id": "lensparams.cameradatabase",
 			"machinetranslated": false,
-			"helptext": "Sollte PTGui Ihre Kamera nicht kennen, speichern Sie die Sensorgröße in der Kamera-Datenbank. Wenn Sie das nächste Mal ein Bild von derselben Kamera laden, verwendet PTGui automatisch die richtige Sensorgröße.",
-			"morehelptext": "<br><br>Siehe auch <a href='helppage:cameradatabase'>Verwenden der Kamera-Datenbank</a>"
+			"helptext": "Sollte PTGui Ihre Kamera nicht kennen, speichern Sie die Sensorgröße in der Kameradatenbank. Wenn Sie das nächste Mal ein Bild von derselben Kamera laden, verwendet PTGui automatisch die richtige Sensorgröße.",
+			"morehelptext": "<br><br>Siehe auch <a href='helppage:cameradatabase'>Verwenden der Kameradatenbank</a>"
 		},
 		{
 			"id": "lensparams.exifbutton",
 			"machinetranslated": false,
-			"helptext": "EXIF Zuordnungen:<br><br>• Initialisieren Sie die Objektiveinstellungen oder die Sensorgröße anhand der EXIF-Daten.<br>• Ordnen Sie die Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) einem Objektiv-Datenbankeintrag zu. Diese Objektiveinstellungen werden automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde.",
-			"morehelptext": "<br><br>Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a> und <a href='helppage:cameradatabase'>Verwenden der Kamera-Datenbank</a>"
+			"helptext": "EXIF Zuordnungen:<br><br>• Initialisieren Sie die Objektiveinstellungen oder die Sensorgröße anhand der EXIF-Daten.<br>• Ordnen Sie die Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) einem Objektivdatenbankeintrag zu. Diese Objektiveinstellungen werden automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde.",
+			"morehelptext": "<br><br>Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a> und <a href='helppage:cameradatabase'>Verwenden der Kameradatenbank</a>"
 		},
 		{
 			"id": "lensparams.individualparams",
@@ -7704,7 +7704,7 @@
 		{
 			"id": "cptab.cptable",
 			"machinetranslated": false,
-			"label": "Kontrollpunktliste",
+			"label": "@controlpointstable@",
 			"helptext": "Enthält alle Kontrollpunkte für das ausgewählte Bildpaar.",
 			"morehelptext": "<br><br>Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
 		},
@@ -7816,12 +7816,12 @@
 		{
 			"id": "exposurehdrtab.resetoptimizations",
 			"machinetranslated": false,
-			"helptext": "Alle Belichtungsoptimierungsparameter und die Kamera-Kurven auf die Standardwerte zurücksetzen"
+			"helptext": "Alle Belichtungsoptimierungsparameter und die Kamerakurven auf die Standardwerte zurücksetzen"
 		},
 		{
 			"id": "exposurehdrtab.lensprofile",
 			"machinetranslated": false,
-			"helptext": "Für dieses Projekt sind mehrere Objektivprofile definiert. Jedes Objektivprofil hat seine eigene Vignettierungskurve und Kamera-Kurve. Wählen Sie das Objektivprofil, um die Kurven auf der rechten Seite anzuzeigen."
+			"helptext": "Für dieses Projekt sind mehrere Objektivprofile definiert. Jedes Objektivprofil hat seine eigene Vignettierungskurve und Kamerakurve. Wählen Sie das Objektivprofil, um die Kurven auf der rechten Seite anzuzeigen."
 		},
 		{
 			"id": "exposurehdrtab.vignettinggraph",
@@ -7832,8 +7832,8 @@
 		{
 			"id": "exposurehdrtab.cameracurvegraph",
 			"machinetranslated": false,
-			"helptext": "Kamera-Kurve",
-			"morehelptext": "<br><br>Diese Kurve zeigt die Abbildung von echten Lichtintensitäten auf Pixelwerte. Die horizontale Achse repräsentiert den Pixelwert, auf der linken Seite einen Pixelwert von 0 und die rechte Seite den maximalen Pixelwert (z.B. 255 für ein 8-Bit-Bild).<br><br>Die vertikale Achse zeigt die Lichtintensität in EV, also im logarithmischen Maßstab.<br><br>Die Kamera-Kurve wird benötigt, um Belichtungs- und Vignettierungskorrekturen durchzuführen. Diese Korrekturen müssen auf die tatsächlichen Lichtintensitäten angewendet werden, nicht auf Pixelwerte."
+			"helptext": "Kamerakurve",
+			"morehelptext": "<br><br>Diese Kurve zeigt die Abbildung von echten Lichtintensitäten auf Pixelwerte. Die horizontale Achse repräsentiert den Pixelwert, auf der linken Seite einen Pixelwert von 0 und die rechte Seite den maximalen Pixelwert (z.B. 255 für ein 8-Bit-Bild).<br><br>Die vertikale Achse zeigt die Lichtintensität in EV, also im logarithmischen Maßstab.<br><br>Die Kamerakurve wird benötigt, um Belichtungs- und Vignettierungskorrekturen durchzuführen. Diese Korrekturen müssen auf die tatsächlichen Lichtintensitäten angewendet werden, nicht auf Pixelwerte."
 		},
 		{
 			"id": "exposurehdrtab.exposureoffset",
@@ -7991,7 +7991,7 @@
 			"id": "projectsettingstab.batchbuilder.useexif",
 			"machinetranslated": false,
 			"helptext": "Wenn ausgewählt, verwendet der Batch-Builder die automatischen Objektiveinstellungen für die generierten Projekte.",
-			"morehelptext": "<br><br>Dadurch werden die Objektiveinstellungen des Vorlagenprojekts überschrieben und die gleichen Standardobjektivparameter verwendet, die sich aus dem Hinzufügen der Bilder zu einem neuen Projekt ergeben würden. Verwenden Sie diese Option, wenn Sie dieselbe Vorlage für Bilder verwenden möchten, die mit verschiedenen Kameras oder Objektiven aufgenommen wurden.<br><br>Der Batch-Builder berücksichtigt alle EXIF-Zuordnungen, die in der Objektiv-Datenbank und der Kamera-Datenbank erstellt wurden.<br><br>Wenn nicht ausgewählt, werden EXIF-Daten in den Bildern ignoriert und die Objektivparameter werden einfach aus dem Vorlagenprojekt kopiert."
+			"morehelptext": "<br><br>Dadurch werden die Objektiveinstellungen des Vorlagenprojekts überschrieben und die gleichen Standardobjektivparameter verwendet, die sich aus dem Hinzufügen der Bilder zu einem neuen Projekt ergeben würden. Verwenden Sie diese Option, wenn Sie dieselbe Vorlage für Bilder verwenden möchten, die mit verschiedenen Kameras oder Objektiven aufgenommen wurden.<br><br>Der Batch-Builder berücksichtigt alle EXIF-Zuordnungen, die in der Objektivdatenbank und der Kameradatenbank erstellt wurden.<br><br>Wenn nicht ausgewählt, werden EXIF-Daten in den Bildern ignoriert und die Objektivparameter werden einfach aus dem Vorlagenprojekt kopiert."
 		},
 		{
 			"id": "projectsettingstab.misc.useexiforientation",
@@ -8003,7 +8003,7 @@
 			"id": "projectsettingstab.misc.useexif",
 			"machinetranslated": false,
 			"helptext": "Objektiveinstellungen automatisch initialisieren, wenn Bilder zum Projekt hinzugefügt werden.",
-			"morehelptext": "<br><br>Wenn ausgewählt, analysiert PTGui die EXIF-Daten der Bilder, um den Typ der Kamera und des Objektivs zu bestimmen. Die Objektiveinstellungen werden anhand dieser Daten initialisiert. Die Standardeinstellungen können Sie anpassen oder außer Kraft setzen, indem Sie Zuordnungen in der Objektiv-Datenbank und der Kamera-Datenbank vornehmen.<br><br>Dies gilt nur für Bilder, die Sie mit der Schaltfläche '@mainwindow.projectassistant.loadimages@' oder mit Drag &amp; Drop zu einem Projekt hinzufügen.<br><br>Wenn diese Option nicht ausgewählt ist, werden die EXIF-Daten ignoriert und die aktuellen Objektiveinstellungen werden beibehalten, wenn Sie Bilder zu diesem Projekt hinzufügen.<br><br>Für den Batch-Builder gibt es eine separate Einstellung, siehe '@mainwindow.projectsettings.batchbuilder@' oben."
+			"morehelptext": "<br><br>Wenn ausgewählt, analysiert PTGui die EXIF-Daten der Bilder, um den Typ der Kamera und des Objektivs zu bestimmen. Die Objektiveinstellungen werden anhand dieser Daten initialisiert. Die Standardeinstellungen können Sie anpassen oder außer Kraft setzen, indem Sie Zuordnungen in der Objektivdatenbank und der Kameradatenbank vornehmen.<br><br>Dies gilt nur für Bilder, die Sie mit der Schaltfläche '@mainwindow.projectassistant.loadimages@' oder mit Drag &amp; Drop zu einem Projekt hinzufügen.<br><br>Wenn diese Option nicht ausgewählt ist, werden die EXIF-Daten ignoriert und die aktuellen Objektiveinstellungen werden beibehalten, wenn Sie Bilder zu diesem Projekt hinzufügen.<br><br>Für den Batch-Builder gibt es eine separate Einstellung, siehe '@mainwindow.projectsettings.batchbuilder@' oben."
 		},
 		{
 			"id": "projectsettingstab.misc.askinitializeandoptimize",
@@ -8555,7 +8555,7 @@
 		{
 			"id": "publishtoweb.hfov",
 			"machinetranslated": false,
-			"helptext": "Horizontaler Bildwinkel des Panoramas. Bei sphärischen Panoramen geben Sie 360 ° ein.",
+			"helptext": "Horizontaler Bildwinkel des Panoramas. Bei sphärischen Panoramen geben Sie 360° ein.",
 			"morehelptext": "<br><br>Weitere Informationen finden Sie unter <a href='helppage:publishtowebsite'>@menubar.tools.publishtowebsite@</a>"
 		},
 		{
@@ -9063,48 +9063,48 @@
 		{
 			"id": "lensdatabase.entries",
 			"machinetranslated": false,
-			"morehelptext": "Objektiv-Datensätze. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"morehelptext": "Objektiv-Datensätze. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "lensdatabase.entries.add",
 			"machinetranslated": false,
 			"label": "Hinzufügen",
-			"morehelptext": "<br><br>Objektiv-Datensätze fügen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster hinzu. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"morehelptext": "<br><br>Objektiv-Datensätze fügen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster hinzu. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "lensdatabase.entries.remove",
 			"machinetranslated": false,
 			"label": "Entfernen",
-			"helptext": "Den ausgewählten Objektiv-Datenbankeintrag entfernen."
+			"helptext": "Den ausgewählten Objektivdatenbankeintrag entfernen."
 		},
 		{
 			"id": "lensdatabase.mappings",
 			"machinetranslated": false,
-			"helptext": "EXIF-Zuordnungen für den ausgewählten Objektiv-Datenbankeintrag",
-			"morehelptext": "<br><br>Dem Objektiv-Datensatz sind Kamera/Objektiv-Kombinationen (aus den EXIF-Daten der geladenen Bilder ermittelt) zugeordnet. Über diese Zuordnung werden die Einstellungen aus der Objektiv-Datenbank automatisch angewendet, sobald Sie ein Bild mit dieser Kamera/Objektiv-Kombination laden. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"helptext": "EXIF-Zuordnungen für den ausgewählten Objektivdatenbankeintrag",
+			"morehelptext": "<br><br>Dem Objektiv-Datensatz sind Kamera/Objektiv-Kombinationen (aus den EXIF-Daten der geladenen Bilder ermittelt) zugeordnet. Über diese Zuordnung werden die Einstellungen aus der Objektivdatenbank automatisch angewendet, sobald Sie ein Bild mit dieser Kamera/Objektiv-Kombination laden. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "lensdatabase.mappings.add",
 			"machinetranslated": false,
 			"label": "EXIF-Zuordnung hinzufügen",
-			"morehelptext": "<br><br>Zuordnungen nehmen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster vor. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"morehelptext": "<br><br>Zuordnungen nehmen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster vor. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "lensdatabase.mappings.remove",
 			"machinetranslated": false,
 			"label": "EXIF-Zuordnung entfernen",
-			"morehelptext": "<br><br>Entfernen Sie die ausgewählte Zuordnung. Die Objektiveinstellungen werden nicht mehr automatisch angewendet, wenn ein Bild von dieser Kamera und diesem Objektiv geladen wird. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"morehelptext": "<br><br>Entfernen Sie die ausgewählte Zuordnung. Die Objektiveinstellungen werden nicht mehr automatisch angewendet, wenn ein Bild von dieser Kamera und diesem Objektiv geladen wird. Siehe <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "cameradatabase.entries",
 			"machinetranslated": false,
-			"morehelptext": "Kamera-Datensätze. Siehe <a href='helppage:cameradatabase'>Verwenden der Kamera-Datenbank</a>"
+			"morehelptext": "Kamera-Datensätze. Siehe <a href='helppage:cameradatabase'>Verwenden der Kameradatenbank</a>"
 		},
 		{
 			"id": "cameradatabase.entries.add",
 			"machinetranslated": false,
 			"label": "Hinzufügen",
-			"morehelptext": "<br><br>Kamera-Datensätze fügen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster hinzu. Siehe <a href='helppage:cameradatabase'>Verwenden der Kamera-Datenbank</a>"
+			"morehelptext": "<br><br>Kamera-Datensätze fügen Sie auf der Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster hinzu. Siehe <a href='helppage:cameradatabase'>Verwenden der Kameradatenbank</a>"
 		},
 		{
 			"id": "cameradatabase.entries.remove",
@@ -9115,8 +9115,8 @@
 		{
 			"id": "focallengthdialog.loadfromlensdb",
 			"machinetranslated": false,
-			"helptext": "Objektivdaten aus der Objektiv-Datenbank verwenden",
-			"morehelptext": "<br><br>In der Objektiv-Datenbank speichern Sie benutzerdefinierte Objektiveinstellungen. Wählen Sie einen Eintrag aus der Liste aus, um alle Objektivparameter mit denen aus der Objektiv-Datenbank zu initialisieren. Die Objektiv-Datenbank öffnen Sie mit '@menubar.tools@' | '@lensdatabase@'. Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"helptext": "Objektivdaten aus der Objektivdatenbank verwenden",
+			"morehelptext": "<br><br>In der Objektivdatenbank speichern Sie benutzerdefinierte Objektiveinstellungen. Wählen Sie einen Eintrag aus der Liste aus, um alle Objektivparameter mit denen aus der Objektivdatenbank zu initialisieren. Die Objektivdatenbank öffnen Sie mit '@menubar.tools@' | '@lensdatabase@'. Siehe auch <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "focallengthdialog.focallength",
@@ -9138,8 +9138,8 @@
 		{
 			"id": "focallengthdialog.alwaysuse",
 			"machinetranslated": false,
-			"helptext": "Einen neuen Objektiv-Datenbankeintrag erstellen und die Kamera/Objektiv-Kombination zuordnen",
-			"morehelptext": "<br><br>Erstellen Sie einen neuen Objektiv-Datenbankeintrag und ordnen Sie die Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) diesem neuen Objektiv-Datenbankeintrag zu. Die Objektiveinstellungen werden später automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde. Weitere Informationen finden Sie unter <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a>"
+			"helptext": "Einen neuen Objektivdatenbankeintrag erstellen und die Kamera/Objektiv-Kombination zuordnen",
+			"morehelptext": "<br><br>Erstellen Sie einen neuen Objektivdatenbankeintrag und ordnen Sie die Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) diesem neuen Objektivdatenbankeintrag zu. Die Objektiveinstellungen werden später automatisch angewendet, sobald Sie ein Bild laden, das mit der gleichen Kamera/Objektiv-Kombination aufgenommen wurde. Weitere Informationen finden Sie unter <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a>"
 		},
 		{
 			"id": "sensorsizedialog.sensorsize",
@@ -9155,8 +9155,8 @@
 		{
 			"id": "sensorsizedialog.alwaysuse",
 			"machinetranslated": false,
-			"helptext": "Einen neuen Datensatz mit der angegebene Sensorgröße und den Kameradaten in der Kamera-Datenbank erstellen",
-			"morehelptext": "<br><br>Erstellen Sie einen neuen Datensatz in der Kamera-Datenbank mit der angegebenen Sensorgröße und den Kameradaten (aus den EXIF-Daten des geladenen Bildes ermittelt). Diese Einstellungen werden später beim Laden eines Bildes, das mit der derselben Kamera aufgenommen wurde, automatisch geladen. Weitere Informationen finden Sie unter <a href='helppage:cameradatabase'>Verwenden der Kamera-Datenbank</a>"
+			"helptext": "Einen neuen Datensatz mit der angegebene Sensorgröße und den Kameradaten in der Kameradatenbank erstellen",
+			"morehelptext": "<br><br>Erstellen Sie einen neuen Datensatz in der Kameradatenbank mit der angegebenen Sensorgröße und den Kameradaten (aus den EXIF-Daten des geladenen Bildes ermittelt). Diese Einstellungen werden später beim Laden eines Bildes, das mit der derselben Kamera aufgenommen wurde, automatisch geladen. Weitere Informationen finden Sie unter <a href='helppage:cameradatabase'>Verwenden der Kameradatenbank</a>"
 		},
 		{
 			"id": "options.tooltipmode",
@@ -9198,8 +9198,8 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
-			"helptext": "Die maximale Zeit zwischen zwei aufeinanderfolgenden Aufnahmen. PTGui schlägt die Bilder vor, die in einer Serie mit dem hinzugefügten Bild aufgenommen wurden, ohne eine längere Pause zwischen zwei aufeinanderfolgenden Aufnahmen."
+			"machinetranslated": false,
+			"helptext": "Die maximale Zeit zwischen zwei aufeinanderfolgenden Aufnahmen. PTGui schlägt alle Bilder vor, die in einer Serie mit dem hinzugefügten Bild aufgenommen wurden, solange der Abstand zwischen zwei Aufnahmen diesen Wert nicht überschreitet."
 		},
 		{
 			"id": "options.batchstitcher.closewhendone",
@@ -9400,8 +9400,8 @@
 		{
 			"id": "photometricsettings.optimizecameracurve",
 			"machinetranslated": false,
-			"helptext": "Legt fest, ob die Kamera-Kurve optimiert wird.",
-			"morehelptext": "<br><br>Die Pixelwerte in regulären Bilddateien repräsentieren nicht die tatsächliche Lichtintensität der Szene in der realen Welt. Stattdessen bildet jede Kamera die aufgezeichnete Helligkeit jedes Pixels entsprechend einer spezifischen Kamera-Kurve in einen numerischen Wert ab. Belichtungskorrektur und HDR-Erzeugung arbeiten mit realen Lichtintensitäten, daher muss die Kamera-Kurve bekannt sein. PTGui Pro kann diese Kurve durch Analyse mehrerer überlappender Bilder ermitteln. Die genauesten Ergebnisse werden erzielt, wenn überlappende Bilder mit unterschiedlichen Belichtungszeiten aufgenommen werden.<br><br><b>@photometricsettings.cameraresponsecurve.generate@:</b> Bilder werden analysiert, um die Kurve zu ermitteln. Die Kamera-Kurve kann nur genau ermittelt werden, wenn das Projekt überlappende Pixel enthält, die bei verschiedenen Belichtungseinstellungen aufgenommen wurden. Daher sollte diese Option nur für HDR-Projekte verwendet werden.<br><br><b>@photometricsettings.cameraresponsecurve.usedefault@:</b> Die Antwortkurve nicht ermitteln. Verwenden Sie stattdessen eine Standardkurve.<br><br><b>@photometricsettings.keepcurrent@:</b> Die aktuelle Kamera-Kurve wird beibehalten.<br><br><b>@options.automatic@ (Standard):</b> Für HDR-Projekte wird die Kamera-Kurve ermittelt. Für Nicht-HDR-Projekte wird die Standardkurve verwendet."
+			"helptext": "Legt fest, ob die Kamerakurve optimiert wird.",
+			"morehelptext": "<br><br>Die Pixelwerte in regulären Bilddateien repräsentieren nicht die tatsächliche Lichtintensität der Szene in der realen Welt. Stattdessen bildet jede Kamera die aufgezeichnete Helligkeit jedes Pixels entsprechend einer spezifischen Kamerakurve in einen numerischen Wert ab. Belichtungskorrektur und HDR-Erzeugung arbeiten mit realen Lichtintensitäten, daher muss die Kamerakurve bekannt sein. PTGui Pro kann diese Kurve durch Analyse mehrerer überlappender Bilder ermitteln. Die genauesten Ergebnisse werden erzielt, wenn überlappende Bilder mit unterschiedlichen Belichtungszeiten aufgenommen werden.<br><br><b>@photometricsettings.cameraresponsecurve.generate@:</b> Bilder werden analysiert, um die Kurve zu ermitteln. Die Kamerakurve kann nur genau ermittelt werden, wenn das Projekt überlappende Pixel enthält, die bei verschiedenen Belichtungseinstellungen aufgenommen wurden. Daher sollte diese Option nur für HDR-Projekte verwendet werden.<br><br><b>@photometricsettings.cameraresponsecurve.usedefault@:</b> Die Antwortkurve nicht ermitteln. Verwenden Sie stattdessen eine Standardkurve.<br><br><b>@photometricsettings.keepcurrent@:</b> Die aktuelle Kamerakurve wird beibehalten.<br><br><b>@options.automatic@ (Standard):</b> Für HDR-Projekte wird die Kamerakurve ermittelt. Für Nicht-HDR-Projekte wird die Standardkurve verwendet."
 		},
 		{
 			"id": "photometricsettings.defaults",
@@ -9538,7 +9538,7 @@
 		{
 			"id": "exposurehdrtab.currentcameracurveisnotusedwarning",
 			"machinetranslated": false,
-			"helptext": "Diese Kamera-Kurve wird derzeit nicht verwendet. Die Kamera-Kurve muss einem oder mehreren Bildern in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' zugewiesen werden."
+			"helptext": "Diese Kamerakurve wird derzeit nicht verwendet. Die Kamerakurve muss einem oder mehreren Bildern in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' zugewiesen werden."
 		},
 		{
 			"id": "options.keepmultiplesidebarpanelsopen",
@@ -9635,25 +9635,25 @@
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
 			"machinetranslated": false,
-			"helptext": "Kamera-Kurve",
-			"morehelptext": "<br><br>Die Kamera-Kurve zeigt die Abbildung von echten Lichtintensitäten auf Pixelwerte. Die horizontale Achse repräsentiert die Szenenluminanz. Die vertikale Achse ist die Pixelintensität im linearen Farbraum (vor dem Anwenden der Gammakurve des ICC-Profils). In der Regel wendet PTGui die Kamera-Kurve zweimal an: Vor dem Überblenden wird die inverse Kamera-Kurve angewendet, um Pixelwerte in lineare Lichtintensitäten umzuwandeln. Anschließend werden die Überblendung, die Belichtungs-/Vignettierungskorrektur und das HDR-Zusammenfügen im linearen Farbraum durchgeführt. Dann wird die Kamera-Kurve erneut in die entgegengesetzte Richtung angewendet, um die lineare Luminanz in Pixelwerte umzuwandeln. Schließlich wird beim Speichern des Bildes eine Gammakorrektur gemäß dem ICC-Farbprofil angewendet.<br><br>Ein Projekt kann mehrere Kamera-Kurven enthalten. Für jedes Quellbild können Sie eine der Kamera-Kurven in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' zuweisen. Das Feld '@mainwindow.imageparameters.cameracurve@' können Sie auch auf '@txt.cameracurve.linear@' setzen, wenn Ihnen bekannt ist, dass das Quellbild lineare Daten enthält. PTGui geht standardmäßig davon aus, dass RAW- und HDR-Quellbilder linear sind. Wenn alle Quellbilder linear sind, ist hier keine Kamera-Kurve sichtbar.<br><br>Wenn mehrere oder keine Kamera-Kurven konfiguriert sind, kann die für die Ausgabe zu verwendende Kamera-Kurve im @panoramaeditor@ im '@panoramaeditor.sidebar.postprocess@'-Bedienfeld konfiguriert werden.<br><br>PTGui kann die Kamera-Kurve als Teil von '@mainwindow.exposurehdrpanel.autoexpadjustmentsection@' bestimmen. Klicken Sie dazu auf '@mainwindow.exposurehdrpanel.optimizenow@'. Dies erfordert Belichtungsreihen. Die Kamera-Kurve wird durch Vergleichen des gleichen Pixels in unterschiedlich belichteten Bildern ermittelt. Für Einzelbelichtungen (ohne Belichtungsreihen) verwendet PTGui eine Standardkurve, die normalerweise einwandfrei funktioniert.<br><br>Mit den Schaltflächen in der Symbolleiste oben bearbeiten, laden, speichern oder löschen die Kamera-Kurve oder fügen dem Projekt eine zusätzliche Kamera-Kurven hinzu."
+			"helptext": "Kamerakurve",
+			"morehelptext": "<br><br>Die Kamerakurve zeigt die Abbildung von echten Lichtintensitäten auf Pixelwerte. Die horizontale Achse repräsentiert die Szenenluminanz. Die vertikale Achse ist die Pixelintensität im linearen Farbraum (vor dem Anwenden der Gammakurve des ICC-Profils). In der Regel wendet PTGui die Kamerakurve zweimal an: Vor dem Überblenden wird die inverse Kamerakurve angewendet, um Pixelwerte in lineare Lichtintensitäten umzuwandeln. Anschließend werden die Überblendung, die Belichtungs-/Vignettierungskorrektur und das HDR-Zusammenfügen im linearen Farbraum durchgeführt. Dann wird die Kamerakurve erneut in die entgegengesetzte Richtung angewendet, um die lineare Luminanz in Pixelwerte umzuwandeln. Schließlich wird beim Speichern des Bildes eine Gammakorrektur gemäß dem ICC-Farbprofil angewendet.<br><br>Ein Projekt kann mehrere Kamerakurven enthalten. Für jedes Quellbild können Sie eine der Kamerakurven in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' zuweisen. Das Feld '@mainwindow.imageparameters.cameracurve@' können Sie auch auf '@txt.cameracurve.linear@' setzen, wenn Ihnen bekannt ist, dass das Quellbild lineare Daten enthält. PTGui geht standardmäßig davon aus, dass RAW- und HDR-Quellbilder linear sind. Wenn alle Quellbilder linear sind, ist hier keine Kamerakurve sichtbar.<br><br>Wenn mehrere oder keine Kamerakurven konfiguriert sind, kann die für die Ausgabe zu verwendende Kamerakurve im @panoramaeditor@ im '@panoramaeditor.sidebar.postprocess@'-Bedienfeld konfiguriert werden.<br><br>PTGui kann die Kamerakurve als Teil von '@mainwindow.exposurehdrpanel.autoexpadjustmentsection@' bestimmen. Klicken Sie dazu auf '@mainwindow.exposurehdrpanel.optimizenow@'. Dies erfordert Belichtungsreihen. Die Kamerakurve wird durch Vergleichen des gleichen Pixels in unterschiedlich belichteten Bildern ermittelt. Für Einzelbelichtungen (ohne Belichtungsreihen) verwendet PTGui eine Standardkurve, die normalerweise einwandfrei funktioniert.<br><br>Mit den Schaltflächen in der Symbolleiste oben bearbeiten, laden, speichern oder löschen die Kamerakurve oder fügen dem Projekt eine zusätzliche Kamerakurven hinzu."
 		},
 		{
 			"id": "txt.addcameraresponsecurve",
 			"machinetranslated": false,
-			"helptext": "Kamera-Kurve hinzufügen",
-			"morehelptext": "<br><br>Fügt dem Projekt eine Kamera-Kurve hinzu. Ein Projekt kann mehrere Kamera-Kurven enthalten. Für jedes Quellbild können Sie auf der Registerkarte in der Spalte '@mainwindow.imageparameters.cameracurve@' '@mainwindow.tabs.imageparameters@' eine der Kamera-Kurven zuweisen."
+			"helptext": "Kamerakurve hinzufügen",
+			"morehelptext": "<br><br>Fügt dem Projekt eine Kamerakurve hinzu. Ein Projekt kann mehrere Kamerakurven enthalten. Für jedes Quellbild können Sie auf der Registerkarte in der Spalte '@mainwindow.imageparameters.cameracurve@' '@mainwindow.tabs.imageparameters@' eine der Kamerakurven zuweisen."
 		},
 		{
 			"id": "txt.removecameraresponsecurve",
 			"machinetranslated": false,
-			"helptext": "Kamera-Kurve entfernen",
-			"morehelptext": "<br><br>Entfernt diese Kamera-Kurve aus dem Projekt. Eine Kamera-Kurve können Sie nur entfernen, wenn sie im Projekt nicht verwendet wird. Die Kamera-Kurve darf nicht in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' ausgewählt sein."
+			"helptext": "Kamerakurve entfernen",
+			"morehelptext": "<br><br>Entfernt diese Kamerakurve aus dem Projekt. Eine Kamerakurve können Sie nur entfernen, wenn sie im Projekt nicht verwendet wird. Die Kamerakurve darf nicht in der Spalte '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' ausgewählt sein."
 		},
 		{
 			"id": "txt.editcameraresponsecurve",
 			"machinetranslated": false,
-			"helptext": "Kamera-Kurve bearbeiten"
+			"helptext": "Kamerakurve bearbeiten"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.toningcurve",
@@ -9719,7 +9719,7 @@
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
 			"machinetranslated": false,
 			"helptext": "Legt fest, ob die Kamerakurve aus der Vorlage kopiert wird.",
-			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@:</b> Alle Kamerarkurven werden aus dem Vorlagenprojekt kopiert und die '@mainwindow.imageparameters.cameracurve@'-Felder auf der Registerkarte '@mainwindow.tabs.imageparameters@' werden aus der Vorlage kopiert.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@:</b> Die Kamerakurven werden aus der Vorlage kopiert und die '@mainwindow.imageparameters.cameracurve@'-Felder auf der Registerkarte '@mainwindow.tabs.imageparameters@' werden, mit Ausnahme von RAW-Bildern, kopiert. Bei RAW-Bildern bleibt das Feld '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' auf '@txt.cameracurve.linear@' eingestellt, selbst wenn die Vorlage eine optimierte Kamera-Kurve verwendet. Dies ist die empfohlene Einstellung. Dadurch wird sichergestellt, dass dieselbe Vorlage für RAW- und normale Bilder verwendet werden kann.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@:</b> Die Einstellungen der Kamerakurve werden im Zielprojekt nicht geändert."
+			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@:</b> Alle Kamerarkurven werden aus dem Vorlagenprojekt kopiert und die '@mainwindow.imageparameters.cameracurve@'-Felder auf der Registerkarte '@mainwindow.tabs.imageparameters@' werden aus der Vorlage kopiert.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@:</b> Die Kamerakurven werden aus der Vorlage kopiert und die '@mainwindow.imageparameters.cameracurve@'-Felder auf der Registerkarte '@mainwindow.tabs.imageparameters@' werden, mit Ausnahme von RAW-Bildern, kopiert. Bei RAW-Bildern bleibt das Feld '@mainwindow.imageparameters.cameracurve@' auf der Registerkarte '@mainwindow.tabs.imageparameters@' auf '@txt.cameracurve.linear@' eingestellt, selbst wenn die Vorlage eine optimierte Kamerakurve verwendet. Dies ist die empfohlene Einstellung. Dadurch wird sichergestellt, dass dieselbe Vorlage für RAW- und normale Bilder verwendet werden kann.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@:</b> Die Einstellungen der Kamerakurve werden im Zielprojekt nicht geändert."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
@@ -9755,8 +9755,8 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
-			"helptext": "Diagonales Sichtfeld im @detailviewer@ in Grad. Ein kleineres Sichtfeld vergrößert die Ansicht."
+			"machinetranslated": false,
+			"helptext": "Diagonaler Bildwinkel im @detailviewer@ in Grad. Ein kleinerer Bildwinkel vergrößert die Ansicht."
 		},
 		{
 			"id": "patchwindow.openimage",
@@ -9973,7 +9973,7 @@
 		{
 			"id": "publishtowebsite",
 			"machinetranslated": false,
-			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui enthält ein @ptguiviewer@-Plugin, um ein 360° oder vollständig sphärisches Panorama auf einer Website zu veröffentlichen. Das Plugin ermöglicht es Website-Besuchern, sich durch Klicken und Ziehen mit der Maus in Ihrem Panorama umzusehen. Beispiele für solche interaktiven Panoramen finden Sie in der Galerie auf www.ptgui.com.<br><br>PTGui kann alle notwendigen Dateien für die Veröffentlichung eines Panoramas auf einer Website mit einem Klick generieren. Der @ptguiviewer@ ist mit allen modernen Webbrowsern kompatibel, einschließlich denen auf mobilen Geräten.<br><br><b>Verwendung</b><br><br>Das Panorama sollten Sie zuerst als normales flaches Bild im JPEG- oder TIFF-Format erstellen. Fügen Sie das fertige Panorama zur Liste hinzu und klicken Sie auf '@txt.convert@', um die Dateien zu erstellen, die für das Web-Publishing benötigt werden. Abschließend müssen die generierten Dateien auf den Webserver hochgeladen werden.<br><br><b>Das Panorama erstellen</b><br><br>In der Regel sollten Sie eine äquirektanguläre Projektion verwenden, da diese vollständige sphärische Panoramen unterstützt. Beim Erstellen des Panoramas wählen Sie die Projektion im Panorama-Editor. Passen Sie die Bildwinkel mit den beiden Schiebereglern an, bis das Panorama die gesamte Projektion abdeckt oder verwenden Sie 360° x 180° für vollständig sphärische Panoramen. Verwenden Sie nicht die gelben Zuschnittlinien im Panorama-Editor. Dies resultiert in einem asymmetrischen Zuschnitt, der vom @ptguiviewer@ nicht unterstützt wird.<br><br>Notieren Sie sich den horizontalen Bildwinkel des Panoramas. Dieser wird in der Seitenleiste des Panorama-Editors unter '@panoramaeditor.sidebar.projection@' angezeigt. Es wird empfohlen, das Werkzeug '@menubar.tools.publishtowebsite@' nur für Panoramen zu verwenden, die breiter als 180° sind. Intern wird das Panorama in eine vollständige 360 ° x 180°-Darstellung umgewandelt. Es wird viel Platz wird verschwendet, wenn der sichtbare Teil des Panoramas nur ein kleiner Bruchteil ist. Schließlich gehen Sie zu '@mainwindow.tabs.createpanorama@' und erstellen das Panorama im TIFF- oder JPEG-Format.<br><br><b>Hochladen auf die Website</b><br><br>Das Werkzeug '@menubar.tools.publishtowebsite@' generiert eine Reihe von Dateien. Diese laden Sie in einen Ordner auf Ihrem Webserver hoch. In der Regel geschieht dies über FTP, SFTP oder SCP. Weitere Informationen dazu erhalten Sie von Ihrem Webhosting-Unternehmen. Wenn die Dateien veröffentlicht wurden, können Sie eine Verknüpfung zur hochgeladenen HTM-Datei herstellen, um das Panorama anzuzeigen.<br><br><b>Benutzerdefinierte Vorlagen verwenden</b><br><br>PTGui erzeugt eine einfache Webseite mit einem Standardlayout. Die generierte Webseite passen Sie wie jede andere HTML- und CSS-Datei an. Alternativ verwenden Sie eine Vorlage, mit der Sie das Layout der vom '@menubar.tools.publishtowebsite@' erzeugten Seiten anpassen.<br><br>Wählen Sie '@publishtowebsite.usecustomtemplate@', um Ihre eigene Vorlage zu verwenden. Klicken Sie auf '@browse@' und wählen Sie Ihre eigene Vorlagendatei (.htm-Format) aus. Oder klicken Sie auf '@publishtowebsite.createtemplate@', um eine neue Vorlagendatei zu erstellen. Dies erstellt eine Kopie der Standardvorlage von PTGui, die Sie anpassen können.<br><br>Die Vorlage ist eine reguläre HTML-Datei mit drei benutzerdefinierten Tags:<br><br>{{TITLE}} - wird durch den im Feld Webseitentitel eingegebenen Wert ersetzt<br>{{DESCRIPTION}} - wird durch den Text ersetzt, der im Feld Beschreibung eingegeben wurde<br>{{PARAMS}} - Parameter für das Panorama-Viewer-Plugin"
+			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui enthält ein @ptguiviewer@-Plugin, um ein 360° oder vollständig sphärisches Panorama auf einer Website zu veröffentlichen. Das Plugin ermöglicht es Website-Besuchern, sich durch Klicken und Ziehen mit der Maus in Ihrem Panorama umzusehen. Beispiele für solche interaktiven Panoramen finden Sie in der Galerie auf www.ptgui.com.<br><br>PTGui kann alle notwendigen Dateien für die Veröffentlichung eines Panoramas auf einer Website mit einem Klick generieren. Der @ptguiviewer@ ist mit allen modernen Webbrowsern kompatibel, einschließlich denen auf mobilen Geräten.<br><br><b>Verwendung</b><br><br>Das Panorama sollten Sie zuerst als normales flaches Bild im JPEG- oder TIFF-Format erstellen. Fügen Sie das fertige Panorama zur Liste hinzu und klicken Sie auf '@txt.convert@', um die Dateien zu erstellen, die für das Web-Publishing benötigt werden. Abschließend müssen die generierten Dateien auf den Webserver hochgeladen werden.<br><br><b>Das Panorama erstellen</b><br><br>In der Regel sollten Sie eine äquirektanguläre Projektion verwenden, da diese vollständige sphärische Panoramen unterstützt. Beim Erstellen des Panoramas wählen Sie die Projektion im Panorama-Editor. Passen Sie die Bildwinkel mit den beiden Schiebereglern an, bis das Panorama die gesamte Projektion abdeckt oder verwenden Sie 360° x 180° für vollständig sphärische Panoramen. Verwenden Sie nicht die gelben Zuschnittlinien im Panorama-Editor. Dies resultiert in einem asymmetrischen Zuschnitt, der vom @ptguiviewer@ nicht unterstützt wird.<br><br>Notieren Sie sich den horizontalen Bildwinkel des Panoramas. Dieser wird in der Seitenleiste des Panorama-Editors unter '@panoramaeditor.sidebar.projection@' angezeigt. Es wird empfohlen, das Werkzeug '@menubar.tools.publishtowebsite@' nur für Panoramen zu verwenden, die breiter als 180° sind. Intern wird das Panorama in eine vollständige 360° x 180°-Darstellung umgewandelt. Es wird viel Platz wird verschwendet, wenn der sichtbare Teil des Panoramas nur ein kleiner Bruchteil ist. Schließlich gehen Sie zu '@mainwindow.tabs.createpanorama@' und erstellen das Panorama im TIFF- oder JPEG-Format.<br><br><b>Hochladen auf die Website</b><br><br>Das Werkzeug '@menubar.tools.publishtowebsite@' generiert eine Reihe von Dateien. Diese laden Sie in einen Ordner auf Ihrem Webserver hoch. In der Regel geschieht dies über FTP, SFTP oder SCP. Weitere Informationen dazu erhalten Sie von Ihrem Webhosting-Unternehmen. Wenn die Dateien veröffentlicht wurden, können Sie eine Verknüpfung zur hochgeladenen HTM-Datei herstellen, um das Panorama anzuzeigen.<br><br><b>Benutzerdefinierte Vorlagen verwenden</b><br><br>PTGui erzeugt eine einfache Webseite mit einem Standardlayout. Die generierte Webseite passen Sie wie jede andere HTML- und CSS-Datei an. Alternativ verwenden Sie eine Vorlage, mit der Sie das Layout der vom '@menubar.tools.publishtowebsite@' erzeugten Seiten anpassen.<br><br>Wählen Sie '@publishtowebsite.usecustomtemplate@', um Ihre eigene Vorlage zu verwenden. Klicken Sie auf '@browse@' und wählen Sie Ihre eigene Vorlagendatei (.htm-Format) aus. Oder klicken Sie auf '@publishtowebsite.createtemplate@', um eine neue Vorlagendatei zu erstellen. Dies erstellt eine Kopie der Standardvorlage von PTGui, die Sie anpassen können.<br><br>Die Vorlage ist eine reguläre HTML-Datei mit drei benutzerdefinierten Tags:<br><br>{{TITLE}} - wird durch den im Feld Webseitentitel eingegebenen Wert ersetzt<br>{{DESCRIPTION}} - wird durch den Text ersetzt, der im Feld Beschreibung eingegeben wurde<br>{{PARAMS}} - Parameter für das Panorama-Viewer-Plugin"
 		},
 		{
 			"id": "converttocubic",
@@ -10003,7 +10003,7 @@
 		{
 			"id": "mainwindow.lensparamstab",
 			"machinetranslated": false,
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>Um Bilder passgenau zusammenfügen zu können, muss PTGui die Eigenschaften der Kamera und des Objektivs kennen, mit denen die Bilder aufgenommen wurden. In den meisten Fällen kann PTGui die Objektivdaten automatisch aus den EXIF-Daten der Bilder bestimmen. Nur selten ist es notwendig, diese Werte zu verändern. Wenn aber keine EXIF-Daten vorhanden sind (z.B. bei Verwendung von Objektiven mit manueller Fokussierung), müssen Sie hier die Objektivdaten eingegeben. Selbst dann muss PTGui nur den Typ des Objektivs und eine grobe Schätzung der Brennweite kennen. Der Optimierer kann hier alle Einstellungen vornehmen.<br><br>Ein Projekt kann ein oder mehrere Objektivprofile enthalten. Dadurch können Sie Bilder von verschiedenen Objektiven oder Kameras im selben Projekt verwenden. Anfangs gibt es ein einziges Objektivprofil namens '@txt.globallensprofile@' für alle Bilder. Für jedes verwendete Objektiv wird automatisch  ein Objektivprofil erstellt, sobald Sie Bilder mit verschiedenen EXIF-Objektivdaten zum Projekt hinzufügen. Jedes Objektivprofil hat seinen eigenen Parametersatz für Objektiveinstellungen, Vignettierungskurve, Verschiebung, @shear@ und Zuschneiden.<br><br>Sie können die Objektiv-Datenbank zum Speichern und späteren Abrufen der Parameter Ihres Objektivs verwenden. Die Objektiv-Datenbank ist zunächst leer, sie wird nur für Ihre eigenen Daten verwendet. Sie öffnen sie mit '@menubar.tools@' | '@lensdatabase@'. Objektiv-Datensätze können Sie mit einer Kamera/Objektiv-Kombination (aus den EXIF-Daten der geladenen Bilder ermittelt) verknüpfen, sodass Ihre Daten automatisch geladen werden, wenn ein Bild von einem gespeicherten Objektiv geladen wird. Weitere Informationen finden Sie unter <a href='helppage:lensdatabase'>Verwenden der Objektiv-Datenbank</a><br><br><b>Objektivverzerrungskorrektur</b><br>Alle Objektive weisen eine gewisse Verzerrung auf (z.B. Tonnen- oder Kissenverzerrung). Um Bilder passgenau zusammenfügen zu können, muss diese Verzerrung korrigiert werden. Dies geschieht während der Berechnung des Panoramas. PTGui verwendet das PanoTools-Objektivmodell zur Verzerrungskorrektur. Dies verwendet eine Polynomfunktion dritter Ordnung mit drei Parametern a, b und c. Auch hier wird die Objektivverzerrung durch den Optimierer genau ermittelt, so dass es fast nie notwendig ist, diese Werte manuell anzupassen.<br><br>PTGui kompensiert auch den Versatz des Objektivzentrums von der Bildmitte (Verschiebung). Bei Flachbettscannern kann PTGui auch die @shear@ kompensieren.<br><br><b>Individuelle Einstellungen</b><br>Standardmäßig werden für alle Bilder im Projekt die gleichen Einstellungen für Objektive, Verschiebung, @shear@ und Zuschneiden verwendet. Sie können einzelne Einstellungen für jedes Bild getrennt überschreiben, indem Sie sie in der Liste '@mainwindow.lensparams.useindividual@' auswählen."
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>Um Bilder passgenau zusammenfügen zu können, muss PTGui die Eigenschaften der Kamera und des Objektivs kennen, mit denen die Bilder aufgenommen wurden. In den meisten Fällen kann PTGui die Objektivdaten automatisch aus den EXIF-Daten der Bilder bestimmen. Nur selten ist es notwendig, diese Werte zu verändern. Wenn aber keine EXIF-Daten vorhanden sind (z.B. bei Verwendung von Objektiven mit manueller Fokussierung), müssen Sie hier die Objektivdaten eingegeben. Selbst dann muss PTGui nur den Typ des Objektivs und eine grobe Schätzung der Brennweite kennen. Der Optimierer kann hier alle Einstellungen vornehmen.<br><br>Ein Projekt kann ein oder mehrere Objektivprofile enthalten. Dadurch können Sie Bilder von verschiedenen Objektiven oder Kameras im selben Projekt verwenden. Anfangs gibt es ein einziges Objektivprofil namens '@txt.globallensprofile@' für alle Bilder. Für jedes verwendete Objektiv wird automatisch  ein Objektivprofil erstellt, sobald Sie Bilder mit verschiedenen EXIF-Objektivdaten zum Projekt hinzufügen. Jedes Objektivprofil hat seinen eigenen Parametersatz für Objektiveinstellungen, Vignettierungskurve, Verschiebung, @shear@ und Zuschneiden.<br><br>Sie können die Objektivdatenbank zum Speichern und späteren Abrufen der Parameter Ihres Objektivs verwenden. Die Objektivdatenbank ist zunächst leer, sie wird nur für Ihre eigenen Daten verwendet. Sie öffnen sie mit '@menubar.tools@' | '@lensdatabase@'. Objektiv-Datensätze können Sie mit einer Kamera/Objektiv-Kombination (aus den EXIF-Daten der geladenen Bilder ermittelt) verknüpfen, sodass Ihre Daten automatisch geladen werden, wenn ein Bild von einem gespeicherten Objektiv geladen wird. Weitere Informationen finden Sie unter <a href='helppage:lensdatabase'>Verwenden der Objektivdatenbank</a><br><br><b>Objektivverzerrungskorrektur</b><br>Alle Objektive weisen eine gewisse Verzerrung auf (z.B. Tonnen- oder Kissenverzerrung). Um Bilder passgenau zusammenfügen zu können, muss diese Verzerrung korrigiert werden. Dies geschieht während der Berechnung des Panoramas. PTGui verwendet das PanoTools-Objektivmodell zur Verzerrungskorrektur. Dies verwendet eine Polynomfunktion dritter Ordnung mit drei Parametern a, b und c. Auch hier wird die Objektivverzerrung durch den Optimierer genau ermittelt, so dass es fast nie notwendig ist, diese Werte manuell anzupassen.<br><br>PTGui kompensiert auch den Versatz des Objektivzentrums von der Bildmitte (Verschiebung). Bei Flachbettscannern kann PTGui auch die @shear@ kompensieren.<br><br><b>Individuelle Einstellungen</b><br>Standardmäßig werden für alle Bilder im Projekt die gleichen Einstellungen für Objektive, Verschiebung, @shear@ und Zuschneiden verwendet. Sie können einzelne Einstellungen für jedes Bild getrennt überschreiben, indem Sie sie in der Liste '@mainwindow.lensparams.useindividual@' auswählen."
 		},
 		{
 			"id": "mainwindow.croptab",
@@ -10068,12 +10068,12 @@
 		{
 			"id": "lensdatabase",
 			"machinetranslated": false,
-			"helptext": "<b>@lensdatabase@</b><br><br>Die Objektiv-Datenbank speichert alle Parameter eines Objektivs, sodass Sie diese Parameter nur einmal eingeben müssen. Optional können Sie einem Eintrag eine Kamera/Objektiv-Kombination zugeordnen (siehe unten). Die Objektiv-Datenbank ist zunächst leer und wird nur für Ihre eigenen Daten verwendet.<br><br>Die Objektiv-Datenbank besteht aus zwei Bereichen: Der linke Bereich ist die Liste der Objektiv-Datensätze. Sobald Sie einen Datensatz auswählen, werden im rechten Bereich die Eigenschaften des ausgewählten Objektiv-Datenbanksatzes angezeigt.<br><br><b>Verwenden der Objektiv-Datenbank</b><br><br>Die Objektiv-Datenbank öffnen Sie mit '@menubar.tools@' | '@lensdatabase@'. Datensätze werden nicht direkt aus dem Objektiv-Datenbankfenster geladen und gespeichert. Stattdessen erfolgt dies über die Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster. Wenn die Registerkarte '@mainwindow.tabs.lenssettings@' nicht angezeigt wird, klicken Sie auf '@advanced@' in der Seitenleiste des Hauptfensters. Auf der Registerkarte '@mainwindow.tabs.lenssettings@' klicken Sie auf '@lensdatabase@', um die aktuellen Objektiveinstellungen von oder in die Objektiv-Datenbank zu laden oder zu speichern.<br><br>Die folgenden Parameter sind in der Objektiv-Datenbank gespeichert:<br>• Objektivprojektion (rectilinear, Fischauge, etc.)<br>• Brennweite (für rectilineare und Fischaugenprojektionen) oder horizontaler Bildwinkel (für äquirektanguläre und zylindrische Projektion)<br>• Fischaugenfaktor (für Fischaugenobjektive)<br>• Zuschnitteinstellungen<br>• Objektivverzerrungskorrektur<br>• Objektivverschiebung<br>• @shear@ Korrektur<br><br><b>EXIF-Zuordnungen</b><br><br>Einem Objektiv-Datensatz ist optional eine Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) zugeordnet. Über diese Zuordnung werden die Einstellungen aus der Objektiv-Datenbank automatisch angewendet, sobald Sie ein Bild mit dieser Kamera/Objektiv-Kombination laden.<br><br>Zuordnungen können auf zwei Arten erfolgen:<br><br>• Sobald Sie Bilder von einem nicht erkannten Objektiv laden, werden Sie von PTGui aufgefordert, den Objektivtyp und die Brennweite einzugeben. Im selben Fenster gibt es das Kontrollkästchen 'Diese Daten immer für [Kamera/Objektiv-Kombination] verwenden'. Wenn Sie dies auswählen, wird ein neuer Objektiv-Datenbankeintrag erstellt und die Kamera/Objektiv-Kombination (aus den EXIF-Daten des Bildes ermittelt) diesem Eintrag zugeordnet.<br><br>• Zuordnungen können Sie auch manuell auf der Registerkarte '@mainwindow.tabs.lenssettings@' erstellen. Klicken Sie nach dem Laden eines Bildes auf 'EXIF' und wählen Sie '@mainwindow.lensparams.makeexifassociation@', um eine Zuordnung zu erstellen.<br><br>Eine Zuordnung entfernen Sie, indem Sie die Objektiv-Datenbank öffnen, den Objektiv-Datensatz und die Zuordnung in der rechten Tabelle auswählen und auf 'Entfernen' klicken."
+			"helptext": "<b>@lensdatabase@</b><br><br>Die Objektivdatenbank speichert alle Parameter eines Objektivs, sodass Sie diese Parameter nur einmal eingeben müssen. Optional können Sie einem Eintrag eine Kamera/Objektiv-Kombination zugeordnen (siehe unten). Die Objektivdatenbank ist zunächst leer und wird nur für Ihre eigenen Daten verwendet.<br><br>Die Objektivdatenbank besteht aus zwei Bereichen: Der linke Bereich ist die Liste der Objektiv-Datensätze. Sobald Sie einen Datensatz auswählen, werden im rechten Bereich die Eigenschaften des ausgewählten Objektivdatenbanksatzes angezeigt.<br><br><b>Verwenden der Objektivdatenbank</b><br><br>Die Objektivdatenbank öffnen Sie mit '@menubar.tools@' | '@lensdatabase@'. Datensätze werden nicht direkt aus dem Objektivdatenbankfenster geladen und gespeichert. Stattdessen erfolgt dies über die Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster. Wenn die Registerkarte '@mainwindow.tabs.lenssettings@' nicht angezeigt wird, klicken Sie auf '@advanced@' in der Seitenleiste des Hauptfensters. Auf der Registerkarte '@mainwindow.tabs.lenssettings@' klicken Sie auf '@lensdatabase@', um die aktuellen Objektiveinstellungen von oder in die Objektivdatenbank zu laden oder zu speichern.<br><br>Die folgenden Parameter sind in der Objektivdatenbank gespeichert:<br>• Objektivprojektion (rectilinear, Fischauge, etc.)<br>• Brennweite (für rectilineare und Fischaugenprojektionen) oder horizontaler Bildwinkel (für äquirektanguläre und zylindrische Projektion)<br>• Fischaugenfaktor (für Fischaugenobjektive)<br>• Zuschnitteinstellungen<br>• Objektivverzerrungskorrektur<br>• Objektivverschiebung<br>• @shear@ Korrektur<br><br><b>EXIF-Zuordnungen</b><br><br>Einem Objektiv-Datensatz ist optional eine Kamera/Objektiv-Kombination (aus den EXIF-Daten des geladenen Bildes ermittelt) zugeordnet. Über diese Zuordnung werden die Einstellungen aus der Objektivdatenbank automatisch angewendet, sobald Sie ein Bild mit dieser Kamera/Objektiv-Kombination laden.<br><br>Zuordnungen können auf zwei Arten erfolgen:<br><br>• Sobald Sie Bilder von einem nicht erkannten Objektiv laden, werden Sie von PTGui aufgefordert, den Objektivtyp und die Brennweite einzugeben. Im selben Fenster gibt es das Kontrollkästchen 'Diese Daten immer für [Kamera/Objektiv-Kombination] verwenden'. Wenn Sie dies auswählen, wird ein neuer Objektivdatenbankeintrag erstellt und die Kamera/Objektiv-Kombination (aus den EXIF-Daten des Bildes ermittelt) diesem Eintrag zugeordnet.<br><br>• Zuordnungen können Sie auch manuell auf der Registerkarte '@mainwindow.tabs.lenssettings@' erstellen. Klicken Sie nach dem Laden eines Bildes auf 'EXIF' und wählen Sie '@mainwindow.lensparams.makeexifassociation@', um eine Zuordnung zu erstellen.<br><br>Eine Zuordnung entfernen Sie, indem Sie die Objektivdatenbank öffnen, den Objektiv-Datensatz und die Zuordnung in der rechten Tabelle auswählen und auf 'Entfernen' klicken."
 		},
 		{
 			"id": "cameradatabase",
 			"machinetranslated": false,
-			"helptext": "<b>@cameradatabase@</b><br><br>Für die Berechnung der Projektion eines Objektivs benötigt PTGui nicht nur die Brennweite, sondern auch die Sensorgröße der Kamera. Denn ohne die Sensormaße ist die Brennweite ein bedeutungsloser Wert. PTGui kennt die Sensorgröße von über 2000 Kameras, trotzdem ist es möglich, dass Ihre Kamera nicht dabei ist. In diesem Fall können Sie diese Daten zur Kamera-Datenbank hinzufügen.<br><br><b>Verwenden der Kamera-Datenbank</b><br><br>Die Kamera-Datenbank öffnen Sie mit '@menubar.tools@' | '@cameradatabase@'. Datensätze werden nicht direkt von hier geladen und gespeichert. Stattdessen erfolgt dies über die Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster. Wird die Registerkarte '@mainwindow.tabs.lenssettings@' nicht angezeigt, klicken Sie auf '@advanced@' in der Seitenleiste des Hauptfensters.<br><br>Auf der Registerkarte '@mainwindow.tabs.lenssettings@' klicken Sie auf '@cameradatabase@', um die aktuelle Sensorgröße von oder in die Kamera-Datenbank zu laden oder zu speichern und ordnen Sie diese Daten dem Kameramodell zu, wie im Feld EXIF-Kameramodell angegeben. Wenn Sie das nächste Mal ein Bild mit diesem EXIF-Kameramodell laden, setzt PTGui automatisch die Daten der Kamerasensorgröße."
+			"helptext": "<b>@cameradatabase@</b><br><br>Für die Berechnung der Projektion eines Objektivs benötigt PTGui nicht nur die Brennweite, sondern auch die Sensorgröße der Kamera. Denn ohne die Sensormaße ist die Brennweite ein bedeutungsloser Wert. PTGui kennt die Sensorgröße von über 2000 Kameras, trotzdem ist es möglich, dass Ihre Kamera nicht dabei ist. In diesem Fall können Sie diese Daten zur Kameradatenbank hinzufügen.<br><br><b>Verwenden der Kameradatenbank</b><br><br>Die Kameradatenbank öffnen Sie mit '@menubar.tools@' | '@cameradatabase@'. Datensätze werden nicht direkt von hier geladen und gespeichert. Stattdessen erfolgt dies über die Registerkarte '@mainwindow.tabs.lenssettings@' im Hauptfenster. Wird die Registerkarte '@mainwindow.tabs.lenssettings@' nicht angezeigt, klicken Sie auf '@advanced@' in der Seitenleiste des Hauptfensters.<br><br>Auf der Registerkarte '@mainwindow.tabs.lenssettings@' klicken Sie auf '@cameradatabase@', um die aktuelle Sensorgröße von oder in die Kameradatenbank zu laden oder zu speichern und ordnen Sie diese Daten dem Kameramodell zu, wie im Feld EXIF-Kameramodell angegeben. Wenn Sie das nächste Mal ein Bild mit diesem EXIF-Kameramodell laden, setzt PTGui automatisch die Daten der Kamerasensorgröße."
 		},
 		{
 			"id": "workingwithtemplates",
@@ -10088,7 +10088,7 @@
 		{
 			"id": "mainwindow.controlpointstab",
 			"machinetranslated": false,
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrollpunkte zeigen an, welche Punkte in den Quellbildern übereinstimmen. Die Kontrollpunkte werden vom Optimierer zum Ausrichten der Bilder verwendet. Der Optimierer ändert die Bildposition und die Objektivparameter so, dass alle Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>PTGui kann Kontrollpunkte automatisch finden:<br><br>• Kontrollpunkte werden als Teil von '@alignimages@' (auf der Registerkarte '@mainwindow.tabs.projectassistant@') generiert. <br>• Kontrollpunkte erzeugen Sie mit '@menubar.controlpoints@' | '@menubar.controlpoints.generate@'.<br>• Mit '@mainwindow.cptab.generatecphere@' erzeugen Sie Kontrollpunkte in einem vorgegebenen Bereich (siehe unten).<br><br>Manchmal kann PTGui Kontrollpunkte nicht automatisch generieren. In diesem Fall müssen Sie einige Kontrollpunkte manuell hinzufügen. Mit dem '@controlpointassistant@' (siehe '@menubar.tools@' | '@controlpointassistant@') überprüfen Sie, welche Bilder zusätzliche Kontrollpunkte benötigen.<br><br>Als Faustregel sollte jedes Paar überlappender Bilder mindestens 4 Kontrollpunkte haben. Versuchen Sie, die Kontrollpunkte so weit wie möglich über den Überlappungsbereich des Bildpaars zu verteilen.<br><br>Die Bearbeitung von Kontrollpunkten ist einfach:<br><br>Einen Kontrollpunkt fügen Sie hinzu, indem Sie zwei überlappende Bilder durch Anklicken der Miniaturansichten über jedem Bereich auswählen. Klicken Sie auf einen Punkt im linken Bild und anschließend auf den entsprechenden Punkt im rechten Bild. PTGui fügt jedem Kontrollpunkt einen nummerierten Marker hinzu. Wenn '@menubar.controlpoints.autojump@' aktiviert ist (siehe untere Symbolleiste), springt der Mauszeiger zur gewünschten Position im anderen Bild, nachdem Sie auf den ersten Punkt geklickt haben.<br><br>So erstellen Sie Kontrollpunkte in einem vorgegebenen Bereich:<br><br>Wählen Sie ein Rechteck in einem der Bilder aus, indem Sie es mit gedrückter Umschalttaste mit der Maus aufziehen. Dann klicken Sie mit der rechten Maustaste<optional platform='mac'> (oder Strg + Klick)</optional> in den ausgewählten Bereich und wählen Sie '@mainwindow.cptab.generatecphere@'. PTGui wird versuchen, übereinstimmende Details in dem anderen Bild zu finden. Dies setzt voraus, dass die Bilder bereits ausgerichtet sind. Der Panorama-Editor sollte also bereits eine korrekte Vorschau Ihres Panoramas anzeigen.<br><br>Um einen Kontrollpunkt zu verschieben, greifen Sie ihn mit der Maus und ziehen ihn zur gewünschten Position. Sie löschen einen Kontrollpunkt oder ändern seinen Typ, indem Sie mit der rechten Maustaste auf den Marker oder in die Kontrollpunktliste klicken.<br><br>Mehrere Kontrollpunkte löschen Sie, indem Sie einen rechteckigen Bereich im Bild durch ziehen mit der Maus bei gedrückter Umschalttaste auswählen. Die ausgewählten Kontrollpunkte beginnen zu blinken. Drücken Sie dann die Entf-Taste oder klicken Sie mit der rechten Maustaste<optional platform='mac'> (oder Strg + Klick)</optional> auf einen der ausgewählten Kontrollpunkte und wählen Sie '@delete@'.<br><br>Zusätzliche Maus- und Tastaturbefehle auf der Registerkarte '@mainwindow.tabs.controlpoints@':<br><br>• Verwenden Sie die rechte Maustaste<optional platform='mac'> (oder Strg + Ziehen oder zwei Finger streichen)</optional>, um die Bilder zu verschieben und zu scrollen. Halten Sie zusätzlich die Alt-Taste gedrückt, um schnell zu ziehen. <optional platform='windows linux'><br>• Halten Sie beim Verschieben von Kontrollpunkten die Strg-Taste gedrückt, um die Maus um einen zusätzlichen Faktor von 8 zu verlangsamen<br>• Klicken Sie mit der mittleren Maustaste, um zwischen 100% Zoom und Zoom zu wechseln.</optional><br>• Kontrollpunkte können Sie mit der Tastatur verschieben. Klicken Sie auf das Kontrollpunkt-Flag und bewegen Sie den Marker mit den Pfeiltasten.<br><br>Auf der rechten Seite des Fensters befindet sich die Kontrollpunkttabelle. Diese enthält die Liste aller Kontrollpunkte für das ausgewählte Bildpaar. Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Die Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, so ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>Kontrollpunkte zeigen an, welche Punkte in den Quellbildern übereinstimmen. Die Kontrollpunkte werden vom Optimierer zum Ausrichten der Bilder verwendet. Der Optimierer ändert die Bildposition und die Objektivparameter so, dass alle Kontrollpunkte so genau wie möglich übereinstimmen.<br><br>PTGui kann Kontrollpunkte automatisch finden:<br><br>• Kontrollpunkte werden als Teil von '@alignimages@' (auf der Registerkarte '@mainwindow.tabs.projectassistant@') generiert. <br>• Kontrollpunkte erzeugen Sie mit '@menubar.controlpoints@' | '@menubar.controlpoints.generate@'.<br>• Mit '@mainwindow.cptab.generatecphere@' erzeugen Sie Kontrollpunkte in einem vorgegebenen Bereich (siehe unten).<br><br>Manchmal kann PTGui Kontrollpunkte nicht automatisch generieren. In diesem Fall müssen Sie einige Kontrollpunkte manuell hinzufügen. Mit dem '@controlpointassistant@' (siehe '@menubar.tools@' | '@controlpointassistant@') überprüfen Sie, welche Bilder zusätzliche Kontrollpunkte benötigen.<br><br>Als Faustregel sollte jedes Paar überlappender Bilder mindestens 4 Kontrollpunkte haben. Versuchen Sie, die Kontrollpunkte so weit wie möglich über den Überlappungsbereich des Bildpaars zu verteilen.<br><br>Die Bearbeitung von Kontrollpunkten ist einfach:<br><br>Einen Kontrollpunkt fügen Sie hinzu, indem Sie zwei überlappende Bilder durch Anklicken der Miniaturansichten über jedem Bereich auswählen. Klicken Sie auf einen Punkt im linken Bild und anschließend auf den entsprechenden Punkt im rechten Bild. PTGui fügt jedem Kontrollpunkt einen nummerierten Marker hinzu. Wenn '@menubar.controlpoints.autojump@' aktiviert ist (siehe untere Symbolleiste), springt der Mauszeiger zur gewünschten Position im anderen Bild, nachdem Sie auf den ersten Punkt geklickt haben.<br><br>So erstellen Sie Kontrollpunkte in einem vorgegebenen Bereich:<br><br>Wählen Sie ein Rechteck in einem der Bilder aus, indem Sie es mit gedrückter Umschalttaste mit der Maus aufziehen. Dann klicken Sie mit der rechten Maustaste<optional platform='mac'> (oder Strg + Klick)</optional> in den ausgewählten Bereich und wählen Sie '@mainwindow.cptab.generatecphere@'. PTGui wird versuchen, übereinstimmende Details in dem anderen Bild zu finden. Dies setzt voraus, dass die Bilder bereits ausgerichtet sind. Der Panorama-Editor sollte also bereits eine korrekte Vorschau Ihres Panoramas anzeigen.<br><br>Um einen Kontrollpunkt zu verschieben, greifen Sie ihn mit der Maus und ziehen ihn zur gewünschten Position. Sie löschen einen Kontrollpunkt oder ändern seinen Typ, indem Sie mit der rechten Maustaste auf den Marker oder in die Kontrollpunkttabelle klicken.<br><br>Mehrere Kontrollpunkte löschen Sie, indem Sie einen rechteckigen Bereich im Bild durch ziehen mit der Maus bei gedrückter Umschalttaste auswählen. Die ausgewählten Kontrollpunkte beginnen zu blinken. Drücken Sie dann die Entf-Taste oder klicken Sie mit der rechten Maustaste<optional platform='mac'> (oder Strg + Klick)</optional> auf einen der ausgewählten Kontrollpunkte und wählen Sie '@delete@'.<br><br>Zusätzliche Maus- und Tastaturbefehle auf der Registerkarte '@mainwindow.tabs.controlpoints@':<br><br>• Verwenden Sie die rechte Maustaste<optional platform='mac'> (oder Strg + Ziehen oder zwei Finger streichen)</optional>, um die Bilder zu verschieben und zu scrollen. Halten Sie zusätzlich die Alt-Taste gedrückt, um schnell zu ziehen. <optional platform='windows linux'><br>• Halten Sie beim Verschieben von Kontrollpunkten die Strg-Taste gedrückt, um die Maus um einen zusätzlichen Faktor von 8 zu verlangsamen<br>• Klicken Sie mit der mittleren Maustaste, um zwischen 100% Zoom und Zoom zu wechseln.</optional><br>• Kontrollpunkte können Sie mit der Tastatur verschieben. Klicken Sie auf das Kontrollpunkt-Flag und bewegen Sie den Marker mit den Pfeiltasten.<br><br>Auf der rechten Seite des Fensters befindet sich die Kontrollpunkttabelle. Diese enthält die Liste aller Kontrollpunkte für das ausgewählte Bildpaar. Die Spalte '@cptable.dist@' enthält die Kontrollpunktabstände. Der Kontrollpunktabstand ist ein Hinweis darauf, wie gut ein Panorama ausgerichtet ist. Ein geringerer Abstand bedeutet eine bessere Ausrichtung. Die Abstände werden in Quellbildpixeln gemessen. Die Tabelle sortieren Sie, indem Sie auf die Kopfzeile über der Spalte klicken.<br><br>In der Regel ist ein Abstand unter 5 ein guter Wert. Punkte mit einem Abstand von 20 oder mehr sollten Sie genauer untersuchen. Dies könnten falsch ausgerichtete Kontrollpunkte sein, z.B. bei sich bewegenden Objekten.<br><br>Sind viele Kontrollpunkte mit einem großem Abstand vorhanden, so ist dies normalerweise ein Zeichen von Parallaxenfehlern. Bilder mit Parallaxenfehlern können nicht perfekt zusammengefügt werden. Parallaxenfehler sollten Sie vermeiden, indem Sie alle Bilder von genau demselben Standpunkt aus aufnehmen. Besonders im Innenbereich ist die Verwendung eines Panorama-Stativkopfes notwendig."
 		},
 		{
 			"id": "patchwindow",

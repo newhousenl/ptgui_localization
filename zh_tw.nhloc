@@ -1460,7 +1460,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.confirmoverwritelensdatabaserecord",
-			"txt": "覆蓋現有的鏡頭資料庫專案？這不能被復原。"
+			"txt": "要覆寫現有的鏡頭資料庫記錄嗎？此動作無法復原。"
 		},
 		{
 			"id": "mainwindow.lensparams.lensdatabase.newentry",
@@ -2229,12 +2229,12 @@
 		{
 			"id": "mainwindow.metadata.latlongtxt1",
 			"format": "html",
-			"txt": "輸入以逗號分隔的緯度和經度。例如：40°46'52.92「， -  73°57'58.02」<br>轉到<a href=\"https://maps.google.com/\">Google地圖</a>以查詢位置的座標。"
+			"txt": "輸入以逗號分隔的緯度和經度，例如：40°46'52.92\", -73°57'58.02\"<br>請前往<a href=\"https://maps.google.com/\">Google 地圖</a>尋找地點的座標。"
 		},
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",
 			"format": "html",
-			"txt": "在EXIF資料中找不到位置。您可以在此處<a href=\"https://maps.google.com/\">找到位置</a>並輸入座標。"
+			"txt": "在 EXIF 資料中找不到位置。您可以<a href=\"https://maps.google.com/\">查詢位置</a>，然後在此輸入座標。"
 		},
 		{
 			"id": "mainwindow.metadata.viewonmap",
@@ -2578,7 +2578,7 @@
 		},
 		{
 			"id": "bracketedexposureswindow.linktxt",
-			"txt": "如果影像是從三腳架拍攝的，則選擇此項，並且它們已經與象素精準對齊。"
+			"txt": "如果影像是用三腳架拍攝，且已精確對齊到像素等級，請選擇此選項。"
 		},
 		{
 			"id": "bracketedexposureswindow.dontlinktxt",
@@ -3177,7 +3177,7 @@
 		},
 		{
 			"id": "licenseinfo.personal.multipleecomputers",
-			"txt": "您正在使用個人許可證。它可以在%1電腦上啟用，但PTGui只能在這些電腦上由%0使用。"
+			"txt": "您使用的是個人許可證。最多可在 %1 台電腦上啟用，但在這些電腦上只有 %0 可以使用 PTGui。"
 		},
 		{
 			"id": "licenseinfo.company.singlecomputer",
@@ -3185,7 +3185,7 @@
 		},
 		{
 			"id": "licenseinfo.company.multipleecomputers",
-			"txt": "您正在使用公司許可證。它可以在%0擁有的%1電腦上啟用。此電腦上的每個使用者都可以使用PTGui。"
+			"txt": "您使用的是公司許可證。最多可在 %0 擁有的 %1 台電腦上啟用。此電腦上的每位使用者都可以使用 PTGui。"
 		},
 		{
 			"id": "licenseinfo.activationcount",
@@ -3322,7 +3322,7 @@
 		{
 			"id": "licenseagreement.privacy",
 			"format": "html",
-			"txt": "您的資料將根據我們的<a href=0>隱私聲明處理</a> 。"
+			"txt": "您的資料將依照我們的<a href=0>隱私權聲明</a>處理。"
 		},
 		{
 			"id": "licenseagreement.savetofile",
@@ -3370,7 +3370,7 @@
 		},
 		{
 			"id": "txt.ptguiuptodate",
-			"txt": "此電腦上的PTGui\n已是最新版的。"
+			"txt": "此電腦上的 PTGui 已是最新版本。"
 		},
 		{
 			"id": "txt.trialversion",
@@ -3496,11 +3496,11 @@
 		},
 		{
 			"id": "err.failedtoopenfileforwriting",
-			"txt": "無法開啟檔案寫入：%0"
+			"txt": "無法開啟檔案以寫入：%0"
 		},
 		{
 			"id": "err.failedtoopenfileforreading",
-			"txt": "無法開啟檔案閱讀：%0"
+			"txt": "無法開啟檔案以讀取：%0"
 		},
 		{
 			"id": "err.failedtoopenfileforwriting.containingdirnotexist",
@@ -3792,7 +3792,7 @@
 		},
 		{
 			"id": "sensorsizedialog.heading1",
-			"txt": "需要知道相機的感光元件尺寸，但影像的EXIF資料不包含任何資訊。"
+			"txt": "PTGui 需要知道相機的感光元件尺寸，但影像的 EXIF 資料中沒有這項資訊。"
 		},
 		{
 			"id": "sensorsizedialog.heading2",
@@ -3800,7 +3800,7 @@
 		},
 		{
 			"id": "sensorsizedialog.heading3",
-			"txt": "請填寫以下欄位之一。\n如果您不知道，請在@sensorsizedialog.choosepreset@按鈕並選擇最合適的設定。"
+			"txt": "請填寫下列其中一個欄位。如果您不清楚，請按一下「@sensorsizedialog.choosepreset@」按鈕，然後選擇最合適的項目。"
 		},
 		{
 			"id": "sensorsizedialog.txtsubmitexif",
@@ -3907,7 +3907,7 @@
 		},
 		{
 			"id": "cpassistant.clusterstxt",
-			"txt": "在以下組中，影像通過每個組內的控制點連結，但是沒有控制點連結在一個組中的影像和另一個組中的影像之間。您需要在每個組中的影像之間新增一些控制點："
+			"txt": "在下列群組中，各群組內的影像已由控制點相連，但沒有控制點將某一群組中的影像與另一群組中的影像相連。您需要在各群組的影像之間新增一些控制點："
 		},
 		{
 			"id": "cpassistant.toofewcps",
@@ -4047,7 +4047,7 @@
 		},
 		{
 			"id": "focallengthdialog.heading.unknownfocallength",
-			"txt": "無法從EXIF資料中獲取鏡頭類別和焦距。請選擇使用了哪種鏡頭："
+			"txt": "PTGui 需要知道焦距和鏡頭類型，但無法從 EXIF 資料中判斷。請告訴我們使用了哪種鏡頭："
 		},
 		{
 			"id": "focallengthdialog.regularlens",
@@ -4307,7 +4307,7 @@
 		},
 		{
 			"id": "warn.psb300000",
-			"txt": "雖然PTGui可以建立寬大於或高於300000像素的Photoshop大文件（.psb）檔案，但Photoshop將無法開啟如此大的影像。"
+			"txt": "雖然 PTGui 可以建立寬度或高度超過 300000 像素的 Photoshop 大型文件（.psb）檔案，但 Photoshop 無法開啟這麼大的影像。"
 		},
 		{
 			"id": "err.jpg65500",
@@ -4467,11 +4467,11 @@
 		},
 		{
 			"id": "hdrradiance.err.unsupported.xy",
-			"txt": "不支援的HDR Radiance檔案。僅支援「-Y + X」配置中的檔案。"
+			"txt": "不支援的 HDR Radiance 檔案。僅支援「-Y +X」格式的檔案。"
 		},
 		{
 			"id": "hdrradiance.err.unsupported.encoding",
-			"txt": "不支援的HDR Radiance檔案。僅支援32位_rle_rgbe編碼的檔案。"
+			"txt": "不支援的HDR Radiance檔案。僅支援32-bit_rle_rgbe編碼的檔案。"
 		},
 		{
 			"id": "papywizard.err.noxml",
@@ -4815,7 +4815,7 @@
 		},
 		{
 			"id": "err.dragdropmess",
-			"txt": "您已在PTGui上刪除了多個檔案，包括影像和專案檔案。\n\n刪除單個PTGui專案或一個或多個影像。"
+			"txt": "您將多個檔案拖放到 PTGui 上，其中包含影像和專案檔案。\n\n請只拖放單一 PTGui 專案，或一或多張影像。"
 		},
 		{
 			"id": "txt.foundimagesinsamefolder",
@@ -4831,7 +4831,7 @@
 		},
 		{
 			"id": "err.notfoundaskforfolder1",
-			"txt": "未找到一個或多個來源影像。要在不同的資料夾中找到影像嗎？"
+			"txt": "找不到一張或多張來源影像。要在其他資料夾中尋找這些影像嗎？"
 		},
 		{
 			"id": "err.notfoundaskforfolder2",
@@ -4863,7 +4863,7 @@
 		},
 		{
 			"id": "err.nothingtooptimize",
-			"txt": "該專案沒有任何（主動）控制點，因此無需優化。"
+			"txt": "此專案沒有任何（啟用的）控制點，因此沒有可優化的內容。"
 		},
 		{
 			"id": "txt.optimizing",
@@ -4903,7 +4903,7 @@
 		},
 		{
 			"id": "err.removeworstcps.nocps",
-			"txt": "該專案還沒有任何控制點，因此無所事事。"
+			"txt": "此專案尚無任何控制點，因此沒有可執行的動作。"
 		},
 		{
 			"id": "err.removeworstcps.didnothing",
@@ -5123,11 +5123,11 @@
 		},
 		{
 			"id": "publishtowebsite.autorotate.resumeafter",
-			"txt": "繼續之後"
+			"txt": "閒置"
 		},
 		{
 			"id": "publishtowebsite.autorotate.secondsofinactivity",
-			"txt": "幾秒鐘不活動"
+			"txt": "秒後繼續"
 		},
 		{
 			"id": "publishtowebsite.showfullscreen",
@@ -5267,19 +5267,19 @@
 		},
 		{
 			"id": "gridsetup.row",
-			"txt": "行"
+			"txt": "列"
 		},
 		{
 			"id": "gridsetup.rows",
-			"txt": "行"
+			"txt": "列"
 		},
 		{
 			"id": "gridsetup.column",
-			"txt": "柱"
+			"txt": "欄"
 		},
 		{
 			"id": "gridsetup.columns",
-			"txt": "列"
+			"txt": "欄"
 		},
 		{
 			"id": "gridsetup.image",
@@ -5420,19 +5420,19 @@
 		},
 		{
 			"id": "gridsetup.warn1image",
-			"txt": "網格設定有1個影像;只會修改第一張影像。"
+			"txt": "網格設定只有 1 張影像；只會修改第一張影像。"
 		},
 		{
 			"id": "gridsetup.warnnumimage",
-			"txt": "網格設定有%0影像;只會修改第一張%0影像。"
+			"txt": "網格設定有 %0 張影像；只會修改前 %0 張影像。"
 		},
 		{
 			"id": "gridsetup.warnproject1image",
-			"txt": "網格設定具有%0影像，但僅修改第一個影像。"
+			"txt": "網格設定有 %0 張影像，但只會修改第一張影像。"
 		},
 		{
 			"id": "gridsetup.warndifnumimages",
-			"txt": "網格設定具有%0影像，但只會修改第一張%1影像。"
+			"txt": "網格設定有 %0 張影像，但只會修改前 %1 張影像。"
 		},
 		{
 			"id": "gridsetup.errapplytoinvalidrange",
@@ -6653,7 +6653,7 @@
 		{
 			"id": "detailviewer.sidebar.patch.wrongblendsettings",
 			"format": "html",
-			"txt": "僅當使用 @panoramaeditor.sidebar.blendsettings.blender.zerooverlap@ 混合器並啟用曝光補償時，此功能才可用。<a href=0>現在就修。</a>"
+			"txt": "僅在使用「@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@」混合器並啟用「曝光補償」時，才能使用此功能。<a href=0>立即修正。</a>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.nearest",

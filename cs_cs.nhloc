@@ -2249,7 +2249,7 @@
 		{
 			"id": "mainwindow.metadata.latlongtxt1",
 			"format": "html",
-			"txt": "Zadejte zeměpisnou šířku a zeměpisnou délku oddělenou čárkou. Například: 40° 46'52.92 &quot;, -73° 57'58.02&quot;<br>Přejděte na <a href=\"https://maps.google.com/\">Mapy Google</a> a najděte souřadnice místa."
+			"txt": "Zadejte zeměpisnou šířku a délku oddělené čárkou. Například: 40°46'52.92\", -73°57'58.02\"<br>Souřadnice místa najdete v <a href=\"https://maps.google.com/\">Mapách Google</a>."
 		},
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",
@@ -2949,7 +2949,7 @@
 		{
 			"id": "options.defaultsettings.txt",
 			"format": "html",
-			"txt": "Hledat způsob, jak změnit výchozí nastavení pro projekty PTGui, například výchozí formát výstupního souboru? Tuto funkci lze změnit pomocí funkce @menubar.file.makedefault@ následujícím způsobem:<br><br>- Spusťte nový projekt příkazem @menubar.file@ | @menubar.file.newproject@<br>- Proveďte požadované změny výchozího nastavení<br>- Zvolte @menubar.file@ | @menubar.file.makedefault@<br><br>Chcete-li obnovit výchozí nastavení PTGui, zvolte @menubar.file@ | @menubar.file.resetdefault@."
+			"txt": "Hledáte způsob, jak změnit výchozí nastavení projektů PTGui, například výchozí formát výstupního souboru? Lze ho změnit funkcí „@menubar.file.makedefault@“ takto:<br><br>- Založte nový projekt příkazem @menubar.file@ | @menubar.file.newproject@<br>- Proveďte požadované změny výchozího nastavení<br>- Zvolte @menubar.file@ | @menubar.file.makedefault@<br><br>Chcete-li obnovit výchozí nastavení PTGui, zvolte @menubar.file@ | @menubar.file.resetdefault@."
 		},
 		{
 			"id": "options.defaultfolders",
@@ -4393,7 +4393,7 @@
 		},
 		{
 			"id": "warn.psb300000",
-			"txt": "Ačkoliv PTGui umí vytvořit velké soubory Photoshopu (.psb) s rozměry nad 300 000 pixelů, samotný Photoshop nemusí být schopen takto velké snímky otevřít."
+			"txt": "Ačkoliv PTGui umí vytvořit velké soubory Photoshopu (.psb) s rozměry nad 300 000 pixelů, samotný Photoshop takto velké snímky neotevře."
 		},
 		{
 			"id": "err.jpg65500",
@@ -4833,7 +4833,7 @@
 		},
 		{
 			"id": "err.straightenfailed",
-			"txt": "Nepodařilo se narovnat panorama. Ručně zarovnejte panorama v Editoru panoramatických snímků."
+			"txt": "Nepodařilo se narovnat panorama. Zarovnejte ho prosím ručně v okně @panoramaeditor@."
 		},
 		{
 			"id": "err.initopenclfailed",
@@ -4949,7 +4949,7 @@
 		},
 		{
 			"id": "warn.imageshavebeenunlinked",
-			"txt": "Projekt obsahuje propojené snímky, ale mohou být propojeny pouze snímky stejné velikosti. Některé snímky musely být odpojeny, protože výměněné snímky měly různé velikosti."
+			"txt": "Projekt obsahuje propojené snímky, ale mohou být propojeny pouze snímky stejné velikosti. Některé snímky musely být odpojeny, protože náhradní snímky měly jiné rozměry."
 		},
 		{
 			"id": "warn.somereplacementimagesnotfound",

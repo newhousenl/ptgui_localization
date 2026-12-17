@@ -4724,7 +4724,7 @@
 		},
 		{
 			"id": "err.cannotlinkdifferentsize",
-			"txt": "Essas imagens não podem ser vinculadas porque possuem dimensões diferentes. Imagens vinculadas devem ter as mesmas dimensões em pixels."
+			"txt": "Essas imagens não podem ser vinculadas porque têm dimensões diferentes. Para vincular um conjunto de imagens em bracketing, elas devem ter as mesmas dimensões em pixels e a mesma orientação (todas na vertical ou todas na horizontal)."
 		},
 		{
 			"id": "txt.openclcrashaskdisablegpuacceleration",

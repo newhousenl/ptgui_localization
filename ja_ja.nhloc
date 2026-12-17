@@ -1278,7 +1278,7 @@
 		{
 			"id": "mainwindow.projectassistant.showpanoramaeditororcreatepanorama",
 			"format": "html",
-			"txt": "<a href=0>パノラマエディタで</a>パノラマをプレビューして調整することができます。または今すぐパノラマを作成します。"
+			"txt": "<a href=0>パノラマエディター</a>でパノラマをプレビューして調整できます。または、今すぐパノラマを作成します："
 		},
 		{
 			"id": "mainwindow.projectassistant.multiplelenses",
@@ -4660,7 +4660,7 @@
 		},
 		{
 			"id": "err.copyfilefailed",
-			"txt": "ファイルのコピーに失敗しました\n出典：%0\n目的地：%1\nエラー：%2"
+			"txt": "ファイルのコピーに失敗しました\nコピー元：%0\nコピー先：%1\nエラー：%2"
 		},
 		{
 			"id": "err.tempfoldernotfound",
@@ -4668,7 +4668,7 @@
 		},
 		{
 			"id": "err.renamefilefailed",
-			"txt": "ファイルの名前を変更できませんでした\n出典：%0\n目的地：%1"
+			"txt": "ファイルの名前を変更できませんでした\n変更前：%0\n変更後：%1"
 		},
 		{
 			"id": "err.couldnotcreatefolder",

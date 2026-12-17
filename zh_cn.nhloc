@@ -2235,7 +2235,7 @@
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",
 			"format": "html",
-			"txt": "在 EXIF 数据中找不到位置。您可以在此处<a href=\"https://maps.google.com/\">找到位置</a>并输入坐标。"
+			"txt": "在 EXIF 数据中找不到位置。您可以<a href=\"https://maps.google.com/\">查找位置</a>，然后在此处输入坐标。"
 		},
 		{
 			"id": "mainwindow.metadata.viewonmap",
@@ -3298,7 +3298,7 @@
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errnoendmarker",
-			"txt": "响应代码应以：\n %0 \n\n请输入整个回复，包括此行。"
+			"txt": "响应代码应以下列内容结尾：\n%0\n\n请输入完整的响应代码，包括此行。"
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errinvalidresponse",
@@ -3693,19 +3693,19 @@
 		},
 		{
 			"id": "batchbuilderdetect.samefocallength",
-			"txt": "只有焦距相同的图像"
+			"txt": "仅限焦距相同的图像"
 		},
 		{
 			"id": "batchbuilderdetect.sameexposuretime",
-			"txt": "只有曝光时间相同的图像"
+			"txt": "仅限曝光时间相同的图像"
 		},
 		{
 			"id": "batchbuilderdetect.sameaperture",
-			"txt": "只有具有相同光圈的图像"
+			"txt": "仅限光圈相同的图像"
 		},
 		{
 			"id": "batchbuilderdetect.sameiso",
-			"txt": "仅具有相同 ISO 的图像"
+			"txt": "仅限 ISO 相同的图像"
 		},
 		{
 			"id": "batchstitcher.err.onlyoneimage",
@@ -3866,7 +3866,7 @@
 		},
 		{
 			"id": "cpassistant.misalignedcpstext",
-			"txt": "某些控制点具有较大的优化错误，这意味着优化程序无法完美地对齐控制点。这可能是由（例如）错位的控制点，移动物体上的控制点或大的视差错误引起的。"
+			"txt": "某些控制点的优化误差较大，这意味着优化器无法完美对齐这些控制点。原因可能是控制点放置错误、控制点位于移动物体上或视差误差较大等。"
 		},
 		{
 			"id": "cpassistant.toimprovegotocptable",
@@ -3908,7 +3908,7 @@
 		},
 		{
 			"id": "cpassistant.clusterstxt",
-			"txt": "在以下组中，图像通过每个组内的控制点链接，但是没有控制点链接在一个组中的图像和另一个组中的图像之间。您需要在每个组中的图像之间添加一些控制点："
+			"txt": "在以下各组中，组内的图像已通过控制点相连，但不同组的图像之间没有控制点。您需要在各组的图像之间添加一些控制点："
 		},
 		{
 			"id": "cpassistant.toofewcps",
@@ -4292,7 +4292,7 @@
 		},
 		{
 			"id": "warn.compat.txt2",
-			"txt": "因此，并非所有功能都可用，并且得到的全景可能看起来与原始不同。"
+			"txt": "因此，可能并非所有功能都可用，生成的全景图也可能与原来不同。"
 		},
 		{
 			"id": "err.incompatibleprojectfromnewerversion",
@@ -4820,7 +4820,7 @@
 		},
 		{
 			"id": "txt.foundimagesinsamefolder",
-			"txt": "PTGui 在同一个文件夹中找到 %0 个图像大约在同一时间拍摄。您是否也想将这些添加到您的项目中？"
+			"txt": "PTGui 在同一文件夹中找到 %0 张大约在同一时间拍摄的图像。是否也将这些图像添加到项目中？"
 		},
 		{
 			"id": "cubefacereconstructedpostfix",
@@ -4856,7 +4856,7 @@
 		},
 		{
 			"id": "warn.somereplacementimagesnotfound",
-			"txt": "在所选文件夹中找不到一个或多个图像。这些图像尚未修改。"
+			"txt": "在所选文件夹中找不到一张或多张图像。这些图像未作修改。"
 		},
 		{
 			"id": "warn.saveandsendtobatchstitcher.projectwillbeclosed",

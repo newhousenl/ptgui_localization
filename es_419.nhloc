@@ -2923,7 +2923,7 @@
 		},
 		{
 			"id": "options.applytemplateinitialfolder",
-			"txt": "El menú @menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@ ... se abre:"
+			"txt": "El menú @menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@… abre:"
 		},
 		{
 			"id": "options.applytemplateinitialfolder.templatesfolder",

@@ -1,16 +1,11 @@
 {
-	"$schema": "https://www.ptgui.com/schemas/nhloc_v2.schema.json",
+	"$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
 	"line_endings": "unix",
 	"contributors": [
 		"Luca Vascon"
 	],
 	"languagenamelocalized": "Italiano",
-	"startupmsg": null,
 	"strings": [
-		{
-			"id": "txt.improvetranslation",
-			"txt": "Migliorare traduzione italiana"
-		},
 		{
 			"id": "txt.translationby",
 			"txt": "Traduzione italiana: %0 (grazie!)"
@@ -3273,12 +3268,10 @@
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"machinetranslated": true,
 			"txt": "La chiave di licenza non è valida per questo prodotto."
 		},
 		{
 			"id": "licenseinfo.trialexpired",
-			"machinetranslated": true,
 			"txt": "Questa è una vecchia versione di prova di %0, che è scaduta. Una nuova versione di prova gratuita può essere scaricata da www.ptgui.com."
 		},
 		{
@@ -3711,7 +3704,6 @@
 		},
 		{
 			"id": "batchbuilderdetect.selectsourcefolder",
-			"machinetranslated": true,
 			"txt": "Selezionare cartella sorgente"
 		},
 		{
@@ -3808,12 +3800,10 @@
 		},
 		{
 			"id": "batchstitcher.err.cannotremoverunningproject",
-			"machinetranslated": true,
 			"txt": "Il progetto di cui è in corso la creazione del panorama non può essere rimosso."
 		},
 		{
 			"id": "batchstitcher.err.cannotmodifyrunningproject",
-			"machinetranslated": true,
 			"txt": "Il progetto di cui è in corso la creazione del panorama non può essere modificato."
 		},
 		{
@@ -4086,7 +4076,6 @@
 		},
 		{
 			"id": "fileformatsettings.alpha.separate",
-			"machinetranslated": true,
 			"txt": "Con alfa (canale separato)"
 		},
 		{
@@ -4311,22 +4300,18 @@
 		},
 		{
 			"id": "err.notatoningparametersfile",
-			"machinetranslated": true,
 			"txt": "Il file non è un file di parametri mappatura tonale di PTGui."
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"machinetranslated": true,
 			"txt": "Il file non è un file di impostazioni Fusione Esposizione di PTGui."
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"machinetranslated": true,
 			"txt": "Queste impostazioni di mappatura tonale non sono compatibili con questa versione di PTGui."
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"machinetranslated": true,
 			"txt": "Questa curva di risposta della fotocamera è stata generata con una versione precedente di PTGui Pro. Il formato delle curve della fotocamera è cambiato e le curve vecchie non sono compatibili con la versione attuale. Generare una nuova curva di risposta della fotocamera."
 		},
 		{
@@ -4443,37 +4428,30 @@
 		},
 		{
 			"id": "txt.cameraresponsecurves",
-			"machinetranslated": true,
 			"txt": "Curve risposta fotocamera"
 		},
 		{
 			"id": "txt.vignettingcurves",
-			"machinetranslated": true,
 			"txt": "Curve vignettatura"
 		},
 		{
 			"id": "txt.tonemappingsettings",
-			"machinetranslated": true,
 			"txt": "Impostazioni mappatura tonale"
 		},
 		{
 			"id": "txt.ptguibatchlists",
-			"machinetranslated": true,
 			"txt": "Elenchi batch di PTGui"
 		},
 		{
 			"id": "txt.ptguimaskimages",
-			"machinetranslated": true,
 			"txt": "Immagini maschera PTGui"
 		},
 		{
 			"id": "txt.htmltemplate",
-			"machinetranslated": true,
 			"txt": "Modello HTML"
 		},
 		{
 			"id": "txt.papywizarddatafiles",
-			"machinetranslated": true,
 			"txt": "File dati Papywizard"
 		},
 		{
@@ -4642,27 +4620,22 @@
 		},
 		{
 			"id": "err.applicationnotfound",
-			"machinetranslated": true,
 			"txt": "Applicazione non trovata: %0"
 		},
 		{
 			"id": "err.openfilefilenotfound",
-			"machinetranslated": true,
 			"txt": "Impossibile aprire '%0':\n\nFile non trovato: %1"
 		},
 		{
 			"id": "err.launchapplicationfilenotfound",
-			"machinetranslated": true,
 			"txt": "Impossibile avviare l'applicazione '%0':\n\nFile non trovato: %1"
 		},
 		{
 			"id": "err.openindefaultapplicationfailed",
-			"machinetranslated": true,
 			"txt": "Impossibile aprire %0 nell'applicazione predefinita"
 		},
 		{
 			"id": "err.noapplicationforfiletype",
-			"machinetranslated": true,
 			"txt": "Nessuna applicazione è associata ai file .%0."
 		},
 		{
@@ -4803,12 +4776,10 @@
 		},
 		{
 			"id": "txt.commandlinepassedtorunninginstance",
-			"machinetranslated": true,
 			"txt": "PTGui è già in esecuzione. La riga di comando è stata passata all'istanza in esecuzione."
 		},
 		{
 			"id": "err.applicationdamaged",
-			"machinetranslated": true,
 			"txt": "L'applicazione sembra danneggiata. Scaricarla di nuovo."
 		},
 		{
@@ -4857,7 +4828,6 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"machinetranslated": true,
 			"txt": "Sono necessarie almeno 3 immagini per raddrizzare il panorama. Per livellare un panorama di 1 o 2 immagini, inserire alcuni punti di controllo di tipo '@cptable.verticalline@' e usare la funzione @panoeditor.menubar.edit.level@."
 		},
 		{
@@ -5062,7 +5032,6 @@
 		},
 		{
 			"id": "papywizardimport.undo",
-			"machinetranslated": true,
 			"txt": "Importazione Papywizard"
 		},
 		{
@@ -5091,7 +5060,6 @@
 		},
 		{
 			"id": "err.panoramafovtoowide",
-			"machinetranslated": true,
 			"txt": "L'angolo di campo del panorama è troppo ampio per la sua proiezione."
 		},
 		{
@@ -5112,7 +5080,6 @@
 		},
 		{
 			"id": "fileformatsettings.unassociatedalpha",
-			"machinetranslated": true,
 			"txt": "Con alfa (come trasparenza)"
 		},
 		{
@@ -6611,7 +6578,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"machinetranslated": true,
 			"txt": "immagini in bracketing"
 		},
 		{
@@ -6812,7 +6778,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
-			"machinetranslated": true,
 			"helptext": "Il numero di immagini in ogni serie di esposizioni in bracketing. PTGui collega ogni gruppo di questo numero di immagini consecutive del progetto."
 		},
 		{
@@ -8261,7 +8226,6 @@
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",
-			"machinetranslated": true,
 			"helptext": "Selezionare il file modello da usare per generare i file di progetto."
 		},
 		{
@@ -8578,7 +8542,6 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
 			"helptext": "Il tempo massimo tra due scatti consecutivi. PTGui suggerisce le immagini scattate in un'unica serie con l'immagine aggiunta, senza una pausa più lunga tra due scatti consecutivi."
 		},
 		{
@@ -9028,17 +8991,14 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"helptext": "Direzione orizzontale della vista nel @detailviewer@, in gradi (da -180° a 180°). Sposta 0° e inclinazione 0° corrispondono al centro del panorama."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"helptext": "Direzione verticale della vista nel @detailviewer@, in gradi: 0° è l'orizzonte, 90° lo zenit e -90° il nadir."
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"helptext": "Angolo di campo diagonale del @detailviewer@, in gradi. Un angolo di campo più piccolo ingrandisce la vista."
 		},
 		{
@@ -9073,7 +9033,6 @@
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"machinetranslated": true,
 			"label": "Impostazioni",
 			"helptext": "Impostazioni aggiuntive per il formato file selezionato"
 		},

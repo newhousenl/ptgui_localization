@@ -1,16 +1,11 @@
 {
-	"$schema": "https://www.ptgui.com/schemas/ptghelp_v1.schema.json",
+	"$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
 	"line_endings": "unix",
-	"startupmsg": null,
 	"languagenamelocalized": "日本語",
 	"contributors": [
 		"Panoramania Inc."
 	],
 	"strings": [
-		{
-			"id": "txt.improvetranslation",
-			"txt": "日本語翻訳を改善する"
-		},
 		{
 			"id": "txt.translationby",
 			"txt": "日本語翻訳：%0（ありがとう！）"
@@ -1817,7 +1812,6 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
-			"machinetranslated": true,
 			"txt": "隣接しない画像間のコントロール ポイントを削除する"
 		},
 		{
@@ -3259,12 +3253,10 @@
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"machinetranslated": true,
 			"txt": "このライセンスキーはこの製品では有効ではありません。"
 		},
 		{
 			"id": "licenseinfo.trialexpired",
-			"machinetranslated": true,
 			"txt": "これは%0の古い体験版で、有効期限が切れています。新しい無料体験版はwww.ptgui.comからダウンロードできます。"
 		},
 		{
@@ -3692,7 +3684,6 @@
 		},
 		{
 			"id": "batchbuilderdetect.selectsourcefolder",
-			"machinetranslated": true,
 			"txt": "ソースフォルダを選択"
 		},
 		{
@@ -3995,13 +3986,11 @@
 		},
 		{
 			"id": "cpassistant.multiplepairstoofewcontrolpointstxt",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "次の画像ペアはオーバーラップしていますが、コントロールポイントが4つ未満です。<br>%0<br>"
 		},
 		{
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "画像%0はオーバーラップしていますが、コントロールポイントが4つ未満です。"
 		},
@@ -4051,7 +4040,6 @@
 		},
 		{
 			"id": "fileformatsettings.alpha.separate",
-			"machinetranslated": true,
 			"txt": "アルファ付き（独立チャンネル）"
 		},
 		{
@@ -4276,22 +4264,18 @@
 		},
 		{
 			"id": "err.notatoningparametersfile",
-			"machinetranslated": true,
 			"txt": "これはPTGuiの調色パラメータファイルではありません。"
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"machinetranslated": true,
 			"txt": "これはPTGuiのExposure Fusion設定ファイルではありません。"
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"machinetranslated": true,
 			"txt": "このトーンマッピング設定は、このバージョンのPTGuiと互換性がありません。"
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"machinetranslated": true,
 			"txt": "このカメラレスポンスカーブは、以前のバージョンのPTGui Proで作成されました。カメラカーブの形式が変更されたため、古いカーブは現在のバージョンと互換性がありません。新しいカメラレスポンスカーブを作成してください。"
 		},
 		{
@@ -4408,37 +4392,30 @@
 		},
 		{
 			"id": "txt.cameraresponsecurves",
-			"machinetranslated": true,
 			"txt": "カメラレスポンスカーブ"
 		},
 		{
 			"id": "txt.vignettingcurves",
-			"machinetranslated": true,
 			"txt": "ビネットカーブ"
 		},
 		{
 			"id": "txt.tonemappingsettings",
-			"machinetranslated": true,
 			"txt": "トーンマッピング設定"
 		},
 		{
 			"id": "txt.ptguibatchlists",
-			"machinetranslated": true,
 			"txt": "PTGuiバッチリスト"
 		},
 		{
 			"id": "txt.ptguimaskimages",
-			"machinetranslated": true,
 			"txt": "PTGuiマスク画像"
 		},
 		{
 			"id": "txt.htmltemplate",
-			"machinetranslated": true,
 			"txt": "HTMLテンプレート"
 		},
 		{
 			"id": "txt.papywizarddatafiles",
-			"machinetranslated": true,
 			"txt": "Papywizardデータファイル"
 		},
 		{
@@ -4607,27 +4584,22 @@
 		},
 		{
 			"id": "err.applicationnotfound",
-			"machinetranslated": true,
 			"txt": "アプリケーションが見つかりません：%0"
 		},
 		{
 			"id": "err.openfilefilenotfound",
-			"machinetranslated": true,
 			"txt": "'%0'を開けませんでした：\n\nファイルが見つかりません：%1"
 		},
 		{
 			"id": "err.launchapplicationfilenotfound",
-			"machinetranslated": true,
 			"txt": "アプリケーション'%0'を起動できませんでした：\n\nファイルが見つかりません：%1"
 		},
 		{
 			"id": "err.openindefaultapplicationfailed",
-			"machinetranslated": true,
 			"txt": "%0を既定のアプリケーションで開けませんでした"
 		},
 		{
 			"id": "err.noapplicationforfiletype",
-			"machinetranslated": true,
 			"txt": ".%0ファイルに関連付けられたアプリケーションがありません。"
 		},
 		{
@@ -4768,12 +4740,10 @@
 		},
 		{
 			"id": "txt.commandlinepassedtorunninginstance",
-			"machinetranslated": true,
 			"txt": "PTGuiはすでに実行中です。コマンドラインは実行中のインスタンスに渡されました。"
 		},
 		{
 			"id": "err.applicationdamaged",
-			"machinetranslated": true,
 			"txt": "アプリケーションが破損しているようです。もう一度ダウンロードしてください。"
 		},
 		{
@@ -4822,7 +4792,6 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"machinetranslated": true,
 			"txt": "パノラマをまっすぐにするには、少なくとも3つの画像が必要です。 1枚または2枚の画像のパノラマを水平にするには、いくつかの「@cptable.verticalline@」コントロールポイントを配置し、@panoeditor.menubar.edit.level@機能を使用します。"
 		},
 		{
@@ -4831,7 +4800,6 @@
 		},
 		{
 			"id": "err.initopenclfailed",
-			"machinetranslated": true,
 			"txt": "OpenCLの初期化に失敗しました。詳細については、www.ptgui.com/kb/100 を参照してください。\nエラー： "
 		},
 		{
@@ -4976,7 +4944,6 @@
 		},
 		{
 			"id": "err.nobracketedfound",
-			"machinetranslated": true,
 			"txt": "HDR 露出セットが見つかりません。\n\nこの機能を使用するには、プロジェクト内の画像に露出ブラケット シーケンスが繰り返し含まれている必要があります。ブラケット画像を任意のセットサイズでリンクするには、@menubar.images@ | @menubar.images.linkbracketed@を使用してください。"
 		},
 		{
@@ -5029,7 +4996,6 @@
 		},
 		{
 			"id": "papywizardimport.undo",
-			"machinetranslated": true,
 			"txt": "Papywizardのインポート"
 		},
 		{
@@ -5058,7 +5024,6 @@
 		},
 		{
 			"id": "err.panoramafovtoowide",
-			"machinetranslated": true,
 			"txt": "パノラマの視野角が、その投影法に対して広すぎます。"
 		},
 		{
@@ -5079,7 +5044,6 @@
 		},
 		{
 			"id": "fileformatsettings.unassociatedalpha",
-			"machinetranslated": true,
 			"txt": "アルファ付き（透明度として）"
 		},
 		{
@@ -5695,1266 +5659,1016 @@
 		},
 		{
 			"id": "batchstitcher.menubar.appendbatchlist",
-			"machinetranslated": true,
 			"txt": "バッチリストを追加する"
 		},
 		{
 			"id": "options.gpuacceleration.crashwhileloadingopencldll",
-			"machinetranslated": true,
 			"txt": "OpenCLを有効にできませんでした：OpenCLドライバがクラッシュしました。 GPUドライバを更新する必要があるかもしれません。"
 		},
 		{
 			"id": "options.gpuacceleration.dontaskdisableopenclifcrashed",
-			"machinetranslated": true,
 			"txt": "起動時にGPUアクセラレーションを無効にする必要があるかどうか尋ねないでください"
 		},
 		{
 			"id": "batchbuilder.helptext.appendbatchlist",
 			"format": "html",
-			"machinetranslated": true,
 			"txt": "2つのバッチリストをマージするには、@menubar.file@ | @batchstitcher.menubar.appendbatchlist@を使用します。選択したバッチリストのプロジェクトは、現在アクティブなバッチリストに追加されます。"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist.replace",
-			"machinetranslated": true,
 			"txt": "置換"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist.append",
-			"machinetranslated": true,
 			"txt": "追加する"
 		},
 		{
 			"id": "batchstitcher.err.cannotremoverunningproject",
-			"machinetranslated": true,
 			"txt": "現在スティッチ中のプロジェクトは削除できません。"
 		},
 		{
 			"id": "batchstitcher.err.cannotmodifyrunningproject",
-			"machinetranslated": true,
 			"txt": "現在スティッチ中のプロジェクトは変更できません。"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
-			"machinetranslated": true,
 			"txt": "現在のバッチリストはまだ完全に処理されていません。現在のバッチリストを閉じて、このバッチリストに置き換えますか？または、このバッチリストのプロジェクトを現在のバッチリストに追加する必要がありますか？"
 		},
 		{
 			"id": "txt.unknown",
-			"machinetranslated": true,
 			"txt": "道の"
 		},
 		{
 			"id": "txt.genericrectilinearlens",
-			"machinetranslated": true,
 			"txt": "一般的な直角レンズ"
 		},
 		{
 			"id": "txt.genericfisheyelens",
-			"machinetranslated": true,
 			"txt": "一般的な魚眼レンズ"
 		},
 		{
 			"id": "txt.reactivationwarning",
-			"machinetranslated": true,
 			"txt": "@txt.mustbereactivated@詳細については、@menubar.help@ | @menubar.help.licenseinfo@を参照してください。"
 		},
 		{
 			"id": "txt.licenseinfo.reactivationwarning",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "@txt.mustbereactivated@ <a href=0>アクティベーションを今すぐ更新...</a>"
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"machinetranslated": true,
 			"txt": "PTGuiは%0の前にこのコンピュータで再度アクティブにする必要があります。"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",
-			"machinetranslated": true,
 			"txt": "パノラマの向きを元のままにする"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useorientationsensor",
-			"machinetranslated": true,
 			"txt": "カメラの方位センサーからのメタデータを使用して画像を自動的に配置"
 		},
 		{
 			"id": "batchbuilder.deleteprojectswhendone",
-			"machinetranslated": true,
 			"txt": "バッチ処理後にプロジェクトファイルを削除する"
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"machinetranslated": true,
 			"txt": "生成されたバッチリストをバッチスティッチャーに送信する"
 		},
 		{
 			"id": "options.rawfilesupport",
-			"machinetranslated": true,
 			"txt": "カメラRAWファイルのサポート"
 		},
 		{
 			"id": "options.rawdecoder",
-			"machinetranslated": true,
 			"txt": "以下を使用してRAWファイルをデコードします。"
 		},
 		{
 			"id": "options.rawdecoder.libraw",
-			"machinetranslated": true,
 			"txt": "LibRaw（推奨）"
 		},
 		{
 			"id": "options.rawdecoder.dcraw",
-			"machinetranslated": true,
 			"txt": "DCRaw"
 		},
 		{
 			"id": "menubar.file.mergeproject",
-			"machinetranslated": true,
 			"txt": "別のプロジェクトを追加"
 		},
 		{
 			"id": "menubar.tools.openfolder.configfolder",
-			"machinetranslated": true,
 			"txt": "PTGui設定フォルダ"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.noisefloor",
-			"machinetranslated": true,
 			"txt": "ノイズフロア"
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
-			"machinetranslated": true,
 			"txt": "水平にミラー"
 		},
 		{
 			"id": "lensdatabase.mirrored",
-			"machinetranslated": true,
 			"txt": "水平にミラー"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blending",
-			"machinetranslated": true,
 			"txt": "ブレンド："
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfinding",
-			"machinetranslated": true,
 			"txt": "最適な縫い目を見つける"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blending",
-			"machinetranslated": true,
 			"txt": "縫い目を越えてブレンド"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode",
-			"machinetranslated": true,
 			"txt": "赤いマスク："
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent",
-			"machinetranslated": true,
 			"txt": "透明にする"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement",
-			"machinetranslated": true,
 			"txt": "縫い目を調整するためにのみ使用"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.fillholes",
-			"machinetranslated": true,
 			"txt": "穴を埋める"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.panoramasettings_nonpro",
-			"machinetranslated": true,
 			"txt": "パノラマと出力設定"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useexif_nonpro",
-			"machinetranslated": true,
 			"txt": "画像を追加するときにEXIFデータを使用してレンズ設定を自動的に初期化します"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings",
-			"machinetranslated": true,
 			"txt": "ブレンド"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.exposurecompensation",
-			"machinetranslated": true,
 			"txt": "露出補正"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
-			"machinetranslated": true,
 			"txt": "出力用の色空間："
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
-			"machinetranslated": true,
 			"txt": "可能であればソース画像の色空間を使用する"
 		},
 		{
 			"id": "txt.iccprofiles",
-			"machinetranslated": true,
 			"txt": "ICCカラープロファイル"
 		},
 		{
 			"id": "txt.openiccprofile",
-			"machinetranslated": true,
 			"txt": "ICCカラープロファイルを読み込む"
 		},
 		{
 			"id": "err.iccprofilenotrgb",
-			"machinetranslated": true,
 			"txt": "RGBカラープロファイルではありません。 RGBカラープロファイルが必要です。たとえば、CMYKプロファイルはサポートされていません。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
-			"machinetranslated": true,
 			"txt": "HDRワークフロー："
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.mergethenblend",
-			"machinetranslated": true,
 			"txt": "ブラケット画像をHDRにマージしてからブレンド"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.blendthenmerge",
-			"machinetranslated": true,
 			"txt": "最初にブレンドプレーンを作成してから、HDRにマージします"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod_short",
-			"machinetranslated": true,
 			"txt": "使用してマージ："
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"machinetranslated": true,
 			"txt": "単一露出の露出フュージョンを有効にする"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"machinetranslated": true,
 			"txt": "Exposure Fusionを適用する"
 		},
 		{
 			"id": "mainwindow.imageparameters.cameracurve",
-			"machinetranslated": true,
 			"txt": "カメラカーブ"
 		},
 		{
 			"id": "txt.globalcameracurve",
-			"machinetranslated": true,
 			"txt": "グローバルカメラカーブ"
 		},
 		{
 			"id": "txt.cameracurve_n",
-			"machinetranslated": true,
 			"txt": "カメラ曲線＃%0"
 		},
 		{
 			"id": "txt.cameracurve.linear",
-			"machinetranslated": true,
 			"txt": "線形"
 		},
 		{
 			"id": "err.deletecameracurve_inuse",
-			"machinetranslated": true,
 			"txt": "このカメラカーブは1つ以上の画像で使用されているため削除できません。各画像のカメラカーブは、@mainwindow.tabs.imageparameters@タブで選択できます。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess",
-			"machinetranslated": true,
 			"txt": "後処理"
 		},
 		{
 			"id": "txt.toningparameters",
-			"machinetranslated": true,
 			"txt": "調色パラメータ"
 		},
 		{
 			"id": "txt.toningcurve",
-			"machinetranslated": true,
 			"txt": "調色曲線"
 		},
 		{
 			"id": "txt.toningcurve.shape",
-			"machinetranslated": true,
 			"txt": "形状："
 		},
 		{
 			"id": "txt.toningcurve.shift",
-			"machinetranslated": true,
 			"txt": "シフト："
 		},
 		{
 			"id": "txt.savetoningparameters",
-			"machinetranslated": true,
 			"txt": "@txt.toningparameters@を保存"
 		},
 		{
 			"id": "txt.loadtoningparameters",
-			"machinetranslated": true,
 			"txt": "@txt.toningparameters@をロード"
 		},
 		{
 			"id": "txt.saturation",
-			"machinetranslated": true,
 			"txt": "飽和"
 		},
 		{
 			"id": "txt.saturation.shadows",
-			"machinetranslated": true,
 			"txt": "影："
 		},
 		{
 			"id": "txt.saturation.highlights",
-			"machinetranslated": true,
 			"txt": "ハイライト："
 		},
 		{
 			"id": "mainwindow.imageparameters.whitebalance",
-			"machinetranslated": true,
 			"txt": "ホワイトバランス"
 		},
 		{
 			"id": "txt.asshot",
-			"machinetranslated": true,
 			"txt": "オリジナルとして"
 		},
 		{
 			"id": "options.keepmultiplesidebarpanelsopen",
-			"machinetranslated": true,
 			"txt": "@panoramaeditor@のサイドバーで複数のパネルを開いたままにする"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
-			"machinetranslated": true,
 			"txt": "精度："
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.halffloat",
-			"machinetranslated": true,
 			"txt": "Half float"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.float",
-			"machinetranslated": true,
 			"txt": "Float"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"machinetranslated": true,
 			"txt": "しかし、アライメントが成功した場合のみ"
 		},
 		{
 			"id": "txt.startupwithshift",
-			"machinetranslated": true,
 			"txt": "Shiftキーを押しています。このセッションのGPUアクセラレーションを無効にしますか？\n\n通常どおり続行するには、[いいえ]を押します。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
-			"machinetranslated": true,
 			"txt": "精度："
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
-			"machinetranslated": true,
 			"txt": "明るさを最適化："
 		},
 		{
 			"id": "photometricsettings.optimizeexposure.info.enabled",
-			"machinetranslated": true,
 			"txt": "画像の露出時間は不明です。\n明るさが最適化されます。"
 		},
 		{
 			"id": "photometricsettings.optimizeexposure.info.disabled",
-			"machinetranslated": true,
 			"txt": "画像の露出時間がわかっています。\n明るさは最適化されません。"
 		},
 		{
 			"id": "txt.exposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "Exposure Fusionパラメータ"
 		},
 		{
 			"id": "txt.saveexposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "@txt.exposurefusionparameters@を保存"
 		},
 		{
 			"id": "txt.loadexposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "@txt.exposurefusionparameters@をロード"
 		},
 		{
 			"id": "mainwindow.imageparameters.linked",
-			"machinetranslated": true,
 			"txt": "リンク"
 		},
 		{
 			"id": "mainwindow.imageparamstab.linkedhelptxt",
-			"machinetranslated": true,
 			"txt": "ブラケット画像のグループ内の画像の位置が独立しているか、リンクされているかを制御します。ブラケットセット内の画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つようにするには、このボックスをチェックします。これは、ブラケット画像のシーケンスが三脚から撮影され、画像が完全に位置合わせされている場合に使用できます。このチェックボックスをオフにすると、グループ内の各画像の位置を変えることができます。後者の場合、コントロールポイントはグループ内の画像の間に提供する必要があり、オプティマイザーはそれらを個別に位置合わせします。リンクされた位置を持つ画像も同じマスクを共有します。 @mainwindow.imageparameters.linked@チェックボックスは、プロジェクトにリンクされた画像のグループが含まれている場合にのみ表示されます。"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
-			"machinetranslated": true,
 			"txt": "「@alignimages@」をクリックしてブラケット画像が検出された場合："
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ask",
-			"machinetranslated": true,
 			"txt": "どうしたらいいか聞いて"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking",
-			"machinetranslated": true,
 			"txt": "質問せずに上記を適用します"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ignore",
-			"machinetranslated": true,
 			"txt": "無視する"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.subheading_v2",
-			"machinetranslated": true,
 			"txt": "ブラケット露出のデフォルトの処理："
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
-			"machinetranslated": true,
 			"txt": "ブレンダー："
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.zerooverlap",
-			"machinetranslated": true,
 			"txt": "重なりゼロ"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.multiband",
-			"machinetranslated": true,
 			"txt": "マルチバンド"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.none",
-			"machinetranslated": true,
 			"txt": "ブレンドしないでください"
 		},
 		{
 			"id": "activationdialog.heading_v2",
-			"machinetranslated": true,
 			"txt": "%0は、このコンピューターでアクティブ化する必要があります。ライセンスキーを入力してください："
 		},
 		{
 			"id": "activationdialog.txt2_mac_v2",
-			"machinetranslated": true,
 			"txt": "電子メールアプリケーションでキーを選択し、Cmd + Cを押してコピーします。次に、上のテキストフィールドをクリックし、Cmd + Vを押してコードを貼り付けます。"
 		},
 		{
 			"id": "activationdialog.txt2_nonmac_v2",
-			"machinetranslated": true,
 			"txt": "電子メールアプリケーションでキーを選択し、Ctrl + Cを押してコピーします。次に、上のテキストフィールドをクリックし、Ctrl + Vを押してコードを貼り付けます。"
 		},
 		{
 			"id": "activationdialog.txt3_v2",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "ライセンスキーを紛失した場合は、<a href=0>ここをクリックしてキーを取得してください。</a>"
 		},
 		{
 			"id": "licenseinfo.offlineactivation1_v2",
-			"machinetranslated": true,
 			"txt": "別のコンピューターで、%0に移動します\n\nそこで、次のコードとライセンスキーを入力します。\n\n"
 		},
 		{
 			"id": "licenseinfo.expiretxt_v2",
-			"machinetranslated": true,
 			"txt": "サブスクリプションは%0に期限切れになります。"
 		},
 		{
 			"id": "mainwindow.imageparamstab.helptext2",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "<b>@mainwindow.imageparameters.blendpriority@：</b> （PTGui Proのみ）：@panoramaeditor.sidebar.blendsettings.seamfinding@（@panoramaeditor@の@mainwindow.createpanoramatab.blending@パネル内）が無効になっている場合、継ぎ目は通常、2つの画像間のオーバーラップの中央に配置されます。これは、ソースイメージの@mainwindow.imageparameters.blendpriority@を増減することで調整できます。これは相対値です。2つの画像のブレンド優先度が150と100の場合、最初の画像の大部分が使用されます。 @panoramaeditor.sidebar.blendsettings.seamfinding@が有効になっている場合、この値は無視されます。<br><br><b>@mainwindow.imageparameters.cameracurve@：</b>プロジェクトに複数のカメラ応答曲線が含まれる場合があります。このフィールドは、各ソース画像に使用されるカメラ応答曲線を構成します。カメラの応答曲線は、@mainwindow.tabs.exposurehdr@タブで構成されます。プロジェクトにカメラ応答曲線が1つしかない場合は、「@txt.globalcameracurve@」という名前になります。 <b>@txt.cameracurve.linear@</b>が選択されている場合、画像には線形データが含まれていると見<b>なされ</b>、曲線は適用されません。詳細については、@mainwindow.tabs.exposurehdr@タブのツールチップを参照してください。<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@：</b> （PTGui Proのみ）：ブラケットされたソース画像からHDRパノラマをステッチする場合、このチェックボックスは、ブラケットされた画像が同じ@yaw@、@pitch@、@roll@、および@viewpoint@パラメーターを持つかどうかを構成します。ブラケット画像が三脚から撮影されたものではなく、独立した@yaw@、@pitch@、@roll@、および@viewpoint@パラメータが必要な場合は、このチェックボックスをオフにします。ブラケット画像を位置合わせするためのコントロールポイントを提供する必要があります。"
 		},
 		{
 			"id": "proxysettings.button",
-			"machinetranslated": true,
 			"txt": "プロキシサーバー..."
 		},
 		{
 			"id": "proxysettings.caption",
-			"machinetranslated": true,
 			"txt": "プロキシサーバー"
 		},
 		{
 			"id": "proxysettings.header",
-			"machinetranslated": true,
 			"txt": "このコンピューターがプロキシサーバーを介してインターネットに接続されている場合は、ここに詳細を入力します。"
 		},
 		{
 			"id": "proxysettings.proxyserverurl",
-			"machinetranslated": true,
 			"txt": "プロキシサーバーのURL："
 		},
 		{
 			"id": "proxysettings.proxyserverusername",
-			"machinetranslated": true,
 			"txt": "プロキシユーザー名："
 		},
 		{
 			"id": "proxysettings.proxyserverpassword",
-			"machinetranslated": true,
 			"txt": "プロキシパスワード："
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
-			"machinetranslated": true,
 			"txt": "マスキングは縫い目を押します"
 		},
 		{
 			"id": "options.monitorcolorprofile",
-			"machinetranslated": true,
 			"txt": "コンピューター画面のカラープロファイル："
 		},
 		{
 			"id": "options.monitorcolorprofile.windowsdefault",
-			"machinetranslated": true,
 			"txt": "Windowsの色設定を使用する"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
-			"machinetranslated": true,
 			"txt": "カメラの応答曲線をコピーします。"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.yes",
-			"machinetranslated": true,
 			"txt": "はい"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.no",
-			"machinetranslated": true,
 			"txt": "いいえ"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.nonraw",
-			"machinetranslated": true,
 			"txt": "はい、RAW画像を除きます"
 		},
 		{
 			"id": "txt.failedtocontactactivationserver",
-			"machinetranslated": true,
 			"txt": "ライセンスサーバーへの接続に失敗しました。"
 		},
 		{
 			"id": "txt.failedtocontactactivationserver2",
-			"machinetranslated": true,
 			"txt": "@txt.failedtocontactactivationserver@作業内容を保存して、PTGuiを再起動してください。"
 		},
 		{
 			"id": "licenseinfo.floating.singlecomputer",
-			"machinetranslated": true,
 			"txt": "フローティングライセンスを使用しています。 PTGuiは、一度に1台のコンピューターで実行できます。"
 		},
 		{
 			"id": "licenseinfo.floating.multipleecomputers",
-			"machinetranslated": true,
 			"txt": "フローティングライセンスを使用しています。 PTGuiは、%0台のコンピューターで同時に実行できます。"
 		},
 		{
 			"id": "txt.libraw.unsupportedcamera",
-			"machinetranslated": true,
 			"txt": "このカメラ (%0) からの RAW ファイルは、現在 PTGui の raw コンバーターではサポートされていません。これらの画像を使用するには、Adobe Photoshop や Adobe Lightroom などの RAW コンバーターで 16 ビット TIFF ファイルに変換します。変換された TIFF ファイルは、PTGui にロードできます。"
 		},
 		{
 			"id": "err.activationfromjsonfailed",
-			"machinetranslated": true,
 			"txt": "licensekey.json からのアクティベーションに失敗しました:\n\n%0"
 		},
 		{
 			"id": "err.allkeysfailed",
-			"machinetranslated": true,
 			"txt": "アクティベーションに成功したライセンス キーはありませんでした。最後のライセンス キーを使用しようとすると、次のエラーが発生しました。\n\n%0"
 		},
 		{
 			"id": "err.errorforlicensekeynumber",
-			"machinetranslated": true,
 			"txt": "ライセンス キー #%0 のエラー:\n\n%1"
 		},
 		{
 			"id": "err.mustactivateingui",
-			"machinetranslated": true,
 			"txt": "PTGui を有効にする必要があります。これは、PTGui を GUI アプリケーションとして実行するか、licensekey.json ファイルを提供することで実行できます。詳細については、https://www.ptgui.com/support.html を参照してください。"
 		},
 		{
 			"id": "err.cannotwritetofolder",
-			"machinetranslated": true,
 			"txt": "フォルダに書き込めませんでした: %0"
 		},
 		{
 			"id": "txt.contactinglicenseserver",
-			"machinetranslated": true,
 			"txt": "アクティベーション サーバーに接続しています..."
 		},
 		{
 			"id": "txt.done",
-			"machinetranslated": true,
 			"txt": "終わり。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
-			"machinetranslated": true,
 			"txt": "アルゴリズム："
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm.default",
-			"machinetranslated": true,
 			"txt": "デフォルト"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12",
-			"machinetranslated": true,
 			"txt": "PTGui 12"
 		},
 		{
 			"id": "err.lcms.couldntlinkprofiles",
-			"machinetranslated": true,
 			"txt": "選択した出力カラー プロファイルは使用できません。おそらく、ソースのみのプロファイルであることが考えられます。\n\n[@mainwindow.createpanoramatab.createpanorama@] タブに移動し、別の出力カラー スペースを選択してください。画質に影響を与えないように、広色域プロファイル (ProPhoto RGB など) を選択することをお勧めします。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"txt": "@panoramaeditor.sidebar.projectionpanel.fov@"
 		},
 		{
 			"id": "detailviewer.sidebar.view.diagonal",
-			"machinetranslated": true,
 			"txt": "（対角線）"
 		},
 		{
 			"id": "detailviewer.sidebar.view",
-			"machinetranslated": true,
 			"txt": "ビュー"
 		},
 		{
 			"id": "detailviewer.sidebar.patch",
-			"machinetranslated": true,
 			"txt": "パッチ"
 		},
 		{
 			"id": "detailviewer.sidebar.extract",
-			"machinetranslated": true,
 			"txt": "スナップショット"
 		},
 		{
 			"id": "detailviewer.sidebar.extractsave",
-			"machinetranslated": true,
 			"txt": "画像を保存"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
-			"machinetranslated": true,
 			"txt": "パッチの作成"
 		},
 		{
 			"id": "patchwindow",
-			"machinetranslated": true,
 			"txt": "パッチエディター"
 		},
 		{
 			"id": "patchwindow.openimage",
-			"machinetranslated": true,
 			"txt": "画像を開く"
 		},
 		{
 			"id": "patchwindow.saveimage",
-			"machinetranslated": true,
 			"txt": "画像を保存"
 		},
 		{
 			"id": "patchwindow.autosave",
-			"machinetranslated": true,
 			"txt": "自動的に保存"
 		},
 		{
 			"id": "patchwindow.saveimageas",
-			"machinetranslated": true,
 			"txt": "画像を保存します"
 		},
 		{
 			"id": "patchwindow.saving",
-			"machinetranslated": true,
 			"txt": "保存中..."
 		},
 		{
 			"id": "patchwindow.asksave",
-			"machinetranslated": true,
 			"txt": "画像は変更されました。保存しますか?"
 		},
 		{
 			"id": "patchwindow.err.saveunsupportedfiletype",
-			"machinetranslated": true,
 			"txt": "サポートされていないファイル タイプ: .%0。"
 		},
 		{
 			"id": "patchwindow.err.multiplefilesdropped",
-			"machinetranslated": true,
 			"txt": "複数のファイルがドロップされました。一度に開くことができるファイルは 1 つだけです。"
 		},
 		{
 			"id": "patchwindow.deletepoint",
-			"machinetranslated": true,
 			"txt": "この点を削除"
 		},
 		{
 			"id": "patchwindow.deletepatch",
-			"machinetranslated": true,
 			"txt": "このパッチを削除します"
 		},
 		{
 			"id": "patchwindow.addpoint",
-			"machinetranslated": true,
 			"txt": "ポイントを追加する"
 		},
 		{
 			"id": "detailviewer.sidebar.onlyavailableinperspectivemode",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "この機能は<a href=0>パースペクティブ モード</a>でのみ使用できます。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
-			"machinetranslated": true,
 			"txt": "サイズ："
 		},
 		{
 			"id": "detailviewer.sidebar.patch.resolution",
-			"machinetranslated": true,
 			"txt": "解決："
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format",
-			"machinetranslated": true,
 			"txt": "フォーマット："
 		},
 		{
 			"id": "detailviewer.sidebar.patch.saveas.auto",
-			"machinetranslated": true,
 			"txt": "プロジェクトフォルダーに保存"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.saveas.custom",
-			"machinetranslated": true,
 			"txt": "場所を選択してください..."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.notavailableinblendplanemode",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "この機能は、ブレンド プレーンが使用されている場合には使用できません。<a href=0>ブレンドプレーンを無効にします。</a>"
 		},
 		{
 			"id": "patchwindow.mode.patch",
-			"machinetranslated": true,
 			"txt": "パッチ"
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"machinetranslated": true,
 			"txt": "カット"
 		},
 		{
 			"id": "fileformatsettings.alpha.withalpha",
-			"machinetranslated": true,
 			"txt": "アルファあり"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.compressiontxt",
-			"machinetranslated": true,
 			"txt": "%0x 圧縮"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.lossless",
-			"machinetranslated": true,
 			"txt": "無損失の"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.compressionlabel",
-			"machinetranslated": true,
 			"txt": "圧縮："
 		},
 		{
 			"id": "menubar.controlpoints.deletenonadjacent",
-			"machinetranslated": true,
 			"txt": "隣接しない画像間のコントロール ポイントを削除する"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.didnothing",
-			"machinetranslated": true,
 			"txt": "コントロール ポイントは削除されていません。\n\n制御点は、別の画像が 2 つの画像中心間の直線上にある場合にのみ削除されます。中央の画像には、各隣接画像に対して少なくとも 4 つのコントロール ポイントが必要です。"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingonecontrolpoint",
-			"machinetranslated": true,
 			"txt": "1 つのコントロール ポイント (合計コントロール ポイント %0 のうち) が削除されます。プロジェクトを続行して再最適化しますか?"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingsomecontrolpoint",
-			"machinetranslated": true,
 			"txt": "%0 コントロール ポイント (合計 %1 コントロール ポイントのうち) が削除されます。プロジェクトを続行して再最適化しますか?"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.enableblendplanes",
-			"machinetranslated": true,
 			"txt": "@mainwindow.createpanoramatab.output.blendplanes@を有効にする"
 		},
 		{
 			"id": "txt.disabledfordngoutput",
-			"machinetranslated": true,
 			"txt": "DNG 出力には使用できません"
 		},
 		{
 			"id": "txt.tonemappingexposurefusiondisabledfordngoutput",
-			"machinetranslated": true,
 			"txt": "DNG 出力ではトーン マッピングと露出フュージョンが無効になっています"
 		},
 		{
 			"id": "trialversion.trystandard",
-			"machinetranslated": true,
 			"txt": "PTGui (標準バージョン) を試す"
 		},
 		{
 			"id": "trialversion.trypro",
-			"machinetranslated": true,
 			"txt": "PTGui Pro を試してみる"
 		},
 		{
 			"id": "trialversion.whatsthedifference",
-			"machinetranslated": true,
 			"txt": "標準バージョンと PTGui Pro の違いは何ですか?"
 		},
 		{
 			"id": "options.spacing",
-			"machinetranslated": true,
 			"txt": "間隔:"
 		},
 		{
 			"id": "options.spacing.regular",
-			"machinetranslated": true,
 			"txt": "通常"
 		},
 		{
 			"id": "options.spacing.narrow",
-			"machinetranslated": true,
 			"txt": "狭い"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance.auto",
-			"machinetranslated": true,
 			"txt": "自動"
 		},
 		{
 			"id": "txt.unkowniccprofile",
-			"machinetranslated": true,
 			"txt": "不明な ICC プロファイル"
 		},
 		{
 			"id": "err.unsupportediccprofile",
-			"machinetranslated": true,
 			"txt": "ICC カラー プロファイルはサポートされていないタイプです。"
 		},
 		{
 			"id": "err.unsupportediccprofilesrgbfallback",
-			"machinetranslated": true,
 			"txt": "サポートされていない ICC カラー プロファイル: %0。代わりに sRGB を使用します。"
 		},
 		{
 			"id": "err.unsupportediccprofileforexr",
-			"machinetranslated": true,
 			"txt": "サポートされていない ICC カラー プロファイル: %0。 OpenEXR 出力の場合は、線形カラー プロファイルが必要です。"
 		},
 		{
 			"id": "err.failedtoparseiccprofilergbfallback",
-			"machinetranslated": true,
 			"txt": "ICCカラープロファイルの解析に失敗しました。代わりに sRGB を使用します。次のエラーが発生しました:\n%0"
 		},
 		{
 			"id": "err.corrupticcprofile",
-			"machinetranslated": true,
 			"txt": "ICC カラー プロファイルが壊れています。"
 		},
 		{
 			"id": "mainwindow.tabs.preprocess",
-			"machinetranslated": true,
 			"txt": "RAW前処理"
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.enabled",
-			"machinetranslated": true,
 			"txt": "ノイズリダクションを適用する"
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.chromaamount",
-			"machinetranslated": true,
 			"txt": "クロマノイズ低減："
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.lumaamount",
-			"machinetranslated": true,
 			"txt": "ルミナンスノイズリダクション:"
 		},
 		{
 			"id": "mainwindow.preprocesstab.careduction",
-			"machinetranslated": true,
 			"txt": "色収差を除去する"
 		},
 		{
 			"id": "mainwindow.preprocesstab.notarawfile",
-			"machinetranslated": true,
 			"txt": "この画像 (%0) は RAW ファイルではありません。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.hasalpha",
-			"machinetranslated": true,
 			"txt": "この生画像 (%0) にはアルファ チャネルがあるため、前処理できません。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.isfloat",
-			"machinetranslated": true,
 			"txt": "この生画像 (%0) には浮動小数点データが含まれているため、前処理できません。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.bottomhtml",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "@panoramaeditor@ の<a href=0>@panoramaeditor.sidebar.postprocess@</a>パネルでさらに調整を行うことができます。"
 		},
 		{
 			"id": "menubar.view.gototab",
-			"machinetranslated": true,
 			"txt": "タブに移動"
 		},
 		{
 			"id": "menubar.view.nexttab",
-			"machinetranslated": true,
 			"txt": "次のタブ"
 		},
 		{
 			"id": "menubar.view.previoustab",
-			"machinetranslated": true,
 			"txt": "前のタブ"
 		},
 		{
 			"id": "menubar.view.togglesimpleadvanced",
-			"machinetranslated": true,
 			"txt": "シンプルモード/アドバンストモードの切り替え"
 		},
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
-			"machinetranslated": true,
 			"txt": "ZIP 圧縮レベル:"
 		},
 		{
 			"id": "fileformatsettings.exrdwacompressionlevel",
-			"machinetranslated": true,
 			"txt": "DWA 圧縮レベル:"
 		},
 		{
 			"id": "txt.viewlicense",
-			"machinetranslated": true,
 			"txt": "ライセンス"
 		},
 		{
 			"id": "mainwindow.imageparamstab.helptextwhitepoint",
-			"machinetranslated": true,
 			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@、@mainwindow.imageparameters.whitepoint.tint@:</b>各ソース画像の元のホワイト バランスを設定します。パノラマに別のホワイト バランスが選択されている場合 (@panoramaeditor@ の @panoramaeditor.sidebar.postprocess@ パネル内)、または異なるホワイト バランスの画像がパノラマ内に混在している場合、PTGui はターゲット ホワイト バランスへの変換を実行します。これを行うには、ソース画像の元のホワイト バランスを知る必要があります。 <b>@mainwindow.imageparameters.whitepoint.temperature@</b> はケルビン単位の色温度で、ブルーとアンバーのバランスを調整します。一般的な値は、白熱灯の場合は 3000K、日の出または日没の場合は 3500K、日光の場合は 5000K、曇り空の場合は 6500K です。 <b>@mainwindow.imageparameters.whitepoint.tint@</b> はグリーンとマゼンタのバランスを調整します。ソース イメージの場合、これは通常、ニュートラル値 0 に設定できます。",
 			"format": "html"
 		},
 		{
 			"id": "mainwindow.imageparameters.whitepoint.temperature",
-			"machinetranslated": true,
 			"txt": "@mainwindow.imageparameters.wbprefix@ 温度"
 		},
 		{
 			"id": "mainwindow.imageparameters.whitepoint.tint",
-			"machinetranslated": true,
 			"txt": "@mainwindow.imageparameters.wbprefix@ 色合い"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.finetune.whitebalance.temperature",
-			"machinetranslated": true,
 			"txt": "温度："
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.finetune.whitebalance.tint",
-			"machinetranslated": true,
 			"txt": "色合い:"
 		},
 		{
 			"id": "err.unexpectedcmdlineoption",
-			"machinetranslated": true,
 			"txt": "予期しないコマンド ライン オプション: %0"
 		},
 		{
 			"id": "err.commandlineerror",
-			"machinetranslated": true,
 			"txt": "コマンドラインでエラーが発生しました。使用法: %0"
 		},
 		{
 			"id": "err.ptgui10projectastemplate",
-			"machinetranslated": true,
 			"txt": "このテンプレートは PTGui 10 プロジェクト ファイルです。 PTGui は引き続き PTGui 10 プロジェクト ファイルをロードできますが、テンプレートとして使用することはできません。テンプレートを開いて、現在の PTGui 形式で保存してください。"
 		},
 		{
 			"id": "batchbuilder.generatingproject",
-			"machinetranslated": true,
 			"txt": "プロジェクトファイルの生成"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess",
-			"machinetranslated": true,
 			"txt": "HDR露出"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference",
-			"machinetranslated": true,
 			"txt": "参照:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle",
-			"machinetranslated": true,
 			"txt": "中間露出"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest",
-			"machinetranslated": true,
 			"txt": "最も明るい露出"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute",
-			"machinetranslated": true,
 			"txt": "絶対露出"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.absexposure",
-			"machinetranslated": true,
 			"txt": "EV @@100ISO:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposureoffset",
-			"machinetranslated": true,
 			"txt": "オフセット："
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "絶対露出値を設定します。これは、f/1.0、ISO 100 での 1 秒の露出からの EV オフセットとして定義されます。この (仮想の) 露出の白色は、HDR パノラマの 1.0 に対応します。値を 1 減らすと明るさが 2 倍になります。言い換えると、EV = log2(絞り^2 / (露出時間 * ISO / 100)) となります。<br><br>パノラマに絶対露出を使用するには、すべてのソース画像の露出を知っておく必要があります。各ソース画像の露光時間、絞り、ISO は、@mainwindow.tabs.imageparameters@ タブで設定できます。 1 つ以上のイメージの ISO が不明な場合は、すべてのイメージに対して ISO 100 が想定されます。同様に、ソース イメージのいずれかでこのパラメータが指定されていない場合は、すべてのイメージで絞り f/1.0 と露光時間 1 秒が想定されます。"
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"machinetranslated": true,
 			"txt": "カラーサンプラー"
 		},
 		{
 			"id": "panoramaeditor.dropper.setwhitebalance",
-			"machinetranslated": true,
 			"txt": "ホワイトバランスを調整します（灰色の領域をクリック）"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
-			"machinetranslated": true,
 			"txt": "HDR露出を調整する"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure.label",
-			"machinetranslated": true,
 			"txt": "このピクセルが明るくなるように HDR 露出を調整します。"
 		},
 		{
 			"id": "panoramaeditor.dropper.selectnonblack",
-			"machinetranslated": true,
 			"txt": "これは黒いピクセルです。黒以外のピクセルを選択してください。"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode",
-			"machinetranslated": true,
 			"txt": "見せる："
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode.ldr",
-			"machinetranslated": true,
 			"txt": "LDR パノラマ"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode.hdr",
-			"machinetranslated": true,
 			"txt": "HDR パノラマ"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.warnifldrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "これらの設定は、HDR 出力にのみ影響します。現在、LDR パノラマを表示しています。 <a href=\"0\">HDR プレビューに切り替える</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifhdrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "これらの設定は、LDR 出力にのみ影響します。現在、HDR パノラマを表示しています。 <a href=\"0\">LDR プレビューに切り替える</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifpreviewexposure",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "プレビュー露出調整が有効です:<a href=\"0\">リセット</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.whitebalance",
-			"machinetranslated": true,
 			"txt": "ホワイトバランス"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
-			"machinetranslated": true,
 			"txt": "リンクするグループ:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"machinetranslated": true,
 			"txt": "枚のブラケット撮影画像"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
-			"machinetranslated": true,
 			"txt": "プロジェクトには %0 枚の画像しか含まれていません。"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
-			"machinetranslated": true,
 			"txt": "プロジェクトには %0 枚の画像が含まれていますが、これは %1 の倍数ではありません。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
-			"machinetranslated": true,
 			"txt": "プロジェクトには %0 枚の画像のセットが 1 つ含まれます。"
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
-			"machinetranslated": true,
 			"txt": "プロジェクトには %1 枚の画像のセットが %0 個含まれます。"
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
-			"machinetranslated": true,
 			"txt": "ライセンスが PTGui Pro にアップグレードされました。 Pro 機能を有効にするには、PTGui を再起動する必要があります。作業内容を保存して、PTGui を今すぐ再起動しますか?"
 		},
 		{
 			"id": "menubar.help.upgrade",
-			"machinetranslated": true,
 			"txt": "PTGui Pro にアップグレードする"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision.warnslow",
-			"machinetranslated": true,
 			"txt": "1/%0 での継ぎ目検索には時間がかかります。"
 		},
 		{
 			"id": "menubar.images.editinpatchwindow",
-			"machinetranslated": true,
 			"txt": "@patchwindow@で編集"
 		},
 		{
 			"id": "txt.confirmeditsourceimage",
-			"machinetranslated": true,
 			"txt": "これにより、ソース イメージが変更され、上書きされます。本気ですか？"
 		},
 		{
 			"id": "err.saveprojectfilefirst",
-			"machinetranslated": true,
 			"txt": "まず現在のプロジェクトを保存する必要があります。今すぐそれを行いますか?"
 		},
 		{
 			"id": "txt.warnoptimizepatchimages",
-			"machinetranslated": true,
 			"txt": "プロジェクトにはパッチ イメージが含まれています。プロジェクトを最適化すると画像が移動し、パッチの位置がずれることがあります。本気ですか？"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifforcedhdrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "これらの設定は、LDR 出力にのみ影響します。現在、HDR パノラマを表示しています。"
 		},
 		{
 			"id": "err.openfilewithappfailed",
-			"machinetranslated": true,
 			"txt": "%1 で %0 を開けませんでした。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin",
-			"machinetranslated": true,
 			"txt": "次の場所でパッチ イメージを編集します。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.patcheditor",
-			"machinetranslated": true,
 			"txt": "PTGui @patchwindow@"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.application",
-			"machinetranslated": true,
 			"txt": "応用："
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.explorer",
-			"machinetranslated": true,
 			"txt": "開いているファイルの場所"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.wrongblendsettings",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "この機能は、@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@ ブレンダーが使用され、露出補正が有効になっている場合にのみ使用できます。<a href=0>今すぐ修正してください。</a>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.nearest",
-			"machinetranslated": true,
 			"txt": "ニアレストネイバー"
 		},
 		{
 			"id": "dng.outputwillbeover4gb",
-			"machinetranslated": true,
 			"txt": "DNG 出力ファイルは 2 GB より大きくなります。多くのアプリケーションは 2 GB より大きい DNG ファイルを読み込むことができず、ファイルが破損していると報告する場合があります。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",
-			"machinetranslated": true,
 			"txt": "紫色のフリンジを除去する"
 		},
 		{
 			"id": "about.thirdpartyinfo",
-			"machinetranslated": true,
 			"txt": "謝辞およびサードパーティのライセンス情報:"
 		},
 		{
@@ -6995,17 +6709,14 @@
 		},
 		{
 			"id": "fileformatsettings.effort",
-			"machinetranslated": true,
 			"txt": "努力："
 		},
 		{
 			"id": "fileformatsettings.effort.fastest",
-			"machinetranslated": true,
 			"txt": "%0（最速）"
 		},
 		{
 			"id": "fileformatsettings.effort.best",
-			"machinetranslated": true,
 			"txt": "%0 (最小ファイル)"
 		},
 		{
@@ -8280,12 +7991,10 @@
 		},
 		{
 			"id": "batchbuilder.templatefilename",
-			"machinetranslated": true,
 			"helptext": "使用するテンプレートのファイル名。「@browse@」をクリックして選択します。"
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",
-			"machinetranslated": true,
 			"helptext": "プロジェクトファイルの生成に使用するテンプレートファイルを選択します。"
 		},
 		{
@@ -8589,7 +8298,6 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
 			"helptext": "連続する2枚のショット間の最大時間です。PTGuiは、追加した画像と同じ一連の撮影で、連続するショット間にこれより長い間隔がない画像を提案します。"
 		},
 		{
@@ -8807,7 +8515,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
-			"machinetranslated": true,
 			"helptext": "ブラケット撮影の各セットに含まれる画像の数です。PTGuiは、プロジェクト内の連続するこの枚数の画像ごとにリンクします。"
 		},
 		{
@@ -9004,562 +8711,461 @@
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.preservepanoramaorientation",
-			"machinetranslated": true,
 			"helptext": "テンプレートを適用した後、画像全体の@yaw@、@pitch@、および@roll@ができるだけ元の値に一致するようにパノラマ全体が回転します。",
 			"morehelptext": "<br><br>画像の相対的な配置はテンプレートからコピーされますが、パノラマの全体的な向きはできる限り同じになります。<br><br>テンプレートが事前に配置されている画像に使用される場合は、この設定を有効にします（たとえば、方位センサーからのメタデータに基づく）。"
 		},
 		{
 			"id": "projectsettingstab.misc.useorientationsensor",
-			"machinetranslated": true,
 			"helptext": "プロジェクトに画像を追加するとき、画像の@yaw@、@pitch@、および@roll@は、カメラの方向センサーからのメタデータに基づいて自動的に初期化されます（サポートされているカメラの場合）。"
 		},
 		{
 			"id": "batchbuilder.deleteprojectswhendone",
-			"machinetranslated": true,
 			"helptext": "バッチステッチャーは、処理後に生成されたプロジェクトファイルを削除します。元の画像は削除されません。"
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"machinetranslated": true,
 			"helptext": "「@batchbuilder.generateprojects@」をクリックすると、バッチ綴じ機が起動してプロジェクトを処理します。"
 		},
 		{
 			"id": "menubar.file.mergeproject",
-			"machinetranslated": true,
 			"helptext": "別のプロジェクトをこのプロジェクトにマージしてください。他のプロジェクトの画像、コントロールポイント、レンズデータがこのプロジェクトに追加されます。"
 		},
 		{
 			"id": "menubar.tools.openfolder.configfolder",
-			"machinetranslated": true,
 			"helptext": "PTGuiが設定ファイルを保存しているフォルダを開きます。"
 		},
 		{
 			"id": "exposurehdrtab.noisefloor",
-			"machinetranslated": true,
 			"helptext": "HDRにマージするときにソース画像の画像ノイズを補正します。",
 			"morehelptext": "<br><br>ブラケット画像をHDRに結合する場合、PTGuiは重複する各ソース画像から「最適な」ピクセルを取得します。最も長い露出画像を除くすべての画像では、特定の明るさより低いピクセルは無視されます。これらの暗いピクセルは画像ノイズである可能性があるためです。このスライダーは、ノイズの多いピクセルを破棄するためのしきい値を設定します。ソース画像にノイズが多い場合（高ISOで撮影した場合など）、HDRパノラマでノイズが見えるようになる場合は、ノイズがなくなるまでスライダーを右に動かします。ただし、これにより、移動するオブジェクトの周囲のHDRアーティファクトが増加する可能性があるため、最良の結果を得るには、ノイズが表示されるまでスライダーを可能な限り左に移動します。結果は、詳細ビューアーで確認できます。<br><br>画像のノイズは、最も明るい露出であっても、パノラマの一部が黒く見える場合があります。ノイズを減らすには、より長い露出時間でブラケット画像を追加する必要があります。"
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
-			"machinetranslated": true,
 			"helptext": "ソース画像を水平にミラーします。画像がトリミングされている場合、画像のトリミング後にミラーリングが行われます。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfinding",
-			"machinetranslated": true,
 			"helptext": "重複する画像が分析され、継ぎ目が目立たなくなるように配置されます。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blending",
-			"machinetranslated": true,
 			"helptext": "シームが見えないように、シームの両側で色と明るさを均一にします。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode",
-			"machinetranslated": true,
 			"helptext": "赤いマスク（@mainwindow.tabs.mask@タブに配置）の動作を制御します。",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent@</b> ：[@mainwindow.tabs.mask@]タブの赤いペイント領域は、パノラマで透明になります。他に重複する画像がない場合、ステッチされたパノラマに穴が表示されます。階層化された出力（@mainwindow.createpanoramatab.output.individuallayers@オプションで作成された）では、赤いマスクされた領域が透明になります。<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@</b> ：赤いマスクは、ブレンドされたパノラマで表示すべきでない領域を示すためにのみ使用されます。ブレンダーは、継ぎ目をそれらから遠ざけることにより、これらの領域を回避します。ただし、ギャップを埋める重複する画像が他にない場合、ブレンドされたパノラマに赤いマスクされた領域が表示されます。レイヤー化された出力は、赤いマスクの影響を受けません。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.fillholes",
-			"machinetranslated": true,
 			"helptext": "パノラマのすべての透明な領域を、周囲の領域に似た色で塗りつぶします。",
 			"morehelptext": "<br><br>有効にすると、パノラマのすべての透明な領域が滑らかな色のグラデーションで塗りつぶされます。これは、天底や天頂の画像が撮影されていない場合に、たとえばパノラマの空や床を埋めるために使用できます。<br><br>また、@mainwindow.tabs.mask@ツールと組み合わせて使用して、パノラマの特定の部分をぼかすこともできます。たとえば、人の顔をぼかして認識できないようにしたり、写真のほこりを除去したりします。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
-			"machinetranslated": true,
 			"helptext": "生成されたパノラマのICCカラープロファイルを選択します。",
 			"morehelptext": "<br><br>通常、デジタル画像の色は、異なる量の赤、緑、青の色を組み合わせて生成されます。ただし、赤、緑、青の値の特定の組み合わせは、物理的な色を一意に表すものではありません。実際に再現される色は、ディスプレイの物理的な特性によって異なります。つまり、ディスプレイデバイスごとに、赤、緑、青の基本色がわずかに異なる種類を使用しています。さらに情報がなければ、画像は各画面で異なって見えるかもしれません。カラープロファイルを含めることにより、画像のピクセル値が実際の物理的な色に一致します。 PTGuiは、すべての色を選択された色空間に変換し、ICCカラープロファイルを画像ファイルに含めます。<br><br>一般的なカラープロファイルは次のとおりです。<br><br><b>sRGB</b> ：これは、デジタル画像の事実上の標準色空間です。画像は、キャリブレーションされていないディスプレイや、カラー管理されていないアプリケーションではかなり良く見えます。パノラマをインターネットに投稿する場合は、sRGBが適しています。一方、sRGBは比較的狭い色空間です。紙に印刷できる特定の色は、sRGB色空間でカバーされません。<br><br><b>Adobe RGB（1998）</b> ：この色空間はsRGBよりも広い色域を持ち、紙に印刷できるほぼすべての色をカバーしています。これは、パノラマを印刷する場合に適しています。<br><br><b>ProPhoto RGB</b>と<b>Wide Gamut RGB</b> ：これらの色空間は非常に大きな色域を持ち、人間が知覚できるほとんどすべての色をカバーします。ただし、sRGBよりもはるかに広い範囲の色をカバーするため、結果の画像はカラー管理アプリケーションで表示する必要があります。そうしないと、色が非常にくすんで見えます。<br><br>一般に、広い色域の色空間は16ビット出力で使用する必要があります。 8ビットの解像度では、使用可能なすべての色をカバーすることはできません。また、滑らかな色のグラデーションは、「ポスタライズ」された外観になる場合があります。したがって、JPEGは8ビットに制限されているため、JPEGは適切な形式ではありません。<br><br>ソース画像の色空間よりも広い色空間に出力するメリットはないことに留意してください。 sRGB画像を広色域の色空間に変換しても、画像は改善されません。「@options.automatic@」（デフォルト）では、PTGuiはsRGB、Adobe RGB (1998)、ProPhoto RGBのうち、すべてのソース画像のカラープロファイルをカバーする最も狭い色空間を使用します。RAW画像はAdobe RGB (1998)として扱われるため、RAW画像を含むプロジェクトはAdobe RGB (1998)になります。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
-			"machinetranslated": true,
 			"helptext": "すべての画像の色空間が同じ場合、（上記で選択した色空間の代わりに）この色空間が使用されます。",
 			"morehelptext": "<br><br>この設定はRAWソース画像では無視されることに注意してください。 RAW画像は常に上記で選択した色空間に変換されます。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
-			"machinetranslated": true,
 			"helptext": "ブラケット化された露出の処理方法を構成します。",
 			"morehelptext": "<br><br>ブラケット露光は次の2つの方法で処理できます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGuiは最初に、ブラケットされた露出の各セットをHDR画像に結合します（またはExposure Fusionを使用してそれらを結合します）。次に、組み合わされた画像がパノラマにブレンドされます。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>最初に、いわゆる「ブレンドプレーン」が作成されます。ブレンドプレーンは、1つの露出レベルでの完全なパノラマです（つまり、同じ露出時間、絞り、ISOで撮影されたすべての画像）。最後に、個別のブレンド平面がHDR画像または露出融合画像に結合されます。この方法は、手動露出モードで撮影したパノラマにのみ使用してください。パノラマ全体が各露出レベルで完全に覆われている必要があります。<br><br><b>@options.automatic@：</b>現在のプロジェクトに最適なオプションを選択します。@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@の場合、画像が手動露出モードで撮影されていればブレンド平面が作成され、それ以外の場合はブラケット画像が最初に結合され、次にブレンドされます。@mainwindow.exposurehdrpanel.mergemethod.truehdr@の場合、ブラケット画像は常に最初にHDRにマージされ、次にブレンドされます。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
-			"machinetranslated": true,
 			"helptext": "ブラケットされた露出を組み合わせる方法を構成します。",
 			"morehelptext": "ブラケット露光（HDRの場合）は1つの画像に結合されます。 PTGuiはこれを2つの異なる方法で実行できます。<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@：</b>ブラケット露光は、最初に真のハイダイナミックレンジイメージに結合されます。このHDR画像は、最も暗い画像から最も明るい画像まで、すべてのソース画像のダイナミックレンジ全体をカバーしています。次に、一般にトーンマッピングを使用して、これを表示または印刷に適した低ダイナミックレンジの画像に変換します。<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@：</b>ブラケット露光は、トーンマッピングされたローダイナミックレンジイメージに直接結合されます。これは、トーンマッピング用のハイダイナミックレンジイメージを最初に作成するステップをバイパスします。<br><br>トーンマッピングと露出の融合の設定は、パノラマエディターのサイドバーで調整できます。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"machinetranslated": true,
 			"helptext": "ブラケットなしの画像に対してExposure Fusionを有効にする",
 			"morehelptext": "<br><br>通常、Exposure Fusionは、ブラケット化された複数の露出を、ダイナミックレンジを縮小した単一の画像に結合するために使用されます。ただし、PTGuiは、同じ画像の人工的な暗くて明るいコピーを作成することにより、単一の画像にも露出融合を使用できます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"machinetranslated": true,
 			"helptext": "Exposure Fusionを使用してブラケット露光を組み合わせる",
 			"morehelptext": "<br><br>Exposure Fusionは、ブラケット化された複数の露出を、ダイナミックレンジが低減された単一の画像に結合するために使用されます。同じ画像の暗い部分と明るい部分の人工的なコピーを作成することにより、ブラケットなしの単一の画像にもExposure Fusionを使用することもできます。これにより、トーンマッピングと同様に、シャドウとハイライトの視覚的な詳細が向上します。"
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
-			"machinetranslated": true,
 			"helptext": "画像間の色の違いを最小限に抑えるために、個々のソース画像のホワイトバランスを調整するかどうかを制御します。",
 			"morehelptext": "<br><br>有効にすると、@mainwindow.tabs.imageparameters@タブの[@mainwindow.imageparameters.whitebalance@]列が調整されます。<br><br><b>@photometricsettings.onlyifnecessary@：</b> 1つ以上の画像のEXIFデータが自動ホワイトバランスが使用されたことを示している場合、ホワイトバランスの最適化が行われます。 （EXIFデータに従って）画像が特定のホワイトバランスプリセットで撮影された場合、すべての画像は同じホワイトバランス設定であると想定されるため、ホワイトバランスは最適化されません。<br><br><b>@photometricsettings.disabled@：</b>ホワイトバランスは最適化されず、現在のホワイトバランスパラメータが保持されます。<br><br><b>@photometricsettings.enabled@：</b>ホワイトバランスが最適化されます。"
 		},
 		{
 			"id": "createpanoramapanel.warnsourceimageprofilenotused.hasraw",
-			"machinetranslated": true,
 			"helptext": "RAWまたはDNGファイルがロードされているため、ソース画像の色空間を使用できません。 RAWファイルまたはDNGファイルの場合は、上記のリストから目的のカラープロファイルを選択してください。"
 		},
 		{
 			"id": "createpanoramapanel.warnsourceimageprofilenotused.hasdifferent",
-			"machinetranslated": true,
 			"helptext": "ソースイメージには同一のカラープロファイルがないため、ソースイメージの色空間を使用できません。上記のリストから目的の出力カラープロファイルを選択します。"
 		},
 		{
 			"id": "exposurehdrtab.currentcameracurveisnotusedwarning",
-			"machinetranslated": true,
 			"helptext": "このカメラカーブは現在使用されていません。カメラカーブは、@mainwindow.tabs.imageparameters@タブの[@mainwindow.imageparameters.cameracurve@]列の1つ以上の画像に割り当てる必要があります。"
 		},
 		{
 			"id": "options.keepmultiplesidebarpanelsopen",
-			"machinetranslated": true,
 			"helptext": "選択すると、サイドバーの複数のパネルを同時に開くことができます。別のパネルを開いても、前のパネルは自動的に閉じません。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
-			"machinetranslated": true,
 			"helptext": "処理パイプラインの内部精度。",
 			"morehelptext": "<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.halffloat@：</b>すべての内部処理は、チャネルあたり16ビット（ピクセルあたり64ビット）の「ハーフ」浮動小数点形式で行われます。<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.float@：</b>すべての内部処理は、32ビット/チャネル（128ビット/ピクセル）浮動小数点形式で行われます。<br><br>通常、「@mainwindow.exposurehdrpanel.blenddatatype.halffloat@」で十分です。非常に高いダイナミックレンジの画像（16ストップ以上）を使用する場合のみ、ハイライトのクリッピングを防ぐために「@mainwindow.exposurehdrpanel.blenddatatype.float@」を使用する必要がありますが、処理に時間がかかり、2倍のメモリと一時ディスクスペースが必要になります。"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"machinetranslated": true,
 			"helptext": "画像を調整できない場合は、自動露出と色調整をスキップします。",
 			"morehelptext": "<br><br>自動露出と色調整は、重なり合う画像のピクセルを比較することで行われます。したがって、画像を適切に配置する必要があります。このオプションが有効で、PTGuiが画像の位置合わせに失敗した場合（たとえば、制御点が見つからなかったため）、自動露出と色調整はスキップされます。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
-			"machinetranslated": true,
 			"helptext": "最適なシーム検出アルゴリズムの精度",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>が有効になっている場合、 <b>PTGui</b>は目立たないようにシームを配置しようとします。 PTGuiは、画像が重なっている領域を検査し、重なっている画像が最も類似している領域を通して継ぎ目をルーティングします。このスライダーは、シーム検索アルゴリズムの解像度を、パノラマの最適サイズの一部として構成します。デフォルトでは、シーム検索は最適サイズの1/8で行われます。これは、オブジェクトの移動などによって引き起こされるほとんどのスティッチングエラーを修正するには十分です。場合によっては、縫い目をより細かく調整することでステッチをさらに改善できます。ただし、フル解像度で最適なシーム検索を実行すると、時間がかかり、多くのメモリを使用します。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendplanesnotavailableinfo",
-			"machinetranslated": true,
 			"helptext": "ブラケットされたソース画像が最初にHDRにマージされてからステッチされるため、ブレンドプレーンは生成されません。",
 			"morehelptext": "<br><br>PTGuiは、2つの異なる方法でブラケット露光を処理できます。ブレンドプレーンは、@mainwindow.tabs.exposurehdr@タブで「@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@」が設定されている場合にのみ生成されます。詳細については、@mainwindow.tabs.exposurehdr@タブでこの設定のツールチップを参照してください。"
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
-			"machinetranslated": true,
 			"helptext": "重なり合う画像間の明るさの違いを最小限に抑えるために、個々のソース画像の明るさを調整するかどうかを制御します。",
 			"morehelptext": "<br><br>有効にすると、@mainwindow.tabs.imageparameters@タブの「@mainwindow.imageparameters.expoffset@」列が調整されます。<br><br><b>@photometricsettings.onlyifnecessary@：</b>画像のEXIFデータに露出情報が含まれている場合、このデータは正しいと見<b>なされ</b> 、追加の明るさの最適化は行われません。 EXIFデータに露出情報が含まれていない場合、明るさが最適化されます。<br><br><b>@photometricsettings.disabled@：</b>明るさは最適化されず、@mainwindow.tabs.imageparameters@タブのすべての画像の[@mainwindow.imageparameters.expoffset@]列は、次の最適化時にゼロにリセットされます。<br><br><b>@photometricsettings.enabled@：</b>ソース画像の明るさが調整されます。<br><br><b>@photometricsettings.keepcurrent@：</b> 「@mainwindow.imageparameters.expoffset@」列の現在の値が保持されます。"
 		},
 		{
 			"id": "txt.saveexposurefusionparameters",
-			"machinetranslated": true,
 			"label": "@txt.saveexposurefusionparameters@"
 		},
 		{
 			"id": "txt.loadexposurefusionparameters",
-			"machinetranslated": true,
 			"label": "@txt.loadexposurefusionparameters@"
 		},
 		{
 			"id": "txt.savetonemapsettings",
-			"machinetranslated": true,
 			"label": "@txt.savetonemapsettings@"
 		},
 		{
 			"id": "txt.loadtonemapsettings",
-			"machinetranslated": true,
 			"label": "@txt.loadtonemapsettings@"
 		},
 		{
 			"id": "txt.savetoningparameters",
-			"machinetranslated": true,
 			"label": "@txt.savetoningparameters@"
 		},
 		{
 			"id": "txt.loadtoningparameters",
-			"machinetranslated": true,
 			"label": "@txt.loadtoningparameters@"
 		},
 		{
 			"id": "txt.savecameraresponsecurve",
-			"machinetranslated": true,
 			"label": "@txt.savecameraresponsecurve@"
 		},
 		{
 			"id": "txt.loadcameraresponsecurve",
-			"machinetranslated": true,
 			"label": "@txt.loadcameraresponsecurve@"
 		},
 		{
 			"id": "defaults",
-			"machinetranslated": true,
 			"label": "@defaults@"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
-			"machinetranslated": true,
 			"helptext": "ブラケット画像が検出された場合に、@mainwindow.tabs.projectassistant@タブで[@alignimages@]をクリックしたときの動作を決定します。",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@：</b>画像をリンクするかどうかを尋ねるダイアログボックスが表示されます。<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@：</b>上記で構成された設定（「@mainwindow.projectsettings.hdrdefaults.subheading_v2@」の後）が自動的に適用されます。<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@：</b>何もしません。通常どおり@alignimages@を続行します。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
-			"machinetranslated": true,
 			"helptext": "使用するブレンディングアルゴリズム。",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@：</b>このブレンディングアルゴリズムは、2つの画像間の継ぎ目で機能します。明るさと色の違いは画像全体に分散されるため、画像が継ぎ目で出会う場所で違いが最小限に抑えられます。画像を重ねる必要はありません。継ぎ目の外側ではピクセルは使用されません。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@：</b>これは古典的なパノラマブレンディングアルゴリズムです（以前のPTGuiバージョンで使用されていました）。ブレンドは、画像が重なる領域の色と明るさの違いを滑らかにすることによって行われます。細かいディテールは狭いオーバーラップバンドでブレンドされ、無地の色は徐々にオーバーラップしてブレンドされます。<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@：</b>まったくブレンドしないでください。色と明るさの違いは表示されたままになります。<br><br>一般に、特に「@panoramaeditor.sidebar.blendsettings.seamfinding@」が使用されている場合は、「@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@」が最良の結果をもたらします（PTGui Proのみ）。継ぎ目の外側のオブジェクトは完全に非表示になりますが、「@panoramaeditor.sidebar.blendsettings.blender.multiband@」では、オーバーラップ領域全体がブレンドに使用されるため、継ぎ目のすぐ外側のオブジェクトのゴーストイメージが生成される可能性があります。一方、「@panoramaeditor.sidebar.blendsettings.blender.multiband@」は、非常に細かい繰り返しパターン（天井やカーペットなど）をブレンドするとより良い結果が得られる可能性があり、移動するオブジェクトが継ぎ目で半分にカットされると、いくらかより良い結果が得られる可能性があります。<br><br>「@panoramaeditor.sidebar.blendsettings.blender.none@」は、ブレンドが不要な場合、たとえば（重なり合わない）立方体の面からパノラマを再構築する場合に使用できます。"
 		},
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
-			"machinetranslated": true,
 			"helptext": "カメラの応答曲線",
 			"morehelptext": "<br><br>この曲線は、真の光強度からピクセル値へのマッピングを示しています。横軸は光の強さ（シーンの輝度）を表しています。縦軸は、線形色空間でのピクセル強度です（ICCプロファイルのガンマ曲線を適用する前）。一般に、PTGuiは曲線を2回適用します。ブレンドする前に、逆曲線を適用してピクセル値を線形光強度に変換します。次に、ブレンディング、露出/ケラレ補正、HDRマージが線形色空間で実行されます。次に、曲線が反対方向に再度適用され、線形輝度からピクセル値に変換されます。最後に、画像を保存するときに、ICCカラープロファイルに従ったガンマ補正が適用されます。<br><br>プロジェクトには複数のカメラカーブを含めることができます。ソース画像ごとに、@mainwindow.tabs.imageparameters@タブの[@mainwindow.imageparameters.cameracurve@]列にカメラカーブの1つを割り当てることができます。ソース画像に線形データが含まれていることがわかっている場合は、@mainwindow.imageparameters.cameracurve@フィールドを「@txt.cameracurve.linear@」に設定することもできます。 PTGuiは、デフォルトでRAWおよびHDRソース画像が線形であると想定しています。すべてのソース画像が線形の場合、ここにはカメラカーブは表示されません。<br><br>複数の、またはゼロのカメラカーブが設定されている場合、出力に使用されるカーブは、@panoramaeditor.sidebar.postprocess@パネルの@panoramaeditor@で設定できます。<br><br>PTGuiは、@mainwindow.exposurehdrpanel.autoexpadjustmentsection@の一部としてカメラの応答曲線を決定できます。 @mainwindow.exposurehdrpanel.optimizenow@ボタンを押してください。これにはブラケット画像が必要です。カメラの応答曲線は、露出の異なる画像の同じピクセルを比較することによって決定されます。単一の（ブラケットなしの）露出の場合、PTGuiはデフォルトの曲線を使用します。これは通常は正常に機能します。<br><br>上のツールバーのボタンを使用して、曲線を編集、ロード、保存、または削除したり、プロジェクトにカメラ曲線を追加したりします。"
 		},
 		{
 			"id": "txt.addcameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "カメラの応答曲線を追加する",
 			"morehelptext": "<br><br>プロジェクトにカメラの応答曲線を追加します。プロジェクトには複数のカメラカーブを含めることができます。ソース画像ごとに、@mainwindow.tabs.imageparameters@タブの「@mainwindow.imageparameters.cameracurve@」列でカメラカーブの1つを割り当てることができます。"
 		},
 		{
 			"id": "txt.removecameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "カメラの応答曲線を削除します",
 			"morehelptext": "<br><br>このカメラの応答曲線をプロジェクトから削除します。曲線は、プロジェクトで使用されていない場合にのみ削除できます。曲線は、[@mainwindow.tabs.imageparameters@]タブの[@mainwindow.imageparameters.cameracurve@]列で選択しないでください。"
 		},
 		{
 			"id": "txt.editcameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "カメラの応答曲線を編集する"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.toningcurve",
-			"machinetranslated": true,
 			"helptext": "@txt.toningcurve@",
 			"morehelptext": "<br><br>この曲線は、光の強度からピクセル値へのマッピングを示しています。横軸は光の強さ（シーンの輝度）を表しています。縦軸は線形色空間のピクセル値です（ICCプロファイルのガンマ曲線を適用する前）。この曲線を調整して、パノラマのコントラストと明るさを変更できます。"
 		},
 		{
 			"id": "toningcurve.shapeshift",
-			"machinetranslated": true,
 			"helptext": "カーブを調整する",
 			"morehelptext": "<br><br>ShapeスライダーとShiftスライダーを使用して、曲線を調整します。 Shapeパラメータは、曲線を調整して多かれ少なかれS字型にします。 Shiftパラメーターは指数関数を適用し、曲線を効果的に左または右にシフトします。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.saturation",
-			"machinetranslated": true,
 			"helptext": "パノラマの色の鮮やかさを増減します。"
 		},
 		{
 			"id": "txt.savevignettingcurve",
-			"machinetranslated": true,
 			"helptext": "ケラレ曲線を保存"
 		},
 		{
 			"id": "txt.loadvignettingcurve",
-			"machinetranslated": true,
 			"helptext": "ケラレ曲線をロード"
 		},
 		{
 			"id": "exposurehdrtab.whitebalance_v2",
-			"machinetranslated": true,
 			"helptext": "パノラマ全体のホワイトバランスを調整します。",
 			"morehelptext": "<br><br><b>@txt.asshot@：</b>選択した場合、ホワイトバランスは調整されません。画像は元の色でブレンドされます。<br><br>@txt.asshot@が選択されていない場合は、パノラマに必要な色温度（ケルビン度）を選択できます。ホワイトバランスは、元の色温度から選択した色温度に調整されます。各ソース画像の元の色温度は、[@mainwindow.tabs.imageparameters@]タブの[@mainwindow.imageparameters.whitebalance@]列で構成されます。ソース画像に色温度が指定されていない場合、5000Kが想定されます。"
 		},
 		{
 			"id": "proxysettings.proxyserverurl",
-			"machinetranslated": true,
 			"helptext": "プロキシサーバーのアドレス、プロトコル、ポート",
 			"morehelptext": "<br><br>プロトコルとポート番号を含むプロキシサーバーのURLを入力します。例えば：<br><br><b>http://proxy.example.com:8888</b>（HTTPプロキシ）<br><b>socks5://proxy.example.com:1080</b> （SOCKSプロキシ）<br><br>プロキシサーバーは、HTTPS接続を許可するように構成する必要があります。コンピューターがプロキシサーバーなしでインターネットに接続できる場合は、このフィールドを空のままにします。"
 		},
 		{
 			"id": "proxysettings.proxyserverusername",
-			"machinetranslated": true,
 			"helptext": "プロキシサーバーで認証が必要な場合は、ユーザー名を入力します。"
 		},
 		{
 			"id": "proxysettings.proxyserverpassword",
-			"machinetranslated": true,
 			"helptext": "プロキシサーバーで認証が必要な場合は、パスワードを入力します。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
-			"machinetranslated": true,
 			"helptext": "縫い目をマスクされた領域から離して配置します。",
 			"morehelptext": "<br><br>有効にすると、継ぎ目は赤または緑のマスクされた領域から離れた場所にルーティングされます。無効にすると、マスクが近くに配置されていても、継ぎ目は重なり領域の中央近くに留まります。<br><br>@panoramaeditor.sidebar.blendsettings.seamfinding@が無効になっている場合にのみ使用でき、@panoramaeditor.sidebar.blendsettings.blender.multiband@ブレンダーでは使用できません。"
 		},
 		{
 			"id": "options.monitorcolorprofile",
-			"machinetranslated": true,
 			"helptext": "PTGuiユーザーインターフェイスに表示される画像に使用するカラープロファイルを選択します。この設定は表示のみに使用され、生成されたパノラマは影響を受けません。",
 			"morehelptext": "<br><br>コンピューターにキャリブレーションされたディスプレイがある場合は、PTGuiのカラープロファイルをここにロードして、PTGuiのPTGuiユーザーインターフェイスに正しい色が表示されるようにすることができます。<br><br>Windowsでは、Windowsの[色の設定]でカラープロファイルを構成することで同じことができます。<br><br>ここにカラープロファイルがロードされていない場合、PTGui forLinuxはsRGBを使用します。"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
-			"machinetranslated": true,
 			"helptext": "カメラの応答曲線をテンプレートからコピーするかどうかを制御します。",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@：</b>すべてのカメラ応答曲線がテンプレートプロジェクトからコピーされ、@mainwindow.tabs.imageparameters@タブの@mainwindow.imageparameters.cameracurve@フィールドがテンプレートからコピーされます。<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@：</b>カメラの応答曲線がテンプレートからコピーされ、RAW画像を除いて@mainwindow.tabs.imageparameters@タブの@mainwindow.imageparameters.cameracurve@フィールドがコピーされます。 RAW画像の場合、テンプレートが最適化されたカメラカーブを使用している場合でも、@mainwindow.tabs.imageparameters@タブの@mainwindow.imageparameters.cameracurve@フィールドは@txt.cameracurve.linear@に設定されたままになります。これは推奨設定です。これにより、RAW画像と通常の画像に同じテンプレートを使用できるようになります。<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@：</b>ターゲットプロジェクトのカメラ応答曲線の設定は変更されません。"
 		},
 		{
 			"id": "projectsettingstab.alignimages.hdrdefaultmode",
-			"machinetranslated": true,
 			"helptext": "ブラケット露出が検出された場合のデフォルト設定。",
 			"morehelptext": "<br><br>ブラケット露出で「@alignimages@」を実行したときに表示されるポップアップ ウィンドウのデフォルト設定を制御します。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b>ブラケット画像が結合されます (HDR パノラマを形成するため)。また、[@mainwindow.tabs.imageparameters@] タブの [@mainwindow.imageparameters.linked@] チェックボックスをオンにすることで、各ブラケット セット内の画像に同じ @yaw@ / @pitch@ / @roll@ 設定が適用されます。撮影中に安定した三脚が使用された場合は、このオプションを使用します。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b>ブラケット画像を組み合わせて HDR パノラマを形成しますが、[@mainwindow.tabs.imageparameters@] タブの [@mainwindow.imageparameters.linked@] チェックボックスがオフになっています。これは、各画像に独自の @yaw@ / @pitch@ / @roll@ 角度があることを意味します。手持ちで撮影する場合など、露出ブラケットが正確に重ならない場合に使用します。<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b>ブラケット露出が検出されたという事実を無視します。画像は結合されず、HDR パノラマは生成されません。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
-			"machinetranslated": true,
 			"helptext": "露出融合に使用するアルゴリズム",
 			"morehelptext": "<br><br>PTGui 12.0 から 12.20 は、PTGui 11 以前とは異なる露出融合アルゴリズムを使用していました。 PTGui 12.21 以降では、古いアルゴリズムが再び利用可能になり、より良い結果が得られるため、デフォルトで使用されます。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12@:</b> PTGui 12.0 から 12.20 で使用されていた露出融合アルゴリズムを使用します。このオプションは、PTGui 12.0 から 12.20 で作成されたプロジェクトとの互換性のために使用でき、新しいプロジェクトには使用しないでください。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.default@:</b>これはオリジナルの露出融合アルゴリズムです。これは最良の結果をもたらし、新しいプロジェクトに推奨されるオプションです。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
-			"machinetranslated": true,
 			"helptext": "現在のビューのパッチを作成します。",
 			"morehelptext": "<br><br>現在のビューをキャプチャし、パッチ イメージとして保存します。パッチ画像がプロジェクトに追加され、パノラマに重ねられます。 @patchwindow@ はパッチを編集するためにオープンエンドになります。<br><br>このパッチを使用すると、三脚や人物を削除するなど、パノラマの不要な部分を削除できます。パッチは、ソース イメージで覆われていない穴 (天底や天頂など) を埋めるために使用することもできます。"
 		},
 		{
 			"id": "detailviewer.sidebar.extract",
-			"machinetranslated": true,
 			"helptext": "現在のビューのスナップショットを最大解像度で作成します"
 		},
 		{
 			"id": "detailviewer.sidebar.view",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@ の視野角を検査または編集する"
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@ の水平方向の視線方向（度、-180°～180°）。パン 0°、チルト 0° がパノラマの中心です。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@ の垂直方向の視線方向（度）。0° は水平線、90° は天頂、-90° は天底です。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@ の対角線の視野角（度）。視野角を小さくするとズームインします。"
 		},
 		{
 			"id": "patchwindow.openimage",
-			"machinetranslated": true,
 			"label": "画像を開く",
 			"helptext": "レタッチする画像を開きます。"
 		},
 		{
 			"id": "patchwindow.saveimage",
-			"machinetranslated": true,
 			"label": "画像を保存",
 			"helptext": "編集した画像を保存します。"
 		},
 		{
 			"id": "patchwindow.autosave",
-			"machinetranslated": true,
 			"label": "自動的に保存",
 			"helptext": "編集した画像を変更するたびに自動的に保存します。"
 		},
 		{
 			"id": "patchwindow.saveimageas",
-			"machinetranslated": true,
 			"label": "画像を保存します",
 			"helptext": "編集した画像を別名で保存します。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.notavailableinblendplanemode",
-			"machinetranslated": true,
 			"helptext": "パッチ ツールはブレンド プレーンと組み合わせて使用することはできません。",
 			"morehelptext": "<br><br>パッチ ツールは、現在のビューをキャプチャし、パッチ イメージとして保存します。パッチ画像がプロジェクトに追加され、パノラマに重ねられます。これは、プロジェクトに単一のブレンド プレーンがある場合にのみ可能です。<br><br>ブレンド プレーンを無効にするには、「@mainwindow.tabs.exposurehdr@」タブのワークフロー「@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@」に切り替えます。<br><br>または、最初にパノラマを仕上げてステッチします。その後、完成したパノラマを新しい PTGui プロジェクトにロードすることで、パッチ ツールを使用できるようになります。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format",
-			"machinetranslated": true,
 			"helptext": "画像に使用されるファイル形式。",
 			"morehelptext": "<br><br>画像は JPEG、TIFF、<optional product='pro'>OpenEXR、</optional>または JPEG2000 形式で保存できます。<br><br>最高の画質を得るには<b>TIFF</b>が推奨されますが、ファイルが非常に大きくなる可能性があります。ソース画像がチャンネルあたり 8 ビットに制限されており、露出が同一の場合、8 ビット TIFF を使用できます。それ以外の場合は、ダイナミック レンジ全体を維持するために 16 ビット TIFF を使用する必要があります。<br><br><b>JPEG は</b>チャンネルあたり 8 ビットに制限されており、透明度はサポートされていませんが、パッチ イメージのファイル サイズははるかに小さくなります。<br><br><b>JPEG2000 は、</b>透明度およびチャネルごとに 8 ビットと 16 ビットの両方をサポートします。非可逆圧縮により、ファイル サイズは TIFF よりもはるかに小さくなります。<optional product='pro'><br><br><b>OpenEXR</b> は画像を浮動小数点の HDR データとして保存し、パノラマのダイナミック レンジ全体を維持します。透明度もサポートされています。</optional>"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"machinetranslated": true,
 			"label": "設定",
 			"helptext": "選択したファイル形式の追加設定"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
-			"machinetranslated": true,
 			"helptext": "スナップショット イメージのサイズ (ピクセル単位)。最適なサイズでスナップショットを作成するには、結果を 100% に設定します。"
 		},
 		{
 			"id": "detailviewer.sidebar.extractsave",
-			"machinetranslated": true,
 			"helptext": "現在のビューのスナップショットを作成して保存します。ファイル名の入力を求められます。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
-			"machinetranslated": true,
 			"helptext": "天底を表示するには、チルトを -90° に設定します。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
-			"machinetranslated": true,
 			"helptext": "チルトを0°に設定します。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
-			"machinetranslated": true,
 			"helptext": "天頂を表示するには、チルトを 90° に設定します。"
 		},
 		{
 			"id": "patchwindow.file.openimage",
-			"machinetranslated": true,
 			"label": "画像を開く",
 			"helptext": "レタッチする画像を開きます。"
 		},
 		{
 			"id": "patchwindow.file.autosave",
-			"machinetranslated": true,
 			"label": "自動的に保存",
 			"helptext": "変更するたびに、編集した画像が自動的に保存されます。"
 		},
 		{
 			"id": "patchwindow.file.save",
-			"machinetranslated": true,
 			"label": "画像を保存",
 			"helptext": "編集した画像を保存します。"
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"machinetranslated": true,
 			"label": "モード: カットホール",
 			"helptext": "画像に穴を開けて不要な部分を削除します。",
 			"morehelptext": "<br><br>画像内をクリックして、囲まれた領域を作成します。画像のこの部分が透明になります。パッチを追加する前に、この機能を使用して画像の不要な部分を削除します。"
 		},
 		{
 			"id": "patchwindow.mode.patch",
-			"machinetranslated": true,
 			"label": "モード: パッチ",
 			"helptext": "パッチをコピーして画像をレタッチします。",
 			"morehelptext": "<br><br>パッチを作成するには、画像内をクリックして囲まれた領域を作成します。この領域はパッチの宛先として使用されます。次に、パッチをパッチのソースとして使用する場所にドラッグします。パッチがソース領域から宛先領域にコピーされます。"
 		},
 		{
 			"id": "patchwindow.findoptimumseams",
-			"machinetranslated": true,
 			"label": "最適な縫い目を見つける",
 			"helptext": "パッチとその下にある画像の間の最適な継ぎ目を見つけようとします。",
 			"morehelptext": "<br><br>有効にすると、パッチ イメージとその下のイメージの間の継ぎ目は、パッチ イメージとその下のイメージが最も類似している領域を経由してルーティングされます。これにより、最もシームレスな結果が得られます。最初に「カットホール」モードを使用して、基礎となる画像のどの部分が最終結果に表示されないようにするかを指定する必要があります。<br><br>無効にすると、パッチ全体がオーバーレイされます。エッジは引き続きブレンドされますが、結果はシームレスではなくなります。"
 		},
 		{
 			"id": "patchwindow.help",
-			"machinetranslated": true,
 			"label": "ヘルプ"
 		},
 		{
 			"id": "menubar.controlpoints.deletenonadjacent",
-			"machinetranslated": true,
 			"helptext": "直接隣接するイメージ間のコントロール ポイントのみを保持します。"
 		},
 		{
 			"id": "options.spacing",
-			"machinetranslated": true,
 			"helptext": "ユーザー インターフェイス要素間の間隔を構成します。小さい画面では、これは「@options.spacing.narrow@」に設定される場合があります。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance",
-			"machinetranslated": true,
 			"helptext": "パノラマ写真のホワイトバランスを調整します。",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@:</b>選択すると、平均的なソース画像のホワイト バランスでパノラマが作成されます。すべての画像のホワイトバランスが同じ場合、ホワイトバランス変換は行われません。<br><br>@panoramaeditor.sidebar.postprocess.whitebalance.auto@ が選択されていない場合は、パノラマの希望の色温度 (ケルビン度) を選択できます。ホワイトバランスは、元の色温度から選択した色温度に調整されます。各ソース画像の元の色温度と色合いは、「@mainwindow.tabs.imageparameters@」タブの「@mainwindow.imageparameters.whitepoint.temperature@」列と「@mainwindow.imageparameters.whitepoint.tint@」列で設定されます。ソース画像の色温度が不明な場合は、5000K が想定されます。"
 		},
 		{
 			"id": "preprocesstab.noisereduction.chromaamount",
-			"machinetranslated": true,
 			"helptext": "色（カラー）ノイズに対するノイズリダクションの強さ"
 		},
 		{
 			"id": "preprocesstab.noisereduction.lumaamount",
-			"machinetranslated": true,
 			"helptext": "輝度（明るさ）ノイズに対するノイズリダクションの強さ"
 		},
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
-			"machinetranslated": true,
 			"helptext": "ZIP 圧縮に使用する圧縮レベル。 0 (最も高速、ファイルサイズ最大) ～ 9 (最も低速、ファイルサイズ最小) の間。ZIP 圧縮は可逆圧縮のため、レベルは画質に影響しません。"
 		},
 		{
 			"id": "preprocesstab.careduction",
-			"machinetranslated": true,
 			"helptext": "色収差はレンズの歪みの一種で、異なる色にわずかに異なる焦点の合わせ方を引き起こします。これは、オブジェクトのエッジの周りの色のフリンジとして見られます。色収差の軽減量を調整できます。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference",
-			"machinetranslated": true,
 			"helptext": "生成される HDR 画像の明るさを設定します。",
 			"morehelptext": "<br><br>HDR 画像には (事実上) 無制限のダイナミック レンジがあります。通常の低ダイナミック レンジ画像の場合、白は保存できる最大ピクセル値に対応します。ただし、HDR 画像の場合は「白」というものはなく、基準となる明るさを選択する必要があります。 PTGui は、次の方法で生成された HDR 画像の明るさをスケーリングできます。<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle@:</b>パノラマがブラケットされた画像から生成されている場合、HDR パノラマの値 1.0 は中間露出の白に対応します。たとえば、0/-2/+2 ブラケティングが使用された場合、0EV 露出の白いピクセルはパノラマ内で 1.0 のピクセル値を持ちます。結果として得られる HDR パノラマには、通常、1 より明るいピクセルが含まれます。これがデフォルト設定です。<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest@:</b>パノラマがブラケットされたイメージから生成された場合、最も明るいソースイメージの白の色は、HDR パノラマの 1.0 に対応します。したがって、HDR 画像のすべてのピクセルは 0 から 1 の間になります。<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute@:</b> @panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@<br><br>これは、HDR 画像の任意の基準輝度を設定するだけであることに注意してください。 HDR 画像は直接表示できません。1.0 ピクセル値の実際の意味はアプリケーションによって異なります。 HDR 画像では露出オーバーのリスクはありません。HDR 画像が明るすぎる場合は、生成後に縮小できます。通常の画像とは異なり、HDR 画像ではハイライトのクリッピングは発生しません。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.absexposure",
-			"machinetranslated": true,
 			"helptext": "@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposureoffset",
-			"machinetranslated": true,
 			"helptext": "HDR 画像の明るさに EV 単位の追加オフセットを適用します。",
 			"morehelptext": "<br><br>正の値を指定すると、カメラの露出補正と同様に明るさが増加します。"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
-			"machinetranslated": true,
 			"helptext": "このピクセルが HDR パノラマで指定された明るさになるように、HDR パノラマの露出を変更します。",
 			"morehelptext": "<br><br>これは、HDR パノラマの明るさにのみ影響します。 LDR パノラマ (トーン マッピングまたは露出フュージョン) は影響を受けません。 HDR 露出は、@panoramaeditor@ の「@panoramaeditor.sidebar.hdrpostprocess@」サイド バーで手動で調整できます。<br><br>考えられる用途としては、既知の反射率でグレー カードを撮影し、HDR 露出をグレー カードの位置でのシーンの光の強度に合わせることが考えられます。"
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"machinetranslated": true,
 			"helptext": "カラーサンプラー",
 			"morehelptext": "<br><br>パノラマ内をクリックして色を選択します。次の機能がサポートされています。<br><br><b>ホワイトバランス調整:</b>シーン内の灰色のオブジェクトをクリックします。選択したオブジェクトがニュートラルグレーになるようにホワイトバランスが調整されます。<optional product='pro'><br><br><b>HDR 露出の調整:</b>選択したピクセルが特定の明るさになるように HDR パノラマの露出を調整します。</optional>"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode",
-			"machinetranslated": true,
 			"helptext": "HDR プレビューと LDR プレビューを切り替えます。",
 			"morehelptext": "<br><br>HDR パノラマを生成する場合、@panoramaeditor@ および @detailviewer@ が高ダイナミック レンジのパノラマを表示するか、低ダイナミック レンジのパノラマを表示するかを選択します。<br><br><b>@panoramapreviewsettingspanel.previewmode.ldr@:</b> 「@mainwindow.tabs.createpanorama@」タブの「@mainwindow.createpanoramatab.output.ldr@ @mainwindow.createpanoramatab.blendedpanorama@」出力オプションに対応する、低ダイナミック レンジ出力を表示します。これにより、トーン マッピングの結果と、@panoramaeditor.sidebar.postprocess@ パネルで適用された設定が @panoramaeditor@ にプレビューされます。<br><br><b>@panoramapreviewsettingspanel.previewmode.hdr@:</b> 「@mainwindow.tabs.createpanorama@」タブの「@mainwindow.createpanoramatab.output.hdrblended@」出力オプションに対応するハイ ダイナミック レンジ出力のプレビューを表示します。 HDR 画像の全ダイナミック レンジは、下の「露出」スライダーを調整することで検査できます。 @panoramaeditor@ の @panoramaeditor.sidebar.hdrpostprocess@ パネルの設定が適用されます。トーンカーブが適用されていないため、LDR プレビューに比べて画像がくすんで見えます。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.hdroutputnotavailablewithexpfuseinfo",
-			"machinetranslated": true,
 			"helptext": "Exposure Fusion を使用している場合、HDR 出力は利用できません。",
 			"morehelptext": "<br><br>Exposure Fusion を使用すると、最初にハイ ダイナミック レンジ イメージを生成することなく、ブラケットされたイメージが LDR にマージされます。 HDR 出力を有効にするには、@panoramaeditor@ サイドバーで Exposure Fusion を無効にします。"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.hdrexposure",
-			"machinetranslated": true,
 			"helptext": "プレビューの明るさを増減します。 @panoramaeditor@ および @detailviewer@ に表示されるイメージにのみ影響し、実際の出力には影響しません。"
 		},
 		{
 			"id": "fileformatsettings.exrdwacompressionlevel",
-			"machinetranslated": true,
 			"helptext": "DWA 圧縮に使用する圧縮レベル。 0 はロスレスです。値を大きくすると、圧縮率が高くなり、画質が低下します。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin",
-			"machinetranslated": true,
 			"helptext": "生成したパッチイメージを編集するアプリケーションを選択します。",
 			"morehelptext": "<br><br><b>@detailviewer.sidebar.patch.openin.patcheditor@:</b> PTGui に付属の @patchwindow@ 内のパッチ イメージを編集します。<br><br><b>@detailviewer.sidebar.patch.openin.application@</b>パッチ イメージを編集するには、外部アプリケーションを選択します。ここでは、パッチ イメージのファイル タイプを処理するために登録されているすべてのアプリケーションが一覧表示されます。<br><br><b>@detailviewer.sidebar.patch.openin.explorer@:</b> @txt.finderorexplorer@ のパッチ イメージを含むフォルダーを開きます。"
 		},
 		{
 			"id": "preprocesstab.fringereduction",
-			"machinetranslated": true,
 			"helptext": "パープルフリンジは、写真の高コントラスト領域の周囲に紫またはマゼンタのエッジとして現れる色収差の一種で、通常、明るい光源の近くや逆光の被写体に対して見られます。このチェックボックスを選択すると、パープルフリンジを削除または軽減できます。"
 		},
 		{
 			"id": "fileformatsettings.effort",
-			"machinetranslated": true,
 			"helptext": "イメージを圧縮するためにかける労力の量。値が高いほど圧縮率は高くなります (したがってファイルサイズは小さくなります) が、圧縮にかかる時間は長くなります。"
 		}
 	],
@@ -9674,12 +9280,10 @@
 		},
 		{
 			"id": "patchwindow",
-			"machinetranslated": true,
 			"helptext": "<b>@patchwindow@</b><br><br>このツールを使用して、小さなステッチ エラーを修正したり、不要なオブジェクト (三脚など) を削除したり、パノラマの欠落部分を埋めたりすることができます。レタッチは、画像の一部を複製し、画像の別の部分にブレンドすることによって行われます。 @patchwindow@ は 2 つの方法で開くことができます。<br><br><b>@detailviewer@</b>ウィンドウで、レタッチするパノラマの部分に移動し、@detailviewer.sidebar.patch@ サイド バーを開いて、@detailviewer.sidebar.patch.createpatch@ ボタンを押します。これにより、現在のビューのスナップショットが作成され、新しいソース イメージとしてパノラマに追加されます。追加されたイメージには完全に緑色のマスクが付けられ、パッチ イメージが元のソース イメージの代わりに使用されるようになります。次に、パッチ イメージを編集するために @patchwindow@ が開きます。<br><br>または、 <b>@menubar.tools@ メニュー</b>からスタンドアロン ツールとして @patchwindow@ を直接開きます。これにより、JPEG、JPEG2000、または TIFF 画像を開いて編集できるようになります。<br><br>@patchwindow@ は、次の 2 つのモードで動作します。<br><br><b>@patchwindow.mode.cut@:</b>画像から不要なオブジェクトを削除するには、このモードを使用します。画像内をクリックして、オブジェクトの周囲に形状を描画します。囲まれた領域が透明になります。<br><br><b>@patchwindow.mode.patch@:</b>このモードでは、画像をクリックして、パッチで覆う必要がある画像部分の周囲に形状を描画します。次に、パッチのソースとして使用する領域にシェイプをドラッグします。ターゲット領域は、複製されたソース領域に置き換えられます。<br><br>パッチは移動または編集できます。パッチ内をクリックしてアクティブにします。アクティブなパッチのソース領域は黄色の破線で示されます。パッチまたはそのソース領域は、ドラッグして移動できます。パッチは頂点をドラッグすることで編集できます。エッジを右クリックすると、新しい頂点を追加できます。頂点を右クリックして削除します。 macOS では、マウスの右ボタンの代わりに Ctrl キーを押しながらクリックすることができます。<br><br>デフォルトでは、 <b>@panoramaeditor.sidebar.blendsettings.seamfinding@ が</b>有効になっています。パッチ イメージとその下にあるイメージの間の継ぎ目は、最も類似している領域を経由してルーティングされます。これにより、最もシームレスな結果が得られますが、パッチの一部のみが使用されます。マウス ポインタをウィンドウ上に置くと、継ぎ目ラインが赤い線で示されます。元の画像の不要な部分がパッチを通してまだ表示されている場合は、上で説明したように「@patchwindow.mode.cut@」モードを使用してそれらの部分を透明にします。縫い目は透明な領域の周りに配線されます。 <b>@panoramaeditor.sidebar.blendsettings.seamfinding@ は、</b>下部のツールバーで無効にできます。無効にすると、パッチ全体がオーバーレイされます。エッジは引き続きブレンドされますが、結果はそれほどシームレスではない可能性があります。<br><br><b>@patchwindow.autosave@</b>が選択されている場合、すべての編集内容はすぐにディスクに保存されます。それ以外の場合は、「保存」ボタンを使用してパッチ適用されたイメージを保存します。<br><br>@detailviewer@ ウィンドウでパッチを作成して @patchwindow@ を起動した場合、編集したパッチ イメージが自動的に再ロードされ、数秒後にプロジェクトが更新されます。パノラマにパッチを適用した後は、コントロール ポイントを編集しないでください。オプティマイザを実行すると画像の配置が変更され、パッチ イメージは元の画像の配置を反映しなくなります。したがって、パッチングはステッチプロセスの最終ステップとして実行する必要があります。 「@mainwindow.tabs.sourceimages@」タブに移動し、プロジェクトからパッチ イメージを削除するだけで、いつでも最初から始めることができます。<br><br>PTGui プロジェクトにパッチ イメージを追加する代わりに、すでにステッチされたパノラマをレタッチすることもできます。パノラマをステッチした後、新しいプロジェクトを開始し、ステッチされたパノラマをソース イメージとして追加します。次に、@detailviewer@ ウィンドウを開き、そこから @patchwindow@ を起動します。"
 		},
 		{
 			"id": "mainwindow.preprocesstab",
-			"machinetranslated": true,
 			"helptext": "<b>@mainwindow.tabs.preprocess@</b><br><br>このタブでは、RAW 画像の現像設定を調整できます。<br><br><b>ノイズリダクション:</b>特に高い ISO 値では、RAW カメラ データに大量のノイズが含まれる可能性があります。 PTGui では、RAW 変換時に RAW データにノイズリダクションを適用できます。ノイズリダクションの強さは、クロミナンス（色）とルミナンス（明るさ）別に制御できます。<br><br><b>色収差の除去:</b>色収差はレンズの歪みの一種であり、異なる色にわずかに異なる焦点の合わせ方を引き起こします。これは、オブジェクトのエッジの周りの色のフリンジとして見られます。色収差の軽減量を調整できます。<br><br>このタブの設定は、ステッチする前に RAW および DNG ソース画像に適用されます。さらに調整は、「@panoramaeditor.sidebar.postprocess@」タブと「@panoramaeditor.sidebar.whitebalance@」タブの「@panoramaeditor@」で行うことができます。これらの調整は、ステッチされたパノラマに適用されます。"
 		}
 	]

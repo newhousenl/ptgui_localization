@@ -1,16 +1,11 @@
 {
-	"$schema": "https://www.ptgui.com/schemas/nhloc_v2.schema.json",
+	"$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
 	"line_endings": "unix",
 	"contributors": [
 		"Matej Svec"
 	],
 	"languagenamelocalized": "Čeština",
-	"startupmsg": null,
 	"strings": [
-		{
-			"id": "txt.improvetranslation",
-			"txt": "Zlepšit český překlad"
-		},
 		{
 			"id": "txt.translationby",
 			"txt": "Český překlad: %0 (díky!)"
@@ -3274,12 +3269,10 @@
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"machinetranslated": true,
 			"txt": "Váš licenční klíč není platný pro tento produkt."
 		},
 		{
 			"id": "licenseinfo.trialexpired",
-			"machinetranslated": true,
 			"txt": "Toto je stará zkušební verze %0, jejíž platnost vypršela. Novou bezplatnou zkušební verzi si můžete stáhnout z www.ptgui.com."
 		},
 		{
@@ -3712,7 +3705,6 @@
 		},
 		{
 			"id": "batchbuilderdetect.selectsourcefolder",
-			"machinetranslated": true,
 			"txt": "Vybrat zdrojovou složku"
 		},
 		{
@@ -3809,12 +3801,10 @@
 		},
 		{
 			"id": "batchstitcher.err.cannotremoverunningproject",
-			"machinetranslated": true,
 			"txt": "Projekt, ze kterého se právě generuje panorama, nelze odebrat."
 		},
 		{
 			"id": "batchstitcher.err.cannotmodifyrunningproject",
-			"machinetranslated": true,
 			"txt": "Projekt, ze kterého se právě generuje panorama, nelze změnit."
 		},
 		{
@@ -4038,7 +4028,6 @@
 		},
 		{
 			"id": "cpassistant.singlepairtoofewcontrolpointstxt",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Snímky %0 se překrývají a mají méně než 4 kontrolní body."
 		},
@@ -4088,7 +4077,6 @@
 		},
 		{
 			"id": "fileformatsettings.alpha.separate",
-			"machinetranslated": true,
 			"txt": "S alfa (oddělený kanál)"
 		},
 		{
@@ -4313,22 +4301,18 @@
 		},
 		{
 			"id": "err.notatoningparametersfile",
-			"machinetranslated": true,
 			"txt": "Toto není soubor tónovacích parametrů PTGui."
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"machinetranslated": true,
 			"txt": "Toto není soubor nastavení fúze expozice PTGui."
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"machinetranslated": true,
 			"txt": "Toto nastavení mapování tónů není kompatibilní s touto verzí PTGui."
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"machinetranslated": true,
 			"txt": "Tato křivka odezvy fotoaparátu byla vytvořena starší verzí PTGui Pro. Formát křivek fotoaparátu se změnil a staré křivky nejsou s aktuální verzí kompatibilní. Vytvořte prosím novou křivku odezvy fotoaparátu."
 		},
 		{
@@ -4445,37 +4429,30 @@
 		},
 		{
 			"id": "txt.cameraresponsecurves",
-			"machinetranslated": true,
 			"txt": "Křivky odezvy fotoaparátu"
 		},
 		{
 			"id": "txt.vignettingcurves",
-			"machinetranslated": true,
 			"txt": "Křivky vinětace"
 		},
 		{
 			"id": "txt.tonemappingsettings",
-			"machinetranslated": true,
 			"txt": "Nastavení mapování tónů"
 		},
 		{
 			"id": "txt.ptguibatchlists",
-			"machinetranslated": true,
 			"txt": "Seznamy dávek PTGui"
 		},
 		{
 			"id": "txt.ptguimaskimages",
-			"machinetranslated": true,
 			"txt": "Obrázky masek PTGui"
 		},
 		{
 			"id": "txt.htmltemplate",
-			"machinetranslated": true,
 			"txt": "Šablona HTML"
 		},
 		{
 			"id": "txt.papywizarddatafiles",
-			"machinetranslated": true,
 			"txt": "Datové soubory Papywizard"
 		},
 		{
@@ -4644,27 +4621,22 @@
 		},
 		{
 			"id": "err.applicationnotfound",
-			"machinetranslated": true,
 			"txt": "Aplikace nenalezena: %0"
 		},
 		{
 			"id": "err.openfilefilenotfound",
-			"machinetranslated": true,
 			"txt": "Nepodařilo se otevřít '%0':\n\nSoubor nenalezen: %1"
 		},
 		{
 			"id": "err.launchapplicationfilenotfound",
-			"machinetranslated": true,
 			"txt": "Nepodařilo se spustit aplikaci '%0':\n\nSoubor nenalezen: %1"
 		},
 		{
 			"id": "err.openindefaultapplicationfailed",
-			"machinetranslated": true,
 			"txt": "Nepodařilo se otevřít %0 ve výchozí aplikaci"
 		},
 		{
 			"id": "err.noapplicationforfiletype",
-			"machinetranslated": true,
 			"txt": "K souborům .%0 není přiřazena žádná aplikace."
 		},
 		{
@@ -4805,12 +4777,10 @@
 		},
 		{
 			"id": "txt.commandlinepassedtorunninginstance",
-			"machinetranslated": true,
 			"txt": "PTGui už běží. Příkazový řádek byl předán spuštěné instanci."
 		},
 		{
 			"id": "err.applicationdamaged",
-			"machinetranslated": true,
 			"txt": "Aplikace se zdá být poškozená. Stáhněte ji prosím znovu."
 		},
 		{
@@ -4859,7 +4829,6 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"machinetranslated": true,
 			"txt": "K vyrovnání panoramatu jsou zapotřebí alespoň 3 snímky. Chcete-li vyrovnat panorama z 1 nebo 2 snímků, umístěte několik ovládacích bodů \"@cptable.verticalline@\" a použijte funkci @panoeditor.menubar.edit.level@."
 		},
 		{
@@ -5064,7 +5033,6 @@
 		},
 		{
 			"id": "papywizardimport.undo",
-			"machinetranslated": true,
 			"txt": "Import z Papywizard"
 		},
 		{
@@ -5093,7 +5061,6 @@
 		},
 		{
 			"id": "err.panoramafovtoowide",
-			"machinetranslated": true,
 			"txt": "Zorné pole panoramatu je pro jeho projekci příliš široké."
 		},
 		{
@@ -6607,32 +6574,26 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
-			"machinetranslated": true,
 			"txt": "Propojit skupiny po:"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"machinetranslated": true,
 			"txt": "snímcích expoziční řady"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
-			"machinetranslated": true,
 			"txt": "Projekt obsahuje pouze %0 snímků."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
-			"machinetranslated": true,
 			"txt": "Projekt obsahuje %0 snímků, což není násobek %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
-			"machinetranslated": true,
 			"txt": "Projekt bude mít jednu sadu po %0 snímcích."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
-			"machinetranslated": true,
 			"txt": "Projekt bude mít %0 sad po %1 snímcích."
 		},
 		{
@@ -6817,7 +6778,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
-			"machinetranslated": true,
 			"helptext": "Počet snímků v každé sadě expozičního bracketingu. PTGui propojí vždy tento počet po sobě jdoucích snímků v projektu."
 		},
 		{
@@ -8266,7 +8226,6 @@
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",
-			"machinetranslated": true,
 			"helptext": "Vyberte soubor šablony, který se použije pro vytvoření souborů projektu."
 		},
 		{
@@ -8280,7 +8239,6 @@
 		},
 		{
 			"id": "batchbuilder.browsesavetobatchlist",
-			"machinetranslated": true,
 			"helptext": "Vyberte název souboru pro uložení seznamu dávkového zpracování."
 		},
 		{
@@ -8575,7 +8533,6 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
 			"helptext": "Maximální doba mezi dvěma po sobě jdoucími snímky. PTGui navrhne snímky pořízené v jedné sérii s přidaným snímkem, bez delší pauzy mezi dvěma po sobě jdoucími snímky."
 		},
 		{
@@ -9024,17 +8981,14 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"helptext": "Vodorovný směr pohledu v okně @detailviewer@ ve stupních (-180° až 180°). Otočení 0° a naklopení 0° odpovídají středu panoramatu."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"helptext": "Svislý směr pohledu v okně @detailviewer@ ve stupních: 0° je horizont, 90° zenit a -90° nadir."
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"helptext": "Úhlopříčné zorné pole v okně @detailviewer@ ve stupních. Menší zorné pole obraz přiblíží."
 		},
 		{
@@ -9069,7 +9023,6 @@
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"machinetranslated": true,
 			"label": "Nastavení",
 			"helptext": "Další nastavení pro vybraný formát souboru"
 		},

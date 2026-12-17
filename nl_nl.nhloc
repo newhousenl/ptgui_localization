@@ -1,20 +1,15 @@
 {
-	"$schema": "https://www.ptgui.com/schemas/nhloc_v2.schema.json",
+	"$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
 	"line_endings": "unix",
 	"contributors": [
 		"Waihan Wong",
 		"Joost Nieuwenhuijse"
 	],
-	"startupmsg": null,
 	"languagenamelocalized": "Nederlands",
 	"strings": [
 		{
 			"id": "txt.translationby",
 			"txt": "Nederlandse vertaling door: %0 (bedankt!)"
-		},
-		{
-			"id": "txt.improvetranslation",
-			"txt": "Verbeter Nederlandse vertaling"
 		},
 		{
 			"id": "txt.yesbutton",
@@ -1806,7 +1801,6 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.deletenonadjacent",
-			"machinetranslated": true,
 			"txt": "Verwijder controlepunten tussen niet-aangrenzende afbeeldingen"
 		},
 		{
@@ -3247,12 +3241,10 @@
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"machinetranslated": true,
 			"txt": "Uw licentiecode is niet geldig voor dit product."
 		},
 		{
 			"id": "licenseinfo.trialexpired",
-			"machinetranslated": true,
 			"txt": "Dit is een oude proefversie van %0, die is verlopen. U kunt een nieuwe gratis proefversie downloaden van www.ptgui.com."
 		},
 		{
@@ -3671,7 +3663,6 @@
 		},
 		{
 			"id": "batchbuilderdetect.selectsourcefolder",
-			"machinetranslated": true,
 			"txt": "Selecteer bronmap"
 		},
 		{
@@ -4024,7 +4015,6 @@
 		},
 		{
 			"id": "fileformatsettings.alpha.separate",
-			"machinetranslated": true,
 			"txt": "Met alfa (apart kanaal)"
 		},
 		{
@@ -4249,22 +4239,18 @@
 		},
 		{
 			"id": "err.notatoningparametersfile",
-			"machinetranslated": true,
 			"txt": "Dit is geen PTGui-bestand met toning parameters."
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"machinetranslated": true,
 			"txt": "Dit is geen PTGui-bestand met Exposure Fusion instellingen."
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"machinetranslated": true,
 			"txt": "Deze tone mapping-instellingen zijn niet compatibel met deze versie van PTGui."
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"machinetranslated": true,
 			"txt": "Deze camera respons curve is gemaakt met een eerdere versie van PTGui Pro. Het formaat van camera curves is gewijzigd en oude curves zijn niet compatibel met de huidige versie. Maak een nieuwe camera respons curve."
 		},
 		{
@@ -4381,37 +4367,30 @@
 		},
 		{
 			"id": "txt.cameraresponsecurves",
-			"machinetranslated": true,
 			"txt": "Camera respons curves"
 		},
 		{
 			"id": "txt.vignettingcurves",
-			"machinetranslated": true,
 			"txt": "Vignetteringcurves"
 		},
 		{
 			"id": "txt.tonemappingsettings",
-			"machinetranslated": true,
 			"txt": "Tone mapping-instellingen"
 		},
 		{
 			"id": "txt.ptguibatchlists",
-			"machinetranslated": true,
 			"txt": "PTGui Batchlijsten"
 		},
 		{
 			"id": "txt.ptguimaskimages",
-			"machinetranslated": true,
 			"txt": "PTGui-maskerafbeeldingen"
 		},
 		{
 			"id": "txt.htmltemplate",
-			"machinetranslated": true,
 			"txt": "HTML-sjabloon"
 		},
 		{
 			"id": "txt.papywizarddatafiles",
-			"machinetranslated": true,
 			"txt": "Papywizard-gegevensbestanden"
 		},
 		{
@@ -4580,27 +4559,22 @@
 		},
 		{
 			"id": "err.applicationnotfound",
-			"machinetranslated": true,
 			"txt": "Applicatie niet gevonden: %0"
 		},
 		{
 			"id": "err.openfilefilenotfound",
-			"machinetranslated": true,
 			"txt": "Kan '%0' niet openen:\n\nBestand niet gevonden: %1"
 		},
 		{
 			"id": "err.launchapplicationfilenotfound",
-			"machinetranslated": true,
 			"txt": "Kan applicatie '%0' niet starten:\n\nBestand niet gevonden: %1"
 		},
 		{
 			"id": "err.openindefaultapplicationfailed",
-			"machinetranslated": true,
 			"txt": "Kan %0 niet openen in de standaardapplicatie"
 		},
 		{
 			"id": "err.noapplicationforfiletype",
-			"machinetranslated": true,
 			"txt": "Er is geen applicatie gekoppeld aan .%0-bestanden."
 		},
 		{
@@ -4741,12 +4715,10 @@
 		},
 		{
 			"id": "txt.commandlinepassedtorunninginstance",
-			"machinetranslated": true,
 			"txt": "PTGui is al gestart. De opdrachtregel is doorgegeven aan het draaiende PTGui-proces."
 		},
 		{
 			"id": "err.applicationdamaged",
-			"machinetranslated": true,
 			"txt": "De applicatie lijkt beschadigd te zijn. Download deze opnieuw."
 		},
 		{
@@ -4795,7 +4767,6 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"machinetranslated": true,
 			"txt": "Er zijn minimaal 3 afbeeldingen nodig om het panorama recht te trekken. Om een panorama van 1 of 2 afbeeldingen te nivelleren, plaatst u enkele '@cptable.verticalline@' controlepunten en gebruikt u de @panoeditor.menubar.edit.level@-functie."
 		},
 		{
@@ -5008,7 +4979,6 @@
 		},
 		{
 			"id": "papywizardimport.undo",
-			"machinetranslated": true,
 			"txt": "Papywizard-import"
 		},
 		{
@@ -5037,7 +5007,6 @@
 		},
 		{
 			"id": "err.panoramafovtoowide",
-			"machinetranslated": true,
 			"txt": "Het gezichtsveld van het panorama is te groot voor de projectie."
 		},
 		{
@@ -5058,7 +5027,6 @@
 		},
 		{
 			"id": "fileformatsettings.unassociatedalpha",
-			"machinetranslated": true,
 			"txt": "Met alfa (als transparantie)"
 		},
 		{
@@ -5691,1266 +5659,1016 @@
 		},
 		{
 			"id": "txt.unknown",
-			"machinetranslated": true,
 			"txt": "Onbekend"
 		},
 		{
 			"id": "txt.genericrectilinearlens",
-			"machinetranslated": true,
 			"txt": "Generieke Rectilineaire lens"
 		},
 		{
 			"id": "txt.genericfisheyelens",
-			"machinetranslated": true,
 			"txt": "Generieke Fisheye-lens"
 		},
 		{
 			"id": "options.gpuacceleration.crashwhileloadingopencldll",
-			"machinetranslated": true,
 			"txt": "Kon OpenCL niet inschakelen: het OpenCL-stuurprogramma is gecrasht. Mogelijk moet u het GPU-stuurprogramma bijwerken."
 		},
 		{
 			"id": "options.gpuacceleration.dontaskdisableopenclifcrashed",
-			"machinetranslated": true,
 			"txt": "Vraag nooit bij het opstarten of GPU-versnelling moet worden uitgeschakeld"
 		},
 		{
 			"id": "batchstitcher.menubar.appendbatchlist",
-			"machinetranslated": true,
 			"txt": "Batchlijst toevoegen"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist.replace",
-			"machinetranslated": true,
 			"txt": "Vervangen"
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist.append",
-			"machinetranslated": true,
 			"txt": "Toevoegen"
 		},
 		{
 			"id": "batchstitcher.err.cannotremoverunningproject",
-			"machinetranslated": true,
 			"txt": "Het project dat nu gestitched wordt, kan niet worden verwijderd."
 		},
 		{
 			"id": "batchstitcher.err.cannotmodifyrunningproject",
-			"machinetranslated": true,
 			"txt": "Het project dat nu gestitched wordt, kan niet worden gewijzigd."
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
-			"machinetranslated": true,
 			"txt": "De huidige batchlijst is nog niet volledig verwerkt. Wilt u de huidige batchlijst sluiten en vervangen door deze? Of moeten de projecten uit deze batchlijst aan de huidige batchlijst worden toegevoegd?"
 		},
 		{
 			"id": "batchbuilder.helptext.appendbatchlist",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Gebruik @menubar.file@ | @batchstitcher.menubar.appendbatchlist@ om twee batchlijsten samen te voegen. De projecten uit de geselecteerde batchlijst worden toegevoegd aan de huidige actieve batchlijst."
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"machinetranslated": true,
 			"txt": "PTGui moet op deze computer opnieuw worden geactiveerd op %0."
 		},
 		{
 			"id": "txt.reactivationwarning",
-			"machinetranslated": true,
 			"txt": "@txt.mustbereactivated@ Zie @menubar.help@ | @menubar.help.licenseinfo@ voor meer informatie."
 		},
 		{
 			"id": "txt.licenseinfo.reactivationwarning",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "@txt.mustbereactivated@ <a href=0>Verleng activatie nu...</a>"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",
-			"machinetranslated": true,
 			"txt": "Behoud de originele oriëntatie van het panorama"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useorientationsensor",
-			"machinetranslated": true,
 			"txt": "Positioneer de afbeeldingen automatisch met behulp van metadata van de oriëntatiesensor van de camera"
 		},
 		{
 			"id": "batchbuilder.deleteprojectswhendone",
-			"machinetranslated": true,
 			"txt": "Projectbestanden verwijderen na batchverwerking"
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"machinetranslated": true,
 			"txt": "Stuur de gegenereerde batchlijst naar de batchstitcher"
 		},
 		{
 			"id": "options.rawfilesupport",
-			"machinetranslated": true,
 			"txt": "Camera RAW-bestandsondersteuning"
 		},
 		{
 			"id": "options.rawdecoder",
-			"machinetranslated": true,
 			"txt": "Decodeer RAW-bestanden met behulp van:"
 		},
 		{
 			"id": "options.rawdecoder.libraw",
-			"machinetranslated": true,
 			"txt": "LibRaw (aanbevolen)"
 		},
 		{
 			"id": "options.rawdecoder.dcraw",
-			"machinetranslated": true,
 			"txt": "dcraw"
 		},
 		{
 			"id": "menubar.file.mergeproject",
-			"machinetranslated": true,
 			"txt": "Combineer met project"
 		},
 		{
 			"id": "menubar.tools.openfolder.configfolder",
-			"machinetranslated": true,
 			"txt": "PTGui-configuratiemap"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.noisefloor",
-			"machinetranslated": true,
 			"txt": "Beeldruisvloer"
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
-			"machinetranslated": true,
 			"txt": "Horizontaal spiegelen"
 		},
 		{
 			"id": "lensdatabase.mirrored",
-			"machinetranslated": true,
 			"txt": "Horizontaal gespiegeld"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blending",
-			"machinetranslated": true,
 			"txt": "Blending:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfinding",
-			"machinetranslated": true,
 			"txt": "Zoek optimale naad"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blending",
-			"machinetranslated": true,
 			"txt": "Naden blenden"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode",
-			"machinetranslated": true,
 			"txt": "Rode maskers:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent",
-			"machinetranslated": true,
 			"txt": "Maak transparant"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement",
-			"machinetranslated": true,
 			"txt": "Alleen naden positioneren"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.fillholes",
-			"machinetranslated": true,
 			"txt": "Gaten opvullen"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.panoramasettings_nonpro",
-			"machinetranslated": true,
 			"txt": "Panorama- en uitvoerinstellingen"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useexif_nonpro",
-			"machinetranslated": true,
 			"txt": "Initialiseer automatisch de lensinstellingen met behulp van EXIF-gegevens bij het toevoegen van afbeeldingen"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings",
-			"machinetranslated": true,
 			"txt": "Blending"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.exposurecompensation",
-			"machinetranslated": true,
 			"txt": "Belichtingscompensatie"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
-			"machinetranslated": true,
 			"txt": "Kleurruimte voor uitvoer:"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
-			"machinetranslated": true,
 			"txt": "Gebruik indien mogelijk kleurruimte van bronafbeeldingen"
 		},
 		{
 			"id": "txt.iccprofiles",
-			"machinetranslated": true,
 			"txt": "ICC-kleurprofielen"
 		},
 		{
 			"id": "txt.openiccprofile",
-			"machinetranslated": true,
 			"txt": "Laad ICC-kleurprofiel"
 		},
 		{
 			"id": "err.iccprofilenotrgb",
-			"machinetranslated": true,
 			"txt": "Geen RGB-kleurprofiel. Een RGB-kleurprofiel is nodig, bijvoorbeeld CMYK-profielen worden niet ondersteund."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
-			"machinetranslated": true,
 			"txt": "HDR-workflow:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.mergethenblend",
-			"machinetranslated": true,
 			"txt": "Eerst belichtingsreeksen samenvoegen naar HDR, daarna blenden"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.blendthenmerge",
-			"machinetranslated": true,
 			"txt": "Eerst blendvlakken maken, daarna samenvoegen naar HDR"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod_short",
-			"machinetranslated": true,
 			"txt": "Samenvoegen met:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"machinetranslated": true,
 			"txt": "Schakel Exposure Fusion in voor individuele belichtingen"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"machinetranslated": true,
 			"txt": "Exposure Fusion inschakelen"
 		},
 		{
 			"id": "mainwindow.imageparameters.cameracurve",
-			"machinetranslated": true,
 			"txt": "Camera Curve"
 		},
 		{
 			"id": "txt.globalcameracurve",
-			"machinetranslated": true,
 			"txt": "Globale cameracurve"
 		},
 		{
 			"id": "txt.cameracurve_n",
-			"machinetranslated": true,
 			"txt": "Cameracurve #%0"
 		},
 		{
 			"id": "txt.cameracurve.linear",
-			"machinetranslated": true,
 			"txt": "Lineair"
 		},
 		{
 			"id": "err.deletecameracurve_inuse",
-			"machinetranslated": true,
 			"txt": "Deze cameracurve kan niet worden verwijderd omdat deze wordt gebruikt door een of meer afbeeldingen. De cameracurve voor elk beeld kan worden geselecteerd op het tabblad @mainwindow.tabs.imageparameters@."
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess",
-			"machinetranslated": true,
 			"txt": "Nabewerken"
 		},
 		{
 			"id": "txt.toningparameters",
-			"machinetranslated": true,
 			"txt": "Toning parameters"
 		},
 		{
 			"id": "txt.toningcurve",
-			"machinetranslated": true,
 			"txt": "Toning curve"
 		},
 		{
 			"id": "txt.toningcurve.shape",
-			"machinetranslated": true,
 			"txt": "Vorm:"
 		},
 		{
 			"id": "txt.toningcurve.shift",
-			"machinetranslated": true,
 			"txt": "Verschuiving:"
 		},
 		{
 			"id": "txt.savetoningparameters",
-			"machinetranslated": true,
 			"txt": "Sla @txt.toningparameters@ op"
 		},
 		{
 			"id": "txt.loadtoningparameters",
-			"machinetranslated": true,
 			"txt": "Laad @txt.toningparameters@"
 		},
 		{
 			"id": "txt.saturation",
-			"machinetranslated": true,
 			"txt": "Kleurverzadiging"
 		},
 		{
 			"id": "txt.saturation.shadows",
-			"machinetranslated": true,
 			"txt": "Schaduwen:"
 		},
 		{
 			"id": "txt.saturation.highlights",
-			"machinetranslated": true,
 			"txt": "Lichten:"
 		},
 		{
 			"id": "mainwindow.imageparameters.whitebalance",
-			"machinetranslated": true,
 			"txt": "Witbalans"
 		},
 		{
 			"id": "txt.asshot",
-			"machinetranslated": true,
 			"txt": "Zoals origineel"
 		},
 		{
 			"id": "options.keepmultiplesidebarpanelsopen",
-			"machinetranslated": true,
 			"txt": "Houd meerdere panelen open in de zijbalk van de @panoramaeditor@"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
-			"machinetranslated": true,
 			"txt": "Nauwkeurigheid:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.halffloat",
-			"machinetranslated": true,
 			"txt": "Half float"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.float",
-			"machinetranslated": true,
 			"txt": "Float"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"machinetranslated": true,
 			"txt": "maar alleen als de uitlijning succesvol was"
 		},
 		{
 			"id": "txt.startupwithshift",
-			"machinetranslated": true,
 			"txt": "U drukt op de Shift-toets. Wilt u GPU-versnelling voor deze sessie uitschakelen?\n\nDruk op Nee om door te gaan zoals normaal."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
-			"machinetranslated": true,
 			"txt": "Precisie:"
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
-			"machinetranslated": true,
 			"txt": "Optimaliseer helderheid:"
 		},
 		{
 			"id": "photometricsettings.optimizeexposure.info.enabled",
-			"machinetranslated": true,
 			"txt": "De belichtingstijd van de afbeeldingen is onbekend.\nHelderheid wordt geoptimaliseerd."
 		},
 		{
 			"id": "photometricsettings.optimizeexposure.info.disabled",
-			"machinetranslated": true,
 			"txt": "De belichtingstijd van de afbeeldingen is bekend.\nHelderheid wordt niet geoptimaliseerd."
 		},
 		{
 			"id": "txt.exposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "Exposure Fusion instellingen"
 		},
 		{
 			"id": "txt.saveexposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "@txt.exposurefusionparameters@ opslaan"
 		},
 		{
 			"id": "txt.loadexposurefusionparameters",
-			"machinetranslated": true,
 			"txt": "@txt.exposurefusionparameters@ laden"
 		},
 		{
 			"id": "mainwindow.imageparameters.linked",
-			"machinetranslated": true,
 			"txt": "Gekoppeld"
 		},
 		{
 			"id": "mainwindow.imageparamstab.linkedhelptxt",
-			"machinetranslated": true,
 			"txt": "Bepaalt of de posities van de afbeeldingen in een belichtingsreeks onafhankelijk of gekoppeld zijn. Vink dit vakje aan om ervoor te zorgen dat de afbeeldingen in een belichtingsreeks dezelfde @yaw@, @pitch@, @roll@ en @viewpoint@ parameters hebben. Dit kan worden gebruikt als de belichtingsreeksen vanaf een statief zijn genomen en de afbeeldingen perfect zijn uitgelijnd. Als u dit vakje uitschakelt, wordt elke afbeelding in de groep onafhankelijk gepositioneerd. In het laatste geval moeten er controlepunten geplaats worden tussen de afbeeldingen in de groep en zal de optimizer ze afzonderlijk uitlijnen. Afbeeldingen met gekoppelde posities hebben ook hetzelfde masker. Het selectievakje @mainwindow.imageparameters.linked@ wordt alleen weergegeven als het project groepen gekoppelde afbeeldingen bevat."
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
-			"machinetranslated": true,
 			"txt": "Wanneer op '@alignimages@' wordt geklikt en belichtingsreeksen zijn gedetecteerd:"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ask",
-			"machinetranslated": true,
 			"txt": "Vraag me wat te doen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking",
-			"machinetranslated": true,
 			"txt": "Pas het bovenstaande toe zonder te vragen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ignore",
-			"machinetranslated": true,
 			"txt": "Negeren"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.subheading_v2",
-			"machinetranslated": true,
 			"txt": "Standaardbehandeling van belichtingsreeksen:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
-			"machinetranslated": true,
 			"txt": "Blending algoritme:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.zerooverlap",
-			"machinetranslated": true,
 			"txt": "Zonder overlap"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.multiband",
-			"machinetranslated": true,
 			"txt": "Multiband"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender.none",
-			"machinetranslated": true,
 			"txt": "Niet blenden"
 		},
 		{
 			"id": "activationdialog.heading_v2",
-			"machinetranslated": true,
 			"txt": "%0 moet worden geactiveerd op deze computer. Voer de licentiesleutel in:"
 		},
 		{
 			"id": "activationdialog.txt2_mac_v2",
-			"machinetranslated": true,
 			"txt": "Selecteer de sleutel in uw e-mailtoepassing en druk op Cmd + C om deze te kopiëren. Klik vervolgens in het tekstveld hierboven en druk op Cmd + V om de code te plakken."
 		},
 		{
 			"id": "activationdialog.txt2_nonmac_v2",
-			"machinetranslated": true,
 			"txt": "Selecteer de sleutel in uw e-mailtoepassing en druk op Ctrl + C om deze te kopiëren. Klik vervolgens in het tekstveld hierboven en druk op Ctrl + V om de code te plakken."
 		},
 		{
 			"id": "activationdialog.txt3_v2",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Als u uw licentiesleutel bent kwijtgeraakt, <a href=0>klik dan hier om uw sleutel op te halen.</a>"
 		},
 		{
 			"id": "licenseinfo.offlineactivation1_v2",
-			"machinetranslated": true,
 			"txt": "Ga op een andere computer naar %0\n\nVoer daar de volgende code en uw licentiesleutel in:\n\n"
 		},
 		{
 			"id": "licenseinfo.expiretxt_v2",
-			"machinetranslated": true,
 			"txt": "Uw abonnement verloopt op %0."
 		},
 		{
 			"id": "mainwindow.imageparamstab.helptext2",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "<b>@mainwindow.imageparameters.blendpriority@:</b> (alleen PTGui Pro): Als @panoramaeditor.sidebar.blendsettings.seamfinding@ (in het @mainwindow.createpanoramatab.blending@-paneel in de @panoramaeditor@) is uitgeschakeld, worden naden normaal gesproken in het midden van de overlap tussen twee afbeeldingen geplaatst. Dit kan worden aangepast door de @mainwindow.imageparameters.blendpriority@ van een bronafbeelding te verhogen of te verlagen. Het is een relatieve waarde: als twee afbeeldingen een mengprioriteit van 150 en 100 hebben, wordt een groter deel van de eerste afbeelding gebruikt. Deze waarde wordt genegeerd als @panoramaeditor.sidebar.blendsettings.seamfinding@ is ingeschakeld.<br><br><b>@mainwindow.imageparameters.cameracurve@:</b> Een project kan meerdere camera-responscurves bevatten; dit veld configureert per bronafbeelding de cameraresponscurve die moet worden gebruikt. Camera-responscurves worden geconfigureerd in het tabblad @mainwindow.tabs.exposurehdr@. Als het project slechts één camera-responscurve bevat, krijgt deze de naam '@txt.globalcameracurve@'. Als <b>@txt.cameracurve.linear@</b> is geselecteerd, wordt aangenomen dat de afbeelding lineaire gegevens bevat en wordt er geen curve toegepast. Zie voor meer informatie de tooltip op het tabblad @mainwindow.tabs.exposurehdr@.<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@:</b> (alleen PTGui Pro): bij het samenvoegen van HDR-panorama's van bracketed bronafbeeldingen, configureert dit selectievakje of de bracketed beelden dezelfde parameters @yaw@, @pitch@, @roll@ en @viewpoint@ hebben. Schakel dit selectievakje uit als de bracketed beelden niet van een statief zijn genomen en ze onafhankelijke parameters @yaw@, @pitch@, @roll@ en @viewpoint@ moeten hebben. Er moeten dan controlepunten tussen de bracketed beelden worden geplaatst om ze uit te lijnen."
 		},
 		{
 			"id": "proxysettings.button",
-			"machinetranslated": true,
 			"txt": "Proxy ..."
 		},
 		{
 			"id": "proxysettings.caption",
-			"machinetranslated": true,
 			"txt": "Proxy server"
 		},
 		{
 			"id": "proxysettings.header",
-			"machinetranslated": true,
 			"txt": "Als deze computer via een proxyserver is verbonden met internet, voer dan hier de gegevens in:"
 		},
 		{
 			"id": "proxysettings.proxyserverurl",
-			"machinetranslated": true,
 			"txt": "Proxyserver URL:"
 		},
 		{
 			"id": "proxysettings.proxyserverusername",
-			"machinetranslated": true,
 			"txt": "Proxy gebruikersnaam:"
 		},
 		{
 			"id": "proxysettings.proxyserverpassword",
-			"machinetranslated": true,
 			"txt": "Proxy wachtwoord:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
-			"machinetranslated": true,
 			"txt": "Masker duwt de naad weg"
 		},
 		{
 			"id": "options.monitorcolorprofile",
-			"machinetranslated": true,
 			"txt": "Kleurprofiel voor beeldscherm:"
 		},
 		{
 			"id": "options.monitorcolorprofile.windowsdefault",
-			"machinetranslated": true,
 			"txt": "Windows-kleurinstellingen gebruiken"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
-			"machinetranslated": true,
 			"txt": "Cameraresponscurve kopiëren:"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.yes",
-			"machinetranslated": true,
 			"txt": "Ja"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.no",
-			"machinetranslated": true,
 			"txt": "Nee"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve.nonraw",
-			"machinetranslated": true,
 			"txt": "Ja, behalve voor RAW-afbeeldingen"
 		},
 		{
 			"id": "txt.failedtocontactactivationserver",
-			"machinetranslated": true,
 			"txt": "Kan geen verbinding maken met de licentieserver."
 		},
 		{
 			"id": "txt.failedtocontactactivationserver2",
-			"machinetranslated": true,
 			"txt": "@txt.failedtocontactactivationserver@ Sla uw werk op en start PTGui opnieuw."
 		},
 		{
 			"id": "licenseinfo.floating.singlecomputer",
-			"machinetranslated": true,
 			"txt": "U gebruikt een floating licentie. PTGui kan op één computer tegelijk worden uitgevoerd."
 		},
 		{
 			"id": "licenseinfo.floating.multipleecomputers",
-			"machinetranslated": true,
 			"txt": "U gebruikt een floating licentie. PTGui kan tegelijkertijd op %0 computers worden uitgevoerd."
 		},
 		{
 			"id": "txt.libraw.unsupportedcamera",
-			"machinetranslated": true,
 			"txt": "RAW-bestanden van deze camera (%0) worden momenteel niet ondersteund door de raw-converter in PTGui. Om deze afbeeldingen te gebruiken, converteer ze naar 16 bit TIFF-bestanden in een RAW-converter zoals Adobe Photoshop of Adobe Lightroom. De geconverteerde TIFF-bestanden kunnen in PTGui worden geladen."
 		},
 		{
 			"id": "err.activationfromjsonfailed",
-			"machinetranslated": true,
 			"txt": "Activering d.m.v. licensekey.json mislukt:\n\n%0"
 		},
 		{
 			"id": "err.allkeysfailed",
-			"machinetranslated": true,
 			"txt": "Geen van de licentiesleutels heeft geleid tot een succesvolle activering. De laatste licentiesleutel resulteerde in deze fout:\n\n%0"
 		},
 		{
 			"id": "err.errorforlicensekeynumber",
-			"machinetranslated": true,
 			"txt": "Fout voor licentiesleutel #%0:\n\n%1"
 		},
 		{
 			"id": "err.mustactivateingui",
-			"machinetranslated": true,
 			"txt": "U moet PTGui activeren. Dit kan worden gedaan door PTGui uit te voeren als een GUI-toepassing, of door een bestand licensekey.json aan te maken. Voor meer informatie zie: https://www.ptgui.com/support.html"
 		},
 		{
 			"id": "err.cannotwritetofolder",
-			"machinetranslated": true,
 			"txt": "Kan niet schrijven naar map: %0"
 		},
 		{
 			"id": "txt.contactinglicenseserver",
-			"machinetranslated": true,
 			"txt": "Contact opnemen met activeringsserver..."
 		},
 		{
 			"id": "txt.done",
-			"machinetranslated": true,
 			"txt": "Klaar."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
-			"machinetranslated": true,
 			"txt": "Algoritme:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm.default",
-			"machinetranslated": true,
 			"txt": "Standaard"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12",
-			"machinetranslated": true,
 			"txt": "PTGui 12"
 		},
 		{
 			"id": "err.lcms.couldntlinkprofiles",
-			"machinetranslated": true,
 			"txt": "Het geselecteerde uitvoerkleurprofiel kan niet worden gebruikt, waarschijnlijk omdat het een profield is dat alleen als bron gebruikt kan worden.\n\nGa naar het tabblad @mainwindow.createpanoramatab.createpanorama@ en selecteer een andere uitvoerkleurruimte. We raden aan een profiel met een grote kleurruimte te kiezen (bijvoorbeeld ProPhoto RGB), zodat de beeldkwaliteit niet wordt beïnvloed."
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"txt": "@+pan@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"txt": "@+tilt@:"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"txt": "@panoramaeditor.sidebar.projectionpanel.fov@"
 		},
 		{
 			"id": "detailviewer.sidebar.view.diagonal",
-			"machinetranslated": true,
 			"txt": "(diagonaal)"
 		},
 		{
 			"id": "detailviewer.sidebar.view",
-			"machinetranslated": true,
 			"txt": "Weergave"
 		},
 		{
 			"id": "detailviewer.sidebar.patch",
-			"machinetranslated": true,
 			"txt": "Patch"
 		},
 		{
 			"id": "detailviewer.sidebar.extract",
-			"machinetranslated": true,
 			"txt": "Snapshot"
 		},
 		{
 			"id": "detailviewer.sidebar.extractsave",
-			"machinetranslated": true,
 			"txt": "Afbeelding opslaan"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
-			"machinetranslated": true,
 			"txt": "Maak een patch"
 		},
 		{
 			"id": "patchwindow",
-			"machinetranslated": true,
 			"txt": "Patch editor"
 		},
 		{
 			"id": "patchwindow.openimage",
-			"machinetranslated": true,
 			"txt": "Afbeelding openen"
 		},
 		{
 			"id": "patchwindow.saveimage",
-			"machinetranslated": true,
 			"txt": "Afbeelding opslaan"
 		},
 		{
 			"id": "patchwindow.autosave",
-			"machinetranslated": true,
 			"txt": "Automatisch opslaan"
 		},
 		{
 			"id": "patchwindow.saveimageas",
-			"machinetranslated": true,
 			"txt": "Afbeelding opslaan als"
 		},
 		{
 			"id": "patchwindow.saving",
-			"machinetranslated": true,
 			"txt": "Opslaan..."
 		},
 		{
 			"id": "patchwindow.asksave",
-			"machinetranslated": true,
 			"txt": "De afbeelding is gewijzigd. Wilt u opslaan?"
 		},
 		{
 			"id": "patchwindow.err.saveunsupportedfiletype",
-			"machinetranslated": true,
 			"txt": "Niet-ondersteund bestandstype: .%0."
 		},
 		{
 			"id": "patchwindow.err.multiplefilesdropped",
-			"machinetranslated": true,
 			"txt": "Er zijn meerdere bestanden tegelijk neergezet maar er kan slechts één bestand tegelijk worden geopend."
 		},
 		{
 			"id": "patchwindow.deletepoint",
-			"machinetranslated": true,
 			"txt": "Punt verwijderen"
 		},
 		{
 			"id": "patchwindow.deletepatch",
-			"machinetranslated": true,
 			"txt": "Patch verwijderen"
 		},
 		{
 			"id": "patchwindow.addpoint",
-			"machinetranslated": true,
 			"txt": "Punt toevoegen"
 		},
 		{
 			"id": "detailviewer.sidebar.onlyavailableinperspectivemode",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze functie is alleen beschikbaar in de <a href=0>perspectiefmodus</a> ."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
-			"machinetranslated": true,
 			"txt": "Grootte:"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.resolution",
-			"machinetranslated": true,
 			"txt": "Resolutie:"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format",
-			"machinetranslated": true,
 			"txt": "Formaat:"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.saveas.auto",
-			"machinetranslated": true,
 			"txt": "Opslaan in projectmap"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.saveas.custom",
-			"machinetranslated": true,
 			"txt": "Kies locatie..."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.notavailableinblendplanemode",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze functie is niet beschikbaar als blend planes worden gebruikt. <a href=0>Blend planes uitschakelen.</a>"
 		},
 		{
 			"id": "patchwindow.mode.patch",
-			"machinetranslated": true,
 			"txt": "Patch"
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"machinetranslated": true,
 			"txt": "Uitsnijden"
 		},
 		{
 			"id": "fileformatsettings.alpha.withalpha",
-			"machinetranslated": true,
 			"txt": "Met transparantie"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.compressiontxt",
-			"machinetranslated": true,
 			"txt": "%0x compressie"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.lossless",
-			"machinetranslated": true,
 			"txt": "verliesvrij"
 		},
 		{
 			"id": "fileformatsettings.jpeg2000.compressionlabel",
-			"machinetranslated": true,
 			"txt": "Compressie:"
 		},
 		{
 			"id": "menubar.controlpoints.deletenonadjacent",
-			"machinetranslated": true,
 			"txt": "Verwijder controlepunten tussen niet-aangrenzende afbeeldingen"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.didnothing",
-			"machinetranslated": true,
 			"txt": "Er zijn geen controlepunten verwijderd.\n\nControlepunten worden alleen verwijderd als een ander beeld op de rechte lijn tussen de twee beeldcentra ligt. De middelste afbeelding moet minimaal 4 controlepunten hebben met elke buur."
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingonecontrolpoint",
-			"machinetranslated": true,
 			"txt": "Eén controlepunt (van %0) wordt verwijderd. Wilt u doorgaan en het project opnieuw optimaliseren?"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingsomecontrolpoint",
-			"machinetranslated": true,
 			"txt": "%0-controlepunten (van %1) worden verwijderd. Wilt u doorgaan en het project opnieuw optimaliseren?"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.enableblendplanes",
-			"machinetranslated": true,
 			"txt": "Schakel @mainwindow.createpanoramatab.output.blendplanes@ in"
 		},
 		{
 			"id": "txt.disabledfordngoutput",
-			"machinetranslated": true,
 			"txt": "Niet beschikbaar voor DNG uitvoer"
 		},
 		{
 			"id": "txt.tonemappingexposurefusiondisabledfordngoutput",
-			"machinetranslated": true,
 			"txt": "Tone Mapping en Exposure Fusion zijn uitgeschakeld voor DNG uitvoer"
 		},
 		{
 			"id": "trialversion.trystandard",
-			"machinetranslated": true,
 			"txt": "Probeer PTGui (standaardversie)"
 		},
 		{
 			"id": "trialversion.trypro",
-			"machinetranslated": true,
 			"txt": "Probeer PTGui Pro"
 		},
 		{
 			"id": "trialversion.whatsthedifference",
-			"machinetranslated": true,
 			"txt": "Wat is het verschil tussen de standaardversie en PTGui Pro?"
 		},
 		{
 			"id": "options.spacing",
-			"machinetranslated": true,
 			"txt": "Afstand:"
 		},
 		{
 			"id": "options.spacing.regular",
-			"machinetranslated": true,
 			"txt": "Normaal"
 		},
 		{
 			"id": "options.spacing.narrow",
-			"machinetranslated": true,
 			"txt": "Nauw"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance.auto",
-			"machinetranslated": true,
 			"txt": "Automatisch"
 		},
 		{
 			"id": "txt.unkowniccprofile",
-			"machinetranslated": true,
 			"txt": "Onbekend ICC-kleurprofiel"
 		},
 		{
 			"id": "err.unsupportediccprofile",
-			"machinetranslated": true,
 			"txt": "Het ICC-kleurprofiel is van een niet-ondersteund type."
 		},
 		{
 			"id": "err.unsupportediccprofilesrgbfallback",
-			"machinetranslated": true,
 			"txt": "Niet-ondersteund ICC-kleurprofiel: %0. In plaats hiervan zal sRGB worden gebruikt."
 		},
 		{
 			"id": "err.unsupportediccprofileforexr",
-			"machinetranslated": true,
 			"txt": "Niet-ondersteund ICC-kleurprofiel: %0. Voor OpenEXR-uitvoer moet een lineair kleurprofiel worden geselecteerd."
 		},
 		{
 			"id": "err.failedtoparseiccprofilergbfallback",
-			"machinetranslated": true,
 			"txt": "Het ICC-kleurprofiel kan niet worden gelezen. In plaats hiervan zal sRGB worden gebruikt. De volgende fout is opgetreden:\n%0"
 		},
 		{
 			"id": "err.corrupticcprofile",
-			"machinetranslated": true,
 			"txt": "Het ICC-kleurprofiel is beschadigd."
 		},
 		{
 			"id": "mainwindow.tabs.preprocess",
-			"machinetranslated": true,
 			"txt": "RAW voorbewerking"
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.enabled",
-			"machinetranslated": true,
 			"txt": "Ruisonderdrukking toepassen"
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.chromaamount",
-			"machinetranslated": true,
 			"txt": "Chroma:"
 		},
 		{
 			"id": "mainwindow.preprocesstab.noisereduction.lumaamount",
-			"machinetranslated": true,
 			"txt": "Luma:"
 		},
 		{
 			"id": "mainwindow.preprocesstab.careduction",
-			"machinetranslated": true,
 			"txt": "Verwijder CA"
 		},
 		{
 			"id": "mainwindow.preprocesstab.notarawfile",
-			"machinetranslated": true,
 			"txt": "Deze afbeelding (%0) is geen RAW bestand."
 		},
 		{
 			"id": "mainwindow.preprocesstab.hasalpha",
-			"machinetranslated": true,
 			"txt": "Deze RAW afbeelding (%0) kan niet worden voorbewerkt omdat deze een alfakanaal (transparantie) heeft."
 		},
 		{
 			"id": "mainwindow.preprocesstab.isfloat",
-			"machinetranslated": true,
 			"txt": "Deze RAW afbeelding (%0) kan niet worden voorbewerkt omdat deze in floating point formaat is."
 		},
 		{
 			"id": "mainwindow.preprocesstab.bottomhtml",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Er kunnen meer aanpassingen worden gedaan in het <a href=0>@panoramaeditor.sidebar.postprocess@</a> paneel in de @panoramaeditor@."
 		},
 		{
 			"id": "menubar.view.gototab",
-			"machinetranslated": true,
 			"txt": "Ga naar tabblad"
 		},
 		{
 			"id": "menubar.view.nexttab",
-			"machinetranslated": true,
 			"txt": "Volgende tabblad"
 		},
 		{
 			"id": "menubar.view.previoustab",
-			"machinetranslated": true,
 			"txt": "Vorig tabblad"
 		},
 		{
 			"id": "menubar.view.togglesimpleadvanced",
-			"machinetranslated": true,
 			"txt": "Schakel tussen eenvoudige/geavanceerd"
 		},
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
-			"machinetranslated": true,
 			"txt": "ZIP compressieniveau:"
 		},
 		{
 			"id": "fileformatsettings.exrdwacompressionlevel",
-			"machinetranslated": true,
 			"txt": "DWA compressieniveau:"
 		},
 		{
 			"id": "txt.viewlicense",
-			"machinetranslated": true,
 			"txt": "licentie"
 		},
 		{
 			"id": "mainwindow.imageparamstab.helptextwhitepoint",
-			"machinetranslated": true,
 			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@, @mainwindow.imageparameters.whitepoint.tint@:</b> Configureert de originele witbalans van elke bronafbeelding. Als er voor het panorama een andere witbalans wordt gekozen (in het @panoramaeditor.sidebar.postprocess@-paneel van de @panoramaeditor@), of als afbeeldingen met verschillende witbalans in hetzelfde panorama worden gebruikt, zal PTGui een conversie naar de doelwitbalans uitvoeren. Om dit te doen moet de originele witbalans van de bronafbeeldingen bekend zijn. <b>@mainwindow.imageparameters.whitepoint.temperature@</b> is de kleurtemperatuur in Kelvin en past de blauw-amber balans aan. Gebruikelijke waarden zijn 3000K voor gloeilampen, 3500K voor zonsopgang of zonsondergang, 5000K voor daglicht en 6500K voor bewolkte lucht. <b>@mainwindow.imageparameters.whitepoint.tint@</b> past de groen-magenta balans aan. Gewoonlijk kan dit op de neutrale waarde 0 worden gezet.",
 			"format": "html"
 		},
 		{
 			"id": "mainwindow.imageparameters.whitepoint.temperature",
-			"machinetranslated": true,
 			"txt": "@mainwindow.imageparameters.wbprefix@ temp"
 		},
 		{
 			"id": "mainwindow.imageparameters.whitepoint.tint",
-			"machinetranslated": true,
 			"txt": "@mainwindow.imageparameters.wbprefix@ tint"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.finetune.whitebalance.temperature",
-			"machinetranslated": true,
 			"txt": "Temperatuur:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.finetune.whitebalance.tint",
-			"machinetranslated": true,
 			"txt": "Tint:"
 		},
 		{
 			"id": "err.unexpectedcmdlineoption",
-			"machinetranslated": true,
 			"txt": "Onverwachte opdrachtregel optie: %0"
 		},
 		{
 			"id": "err.commandlineerror",
-			"machinetranslated": true,
 			"txt": "Fout in opdrachtregel. Gebruik: %0"
 		},
 		{
 			"id": "err.ptgui10projectastemplate",
-			"machinetranslated": true,
 			"txt": "Deze sjabloon is een PTGui 10-projectbestand. Hoewel PTGui nog steeds PTGui 10-projectbestanden kan laden, kunnen ze niet als sjabloon worden gebruikt. Open de sjabloon en sla deze eerst op in het huidige PTGui bestandsformaat."
 		},
 		{
 			"id": "batchbuilder.generatingproject",
-			"machinetranslated": true,
 			"txt": "Projectbestand genereren"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess",
-			"machinetranslated": true,
 			"txt": "HDR belichting"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference",
-			"machinetranslated": true,
 			"txt": "Referentie:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle",
-			"machinetranslated": true,
 			"txt": "Middelste belichting"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest",
-			"machinetranslated": true,
 			"txt": "Helderste belichting"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute",
-			"machinetranslated": true,
 			"txt": "Absolute belichting"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.absexposure",
-			"machinetranslated": true,
 			"txt": "EV @@100ISO:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposureoffset",
-			"machinetranslated": true,
 			"txt": "Offset:"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Stel een absolute belichtingswaarde in. Dit wordt gedefinieerd als een EV-offset ten opzichte van een belichting van 1 seconde bij f/1.0 en ISO 100. De kleur wit in deze (denkbeeldige) belichting komt overeen met 1,0 in het HDR-panorama. Elke verlaging met 1 verdubbelt de helderheid. Met andere woorden: EV = log2(diafragma^2 / (belichtingstijd * ISO / 100)).<br><br>Om een absolute belichting voor het panorama te kunnen gebruiken, moet de belichting van alle bronbeelden bekend zijn. De belichtingstijd, het diafragma en de ISO van elke bronafbeelding kunnen worden ingesteld op het tabblad @mainwindow.tabs.imageparameters@. Als de ISO van een of meerdere afbeeldingen onbekend is, wordt voor alle afbeeldingen uitgegaan van ISO 100. Op dezelfde manier wordt uitgegaan van een diafragma van f/1.0 en een belichtingstijd van 1 seconde als deze parameter niet voor elke bronafbeelding is gespecificeerd."
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"machinetranslated": true,
 			"txt": "Pipet"
 		},
 		{
 			"id": "panoramaeditor.dropper.setwhitebalance",
-			"machinetranslated": true,
 			"txt": "Witbalans aanpassen (klik op een grijs gekleurd gebied)"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
-			"machinetranslated": true,
 			"txt": "HDR belichting aanpassen"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure.label",
-			"machinetranslated": true,
 			"txt": "Pas de HDR belichting aan zodat deze pixel de helderheid heeft:"
 		},
 		{
 			"id": "panoramaeditor.dropper.selectnonblack",
-			"machinetranslated": true,
 			"txt": "Dit is een zwarte pixel. Selecteer een niet-zwarte pixel."
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode",
-			"machinetranslated": true,
 			"txt": "Toon:"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode.ldr",
-			"machinetranslated": true,
 			"txt": "LDR panorama"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode.hdr",
-			"machinetranslated": true,
 			"txt": "HDR panorama"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.warnifldrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze instellingen hebben alleen invloed op de HDR uitvoer. Momenteel wordt het LDR panorama getoond. <a href=\"0\">Omschakelen naar HDR voorvertoning.</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifhdrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze instellingen hebben alleen invloed op de LDR uitvoer. Momenteel wordt het HDR panorama getoond. <a href=\"0\">Omschakelen naar LDR voorvertoning.</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifpreviewexposure",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Belichtingsaanpassing is actief: <a href=\"0\">resetten</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.whitebalance",
-			"machinetranslated": true,
 			"txt": "witbalans"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
-			"machinetranslated": true,
 			"txt": "Koppel groepen van"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"machinetranslated": true,
 			"txt": "afbeeldingen"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
-			"machinetranslated": true,
 			"txt": "Het project bevat slechts %0 afbeeldingen."
 		},
 		{
 			"id": "linkbracketcustomdialog.err.notamultiple",
-			"machinetranslated": true,
 			"txt": "Het project bevat %0 afbeeldingen, wat geen veelvoud is van %1."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.onesetofbrackets",
-			"machinetranslated": true,
 			"txt": "Het project zal één set van %0 gekoppelde afbeeldingen bevatten."
 		},
 		{
 			"id": "linkbracketcustomdialog.txt.multiplesetsofbrackets",
-			"machinetranslated": true,
 			"txt": "Het project zal %0 sets van %1 gekoppelde afbeeldingen bevatten."
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
-			"machinetranslated": true,
 			"txt": "Uw licentie is geüpgraded naar PTGui Pro. Om de Pro-functies te activeren, moet PTGui opnieuw opstarten. Wilt u uw werk opslaan en PTGui nu opnieuw opstarten?"
 		},
 		{
 			"id": "menubar.help.upgrade",
-			"machinetranslated": true,
 			"txt": "Upgrade naar PTGui Pro"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision.warnslow",
-			"machinetranslated": true,
 			"txt": "Naden zoeken op 1/%0 duurt lang!"
 		},
 		{
 			"id": "menubar.images.editinpatchwindow",
-			"machinetranslated": true,
 			"txt": "Bewerken in @patchwindow@"
 		},
 		{
 			"id": "txt.confirmeditsourceimage",
-			"machinetranslated": true,
 			"txt": "Hierdoor wordt de bronafbeelding gewijzigd en overschreven. Weet u het zeker?"
 		},
 		{
 			"id": "err.saveprojectfilefirst",
-			"machinetranslated": true,
 			"txt": "Het huidige project moet eerst worden opgeslagen. Wilt u dit nu doen?"
 		},
 		{
 			"id": "txt.warnoptimizepatchimages",
-			"machinetranslated": true,
 			"txt": "Het project bevat patchafbeeldingen. Als u het project optimaliseert, worden afbeeldingen verplaatst, waardoor de patches niet meer uitgelijnd zijn. Weet u het zeker?"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifforcedhdrpreview",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze instellingen hebben alleen invloed op de LDR-uitvoer.  Momenteel wordt het HDR panorama getoond."
 		},
 		{
 			"id": "err.openfilewithappfailed",
-			"machinetranslated": true,
 			"txt": "Kan %0 niet in %1 openen."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin",
-			"machinetranslated": true,
 			"txt": "Bewerk de patchafbeelding in:"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.patcheditor",
-			"machinetranslated": true,
 			"txt": "PTGui @patchwindow@"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.application",
-			"machinetranslated": true,
 			"txt": "Applicatie:"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin.explorer",
-			"machinetranslated": true,
 			"txt": "Bestandslocatie openen"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.wrongblendsettings",
-			"machinetranslated": true,
 			"format": "html",
 			"txt": "Deze functie is alleen beschikbaar als de '@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@' blender wordt gebruikt en belichtingscompensatie is ingeschakeld. <a href=0>Nu aanpassen.</a>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.nearest",
-			"machinetranslated": true,
 			"txt": "Nearest Neighbor"
 		},
 		{
 			"id": "dng.outputwillbeover4gb",
-			"machinetranslated": true,
 			"txt": "Het DNG-uitvoerbestand is groter dan 2 GB. Veel toepassingen kunnen geen DNG bestanden groter dan 2 GB laden en kunnen melden dat het bestand corrupt is."
 		},
 		{
 			"id": "mainwindow.preprocesstab.fringereduction",
-			"machinetranslated": true,
 			"txt": "Purple fringing verwijderen"
 		},
 		{
 			"id": "about.thirdpartyinfo",
-			"machinetranslated": true,
 			"txt": "Erkenningen en licentie-informatie van derden:"
 		},
 		{
@@ -6991,17 +6709,14 @@
 		},
 		{
 			"id": "fileformatsettings.effort",
-			"machinetranslated": true,
 			"txt": "Moeite:"
 		},
 		{
 			"id": "fileformatsettings.effort.fastest",
-			"machinetranslated": true,
 			"txt": "%0 (snelste)"
 		},
 		{
 			"id": "fileformatsettings.effort.best",
-			"machinetranslated": true,
 			"txt": "%0 (kleinste bestand)"
 		},
 		{
@@ -7064,7 +6779,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
-			"machinetranslated": true,
 			"helptext": "Het aantal afbeeldingen in elke belichtingsreeks. PTGui koppelt telkens dit aantal opeenvolgende afbeeldingen in het project."
 		},
 		{
@@ -7849,7 +7563,6 @@
 		},
 		{
 			"id": "projectsettingstab.misc.supportduallenscameras",
-			"machinetranslated": true,
 			"helptext": "Configureert ondersteuning voor one-shot 360° camera's.",
 			"morehelptext": "<br><br>Er bestaan 360° one-shot panoramische camera's, die een enkel beeldbestand produceren dat twee circulaire fisheye beelden naast elkaar bevat. Voor het stitchen zou elke helft van de afbeelding in het project moeten worden geladen als een afzonderlijke bronafbeelding.<br><br>Als dit vinkje is ingeschakeld, zal PTGui hetzelfde beeldbestand twee keer laden wanneer PTGui detecteert dat een bestand is ingeladen bestaande uit twee fisheye-afbeeldingen. Elk van de twee kopieën heeft individuele maskers en bijsnijdcirkels om de individuele fisheye foto's uit de gecombineerde afbeelding te extraheren. De kopieën worden rug aan rug gepositioneerd (180° verschil in @yaw@): de eerste in het midden van het panorama en de tweede erachter. Bij de Insta360 X3, X4, X5 en X6 is het andersom.<br><br>Ook de Batch Builder ondersteunt deze functionaliteit.<br><br>Echter de juiste uitlijning is nog steeds nodig: vanwege fabricagetoleranties zullen er kleine verschillen zijn tussen afzonderlijke camera's van hetzelfde type, wat resulteert in iets verschillende verschuivingen van de beeldcirkels. Voor elke afzonderlijke camera kan een sjabloon worden gemaakt door een foto te maken (buiten, zonder objecten dichtbij de camera), controlepunten toe te voegen en te optimaliseren. Doe dan @menubar.file@ | @menubar.file.saveastemplate@. Deze sjabloon kan worden gebruikt via @menubar.file@ | @menubar.file.applytemplate@ of in de Batch Builder."
 		},
@@ -8514,7 +8227,6 @@
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",
-			"machinetranslated": true,
 			"helptext": "Selecteer het sjabloonbestand dat gebruikt wordt om de projectbestanden te genereren."
 		},
 		{
@@ -8822,7 +8534,6 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
 			"helptext": "De maximale tijd tussen twee opeenvolgende opnames. PTGui stelt de afbeeldingen voor die in één reeks met de toegevoegde afbeelding zijn genomen, zonder een langere pauze tussen twee opeenvolgende opnames."
 		},
 		{
@@ -8996,567 +8707,465 @@
 		},
 		{
 			"id": "options.advanced.gpuacceleration.dontaskdisableopenclifcrashed",
-			"machinetranslated": true,
 			"helptext": "Als er een crash optreedt terwijl OpenCL wordt gebruikt, zal PTGui na het herstarten vragen of de GPU-versnelling moet worden uitgeschakeld. Schakel dit selectievakje in als PTGui dit niet meer moet vragen."
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.preservepanoramaorientation",
-			"machinetranslated": true,
 			"helptext": "Nadat de sjabloon is toegepast, wordt het volledige panorama zodanig geroteerd dat de @yaw@, @pitch@ en @roll@ van de afbeeldingen zo goed mogelijk overeenkomen met de oorspronkelijke waarden.",
 			"morehelptext": "<br><br>De relatieve uitlijning van de afbeeldingen wordt gekopieerd van de sjabloon, maar de algehele oriëntatie van het panorama blijft zoveel mogelijk hetzelfde.<br><br>Schakel deze instelling in als de sjabloon zal worden gebruikt voor afbeeldingen die van tevoren zijn gepositioneerd (bijvoorbeeld op basis van metagegevens van de oriëntatiesensor)."
 		},
 		{
 			"id": "projectsettingstab.misc.useorientationsensor",
-			"machinetranslated": true,
 			"helptext": "Bij het toevoegen van afbeeldingen aan het project, worden de @yaw@, @pitch@ en @roll@ van de afbeeldingen automatisch geïnitialiseerd op basis van metadata van de oriëntatiesensor van de camera (voor ondersteunde camera's)."
 		},
 		{
 			"id": "batchbuilder.deleteprojectswhendone",
-			"machinetranslated": true,
 			"helptext": "De Batch Stitcher verwijdert de gegenereerde projectbestanden na verwerking. De bronafbeeldingen worden niet verwijderd."
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"machinetranslated": true,
 			"helptext": "Nadat u op '@batchbuilder.generateprojects@' hebt geklikt, wordt de Batch Stitcher gestart om de projecten te verwerken."
 		},
 		{
 			"id": "menubar.file.mergeproject",
-			"machinetranslated": true,
 			"helptext": "Voeg een ander project samen met dit project. De afbeeldingen, controlepunten en lensgegevens van het andere project worden aan dit project toegevoegd."
 		},
 		{
 			"id": "menubar.tools.openfolder.configfolder",
-			"machinetranslated": true,
 			"helptext": "Open de map waarin PTGui de configuratiebestanden opslaat."
 		},
 		{
 			"id": "exposurehdrtab.noisefloor",
-			"machinetranslated": true,
 			"helptext": "Compenseer de beeldruis in de bronafbeeldingen bij het samenvoegen naar HDR.",
 			"morehelptext": "<br><br>Bij het combineren van belichtingsreeksen naar HDR neemt PTGui de 'beste' pixels van elke overlappende bronafbeelding. Voor alle afbeeldingen behalve de langst belichte afbeelding, worden pixels onder een bepaalde helderheid genegeerd, omdat die donkere pixels beeldruis kunnen zijn. Deze schuifregelaar stelt de drempel in voor het verwijderen van die ruis-pixels. Als de bronbeelden veel ruis bevatten (bijvoorbeeld genomen bij hoge ISO) en de ruis zichtbaar wordt in het HDR-panorama, beweeg dan de schuifregelaar naar rechts totdat de ruis verdwijnt. Houd er echter rekening mee dat dit HDR-artefacten rond bewegende objecten kan versterken, dus voor de beste resultaten de schuifregelaar zo ver mogelijk naar links verplaatsen totdat er ruis verschijnt. Het resultaat is te zien in de Detail Viewer.<br><br>Beeldruis kan nog steeds zichtbaar zijn in delen van het panorama die zelfs in de helderste belichting zwart zijn. Om ruis te verminderen, moeten meer belichtingsreeksen worden toegevoegd bij langere belichtingstijden."
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
-			"machinetranslated": true,
 			"helptext": "Spiegel de bronafbeelding horizontaal. Als de afbeelding is bijgesneden, wordt het spiegelen uitgevoerd nadat de afbeelding is bijgesneden."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfinding",
-			"machinetranslated": true,
 			"helptext": "Overlappende afbeeldingen worden geanalyseerd en de naad wordt zo geplaatst dat deze het minst merkbaar wordt."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blending",
-			"machinetranslated": true,
 			"helptext": "Egaliseer kleur en helderheid aan elke kant van de naad om de naad onzichtbaar te maken."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode",
-			"machinetranslated": true,
 			"helptext": "Regelt het gedrag van rode maskers (geplaatst op het tabblad @mainwindow.tabs.mask@).",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent@</b>: rood geschilderde gebieden op het tabblad @mainwindow.tabs.mask@ worden transparant gemaakt in het panorama. Als er geen andere overlappende afbeeldingen zijn, verschijnt er een gat in het gestitchte panorama. In gelaagde uitvoer (gemaakt met de optie @mainwindow.createpanoramatab.output.individuallayers@), worden rood gemaskeerde gebieden transparant.<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@</b>: rode maskers worden alleen gebruikt om aan te geven welke gebieden niet zichtbaar moeten zijn in het geblende panorama. De blender vermijdt deze gebieden door de naden ervan weg te bewegen. Als er echter geen andere overlappende afbeeldingen zijn om de gaten op te vullen, verschijnen de rood gemaskeerde gebieden desondanks toch in het uiteindelijke panorama. Gelaagde uitvoer wordt niet beïnvloed door rode maskers."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.fillholes",
-			"machinetranslated": true,
 			"helptext": "Vul alle transparante gebieden in het panorama met een kleur die lijkt op het omliggende gebied.",
 			"morehelptext": "<br><br>Indien ingeschakeld, worden alle transparante delen van het panorama gevuld met een vloeiend kleurverloop. Dit kan bijvoorbeeld worden gebruikt om de lucht of de vloer van het panorama te vullen als er geen nadir of zenithafbeelding is gemaakt.<br><br>Het kan ook worden gebruikt in combinatie met de @mainwindow.tabs.mask@-tool om bepaalde delen van het panorama te verbergen. Bijvoorbeeld om gezichten van mensen te vervagen om ze onherkenbaar te maken of om stofvlekken in de foto's te verwijderen."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
-			"machinetranslated": true,
 			"helptext": "Selecteer het ICC-kleurprofiel voor het gegenereerde panorama.",
 			"morehelptext": "<br><br>Kleuren in digitale afbeeldingen worden over het algemeen geproduceerd door verschillende hoeveelheden rode, groene en blauwe kleuren te combineren. Een bepaalde combinatie van rode, groene en blauwe waarden beschrijft echter niet op unieke wijze een fysieke kleur: de werkelijke gereproduceerde kleur hangt af van de fysieke eigenschappen van het beeldscherm. Met andere woorden: verschillende weergaveapparaten gebruiken iets verschillende soorten rode, groene en blauwe basiskleuren. Zonder verdere informatie kan de afbeelding er op elk scherm anders uitzien. Door een kleurprofiel op te nemen, worden de pixelwaarden in een afbeelding afgestemd op de werkelijke fysieke kleuren. PTGui converteert alle kleuren naar de geselecteerde kleurruimte en neemt het ICC-kleurprofiel op in het afbeeldingsbestand.<br><br>Veel voorkomende kleurprofielen zijn:<br><br><b>sRGB</b> : dit is de de facto standaard kleurruimte voor digitale afbeeldingen. De afbeelding ziet er redelijk goed uit op niet-gekalibreerde beeldschermen en in toepassingen die niet in kleur zijn beheerd. Als uw panorama op internet wordt geplaatst, is sRGB een goede keuze. Aan de andere kant is sRGB een relatief smalle kleurruimte. Bepaalde kleuren die op papier kunnen worden afgedrukt, vallen niet onder de sRGB-kleurruimte.<br><br><b>Adobe RGB (1998)</b> : deze kleurruimte heeft een breder kleurengamma dan sRGB en omvat bijna alle kleuren die op papier kunnen worden afgedrukt. Dit is een goede keuze als het panorama wordt afgedrukt.<br><br><b>ProPhoto RGB</b> en <b>Wide Gamut RGB</b> : deze kleurruimten hebben een zeer groot gamma, dat bijna alle mogelijke kleuren omvat die een mens kan waarnemen. Maar omdat ze een veel breder kleurenbereik beslaan dan sRGB, moet de resulterende afbeelding worden bekeken in een kleurbeheerde applicatie, anders zien de kleuren er erg saai uit.<br><br>De brede kleurruimten van het gamma moeten over het algemeen worden gebruikt met 16-bits uitvoer. Een resolutie van 8 bits is niet voldoende om alle beschikbare kleuren te dekken, en vloeiende kleurovergangen kunnen een 'posterized' uiterlijk hebben. Bijgevolg is JPEG geen geschikt formaat omdat het beperkt is tot 8 bits.<br><br>Houd er rekening mee dat het geen voordeel heeft om naar een bredere kleurruimte uit te voeren dan de kleurruimte van de bronafbeelding. Het converteren van een sRGB-afbeelding naar een brede kleurruimte zal de afbeelding niet verbeteren. Met '@options.automatic@' (de standaardinstelling) gebruikt PTGui de kleinste van sRGB, Adobe RGB (1998) en ProPhoto RGB die de kleurprofielen van alle bronafbeeldingen omvat. RAW-afbeeldingen tellen als Adobe RGB (1998), dus een project met RAW-afbeeldingen krijgt Adobe RGB (1998)."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
-			"machinetranslated": true,
 			"helptext": "Als alle afbeeldingen dezelfde kleurruimte hebben, wordt deze kleurruimte gebruikt (in plaats van de hierboven geselecteerde kleurruimte).",
 			"morehelptext": "<br><br>Merk op dat deze instelling wordt genegeerd voor RAW-bronafbeeldingen. RAW-afbeeldingen worden altijd geconverteerd naar de hierboven geselecteerde kleurruimte."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
-			"machinetranslated": true,
 			"helptext": "Configureert hoe belichtingsreeksen worden behandeld.",
 			"morehelptext": "<br><br>Belichtingsreeksen kunnen op twee manieren worden verwerkt:<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@:</b> PTGui combineert eerst elke set belichtingsreeksen in een HDR-afbeelding (of combineert ze met Exposure Fusion). Vervolgens worden de gecombineerde afbeeldingen samengevoegd tot een panorama.<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@:</b> Eerst worden zogenaamde 'blendvlakken' gemaakt. Een blendvlak is het volledige panorama op één belichtingsniveau (dat wil zeggen alle beelden die zijn gemaakt met dezelfde belichtingstijd, diafragma en ISO). Ten slotte worden de afzonderlijke blendvlakken gecombineerd tot een HDR-afbeelding, of gecombineerd met exposure fusion. Deze moet alleen worden gebruikt voor panorama's die zijn gemaakt in de handmatige belichtingsmodus. Het vereist dat een volledig panorama is genomen op elk belichtingsniveau.<br><br><b>@options.automatic@:</b> Kiest de beste optie voor het huidige project. Met @mainwindow.exposurehdrpanel.mergemethod.exposurefusion@ worden blendvlakken gemaakt als de afbeeldingen zijn gemaakt in de handmatige belichtingsmodus; anders worden de belichtingsreeksen eerst gecombineerd en vervolgens geblend. Met @mainwindow.exposurehdrpanel.mergemethod.truehdr@ worden de belichtingsreeksen altijd eerst samengevoegd tot HDR en vervolgens geblend."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
-			"machinetranslated": true,
 			"helptext": "Configureert hoe belichtingsreeksen worden gecombineerd.",
 			"morehelptext": "Belichtingsreeksen (voor HDR) worden gecombineerd tot één afbeelding. PTGui kan dit op twee verschillende manieren doen:<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@:</b> Belichtingsreeksen worden eerst gecombineerd tot een HDR afbeelding. Dit HDR-beeld beslaat het volledige dynamische bereik van alle bronbeelden, van de donkerste tot de helderste details. Vervolgens wordt normaalgesproken toonmapping gebruikt om het HDR beeld om te zetten in een afbeelding met een laag dynamisch bereik die geschikt is voor weergave of afdrukken.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@:</b> Belichtingsreeksen worden direct gecombineerd tot een afbeelding met een laag dynamisch bereik. Dit omzeilt de stap van het eerst creëren van een HDR afbeelding.<br><br>Instellingen voor tonemapping en exposure fusion kunnen worden aangepast in de zijbalk van de Panorama Editor."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"machinetranslated": true,
 			"helptext": "Schakel Exposure Fusion in voor panorama's genomen op 1 enkel belichtingsniveau (geen HDR)",
 			"morehelptext": "<br><br>Normaal gesproken wordt Exposure Fusion gebruikt om meerdere belichtingsreeksen te combineren tot een enkele afbeelding met een laag dynamisch bereik. Maar PTGui kan Exposure Fusion ook op afzonderlijke afbeeldingen gebruiken door kunstmatige donkerdere en helderdere kopieën van dezelfde afbeelding te maken. Dit vergroot zichtbare details in de schaduwen en hooglichten, vergelijkbaar met tonemapping."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"machinetranslated": true,
 			"helptext": "Combineer belichtingsreeksen met Exposure Fusion",
 			"morehelptext": "<br><br>Exposure Fusion wordt gebruikt om belichtingsreeksen te combineren naar een afbeelding met een verlaagminderd dynamisch bereik. Het is ook mogelijk om Exposure Fusion te gebruiken op individuele afbeeldingen (geen belihctingsreeksen), door kunstmatige donkerdere en helderdere kopieën van dezelfde afbeelding te maken. Dit vergroot zichtbare details in de schaduwen en hooglichten, vergelijkbaar met tonemapping."
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
-			"machinetranslated": true,
 			"helptext": "Bepaalt of de witbalans van individuele bronafbeeldingen wordt aangepast om kleurverschillen tussen afbeeldingen te minimaliseren.",
 			"morehelptext": "<br><br>Indien ingeschakeld, wordt de kolom '@mainwindow.imageparameters.whitebalance@' op het tabblad @mainwindow.tabs.imageparameters@ aangepast.<br><br><b>@photometricsettings.onlyifnecessary@:</b> als de EXIF-gegevens van een of meer afbeeldingen aangeven dat automatische witbalans is gebruikt, wordt de witbalans geoptimaliseerd. Als (volgens de EXIF-gegevens) de afbeeldingen zijn gemaakt met een specifieke witbalansvoorinstelling, worden alle afbeeldingen verondersteld identieke witbalansinstellingen te hebben, daarom wordt de witbalans niet geoptimaliseerd.<br><br><b>@photometricsettings.disabled@:</b> witbalans wordt niet geoptimaliseerd en de huidige witbalansparameters blijven behouden.<br><br><b>@photometricsettings.enabled@:</b> witbalans wordt geoptimaliseerd."
 		},
 		{
 			"id": "createpanoramapanel.warnsourceimageprofilenotused.hasraw",
-			"machinetranslated": true,
 			"helptext": "Kan het kleurprofiel van de bronafbeeldingen niet gebruiken, omdat RAW- of DNG-bestanden zijn geladen. Kies voor RAW- of DNG-bestanden het gewenste kleurprofiel in de bovenstaande lijst."
 		},
 		{
 			"id": "createpanoramapanel.warnsourceimageprofilenotused.hasdifferent",
-			"machinetranslated": true,
 			"helptext": "Kan het kleurprofiel van de bronafbeeldingen niet gebruiken, omdat de bronafbeeldingen geen identieke kleurprofielen hebben. Kies het gewenste uitvoerkleurprofiel in de bovenstaande lijst."
 		},
 		{
 			"id": "exposurehdrtab.currentcameracurveisnotusedwarning",
-			"machinetranslated": true,
 			"helptext": "Deze cameracurve wordt momenteel niet gebruikt. De cameracurve moet worden toegewezen aan een of meer afbeeldingen in de kolom '@mainwindow.imageparameters.cameracurve@' op het tabblad @mainwindow.tabs.imageparameters@."
 		},
 		{
 			"id": "options.keepmultiplesidebarpanelsopen",
-			"machinetranslated": true,
 			"helptext": "Indien geselecteerd, kunnen meerdere panelen in de zijbalk tegelijkertijd open zijn. Het vorige paneel sluit niet automatisch bij het openen van een ander paneel."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
-			"machinetranslated": true,
 			"helptext": "Interne precisie van de verwerkingspijplijn.",
 			"morehelptext": "<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.halffloat@:</b> Alle interne verwerking gebeurt in 16 bits per kanaal (64 bits per pixel) 'half' floating point.<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.float@:</b> Alle interne verwerking gebeurt in 32 bits per kanaal (128 bits per pixel) floating point.<br><br>Over het algemeen is '@mainwindow.exposurehdrpanel.blenddatatype.halffloat@' voldoende. Alleen bij het werken met afbeeldingen met een extreem hoog dynamisch bereik (16 stops of meer), kan het gebruik van '@mainwindow.exposurehdrpanel.blenddatatype.float@' nodig zijn om clipping van extreem lichte partijen te voorkomen, maar de verwerking duurt langer en vereist tweemaal zoveel geheugen en tijdelijke schijfruimte."
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"machinetranslated": true,
 			"helptext": "Sla automatische belichting- en kleurcorrectie over als de afbeeldingen niet konden worden uitgelijnd.",
 			"morehelptext": "<br><br>Automatische belichting- en kleurcorrectie wordt gedaan door pixels van overlappende afbeeldingen te vergelijken. Daarom is het noodzakelijk dat de afbeeldingen goed zijn uitgelijnd. Als deze optie is ingeschakeld en PTGui de afbeeldingen niet succesvol heeft uitgelijnd (bijvoorbeeld omdat er geen controlepunten konden worden gevonden), worden automatische belichting- en kleurcorrectie overgeslagen."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
-			"machinetranslated": true,
 			"helptext": "Precisie van het optimale naadzoekalgoritme",
 			"morehelptext": "<br><br>Als <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b> is ingeschakeld, probeert PTGui de naden zo te plaatsen dat ze het minst waarneembaar zijn. PTGui inspecteert de gebieden waar de afbeeldingen elkaar overlappen en leidt de naden door de gebieden waar de overlappende afbeeldingen het meest op elkaar lijken. Deze schuifregelaar configureert de resolutie van het algoritme voor het zoeken naar naden, als een fractie van de optimale grootte van het panorama. Standaard wordt het vinden van naden gedaan op 1/8 van de optimale grootte. Dit is voldoende om de meeste fouten, bijvoorbeeld veroorzaakt door bewegende objecten, te verhelpen. In sommige gevallen kan het resultaat nog worden geperfectioneerd door de naden vast te leggen op een fijnere resolutie. Het naadzoekalgoritme zal dan echter veel tijd en veel geheugen nodig hebben."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendplanesnotavailableinfo",
-			"machinetranslated": true,
 			"helptext": "Blendvlakken worden niet gegenereerd omdat de belichtingsreeksen eerst worden samengevoegd tot HDR en vervolgens worden gestitcht.",
 			"morehelptext": "<br><br>PTGui kan belichtingsreeksen op twee verschillende manieren verwerken. Mengvlakken worden alleen gegenereerd als '@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@' is geconfigureerd op het tabblad @mainwindow.tabs.exposurehdr@. Zie de tooltip voor deze instelling op het tabblad @mainwindow.tabs.exposurehdr@ voor meer informatie."
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
-			"machinetranslated": true,
 			"helptext": "Bepaalt of de helderheid van individuele bronafbeeldingen wordt aangepast, om de verschillen in helderheid tussen overlappende afbeeldingen te minimaliseren.",
 			"morehelptext": "<br><br>Indien ingeschakeld, wordt de kolom '@mainwindow.imageparameters.expoffset@' in het tabblad @mainwindow.tabs.imageparameters@ aangepast.<br><br><b>@photometricsettings.onlyifnecessary@:</b> als de EXIF-gegevens van de afbeeldingen belichtingsinformatie bevatten, wordt aangenomen dat deze gegevens correct zijn en wordt er geen aanvullende helderheidsoptimalisatie uitgevoerd. Als de EXIF-gegevens geen belichtingsinformatie bevatten, wordt de helderheid geoptimaliseerd.<br><br><b>@photometricsettings.disabled@:</b> de helderheid wordt niet geoptimaliseerd en de kolom '@mainwindow.imageparameters.expoffset@' van alle afbeeldingen in het tabblad @mainwindow.tabs.imageparameters@ wordt bij de volgende optimalisatie op nul gezet.<br><br><b>@photometricsettings.enabled@:</b> helderheid van bronafbeeldingen wordt aangepast.<br><br><b>@photometricsettings.keepcurrent@:</b> de huidige waarden in de kolom '@mainwindow.imageparameters.expoffset@' blijven behouden."
 		},
 		{
 			"id": "txt.saveexposurefusionparameters",
-			"machinetranslated": true,
 			"label": "@txt.saveexposurefusionparameters@"
 		},
 		{
 			"id": "txt.loadexposurefusionparameters",
-			"machinetranslated": true,
 			"label": "@txt.loadexposurefusionparameters@"
 		},
 		{
 			"id": "txt.savetonemapsettings",
-			"machinetranslated": true,
 			"label": "@txt.savetonemapsettings@"
 		},
 		{
 			"id": "txt.loadtonemapsettings",
-			"machinetranslated": true,
 			"label": "@txt.loadtonemapsettings@"
 		},
 		{
 			"id": "txt.savetoningparameters",
-			"machinetranslated": true,
 			"label": "@txt.savetoningparameters@"
 		},
 		{
 			"id": "txt.loadtoningparameters",
-			"machinetranslated": true,
 			"label": "@txt.loadtoningparameters@"
 		},
 		{
 			"id": "txt.savecameraresponsecurve",
-			"machinetranslated": true,
 			"label": "@txt.savecameraresponsecurve@"
 		},
 		{
 			"id": "txt.loadcameraresponsecurve",
-			"machinetranslated": true,
 			"label": "@txt.loadcameraresponsecurve@"
 		},
 		{
 			"id": "defaults",
-			"machinetranslated": true,
 			"label": "@defaults@"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
-			"machinetranslated": true,
 			"helptext": "Bepaalt het gedrag bij het klikken op '@alignimages@' op het tabblad @mainwindow.tabs.projectassistant@, als belichtingsreeksen zijn gedetecteerd.",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@:</b> Er wordt een dialoogvenster weergegeven waarin wordt gevraagd of de afbeeldingen moeten worden gekoppeld of niet.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@:</b> De instellingen die hierboven zijn geconfigureerd (na '@mainwindow.projectsettings.hdrdefaults.subheading_v2@') worden automatisch toegepast.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@:</b> niets doen; gaat verder met @alignimages@ zoals normaal."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
-			"machinetranslated": true,
 			"helptext": "Het te gebruiken blending-algoritme.",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@:</b> Dit blending-algoritme werkt op de naad tussen twee afbeeldingen. Helderheid en kleurverschillen worden over het hele beeld verdeeld, zodat verschillen worden geminimaliseerd bij de naden waar de beelden samenkomen. De afbeeldingen hoeven elkaar niet te overlappen; er worden geen pixels buiten de naden gebruikt.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@:</b> Dit is het traditionele panoramische blending-algoritme (zoals gebruikt in eerdere PTGui-versies). Blenden wordt gedaan door een geleidelijke overgang te maken in het gebied waar de afbeeldingen elkaar overlappen. Voor fijne details wordt een smalle overlap gebruikt, egale kleuren worden gemengd met een breder overlapgebied.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@:</b> Niet blenden. Kleur- en helderheidsverschillen blijven zichtbaar.<br><br>In het algemeen geeft '@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@' de beste resultaten, vooral als '@panoramaeditor.sidebar.blendsettings.seamfinding@' wordt gebruikt (alleen PTGui Pro). Alle objecten buiten de naden blijven volledig verborgen, terwijl '@panoramaeditor.sidebar.blendsettings.blender.multiband@' kan resulteren in 'spookbeelden' van objecten net buiten de naden omdat een deel van het overlappingsgebied buiten de naden ook wordt gebruikt. Aan de andere kant kan '@panoramaeditor.sidebar.blendsettings.blender.multiband@' betere resultaten geven bij het blenden van zeer fijne herhalende patronen (bijvoorbeeld in plafonds of tapijten) en het kan iets betere resultaten geven als een bewegend object door een naad doormidden wordt gesneden.<br><br>'@panoramaeditor.sidebar.blendsettings.blender.none@' kan worden gebruikt in gevallen waarin blenden niet nodig is, bijvoorbeeld bij het reconstrueren van een panorama van (niet-overlappende) kubusvlakken."
 		},
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
-			"machinetranslated": true,
 			"helptext": "Camera responscurve",
 			"morehelptext": "<br><br>Deze curve geeft de mapping weer van werkelijke lichtintensiteiten naar pixelwaarden. De horizontale as vertegenwoordigt de lichtintensiteit (scène luminantie). De verticale as is de pixelintensiteit in de lineaire kleurruimte (voordat de gammacurve van het ICC-profiel wordt toegepast). Over het algemeen past PTGui de curve twee keer toe: vóór het blenden wordt de inverse curve toegepast om pixelwaarden om te zetten in lineaire lichtintensiteiten. Vervolgens worden blenden, belichtings- / vignetteringcorrectie en HDR-samenvoeging uitgevoerd in lineaire kleurruimte. Vervolgens wordt de curve opnieuw in de tegenovergestelde richting toegepast om van lineaire luminantie naar pixelwaarden om te zetten. Ten slotte wordt gammacorrectie volgens het ICC-kleurprofiel toegepast bij het opslaan van de afbeelding.<br><br>Een project kan meerdere cameracurves bevatten: voor elk bronbeeld kan een van de cameracurves worden toegewezen in de kolom '@mainwindow.imageparameters.cameracurve@' op het tabblad @mainwindow.tabs.imageparameters@. Het veld @mainwindow.imageparameters.cameracurve@ kan ook worden ingesteld op '@txt.cameracurve.linear@' om aan te geven dat de bronafbeelding lineaire gegevens bevat. PTGui gaat er standaard van uit dat RAW- en HDR-bronafbeeldingen lineair zijn. Als alle bronafbeeldingen lineair zijn, is hier geen cameracurve zichtbaar.<br><br>Als er meerdere of nul cameracurven zijn geconfigureerd, kan de curve die voor de uitvoer wordt gebruikt, worden geconfigureerd in de @panoramaeditor@ in het @panoramaeditor.sidebar.postprocess@ paneel.<br><br>PTGui kan de responscurve van de camera bepalen als onderdeel van @mainwindow.exposurehdrpanel.autoexpadjustmentsection@. Druk hiervoor op de knop @mainwindow.exposurehdrpanel.optimizenow@. Hiervoor zijn bracketed foto's nodig: de responscurve van de camera wordt bepaald door dezelfde pixel in verschillende belichte afbeeldingen te vergelijken. Voor enkelvoudige (niet-bracketing) belichtingen gebruikt PTGui een standaardcurve, wat normaalgesproken goed werkt.<br><br>Gebruik de knoppen in de werkbalk hierboven om de curve te bewerken, laden, opslaan of verwijderen, of om een extra cameracurve aan het project toe te voegen."
 		},
 		{
 			"id": "txt.addcameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "Camera-responscurve toevoegen",
 			"morehelptext": "<br><br>Voegt een camera-responscurve toe aan het project. Een project kan meerdere cameracurves bevatten; voor elk bronbeeld kan een van de cameracurves worden toegewezen in de kolom '@mainwindow.imageparameters.cameracurve@' op het tabblad @mainwindow.tabs.imageparameters@."
 		},
 		{
 			"id": "txt.removecameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "Verwijder de responscurve van de camera",
 			"morehelptext": "<br><br>Verwijdert deze camera-responscurve uit het project. Een curve kan alleen worden verwijderd als deze niet in het project wordt gebruikt: de curve mag niet geselecteerd zijn in de kolom '@mainwindow.imageparameters.cameracurve@' op het tabblad @mainwindow.tabs.imageparameters@."
 		},
 		{
 			"id": "txt.editcameraresponsecurve",
-			"machinetranslated": true,
 			"helptext": "Bewerk de camera-responscurve"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.toningcurve",
-			"machinetranslated": true,
 			"helptext": "@txt.toningcurve@",
 			"morehelptext": "<br><br>Deze curve toont de mapping van lichtintensiteiten naar pixelwaarden. De horizontale as vertegenwoordigt de lichtintensiteit (scène luminantie). De verticale as is de pixelwaarde in de lineaire kleurruimte (voordat de gammacurve van het ICC-profiel wordt toegepast). Deze curve kan worden aangepast om het contrast en de helderheid van het panorama te wijzigen."
 		},
 		{
 			"id": "toningcurve.shapeshift",
-			"machinetranslated": true,
 			"helptext": "Pas de curve aan",
 			"morehelptext": "<br><br>Gebruik de schuifregelaars Vorm en Verschuiving om de curve aan te passen. De Vorm-parameter past de curve aan om meer of minder S-vormig te worden. De parameter Verschuiving past een exponentiële functie toe, waardoor de curve in feite naar links of rechts wordt verschoven."
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.saturation",
-			"machinetranslated": true,
 			"helptext": "Verhoog of verminder de intensiteit van de kleuren in het panorama."
 		},
 		{
 			"id": "txt.savevignettingcurve",
-			"machinetranslated": true,
 			"helptext": "Sla vignetteringcurve op"
 		},
 		{
 			"id": "txt.loadvignettingcurve",
-			"machinetranslated": true,
 			"helptext": "Laad vignetteringcurve"
 		},
 		{
 			"id": "exposurehdrtab.whitebalance_v2",
-			"machinetranslated": true,
 			"helptext": "Pas de witbalans aan voor het hele panorama.",
 			"morehelptext": "<br><br><b>@txt.asshot@:</b> Indien geselecteerd, wordt de witbalans niet aangepast. Afbeeldingen worden geblend in de originele kleuren.<br><br>Als @txt.asshot@ niet is geselecteerd, kan een gewenste kleurtemperatuur voor het panorama (in graden Kelvin) worden gekozen. De witbalans wordt aangepast van de originele kleurtemperatuur naar de geselecteerde kleurtemperatuur. De oorspronkelijke kleurtemperatuur van elke bronafbeelding wordt geconfigureerd in de kolom '@mainwindow.imageparameters.whitebalance@' op het tabblad @mainwindow.tabs.imageparameters@. Als er geen kleurtemperatuur is opgegeven voor een bronbeeld, wordt uitgegaan van 5000K."
 		},
 		{
 			"id": "proxysettings.proxyserverurl",
-			"machinetranslated": true,
 			"helptext": "Adres, protocol en poort van de proxyserver",
 			"morehelptext": "<br><br>Voer de URL van de proxyserver in, inclusief het protocol en het poortnummer. Bijvoorbeeld:<br><br><b>http://proxy.example.com:8888</b> (HTTP-proxy)<br><b>socks5://proxy.example.com:1080</b> (SOCKS-proxy)<br><br>De proxyserver moet worden geconfigureerd om HTTPS CONNECT toe te staan. Laat dit veld leeg als de computer verbinding kan maken met internet zonder een proxyserver."
 		},
 		{
 			"id": "proxysettings.proxyserverusername",
-			"machinetranslated": true,
 			"helptext": "Als de proxyserver verificatie vereist, voer de gebruikersnaam in."
 		},
 		{
 			"id": "proxysettings.proxyserverpassword",
-			"machinetranslated": true,
 			"helptext": "Als de proxyserver verificatie vereist, voer het wachtwoord in."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
-			"machinetranslated": true,
 			"helptext": "Plaats de naden uit de buurt van gemaskeerde gebieden.",
 			"morehelptext": "<br><br>Indien ingeschakeld, worden de naden op een afstand van rode of groene gemaskeerde gebieden gerouteerd. Indien uitgeschakeld, blijven de naden dicht bij het midden van het overlappingsgebied, zelfs als er maskers in de buurt zijn geplaatst.<br><br>Alleen beschikbaar als @panoramaeditor.sidebar.blendsettings.seamfinding@ is uitgeschakeld, en niet voor het @panoramaeditor.sidebar.blendsettings.blender.multiband@ blending-algoritme."
 		},
 		{
 			"id": "options.monitorcolorprofile",
-			"machinetranslated": true,
 			"helptext": "Het kleurprofiel dat gebruikt wordt voor de PTGui gebruikersinterface. Deze instelling wordt alleen gebruikt voor weergave, gegenereerde panorama's worden niet beïnvloed.",
 			"morehelptext": "<br><br>Als uw computer een gekalibreerd beeldscherm heeft, kunt u het kleurprofiel hier laden, zodat de kleuren juist worden weergegeven..<br><br>Onder Windows kan hetzelfde worden bereikt door het kleurprofiel te configureren in Windows Kleurinstellingen.<br><br>PTGui voor Linux gebruikt sRGB als hier geen kleurprofiel is geladen."
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
-			"machinetranslated": true,
 			"helptext": "Bepaalt of de cameraresponscurve wordt gekopieerd van de sjabloon.",
 			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@:</b> Alle cameraresponscurves worden gekopieerd uit het sjabloonproject en de @mainwindow.imageparameters.cameracurve@-velden op het tabblad @mainwindow.tabs.imageparameters@ worden gekopieerd uit de sjabloon.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@:</b> De cameraresponscurves worden gekopieerd van de sjabloon en de @mainwindow.imageparameters.cameracurve@-velden op het tabblad @mainwindow.tabs.imageparameters@ worden gekopieerd, behalve voor RAW-afbeeldingen. Voor RAW-afbeeldingen blijft het @mainwindow.imageparameters.cameracurve@-veld op het tabblad @mainwindow.tabs.imageparameters@ ingesteld op @txt.cameracurve.linear@, zelfs als de sjabloon een geoptimaliseerde cameracurve gebruikt. Dit is de aanbevolen instelling; het zorgt ervoor dat hetzelfde sjabloon kan worden gebruikt voor RAW- en gewone afbeeldingen.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@:</b> De instellingen van de cameraresponscurve in het doelproject worden niet gewijzigd."
 		},
 		{
 			"id": "projectsettingstab.alignimages.hdrdefaultmode",
-			"machinetranslated": true,
 			"helptext": "Standaardinstellingen wanneer belichtingsreeksen worden gedetecteerd.",
 			"morehelptext": "<br><br>Bepaalt de standaardinstelling van het pop-upvenster dat verschijnt wanneer '@alignimages@' wordt uitgevoerd op belichtingsreeksen.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b> belichtingsreeksen worden gecombineerd (om een HDR-panorama te vormen). Ook worden de afbeeldingen in elke belichtingsreeks gedwongen om dezelfde @yaw@ / @pitch@ / @roll@-instellingen te hebben door de @mainwindow.imageparameters.linked@-selectievakjes op het tabblad @mainwindow.tabs.imageparameters@ aan te vinken. Gebruik deze optie als tijdens het fotograferen een stabiel statief is gebruikt.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b> belichtingsreeksen worden gecombineerd om een HDR-panorama te vormen, maar de selectievakjes @mainwindow.imageparameters.linked@ op het tabblad @mainwindow.tabs.imageparameters@ zijn niet aangevinkt. Dit betekent dat elke afbeelding zijn eigen @yaw@ / @pitch@ / @roll@ hoek heeft. Gebruik dit als de belichtingsreeksen elkaar niet exact overlappen, bijvoorbeeld bij opnamen zonder statief.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b> negeer het feit dat belichtingsreeksen zijn gedetecteerd. De belichtingsreeksen worden niet gecombineerd en er wordt een niet-HDR panorama gegenereerd."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
-			"machinetranslated": true,
 			"helptext": "Te gebruiken algoritme voor exposure fusion",
 			"morehelptext": "<br><br>PTGui 12.0 tot 12.20 gebruikte een ander algoritme voor exposure fusion dan PTGui 11 en eerder. Sinds PTGui 12.21 is het oude algoritme weer beschikbaar en wordt het standaard gebruikt, omdat het betere resultaten geeft.<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12@:</b> gebruik het algoritme voor exposure fusion dat werd gebruikt in PTGui 12.0 tot 12.20. Deze optie is beschikbaar voor compatibiliteit met projecten die zijn gemaakt in PTGui 12.0 tot 12.20. We raden aan dit niet te gebruiken voor nieuwe projecten.<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.default@:</b> dit is het originele algoritme voor exposure fusion. Dit geeft de beste resultaten en is de aanbevolen optie voor nieuwe projecten."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
-			"machinetranslated": true,
 			"helptext": "Maak een patch voor de huidige weergave.",
 			"morehelptext": "<br><br>Sla de huidige weergave op als een patchafbeelding. De patchafbeelding wordt aan het project toegevoegd en over het panorama gelegd. De @patchwindow@ wordt geopend om de patch te bewerken.<br><br>Deze functie kan worden gebruikt om ongewenste delen van het panorama te verwijderen, bijvoorbeeld een persoon of het camerastatief. Het is ook mogelijk om gaten op te vullen op delen van het panorama waarvoor geen bronafbeelding beschikbaar is, bijvoorbeeld het nadir of het zenit."
 		},
 		{
 			"id": "detailviewer.sidebar.extract",
-			"machinetranslated": true,
 			"helptext": "Maak een snapshot van de huidige weergave op volledige resolutie"
 		},
 		{
 			"id": "detailviewer.sidebar.view",
-			"machinetranslated": true,
 			"helptext": "Bekijk of bewerk de kijkrichting van de @detailviewer@"
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"helptext": "Horizontale kijkrichting van de @detailviewer@, in graden (-180° tot 180°). Pan 0° en tilt 0° is het midden van het panorama."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"helptext": "Verticale kijkrichting van de @detailviewer@, in graden: 0° is de horizon, 90° het zenit en -90° het nadir."
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"helptext": "Diagonaal gezichtsveld van de @detailviewer@, in graden. Een kleiner gezichtsveld zoomt in."
 		},
 		{
 			"id": "patchwindow.openimage",
-			"machinetranslated": true,
 			"label": "Afbeelding openen",
 			"helptext": "Open een afbeelding om te retoucheren."
 		},
 		{
 			"id": "patchwindow.saveimage",
-			"machinetranslated": true,
 			"label": "Afbeelding opslaan",
 			"helptext": "Sla de bewerkte afbeelding op."
 		},
 		{
 			"id": "patchwindow.autosave",
-			"machinetranslated": true,
 			"label": "Automatisch opslaan",
 			"helptext": "Sla de bewerkte afbeelding automatisch op na elke wijziging."
 		},
 		{
 			"id": "patchwindow.saveimageas",
-			"machinetranslated": true,
 			"label": "Sla afbeelding op als",
 			"helptext": "Sla de bewerkte afbeelding op onder een andere naam."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.notavailableinblendplanemode",
-			"machinetranslated": true,
 			"helptext": "De Patch-functie is niet beschikbaar in combinatie met blendvlakken.",
 			"morehelptext": "<br><br>De Patch-functie slaat de huidige weergave op als een patch-afbeelding. De patchafbeelding wordt aan het project toegevoegd en over het panorama gelegd. Dit is alleen mogelijk als het project één enkel blendvlak heeft.<br><br>Blendvlakken kunnen worden uitgeschakeld door op het tabblad @mainwindow.tabs.exposurehdr@ over te schakelen naar de workflow '@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@'.<br><br>Of u kunt het panorama eerst afmaken en stitchen. Vervolgens kan de patch-tool worden gebruikt door het voltooide panorama in een nieuw PTGui-project te laden."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format",
-			"machinetranslated": true,
 			"helptext": "Bestandsformaat voor de patchafbeelding.",
 			"morehelptext": "<br><br>De afbeelding kan worden opgeslagen in JPEG, TIFF<optional product='pro'>, OpenEXR</optional> of JPEG2000 formaat:<br><br><b>TIFF</b> geeft de beste beeldkwaliteit, maar de bestanden kunnen erg groot zijn. 8 bit TIFF kan worden gebruikt als de bronbeelden ook 8 bits per kanaal bevatten en identieke belichting hebben. Anders kan beter 16 bit TIFF worden gebruikt om het volledige dynamische bereik te behouden.<br><br><b>JPEG</b> is beperkt tot 8 bits per kanaal en ondersteunt geen transparantie, maar de bestandsgrootte van de patchafbeelding zal veel kleiner zijn.<br><br><b>JPEG2000</b> ondersteunt transparantie en zowel 8 als 16 bit per kanaal. De bestandsgrootte is veel kleiner dan die van TIFF vanwege compressie met verlies.<optional product='pro'><br><br><b>OpenEXR</b> slaat de afbeelding op als HDR-gegevens met drijvende komma en behoudt zo het volledige dynamische bereik van het panorama. Transparantie wordt ondersteund.</optional>"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"machinetranslated": true,
 			"label": "Instellingen",
 			"helptext": "Aanvullende instellingen voor het geselecteerde bestandsformaat"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
-			"machinetranslated": true,
 			"helptext": "Grootte (in pixels) van de snapshot. Kies 100% om een snapshot met de optimale grootte te maken."
 		},
 		{
 			"id": "detailviewer.sidebar.extractsave",
-			"machinetranslated": true,
 			"helptext": "Maak een snapshot van de huidige weergave en sla deze op. Er wordt om de bestandsnaam gevraagd."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.down",
-			"machinetranslated": true,
 			"helptext": "Stel de tilt in op -90° om het nadir te bekijken."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.middle",
-			"machinetranslated": true,
 			"helptext": "Stel de tilt in op 0°."
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch.up",
-			"machinetranslated": true,
 			"helptext": "Stel de tilt in op 90° om het zenit te bekijken."
 		},
 		{
 			"id": "patchwindow.file.openimage",
-			"machinetranslated": true,
 			"label": "Afbeelding openen",
 			"helptext": "Open een afbeelding om te retoucheren."
 		},
 		{
 			"id": "patchwindow.file.autosave",
-			"machinetranslated": true,
 			"label": "Automatisch opslaan",
 			"helptext": "Na elke wijziging wordt de bewerkte afbeelding automatisch opgeslagen."
 		},
 		{
 			"id": "patchwindow.file.save",
-			"machinetranslated": true,
 			"label": "Afbeelding opslaan",
 			"helptext": "Sla de bewerkte afbeelding op."
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"machinetranslated": true,
 			"label": "Modus: gat snijden",
 			"helptext": "Snij een gat in de afbeelding om ongewenste delen te verwijderen.",
 			"morehelptext": "<br><br>Klik in de afbeelding om een polygoon te maken. Dit deel van de afbeelding wordt transparant gemaakt. Gebruik deze functie om ongewenste delen van de afbeelding te verwijderen voordat u een patch toevoegt."
 		},
 		{
 			"id": "patchwindow.mode.patch",
-			"machinetranslated": true,
 			"label": "Modus: Patch",
 			"helptext": "Retoucheer de afbeelding door patches te kopiëren.",
 			"morehelptext": "<br><br>Om een patch te maken, klikt u in de afbeelding om een afgesloten gebied te tekenen. Dit gebied zal worden gebruikt als bestemming voor de patch. Sleep vervolgens de patch naar de locatie die als bron voor de patch moet worden gebruikt. De patch wordt van het brongebied naar het bestemmingsgebied gekopieerd."
 		},
 		{
 			"id": "patchwindow.findoptimumseams",
-			"machinetranslated": true,
 			"label": "Zoek optimale naden",
 			"helptext": "Probeer een optimale naad te vinden tussen de patch en de onderliggende afbeelding.",
 			"morehelptext": "<br><br>Indien ingeschakeld, wordt de naad tussen de patchafbeelding en de onderliggende afbeelding door gebieden geleid waar de patchafbeelding en de onderliggende afbeelding het meest op elkaar lijken. Dit zorgt voor het meest naadloze resultaat. Gebruik eerst de 'uitsnijden'-modus om aan te geven welke delen van de oorspronkelijke afbeelding verborgen dienen te worden.<br><br>Indien uitgeschakeld, wordt de patch in zijn geheel over de afbeelding gelegd. De randen zullen nog steeds overvloeien, maar het resultaat zal niet zo naadloos zijn."
 		},
 		{
 			"id": "patchwindow.help",
-			"machinetranslated": true,
 			"label": "Help"
 		},
 		{
 			"id": "menubar.controlpoints.deletenonadjacent",
-			"machinetranslated": true,
 			"helptext": "Bewaar alleen controlepunten tussen afbeeldingen die directe buren zijn."
 		},
 		{
 			"id": "options.spacing",
-			"machinetranslated": true,
 			"helptext": "Configureert de afstand tussen elementen van de gebruikersinterface. Op kleinere schermen kan dit ingesteld worden op '@options.spacing.narrow@'."
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.whitebalance",
-			"machinetranslated": true,
 			"helptext": "Pas de witbalans van het panorama aan.",
 			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.postprocess.whitebalance.auto@:</b> Indien geselecteerd, wordt het panorama gemaakt met de gemiddelde witbalans van de bronafbeeldingen. Als alle afbeeldingen dezelfde witbalans hebben, wordt er geen witbalansconversie uitgevoerd.<br><br>Als @panoramaeditor.sidebar.postprocess.whitebalance.auto@ niet is geselecteerd, kan een gewenste kleurtemperatuur voor het panorama (in graden Kelvin) worden gekozen. De witbalans wordt aangepast van de oorspronkelijke kleurtemperatuur naar de geselecteerde kleurtemperatuur. De originele kleurtemperatuur en tint van elke bronafbeelding worden geconfigureerd in de kolommen '@mainwindow.imageparameters.whitepoint.temperature@' en '@mainwindow.imageparameters.whitepoint.tint@' op het tabblad @mainwindow.tabs.imageparameters@. Als van geen van de bronafbeeldingen de kleurtemperatuur bekend is, wordt uitgegaan van 5000K."
 		},
 		{
 			"id": "preprocesstab.noisereduction.chromaamount",
-			"machinetranslated": true,
 			"helptext": "Sterkte van ruisonderdrukking voor chrominantieruis (kleurruis)."
 		},
 		{
 			"id": "preprocesstab.noisereduction.lumaamount",
-			"machinetranslated": true,
 			"helptext": "Sterkte van ruisonderdrukking voor luminantieruis (helderheid)."
 		},
 		{
 			"id": "fileformatsettings.exrzipcompressionlevel",
-			"machinetranslated": true,
 			"helptext": "Compressieniveau dat wordt gebruikt voor ZIP-compressie. Tussen 0 (snelst, grootste bestanden) en 9 (langzaamst, kleinste bestanden). ZIP-compressie is verliesloos: het niveau heeft geen invloed op de beeldkwaliteit."
 		},
 		{
 			"id": "preprocesstab.careduction",
-			"machinetranslated": true,
 			"helptext": "Chromatische aberratie is een lensvervorming die ervoor zorgt dat verschillende kleuren iets anders worden scherpgesteld. Dit kan worden gezien als een gekleurde rand rond de randen van objecten. De hoeveelheid chromatische aberratiereductie kan worden aangepast."
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference",
-			"machinetranslated": true,
 			"helptext": "Stelt de helderheid in van het gegenereerde HDR-beeld.",
 			"morehelptext": "<br><br>HDR-beelden hebben een (vrijwel) onbeperkt dynamisch bereik. Voor normale afbeeldingen met een laag dynamisch bereik komt de kleur wit overeen met de maximale pixelwaarde die kan worden opgeslagen. Maar voor HDR-beelden bestaat ‘wit’ niet en moet er een referentiehelderheid worden geselecteerd. PTGui kan de helderheid van het gegenereerde HDR-beeld op de volgende manieren schalen:<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle@:</b> Als het panorama wordt gegenereerd uit belichtingsreeksen, komt de waarde 1,0 in het HDR-panorama overeen met wit in de middenbelichting. Als bijvoorbeeld 0/-2/+2-bracketing is gebruikt, hebben witte pixels in de 0EV-belichting een pixelwaarde van 1,0 in het panorama. Als gevolg hiervan zal het resulterende HDR-panorama doorgaans pixels bevatten die helderder zijn dan 1. Dit is de standaardinstelling.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest@:</b> Als het panorama wordt gegenereerd uit belichtingsreeksen, komt de kleur wit in het helderste bronbeeld overeen met 1,0 in het HDR-panorama. Alle pixels van het HDR-beeld zullen dus tussen 0 en 1 liggen.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute@:</b> @panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@<br><br>Houd er rekening mee dat hiermee slechts een referentiehelderheid voor het HDR-beeld wordt ingesteld. HDR-beelden kunnen niet direct worden weergegeven en de daadwerkelijke betekenis van een 1,0 pixelwaarde is afhankelijk van de toepassing. Er is geen risico op overbelichting bij HDR-beelden: als het HDR-beeld te helder is, kan de helderheid worden verminderd nadat het is gegenereerd. In tegenstelling tot gewone beelden zal er bij HDR-beelden geen sprake zijn van clipping van heldere delen."
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.absexposure",
-			"machinetranslated": true,
 			"helptext": "@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposureoffset",
-			"machinetranslated": true,
 			"helptext": "Pas een extra offset toe op de HDR helderheid.",
 			"morehelptext": "<br><br>Een positieve waarde verhoogt de helderheid, vergelijkbaar met belichtingscompensatie op een camera."
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
-			"machinetranslated": true,
 			"helptext": "Wijzig de belichting van het HDR-panorama, zodat deze pixel de opgegeven helderheid heeft in het HDR-panorama.",
 			"morehelptext": "<br><br>Dit heeft alleen invloed op de helderheid van het HDR-panorama. Het LDR-panorama (na tone mapping of exposure fusion) wordt niet beïnvloed. De HDR-belichting kan handmatig worden aangepast in de zijbalk '@panoramaeditor.sidebar.hdrpostprocess@' in de @panoramaeditor@.<br><br>Een mogelijke toepassing is het fotograferen van een grijskaart met bekende reflectie en het afstemmen van de HDR-belichting op de lichtintensiteit van de scène op de locatie van de grijskaart."
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"machinetranslated": true,
 			"helptext": "Pipet",
 			"morehelptext": "<br><br>Klik in het panorama om een kleur te selecteren. De volgende functies worden ondersteund:<br><br><b>Witbalansaanpassing:</b> klik op een grijs gekleurd object in de scène. De witbalans wordt zo aangepast dat het geselecteerde object neutraal grijs wordt.<optional product='pro'><br><br><b>HDR-belichting aanpassen:</b> pas de belichting van het HDR-panorama zo aan dat de geselecteerde pixel een bepaalde helderheid heeft.</optional>"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.previewmode",
-			"machinetranslated": true,
 			"helptext": "Schakel tussen HDR- en LDR-preview.",
 			"morehelptext": "<br><br>Kies of de @panoramaeditor@ en @detailviewer@ het HDR panorama of het LDR panorama weergeven.<br><br><b>@panoramapreviewsettingspanel.previewmode.ldr@:</b> Toon de uitvoer met laag dynamisch bereik, overeenkomend met de uitvoeroptie '@mainwindow.createpanoramatab.output.ldr@ @mainwindow.createpanoramatab.blendedpanorama@' op het tabblad @mainwindow.tabs.createpanorama@. U ziet een voorbeeld van het resultaat van de tone mapping en eventuele instellingen die zijn toegepast in het paneel @panoramaeditor.sidebar.postprocess@ in de @panoramaeditor@.<br><br><b>@panoramapreviewsettingspanel.previewmode.hdr@:</b> Toon de HDR uitvoer, overeenkomend met de uitvoeroptie '@mainwindow.createpanoramatab.output.hdrblended@' op het tabblad @mainwindow.tabs.createpanorama@. Het volledige dynamische bereik van het HDR-beeld kan worden geïnspecteerd door de schuifregelaar 'Belichting' hieronder aan te passen. De instellingen in het paneel @panoramaeditor.sidebar.hdrpostprocess@ in het @panoramaeditor@ worden toegepast. Er worden geen tooncurven toegepast, waardoor het beeld er enigszins bleek uitziet in vergelijking met de LDR-preview."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.hdroutputnotavailablewithexpfuseinfo",
-			"machinetranslated": true,
 			"helptext": "HDR-uitvoer is niet beschikbaar bij gebruik van Exposure Fusion.",
 			"morehelptext": "<br><br>Met Exposure Fusion worden belichtingsreeksen samengevoegd tot LDR zonder eerst een HDR afbeelding te genereren. Om HDR-uitvoer te zien, schakelt u Exposure Fusion uit in de @panoramaeditor@-zijbalk."
 		},
 		{
 			"id": "panoramapreviewsettingspanel.hdrexposure",
-			"machinetranslated": true,
 			"helptext": "Verhoog of verlaag de helderheid van het voorbeeld. Heeft alleen invloed op het beeld zoals weergegeven in de @panoramaeditor@ en @detailviewer@, niet op de daadwerkelijke uitvoer."
 		},
 		{
 			"id": "fileformatsettings.exrdwacompressionlevel",
-			"machinetranslated": true,
 			"helptext": "Compressieniveau dat moet worden gebruikt voor DWA-compressie. 0 is verliesvrij; hogere waarden geven een hogere compressie en een lagere beeldkwaliteit."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.openin",
-			"machinetranslated": true,
 			"helptext": "Selecteert de toepassing die moet worden gebruikt voor het bewerken van de gegenereerde patchafbeelding.",
 			"morehelptext": "<br><br><b>@detailviewer.sidebar.patch.openin.patcheditor@:</b> Bewerk de patchafbeelding in de @patchwindow@ die bij PTGui wordt geleverd.<br><br><b>@detailviewer.sidebar.patch.openin.application@</b> Kies een externe applicatie om de patchafbeelding te bewerken. Hier worden alle applicaties vermeld die zijn geregistreerd om het bestandstype van de patchimage te verwerken.<br><br><b>@detailviewer.sidebar.patch.openin.explorer@:</b> Open de map met de patchafbeelding in @txt.finderorexplorer@."
 		},
 		{
 			"id": "preprocesstab.fringereduction",
-			"machinetranslated": true,
 			"helptext": "Purple fringing is een type chromatische aberratie dat verschijnt als paarse of magenta randen rond gebieden met een hoog contrast in foto's, meestal gezien in de buurt van felle lichtbronnen of tegen onderwerpen met tegenlicht. Selecteer dit selectievakje om purple fringing te verwijderen of te verminderen."
 		},
 		{
 			"id": "fileformatsettings.effort",
-			"machinetranslated": true,
 			"helptext": "De hoeveelheid moeite die nodig is om de afbeelding te comprimeren. Hogere waarden geven betere compressie (en dus kleinere bestanden), maar het duurt langer om te comprimeren."
 		}
 	],
@@ -9671,12 +9280,10 @@
 		},
 		{
 			"id": "patchwindow",
-			"machinetranslated": true,
 			"helptext": "<b>@patchwindow@</b><br><br>Gebruik dit hulpmiddel om kleine stitchfouten te retoucheren, ongewenste voorwerpen te verwijderen of het statief te verbergen. Retoucheren wordt gedaan door delen van de afbeelding te klonen en deze over een ander deel van de afbeelding te laten overvloeien. De @patchwindow@ kan op twee manieren worden geopend:<br><br>Navigeer in het venster <b>@detailviewer@</b> naar het deel van het panorama dat u wilt retoucheren, open de zijbalk @detailviewer.sidebar.patch@ en druk op de knop @detailviewer.sidebar.patch.createpatch@. Hierdoor wordt een snapshot gemaakt van de huidige weergave en wordt deze als nieuwe bronafbeelding aan het panorama toegevoegd. De toegevoegde afbeelding heeft een volledig groen masker om ervoor te zorgen dat de patchafbeelding wordt gebruikt in plaats van de originele bronafbeeldingen. Vervolgens wordt de @patchwindow@ geopend voor het bewerken van de patchafbeelding.<br><br>Of open @patchwindow@ rechtstreeks vanuit het menu <b>@menubar.tools@</b> als zelfstandig hulpmiddel. Hierdoor kan elke JPEG, JPEG2000 of TIFF afbeelding worden geopend voor bewerking.<br><br>De @patchwindow@ werkt in twee mogelijke modi:<br><br><b>@patchwindow.mode.cut@:</b> Gebruik deze modus om ongewenste objecten uit de afbeelding te verwijderen. Klik in de afbeelding om een vorm rond het object te tekenen. Het besloten gebied wordt transparant gemaakt. Dit is vergelijkbaar met het gedrag van de rode maskers op het tabblad @mainwindow.tabs.mask@.<br><br><b>@patchwindow.mode.patch@:</b> Klik in deze modus in de afbeelding om een vorm te tekenen rond het deel van de afbeelding dat vervangen moet worden door een patch. Sleep de vorm vervolgens naar het gewenste brongebied voor de patch. Het doelgebied wordt vervangen door het gekloonde brongebied.<br><br>Patches kunnen worden verplaatst of bewerkt: klik in een patch om deze te activeren. Het brongebied voor de actieve patch wordt aangegeven met een gele stippellijn. De patch, of het brongebied ervan, kan worden verplaatst door deze te slepen. De patch kan worden bewerkt door de hoekpunten ervan te slepen. Nieuwe hoekpunten kunnen worden toegevoegd door met de rechtermuisknop op een rand te klikken. Klik met de rechtermuisknop op een hoekpunt om het te verwijderen. Op macOS kan Ctrl+klik worden gebruikt in plaats van de rechtermuisknop.<br><br>Standaard is <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b> ingeschakeld: de verbinding tussen de patchafbeelding en de onderliggende afbeelding wordt door gebieden geleid waar ze het meest op elkaar lijken. Dit zorgt voor het meest naadloze resultaat, maar slechts een deel van de patch wordt gebruikt. De naadlijn wordt aangegeven door een rode lijn wanneer u de muisaanwijzer over het venster beweegt. Als ongewenste delen van de originele afbeelding nog steeds in de patch worden weergegeven, maak die delen dan transparant met behulp van de '@patchwindow.mode.cut@'-modus, zoals hierboven uitgelegd. De naad wordt rond de transparante gebieden geleid. <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b> kan worden uitgeschakeld in de onderste toolbar. Indien uitgeschakeld, wordt de patch in zijn geheel over de afbeelding gelegd. De randen worden nog steeds ge-blend, maar het resultaat is mogelijk niet zo naadloos.<br><br>Als <b>@patchwindow.autosave@</b> is geselecteerd, worden alle bewerkingen onmiddellijk op schijf opgeslagen. Gebruik anders de knop Opslaan om de gepatchte afbeelding op te slaan.<br><br>Als de @patchwindow@ is gestart door een patch aan te maken in het @detailviewer@-venster, wordt de bewerkte patchafbeelding automatisch opnieuw geladen en wordt het project na een paar seconden bijgewerkt. Na het patchen van het panorama mogen controlepunten niet meer worden bewerkt. Het uitvoeren van de optimalisatie zou de uitlijning van de afbeeldingen wijzigen en de patchafbeelding zou niet langer de oorspronkelijke uitlijning van de afbeeldingen weerspiegelen. Daarom moet het patchen worden uitgevoerd als laatste stap in het stikproces. Vanaf nul beginnen is altijd mogelijk door simpelweg naar het tabblad @mainwindow.tabs.sourceimages@ te gaan en de patchafbeelding uit het project te verwijderen.<br><br>In plaats van een patchafbeelding toe te voegen aan een PTGui-project, is het ook mogelijk om een reeds samengevoegd panorama te retoucheren: Nadat u het panorama hebt samengevoegd, start u een nieuw project en voegt u het samengevoegde panorama toe als bronafbeelding. Open vervolgens het @detailviewer@-venster en start vanaf daar de @patchwindow@."
 		},
 		{
 			"id": "mainwindow.preprocesstab",
-			"machinetranslated": true,
 			"helptext": "<b>@mainwindow.tabs.preprocess@</b><br><br>Op dit tabblad kunnen instellingen voor het ontwikkelen van RAW-beelden worden aangepast:<br><br><b>Ruisonderdrukking:</b> Vooral bij hogere ISO-waarden kunnen RAW-cameragegevens aanzienlijke hoeveelheden ruis bevatten. PTGui kan tijdens RAW-conversie ruisonderdrukking toepassen op de RAW-gegevens. De sterkte van de ruisonderdrukking kan afzonderlijk worden geregeld voor chrominantie (kleur) en luminantie (helderheid).<br><br><b>Verwijdering van chromatische abberatie:</b> Chromatische aberratie is een soort lensvervorming waardoor verschillende kleuren enigszins anders worden scherpgesteld. Dit wordt zichtbaar als een gekleurde rand rond de randen van objecten. De sterkte van de chromatische aberratiereductie kan worden aangepast.<br><br>De instellingen op dit tabblad worden toegepast op RAW- en DNG-bronafbeeldingen voordat ze worden gestitcht. Verdere aanpassingen kunnen worden gedaan in de @panoramaeditor@ op de tabbladen @panoramaeditor.sidebar.postprocess@ en @panoramaeditor.sidebar.whitebalance@; deze aanpassingen worden toegepast op het gestitchte panorama."
 		}
 	]

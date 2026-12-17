@@ -6,7 +6,7 @@ These files contain all localizable texts of the user interface, tooltips and he
 ## How to contribute
 The preferred way to contribute is by by forking this repository and sending pull requests via GitHub. Using GitHub makes it possible for multiple people to collaborate on the same files. If you are new to git and GitHub, see the instructions below to get started. But if this sounds to complicated, feel free to send us your changes by email.
 
-Make the changes in the .nhloc file corresponding to your language. Remove the `"machinetranslated": true` line from all text you find to be correctly translated. If the meaning of a translation is unclear, the original english text can be looked up in en_us.nhloc. This file contains the original texts we used for machine translation.
+Make the changes in the .nhloc file corresponding to your language. If the meaning of a translation is unclear, the original english text can be looked up in en_us.nhloc. This file contains the original texts we used for machine translation.
 
 Changes can be reviewed 'live' in the PTGui application. In Windows, update the .nhloc file in `C:\Program Files\PTGui\Translations'`. On Mac, ctrl+click on the PTGui application, select Show Package Contents and browse to the Contents/Resources/Translations folder. Quit and restart PTGui and it should show the modified texts.
 
@@ -14,7 +14,7 @@ If you would like to be mentioned in the About box please add your name to the '
 
 
 ## Structure of the localization files
-Localizations are stored in files with the .nhloc extension. This is a JSON format. The fields and structure are documented in the [JSON schema](https://www.ptgui.com/schemas/nhloc_v2.schema.json). A JSON schema aware editor such as VS Code (see below) will show tooltips and syntax suggestions while editing.
+Localizations are stored in files with the .nhloc extension. This is a JSON format. The fields and structure are documented in the [JSON schema](https://www.ptgui.com/schemas/nhloc_v3.schema.json). A JSON schema aware editor such as VS Code (see below) will show tooltips and syntax suggestions while editing.
 
 The 'strings' section contains short localizable strings. All texts in the PTGui user interface, error messages etc are here. PTGui refers to a string by its 'id' field. Most strings are in plain text format, but some strings are interpreted by PTGui as html. Such strings are tagged with a `"format": "html"` field. The format is also hard coded in PTGui, therefore the format field should not be changed.
 

@@ -1,7 +1,6 @@
 {
-    "$schema": "https://www.ptgui.com/schemas/nhloc_v2.schema.json",
+    "$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
     "line_endings": "unix",
-    "startupmsg": null,
     "languagenamelocalized": "English",
     "contributors": [],
     "strings": [
@@ -9,10 +8,6 @@
 			"id": "txt.translationby",
 			"txt": "English translation: %0 (thanks!)"
 		},
-        {
-            "id": "txt.improvetranslation",
-            "txt": "Improve English Translation"
-        },
         {
             "id": "txt.yesbutton",
             "txt": "&Yes"

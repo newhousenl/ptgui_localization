@@ -1,17 +1,12 @@
 {
-	"$schema": "https://www.ptgui.com/schemas/nhloc_v2.schema.json",
+	"$schema": "https://www.ptgui.com/schemas/nhloc_v3.schema.json",
 	"line_endings": "unix",
 	"contributors": [
 		"Allen Chen",
 		"Rujie Li"
 	],
 	"languagenamelocalized": "简体中文",
-	"startupmsg": "此简体中文版 由AllenChen於20190129修订更正。\n\n翻译可能并不完美，但希望理解大致上的意思。\n如有必要，您可以到%0 |切换原始英文。\n\n如果您有兴趣，请通过更正中文翻译中的任何错误来帮助我们改进PTGui。\n有关更多信息，请参阅：'@help@  -  @txt.improvetranslation@'。",
 	"strings": [
-		{
-			"id": "txt.improvetranslation",
-			"txt": "优化中文翻译"
-		},
 		{
 			"id": "txt.translationby",
 			"txt": "中文翻译： %0 （谢谢！）"
@@ -3239,12 +3234,10 @@
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"machinetranslated": true,
 			"txt": "您的许可证密钥对此产品无效。"
 		},
 		{
 			"id": "licenseinfo.trialexpired",
-			"machinetranslated": true,
 			"txt": "这是 %0 的旧试用版，已过期。您可以从 www.ptgui.com 下载新的免费试用版。"
 		},
 		{
@@ -3660,7 +3653,6 @@
 		},
 		{
 			"id": "batchbuilderdetect.selectsourcefolder",
-			"machinetranslated": true,
 			"txt": "选择源文件夹"
 		},
 		{
@@ -4228,22 +4220,18 @@
 		},
 		{
 			"id": "err.notatoningparametersfile",
-			"machinetranslated": true,
 			"txt": "这不是 PTGui 调色参数文件。"
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"machinetranslated": true,
 			"txt": "这不是 PTGui 曝光融合设置文件。"
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"machinetranslated": true,
 			"txt": "这些色调映射设置与此版本的 PTGui 不兼容。"
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"machinetranslated": true,
 			"txt": "此相机响应曲线是用旧版本的 PTGui Pro 生成的。相机曲线的格式已更改，旧曲线与当前版本不兼容。请生成新的相机响应曲线。"
 		},
 		{
@@ -4356,37 +4344,30 @@
 		},
 		{
 			"id": "txt.cameraresponsecurves",
-			"machinetranslated": true,
 			"txt": "相机响应曲线"
 		},
 		{
 			"id": "txt.vignettingcurves",
-			"machinetranslated": true,
 			"txt": "渐晕曲线"
 		},
 		{
 			"id": "txt.tonemappingsettings",
-			"machinetranslated": true,
 			"txt": "色调映射设置"
 		},
 		{
 			"id": "txt.ptguibatchlists",
-			"machinetranslated": true,
 			"txt": "PTGui 批处理列表"
 		},
 		{
 			"id": "txt.ptguimaskimages",
-			"machinetranslated": true,
 			"txt": "PTGui 蒙版图像"
 		},
 		{
 			"id": "txt.htmltemplate",
-			"machinetranslated": true,
 			"txt": "HTML 模板"
 		},
 		{
 			"id": "txt.papywizarddatafiles",
-			"machinetranslated": true,
 			"txt": "Papywizard 数据文件"
 		},
 		{
@@ -4547,27 +4528,22 @@
 		},
 		{
 			"id": "err.applicationnotfound",
-			"machinetranslated": true,
 			"txt": "找不到应用程序：%0"
 		},
 		{
 			"id": "err.openfilefilenotfound",
-			"machinetranslated": true,
 			"txt": "无法打开“%0”：\n\n找不到文件：%1"
 		},
 		{
 			"id": "err.launchapplicationfilenotfound",
-			"machinetranslated": true,
 			"txt": "无法启动应用程序“%0”：\n\n找不到文件：%1"
 		},
 		{
 			"id": "err.openindefaultapplicationfailed",
-			"machinetranslated": true,
 			"txt": "无法在默认应用程序中打开 %0"
 		},
 		{
 			"id": "err.noapplicationforfiletype",
-			"machinetranslated": true,
 			"txt": "没有与 .%0 文件关联的应用程序。"
 		},
 		{
@@ -4708,12 +4684,10 @@
 		},
 		{
 			"id": "txt.commandlinepassedtorunninginstance",
-			"machinetranslated": true,
 			"txt": "PTGui 已在运行。命令行已传递给正在运行的实例。"
 		},
 		{
 			"id": "err.applicationdamaged",
-			"machinetranslated": true,
 			"txt": "应用程序似乎已损坏。请重新下载。"
 		},
 		{
@@ -4762,7 +4736,6 @@
 		},
 		{
 			"id": "err.need2imagesforstraighten",
-			"machinetranslated": true,
 			"txt": "至少需要 3 张图像才能拉直全景图。要调整由 1 或 2 张图像组成的全景图，请放置一些“@cptable.verticalline@”控制点并使用@panoeditor.menubar.edit.level@功能。"
 		},
 		{
@@ -4964,7 +4937,6 @@
 		},
 		{
 			"id": "papywizardimport.undo",
-			"machinetranslated": true,
 			"txt": "Papywizard 导入"
 		},
 		{
@@ -4993,7 +4965,6 @@
 		},
 		{
 			"id": "err.panoramafovtoowide",
-			"machinetranslated": true,
 			"txt": "全景图的视野对其投影方式来说太宽。"
 		},
 		{
@@ -5722,12 +5693,10 @@
 		},
 		{
 			"id": "batchstitcher.err.cannotremoverunningproject",
-			"machinetranslated": true,
 			"txt": "无法移除正在拼接的项目。"
 		},
 		{
 			"id": "batchstitcher.err.cannotmodifyrunningproject",
-			"machinetranslated": true,
 			"txt": "无法修改正在拼接的项目。"
 		},
 		{
@@ -6812,7 +6781,6 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.numbrackets",
-			"machinetranslated": true,
 			"helptext": "每组包围曝光中的图像数量。PTGui 会将项目中每组这么多张连续的图像链接在一起。"
 		},
 		{
@@ -8256,7 +8224,6 @@
 		},
 		{
 			"id": "batchbuilder.browsetemplatefilename",
-			"machinetranslated": true,
 			"helptext": "选择用于生成项目文件的模板文件。"
 		},
 		{
@@ -8564,7 +8531,6 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"machinetranslated": true,
 			"helptext": "两次连续拍摄之间的最长时间。PTGui 会建议与所添加图像属于同一组连拍、且相邻两次拍摄之间没有更长间隔的图像。"
 		},
 		{
@@ -9018,17 +8984,14 @@
 		},
 		{
 			"id": "detailviewer.sidebar.view.yaw",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@的水平观察方向，以度为单位（-180° 至 180°）。平移 0° 和倾斜 0° 是全景图的中心。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.pitch",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@的垂直观察方向，以度为单位：0° 为地平线，90° 为天顶，-90° 为最低点。"
 		},
 		{
 			"id": "detailviewer.sidebar.view.fov",
-			"machinetranslated": true,
 			"helptext": "@detailviewer@的对角线视野，以度为单位。视野越小，放大倍数越大。"
 		},
 		{
@@ -9063,7 +9026,6 @@
 		},
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
-			"machinetranslated": true,
 			"label": "设置",
 			"helptext": "所选文件格式的其他设置"
 		},

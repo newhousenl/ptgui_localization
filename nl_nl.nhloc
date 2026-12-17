@@ -6567,7 +6567,7 @@
 		{
 			"id": "panoramaeditor.sidebar.warnifpreviewexposure",
 			"format": "html",
-			"txt": "Belichtingsaanpassing is actief: <a href=\"0\">resetten</a>"
+			"txt": "Belichtingsaanpassing van de voorvertoning is actief: <a href=\"0\">terugzetten</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.whitebalance",

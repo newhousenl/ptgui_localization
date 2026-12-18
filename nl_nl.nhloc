@@ -1573,7 +1573,7 @@
 		},
 		{
 			"id": "mainwindow.optimizertab.anchorimage",
-			"txt": "de verankerde afbeelding"
+			"txt": "Verankerde afbeelding:"
 		},
 		{
 			"id": "mainwindow.optimizertab.optimizefocallength",

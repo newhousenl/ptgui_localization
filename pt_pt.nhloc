@@ -3376,7 +3376,7 @@
 		},
 		{
 			"id": "txt.optimizerresult.toogood",
-			"txt": "muito bom para ser verdade"
+			"txt": "bom demais para ser verdade"
 		},
 		{
 			"id": "txt.optimizerresult.verygood",
@@ -3384,15 +3384,15 @@
 		},
 		{
 			"id": "txt.optimizerresult.good",
-			"txt": "boa"
+			"txt": "bom"
 		},
 		{
 			"id": "txt.optimizerresult.notbad",
-			"txt": "não é ruim"
+			"txt": "nada mau"
 		},
 		{
 			"id": "txt.optimizerresult.notsogood",
-			"txt": "não tão bom"
+			"txt": "não muito bom"
 		},
 		{
 			"id": "txt.optimizerresult.bad",
@@ -3400,7 +3400,7 @@
 		},
 		{
 			"id": "txt.optimizerresult.verybad",
-			"txt": "muito mal"
+			"txt": "muito mau"
 		},
 		{
 			"id": "systeminformation.heading",
@@ -5761,7 +5761,7 @@
 		},
 		{
 			"id": "menubar.tools.openfolder.configfolder",
-			"txt": "Pasta de definição do PTGui"
+			"txt": "Pasta de configuração do PTGui"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.noisefloor",

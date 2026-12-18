@@ -2312,31 +2312,31 @@
 		},
 		{
 			"id": "northeast",
-			"txt": "север"
+			"txt": "северо-восток"
 		},
 		{
 			"id": "east",
-			"txt": "север"
+			"txt": "восток"
 		},
 		{
 			"id": "southeast",
-			"txt": "север"
+			"txt": "юго-восток"
 		},
 		{
 			"id": "south",
-			"txt": "север"
+			"txt": "юг"
 		},
 		{
 			"id": "southwest",
-			"txt": "север"
+			"txt": "юго-запад"
 		},
 		{
 			"id": "west",
-			"txt": "север"
+			"txt": "запад"
 		},
 		{
 			"id": "northwest",
-			"txt": "север"
+			"txt": "северо-запад"
 		},
 		{
 			"id": "mainwindow.metadata.misc",

@@ -685,7 +685,7 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.numtransform",
-			"txt": "위치 이동"
+			"txt": "수치 변환"
 		},
 		{
 			"id": "panoramaeditor.sidebar.projection",
@@ -958,7 +958,7 @@
 		},
 		{
 			"id": "numericaltransform",
-			"txt": "위치 이동"
+			"txt": "수치 변환"
 		},
 		{
 			"id": "controlpointassistant",
@@ -1214,7 +1214,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.addmoreimages",
-			"txt": "이미지 추가"
+			"txt": "이미지 더 추가"
 		},
 		{
 			"id": "mainwindow.projectassistant.removeorreorderimages",
@@ -2132,11 +2132,11 @@
 		},
 		{
 			"id": "mainwindow.imageparameters.iso",
-			"txt": "감도"
+			"txt": "ISO"
 		},
 		{
 			"id": "mainwindow.imageparameters.ev",
-			"txt": "상대 노출"
+			"txt": "EV"
 		},
 		{
 			"id": "mainwindow.imageparameters.wbprefix",
@@ -2856,7 +2856,7 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
-			"txt": "촬영 간격:"
+			"txt": "최대:"
 		},
 		{
 			"id": "options.autoaddrelatedimages.secondsbetweenshots",
@@ -2941,7 +2941,7 @@
 		},
 		{
 			"id": "options.defaultfolders.batchlists",
-			"txt": "배치 목록 폴더:"
+			"txt": "배치 목록의 기본 폴더:"
 		},
 		{
 			"id": "options.defaultfolders.tempfiles",
@@ -5949,7 +5949,7 @@
 		},
 		{
 			"id": "txt.startupwithshift",
-			"txt": "이 세션에서 GPU 가속을 비활성화하시겠습니까?\n\n평소대로 계속하려면 '아니요'를 누르세요."
+			"txt": "Shift 키를 누르고 있습니다. 이번 세션에서 GPU 가속을 비활성화하시겠습니까?\n\n평소대로 계속하려면 '아니요'를 누르세요."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
@@ -6139,7 +6139,7 @@
 		},
 		{
 			"id": "err.mustactivateingui",
-			"txt": "PTGui를 활성화해야 합니다. PTGui를 GUI 애플리케이션으로 실행하거나 licensekey.json 파일을 제공하면 활성화할 수 있습니다. 자세한 내용은 https://www.ptgui.com/support.html을 참조하세요."
+			"txt": "PTGui를 활성화해야 합니다. PTGui를 GUI 애플리케이션으로 실행하거나 licensekey.json 파일을 제공하면 활성화할 수 있습니다. 자세한 내용은 다음 페이지를 참조하세요: https://www.ptgui.com/support.html"
 		},
 		{
 			"id": "err.cannotwritetofolder",

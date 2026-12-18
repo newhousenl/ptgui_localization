@@ -346,7 +346,7 @@
 		},
 		{
 			"id": "menubar.file.resetdefault",
-			"txt": "Redefinir configurações do projeto padrão"
+			"txt": "Redefinir as configurações padrão do projeto"
 		},
 		{
 			"id": "resetdefault.confirmation",
@@ -1228,7 +1228,7 @@
 		{
 			"id": "mainwindow.projectassistant.txtcircularcrop",
 			"format": "html",
-			"txt": "Está sendo usada uma lente Fator de olho de peixe: circular. Verifique se o círculo de corte na <a href=0>aba @mainwindow.tabs.crop@</a> corresponde ao círculo real da imagem."
+			"txt": "Está sendo usada uma lente olho de peixe circular. Verifique se o círculo de corte na <a href=0>aba @mainwindow.tabs.crop@</a> corresponde ao círculo real da imagem."
 		},
 		{
 			"id": "mainwindow.projectassistant.runalignimagesagain",
@@ -1733,7 +1733,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warningmixhdrldr",
-			"txt": "Seu projeto contém uma Mesclar como a imagem de origem HDR e LDR. Muito provavelmente isso levará a resultados inesperados!"
+			"txt": "Seu projeto contém uma combinação de imagens de origem HDR e LDR. Isso provavelmente levará a resultados inesperados!"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.shouldenablehdrmode",
@@ -1833,7 +1833,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink",
-			"txt": "Mesclar imagens em bracketing em um HDR, mas alinhá-las individualmente"
+			"txt": "Combinar imagens em bracketing em HDR, mas alinhá-las individualmente"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr",
@@ -2029,7 +2029,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.supportduallenscameras",
-			"txt": "Suporte a câmeras panorâmicas com lente Fator de olho de peixe: (fisheye) dupla:"
+			"txt": "Suporte a câmeras panorâmicas com duas lentes olho de peixe:"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.supportduallenscameras.no",
@@ -4752,7 +4752,7 @@
 		},
 		{
 			"id": "warn.tempcopytobatchstitcherwillnotsavegeneratecps",
-			"txt": "No projeto em questão, o Lista de lote foi ajustado para criar pontos de controle. Está sendo enviada uma cópia temporária do projeto atual para ele; essa cópia temporária será apagada ao término da operação, e os pontos de controle criados serão descartados. Sugerimos selecionar '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@'.\n\nDeseja prosseguir mesmo assim?"
+			"txt": "No projeto em questão, o @batchstitcher@ foi ajustado para criar pontos de controle. Está sendo enviada uma cópia temporária do projeto atual para ele; essa cópia temporária será apagada ao término da operação, e os pontos de controle criados serão descartados. Sugerimos selecionar '@mainwindow.createpanoramatab.saveandsendtobatchstitcher@'.\n\nDeseja prosseguir mesmo assim?"
 		},
 		{
 			"id": "txt.savingproject",
@@ -4832,7 +4832,7 @@
 		},
 		{
 			"id": "warn.saveandsendtobatchstitcher.projectwillbeclosed",
-			"txt": "Neste projeto, o Lista de lote está definido para criar pontos de controle e realizar o alinhamento das imagens. Após o alinhamento, os resultados serão salvos no arquivo de projeto atual. A fim de evitar alterações simultâneas no mesmo arquivo, o projeto que está sendo visualizado será encerrado. \n\nCaso não queira que o Lista de lote crie pontos de controle e altere o arquivo do projeto, clique em @cancel@ agora e ajuste as configurações em @mainwindow.projectsettings.batchstitcheractions@ na aba @mainwindow.tabs.projectsettings@.\n\nClicando em @ok@ você encaminha o projeto ao Lista de lote e um novo projeto vazio aparecerá nesta tela."
+			"txt": "Neste projeto, o @batchstitcher@ está definido para criar pontos de controle e realizar o alinhamento das imagens. Após o alinhamento, os resultados serão salvos no arquivo de projeto atual. A fim de evitar alterações simultâneas no mesmo arquivo, o projeto que está sendo visualizado será encerrado. \n\nCaso não queira que o @batchstitcher@ crie pontos de controle e altere o arquivo do projeto, clique em @cancel@ agora e ajuste as configurações em @mainwindow.projectsettings.batchstitcheractions@ na aba @mainwindow.tabs.projectsettings@.\n\nClicando em @ok@ você encaminha o projeto ao @batchstitcher@ e um novo projeto vazio aparecerá nesta tela."
 		},
 		{
 			"id": "err.nothingtooptimize",
@@ -6048,7 +6048,7 @@
 		{
 			"id": "mainwindow.imageparamstab.helptext2",
 			"format": "html",
-			"txt": "<b>@mainwindow.imageparameters.blendpriority@:</b> (apenas PTGui Pro): Caso a função @panoramaeditor.sidebar.blendsettings.seamfinding@ (no painel @mainwindow.createpanoramatab.blending@ em @panoramaeditor@) esteja desativada, as costuras serão posicionadas, por padrão, no centro da área de sobreposição entre duas imagens. Isso pode ser ajustado aumentando ou diminuindo a @mainwindow.imageparameters.blendpriority@ de uma imagem de origem. É um valor relativo: se duas imagens tiverem prioridades de mesclagem de 150 e 100, será usada uma parte maior da primeira imagem. Este valor será ignorado se a opção @panoramaeditor.sidebar.blendsettings.seamfinding@ estiver ativada.<br><br><b>@mainwindow.imageparameters.cameracurve@:</b> Um projeto pode conter várias curvas de resposta da câmera; este campo configura a curva de resposta da câmera a ser usada para cada imagem de origem. As curvas de resposta da câmera são configuradas na aba @mainwindow.tabs.exposurehdr@. Se o projeto contiver apenas uma curva de resposta da câmera, ela será nomeada '@txt.globalcameracurve@'. Se <b>@txt.cameracurve.linear@</b> for selecionado, presume-se que a imagem contém dados lineares e nenhuma curva será aplicada. Para obter mais informações, consulte as Mostrar dicas de ferramenta: na aba @mainwindow.tabs.exposurehdr@.<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@:</b> (apenas PTGui Pro): Na costura de panoramas HDR usando imagens em bracketing, esta função permite que você defina se as imagens terão os mesmos parâmetros de direção: @yaw@, @pitch@, @roll@ e @viewpoint@. Caso as imagens em bracketing não tenham sido feitas com um tripé e precisem de parâmetros individuais (de @yaw@, @pitch@, @roll@ e @viewpoint@), desmarque esta opção. É imprescindível fornecer pontos de controle para o correto alinhamento das imagens em bracketing."
+			"txt": "<b>@mainwindow.imageparameters.blendpriority@:</b> (apenas PTGui Pro): Caso a função @panoramaeditor.sidebar.blendsettings.seamfinding@ (no painel @mainwindow.createpanoramatab.blending@ em @panoramaeditor@) esteja desativada, as costuras serão posicionadas, por padrão, no centro da área de sobreposição entre duas imagens. Isso pode ser ajustado aumentando ou diminuindo a @mainwindow.imageparameters.blendpriority@ de uma imagem de origem. É um valor relativo: se duas imagens tiverem prioridades de mesclagem de 150 e 100, será usada uma parte maior da primeira imagem. Este valor será ignorado se a opção @panoramaeditor.sidebar.blendsettings.seamfinding@ estiver ativada.<br><br><b>@mainwindow.imageparameters.cameracurve@:</b> Um projeto pode conter várias curvas de resposta da câmera; este campo configura a curva de resposta da câmera a ser usada para cada imagem de origem. As curvas de resposta da câmera são configuradas na aba @mainwindow.tabs.exposurehdr@. Se o projeto contiver apenas uma curva de resposta da câmera, ela será nomeada '@txt.globalcameracurve@'. Se <b>@txt.cameracurve.linear@</b> for selecionado, presume-se que a imagem contém dados lineares e nenhuma curva será aplicada. Para obter mais informações, consulte as dicas de ferramenta na aba @mainwindow.tabs.exposurehdr@.<br><br>@mainwindow.imageparamstab.helptextwhitepoint@<br><br><b>@mainwindow.imageparameters.linked@:</b> (apenas PTGui Pro): Na costura de panoramas HDR usando imagens em bracketing, esta função permite que você defina se as imagens terão os mesmos parâmetros de direção: @yaw@, @pitch@, @roll@ e @viewpoint@. Caso as imagens em bracketing não tenham sido feitas com um tripé e precisem de parâmetros individuais (de @yaw@, @pitch@, @roll@ e @viewpoint@), desmarque esta opção. É imprescindível fornecer pontos de controle para o correto alinhamento das imagens em bracketing."
 		},
 		{
 			"id": "proxysettings.button",
@@ -6452,7 +6452,7 @@
 		{
 			"id": "mainwindow.imageparamstab.helptextwhitepoint",
 			"format": "html",
-			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@, @mainwindow.imageparameters.whitepoint.tint@:</b> Configura o balanço de branco original de cada imagem de origem. Se for escolhido um balanço de branco diferente para o panorama (no painel @panoramaeditor.sidebar.postprocess@ do @panoramaeditor@), ou se imagens com balanços de branco diferentes forem Mesclar como a imagem em um panorama, o PTGui fará uma conversão para o balanço de branco alvo. Para fazer isso, é necessário conhecer o balanço de branco original das imagens de origem. <b>@mainwindow.imageparameters.whitepoint.temperature@</b> é uma temperatura de cor em Kelvin e ajusta o equilíbrio azul-âmbar. Os valores comuns são 3.000 K para iluminação incandescente, 3.500 K para nascer ou pôr do sol, 5.000 K para luz do dia e 6.500 K para céu nublado. <b>@mainwindow.imageparameters.whitepoint.tint@</b> ajusta o equilíbrio verde-magenta. Para imagens de origem, normalmente isso pode ser definido para o valor neutro 0."
+			"txt": "<b>@mainwindow.imageparameters.whitepoint.temperature@, @mainwindow.imageparameters.whitepoint.tint@:</b> Configura o balanço de branco original de cada imagem de origem. Se for escolhido um balanço de branco diferente para o panorama (no painel @panoramaeditor.sidebar.postprocess@ do @panoramaeditor@), ou se imagens com balanços de branco diferentes forem mescladas em um panorama, o PTGui fará uma conversão para o balanço de branco alvo. Para fazer isso, é necessário conhecer o balanço de branco original das imagens de origem. <b>@mainwindow.imageparameters.whitepoint.temperature@</b> é uma temperatura de cor em Kelvin e ajusta o equilíbrio azul-âmbar. Os valores comuns são 3.000 K para iluminação incandescente, 3.500 K para nascer ou pôr do sol, 5.000 K para luz do dia e 6.500 K para céu nublado. <b>@mainwindow.imageparameters.whitepoint.tint@</b> ajusta o equilíbrio verde-magenta. Para imagens de origem, normalmente isso pode ser definido para o valor neutro 0."
 		},
 		{
 			"id": "mainwindow.imageparameters.whitepoint.temperature",

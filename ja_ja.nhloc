@@ -1218,7 +1218,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.addmoreimages",
-			"txt": "画像を追加"
+			"txt": "画像をさらに追加"
 		},
 		{
 			"id": "mainwindow.projectassistant.removeorreorderimages",
@@ -3816,7 +3816,7 @@
 		},
 		{
 			"id": "sensorsizedialog.sensorsize",
-			"txt": "センサー対角："
+			"txt": "センサーサイズ："
 		},
 		{
 			"id": "sensorsizedialog.alwayuse.noexif",

@@ -1212,11 +1212,11 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.sourceimages",
-			"txt": "Alinear imágenes de origen"
+			"txt": "Imágenes de origen"
 		},
 		{
 			"id": "mainwindow.projectassistant.addmoreimages",
-			"txt": "añadir más Alinear imágenes"
+			"txt": "añadir más imágenes"
 		},
 		{
 			"id": "mainwindow.projectassistant.removeorreorderimages",

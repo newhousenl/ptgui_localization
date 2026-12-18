@@ -141,15 +141,15 @@
 		},
 		{
 			"id": "yaw",
-			"txt": "偏航yaw"
+			"txt": "偏航"
 		},
 		{
 			"id": "pitch",
-			"txt": "俯仰pitch"
+			"txt": "俯仰"
 		},
 		{
 			"id": "roll",
-			"txt": "滾動roll"
+			"txt": "滾轉"
 		},
 		{
 			"id": "pan",
@@ -621,7 +621,7 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.sigma",
-			"txt": "西格瑪Sigma："
+			"txt": "Sigma："
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.defaults",
@@ -797,7 +797,7 @@
 		},
 		{
 			"id": "menubar.help.purchase",
-			"txt": "購買PTGui"
+			"txt": "購買 PTGui"
 		},
 		{
 			"id": "menubar.controlpoints.autojump",
@@ -1260,7 +1260,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.missingcontrolpoints2",
-			"txt": "無法檢測某些影像的控制點，因此您可能需要手動新增一些控制點。"
+			"txt": "PTGui 無法偵測部分影像的控制點，因此您可能需要手動新增一些控制點。"
 		},
 		{
 			"id": "mainwindow.projectassistant.misplacedcontrolpoints",
@@ -1269,7 +1269,7 @@
 		{
 			"id": "mainwindow.projectassistant.seecpassistantfordetails",
 			"format": "html",
-			"txt": "有關詳細資訊，請參閱<a href=0>控制點助手</a> 。"
+			"txt": "詳細資訊請參閱<a href=0>@controlpointassistant@</a>。"
 		},
 		{
 			"id": "mainwindow.projectassistant.showpanoramaeditororcreatepanorama",
@@ -1692,7 +1692,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.askreoptimize",
-			"txt": "設定已更改。您想根據更改的設定進行新的優化嗎？"
+			"txt": "設定已變更。要依變更後的設定重新優化嗎？"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.vignettingcurve",
@@ -1775,7 +1775,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numblendplanesinfo",
-			"txt": "來源影像是在%0不同的曝光水平下拍攝的。對於每個曝光級別，PTGui將建立拼接全景圖。最後，%0拼接全景圖合併爲單個HDR全景圖。"
+			"txt": "來源影像是在%0不同的曝光水平下拍攝的。對於每個曝光等級，PTGui將建立拼接全景圖。最後，%0拼接全景圖合併爲單個HDR全景圖。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnautoexposure",
@@ -2056,7 +2056,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.switchtoequirectforwideanglesourceimages",
-			"txt": "在載入廣角或球形影像時，將全景圖設定為360°等距長方(equirectangular)投影"
+			"txt": "在載入廣角或球形影像時，將全景圖設定為360°等距長方投影"
 		},
 		{
 			"id": "mainwindow.imageparameters.image",
@@ -2246,7 +2246,7 @@
 		},
 		{
 			"id": "mainwindow.metadata.entercompassangle",
-			"txt": "輸入全景中心的羅盤角度。北是0°。"
+			"txt": "輸入全景中心的指南針角度。0° 為正北。"
 		},
 		{
 			"id": "mainwindow.metadata.noorientationfound",
@@ -2414,7 +2414,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.output.ldr",
-			"txt": "低動態範圍："
+			"txt": "LDR："
 		},
 		{
 			"id": "mainwindow.createpanoramatab.output.hdr",
@@ -2526,7 +2526,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.initializingopencl",
-			"txt": "初始化OpenCL ..."
+			"txt": "正在初始化 OpenCL"
 		},
 		{
 			"id": "cptable.num",
@@ -2538,7 +2538,7 @@
 		},
 		{
 			"id": "cptable.type",
-			"txt": "類別"
+			"txt": "類型"
 		},
 		{
 			"id": "cptable.dist",
@@ -2651,7 +2651,7 @@
 		},
 		{
 			"id": "philosphere.warn_not_2_1",
-			"txt": "要建立PhiloSphere，需要360°x 180°的等距長方投影影像。這種影像的寬/高比為2：1。所選影像具有不同的寬高比;最有可能的結果將不是您的預期。\n\n還是繼續？"
+			"txt": "要建立 PhiloSphere，需要 360° x 180° 的等距長方投影影像，其寬高比為 2:1。所選影像的長寬比不同，結果很可能不如預期。\n\n仍要繼續嗎？"
 		},
 		{
 			"id": "philosphere.savepart",
@@ -2663,7 +2663,7 @@
 		},
 		{
 			"id": "philosphere.creating",
-			"txt": "建立PhiloSphere"
+			"txt": "正在建立 PhiloSphere"
 		},
 		{
 			"id": "philosphere.title",
@@ -2812,7 +2812,7 @@
 		},
 		{
 			"id": "options.requiresrestart",
-			"txt": "(需要重新啟動)"
+			"txt": "（需要重新啟動）"
 		},
 		{
 			"id": "options.language",
@@ -2840,7 +2840,7 @@
 		},
 		{
 			"id": "options.showroundedvalues",
-			"txt": "當游標不在數字欄位中時顯示舍入值"
+			"txt": "當游標不在數字欄位中時顯示四捨五入後的值"
 		},
 		{
 			"id": "options.checkforupdates",
@@ -2969,7 +2969,7 @@
 		},
 		{
 			"id": "options.viewerapps.select",
-			"txt": "選擇預覽應用程式"
+			"txt": "選取檢視器應用程式"
 		},
 		{
 			"id": "options.cpeditor.magnifier",
@@ -3181,7 +3181,7 @@
 		},
 		{
 			"id": "licenseinfo.company.singlecomputer",
-			"txt": "您正在使用公司許可證。每個許可證序號都可以在%0擁有的單臺電腦上啟用。此電腦上的每個使用者都可以使用PTGui。"
+			"txt": "您使用的是公司許可證。每個許可證序號都可以在 %0 擁有的一台電腦上啟用。此電腦上的每位使用者都可以使用 PTGui。"
 		},
 		{
 			"id": "licenseinfo.company.multipleecomputers",
@@ -3217,7 +3217,7 @@
 		},
 		{
 			"id": "licenseinfo.deactivatewarning",
-			"txt": "這將在此電腦上停用您的PTGui許可證。如果要將PTGui移動到其他電腦，或者要在此電腦上使用其他許可證序號，請執行此操作。\n\n如果您繼續，PTGui將退出，所以請先儲存您的工作。"
+			"txt": "這會在此電腦上停用您的 PTGui 許可證。如果您要將 PTGui 移到其他電腦，或要在此電腦上使用其他許可證序號，請執行此操作。\n\n繼續後 PTGui 將會結束，請先儲存您的工作。"
 		},
 		{
 			"id": "licenseinfo.manageactivations",
@@ -3225,11 +3225,11 @@
 		},
 		{
 			"id": "licenseinfo.hardwarechanges",
-			"txt": "由於硬體配置的更改，必須重新啟用軟體。"
+			"txt": "由於硬體組態已變更，必須重新啟用軟體。"
 		},
 		{
 			"id": "licenseinfo.needprokey",
-			"txt": "您的許可證序號僅對標準版本的PTGui有效。請輸入PTGui Pro的許可證序號，或者下載標準版本。"
+			"txt": "您的許可證序號僅適用於 PTGui 標準版。請輸入 PTGui Pro 的許可證序號，或改為下載標準版。"
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
@@ -3281,11 +3281,11 @@
 		},
 		{
 			"id": "licenseinfo.offlineactivation2",
-			"txt": "啟用網頁將產生應對程式碼;請在下面輸入："
+			"txt": "啟用網頁會產生一組回應碼，請在下方輸入："
 		},
 		{
 			"id": "licenseinfo.offlineactivation3",
-			"txt": "輸入啟用網頁提供的應對程式碼。"
+			"txt": "請輸入啟用網頁提供的回應碼。"
 		},
 		{
 			"id": "licenseinfo.installforallusers",
@@ -3293,7 +3293,7 @@
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errnostartmarker",
-			"txt": "應對程式碼應該以：\n%0\n\n請輸入整個回覆，包括此行。"
+			"txt": "回應碼應以下列內容開頭：\n%0\n\n請輸入完整的回應，包括這一行。"
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errnoendmarker",
@@ -3338,27 +3338,27 @@
 		},
 		{
 			"id": "txt.welcomevideotutorial",
-			"txt": "歡迎來到%0！如果您是第一次使用PTGui，我們建議您觀看我們的影片教學。您想現在就這樣做嗎？"
+			"txt": "歡迎使用 %0！如果您是第一次使用 PTGui，建議您觀看我們的影片教學。要現在觀看嗎？"
 		},
 		{
 			"id": "txt.welcomevideotutorial.later",
-			"txt": "沒問題。您可以隨時選擇@menubar.help@ | @menubar.help.videotutorial@觀看影片教學。"
+			"txt": "沒問題。您隨時可以選擇「@menubar.help@ | @menubar.help.videotutorial@」觀看影片教學。"
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "感謝您升級到%0版本%1！\n\n您想看看這個版本中的新功能嗎？"
+			"txt": "感謝您升級到 %0 %1 版！\n\n要查看此版本的新功能嗎？"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
-			"txt": "沒問題。您可以通過選擇「@menubar.help@ | @menubar.help.whatsnew@」隨時檢視此資訊。"
+			"txt": "沒問題。您隨時可以選擇「@menubar.help@ | @menubar.help.whatsnew@」來檢視此資訊。"
 		},
 		{
 			"id": "txt.wouldyouliketogotooptions",
-			"txt": "您想轉到%0來糾正這個問題嗎？"
+			"txt": "要前往 %0 修正此問題嗎？"
 		},
 		{
 			"id": "txt.dontcheckforupdatesanymore",
-			"txt": "不要再檢查更新了"
+			"txt": "不再檢查更新"
 		},
 		{
 			"id": "err.failedtocheckforupdates",
@@ -3366,7 +3366,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "新版本%0 %1可用！您想現在升級嗎？"
+			"txt": "新版本 %0 %1 已推出！要立即升級嗎？"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3472,7 +3472,7 @@
 		},
 		{
 			"id": "err.jpegtoolarge",
-			"txt": "JPEG檔案不能比%0像素更寬或更高。"
+			"txt": "JPEG 檔案的寬度或高度不能超過 %0 像素。"
 		},
 		{
 			"id": "err.jpeg.exiftoolarge",
@@ -3716,11 +3716,11 @@
 		},
 		{
 			"id": "batchstitcher.confirmabort",
-			"txt": "批次縫合器忙於處理專案; 這將被中止。需要繼續嗎？"
+			"txt": "批次縫合器正在處理專案，此處理將會中止。要繼續嗎？"
 		},
 		{
 			"id": "batchstitcher.asksave",
-			"txt": "目前批次清單已更改。儲存對%0的更改？"
+			"txt": "目前的批次清單已變更。要將變更儲存至 %0 嗎？"
 		},
 		{
 			"id": "batchstitcher.errnoprojectfile",
@@ -3837,11 +3837,11 @@
 		},
 		{
 			"id": "cpassistant.onlyoneimage",
-			"txt": "您的專案只有一個影像;不需要控制點。"
+			"txt": "您的專案只有一張影像，不需要控制點。"
 		},
 		{
 			"id": "cpassistant.enoughcontrolpoints",
-			"txt": "足夠的控制點"
+			"txt": "控制點足夠"
 		},
 		{
 			"id": "cpassistant.allimageslinked",
@@ -3870,7 +3870,7 @@
 		{
 			"id": "cpassistant.toimprovegotocptable",
 			"format": "html",
-			"txt": "要改善結果，請轉到<a href=0>@controlpointstable@</a>並檢查具有最高距離值的控制點的位置。"
+			"txt": "若要改善結果，請前往<a href=0>@controlpointstable@</a>，檢查距離值最高的控制點位置。"
 		},
 		{
 			"id": "cpassistant.nocontrolpoints",
@@ -3883,7 +3883,7 @@
 		{
 			"id": "cpassistant.ptguicangeneratecps",
 			"format": "html",
-			"txt": "PTGui可以通過執行<a href=0>@alignimages@</a>為您產生控制點。"
+			"txt": "PTGui 可以執行<a href=0>@alignimages@</a>為您產生控制點。"
 		},
 		{
 			"id": "cpassistant.and",
@@ -3951,7 +3951,7 @@
 		},
 		{
 			"id": "cpassistant.pairstoofewcontrolpointsbottomtxt",
-			"txt": "如果每對重疊影像具有至少4個控制點，則獲得最佳結果。"
+			"txt": "每對重疊影像至少有 4 個控制點時，結果最佳。"
 		},
 		{
 			"id": "fileformatsettings.bitsperchannel",
@@ -4023,7 +4023,7 @@
 		},
 		{
 			"id": "fillyaw.yawoflastimage",
-			"txt": "@+yaw@的最後一張影像："
+			"txt": "最後一張影像的@yaw@："
 		},
 		{
 			"id": "fillyaw.yawincrement",
@@ -4191,11 +4191,11 @@
 		},
 		{
 			"id": "txt.convertingtoqtvr",
-			"txt": "轉換為QTVR"
+			"txt": "正在轉換為 QTVR"
 		},
 		{
 			"id": "txt.compressingpsd",
-			"txt": "壓縮Photoshop輸出"
+			"txt": "正在壓縮 Photoshop 輸出"
 		},
 		{
 			"id": "txt.finishingoutputfiles",
@@ -4279,7 +4279,7 @@
 		},
 		{
 			"id": "warn.compat.newerandpro",
-			"txt": "該專案是使用較新版本的PTGui建立的。此外，它是使用Pro版本的PTGui建立的，而您正在執行標準版本的PTGui。"
+			"txt": "此專案是以較新版本的 PTGui 建立的，而且是以 PTGui Pro 版建立，而您目前執行的是 PTGui 標準版。"
 		},
 		{
 			"id": "warn.compat.newer",
@@ -4287,11 +4287,11 @@
 		},
 		{
 			"id": "warn.compat.needspro",
-			"txt": "當您執行標準版本的PTGui時，此專案是使用Pro版PTGui建立的。"
+			"txt": "此專案是以 PTGui Pro 版建立的，而您目前執行的是 PTGui 標準版。"
 		},
 		{
 			"id": "warn.compat.txt2",
-			"txt": "因此，並非所有功能都可用，並且得到的全景可能看起來與原始不同。"
+			"txt": "因此，部分功能可能無法使用，產生的全景圖也可能與原始全景圖不同。"
 		},
 		{
 			"id": "err.incompatibleprojectfromnewerversion",
@@ -4311,15 +4311,15 @@
 		},
 		{
 			"id": "err.jpg65500",
-			"txt": "PTGui不支援儲存比65500像素更寬或更高的JPEG檔案。請改為儲存為其他檔案格式。"
+			"txt": "PTGui 不支援儲存寬度或高度超過 65500 像素的 JPEG 檔案。請改為儲存為其他檔案格式。"
 		},
 		{
 			"id": "err.nooutputcomponents",
-			"txt": "沒有選擇任何輸出元件，因此無需執行任何操作。"
+			"txt": "未選取任何輸出元件，因此沒有可執行的動作。"
 		},
 		{
 			"id": "warn.cpsmodified",
-			"txt": "控制點已被修改，但專案尚未優化。您現在應該按@cancel@並在繼續之前先執行優化器。優化過程使影像對齊，使得控制點儘可能地匹配。"
+			"txt": "控制點已變更，但專案尚未重新優化。建議您現在按「@cancel@」，先執行優化器再繼續。優化會對齊影像，使控制點盡可能吻合。"
 		},
 		{
 			"id": "warn.badhdrinterpolator",
@@ -4335,7 +4335,7 @@
 		},
 		{
 			"id": "txt.ptswrongextension",
-			"txt": "所選檔名的副檔名錯誤。您想把它改成.pts嗎？"
+			"txt": "所選檔名的副檔名錯誤。要將副檔名改為 .pts 嗎？"
 		},
 		{
 			"id": "txt.allfiles",
@@ -4495,7 +4495,7 @@
 		},
 		{
 			"id": "txt.busywouldyouliketoabort",
-			"txt": "操作仍在執行。您想中止嗎？"
+			"txt": "操作仍在執行。要中止嗎？"
 		},
 		{
 			"id": "tiff.outputover4gb",
@@ -4511,7 +4511,7 @@
 		},
 		{
 			"id": "psd.err.max30000",
-			"txt": "Photoshop PSD檔案不能寬於或高於30000像素。"
+			"txt": "Photoshop PSD 檔案的寬度或高度不能超過 30000 像素。"
 		},
 		{
 			"id": "psd.err.over4gb",
@@ -4691,11 +4691,11 @@
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
-			"txt": "需要先將%0安裝到電腦的%1資料夾中，然後才能執行它。您想現在就這樣做嗎？"
+			"txt": "必須先將 %0 安裝到電腦的 %1 資料夾中，才能執行。要立即安裝嗎？"
 		},
 		{
 			"id": "txt.mac.installtoapplicationsfolderalreadyexists",
-			"txt": "%0已存在於您的%1資料夾中。您想用這個版本替換它嗎？"
+			"txt": "%1 資料夾中已有 %0。要以此版本取代嗎？"
 		},
 		{
 			"id": "txt.mac.installedtoapplicationsfolder",
@@ -4739,7 +4739,7 @@
 		},
 		{
 			"id": "err.straightenfailed",
-			"txt": "無法拉直全景。請在全景編輯視窗中手動對齊全景圖。"
+			"txt": "無法拉直全景圖。請在@panoramaeditor@中手動對齊全景圖。"
 		},
 		{
 			"id": "err.initopenclfailed",
@@ -4755,7 +4755,7 @@
 		},
 		{
 			"id": "txt.openclcrashaskdisablegpuacceleration",
-			"txt": "看來PTGui之前在使用OpenCL進行GPU加速時崩潰了。這可能是由於視訊卡驅動程式中的錯誤造成的。從製造商的網站安裝最新的驅動程式可能會解決此問題。\n\n如果問題仍然存在，則必須在沒有GPU加速的情況下執行PTGui。您想現在停用GPU加速嗎？"
+			"txt": "看來PTGui之前在使用OpenCL進行GPU加速時崩潰了。這可能是由於視訊卡驅動程式中的錯誤造成的。從製造商的網站安裝最新的驅動程式可能會解決此問題。\n\n如果問題仍然存在，則必須在沒有GPU加速的情況下執行PTGui。要立即停用 GPU 加速嗎？"
 		},
 		{
 			"id": "txt.aligningimages",
@@ -4775,7 +4775,7 @@
 		},
 		{
 			"id": "warn.simplemodewillchangesettings",
-			"txt": "此專案的某些進階設定已被修改。切換回簡單模式會將所有進階設定重設為預設值。您想繼續嗎？"
+			"txt": "此專案的部分進階設定已修改。切換回簡易模式會將所有進階設定重設為預設值。要繼續嗎？"
 		},
 		{
 			"id": "warn.tempcopytobatchstitcherwillnotsavegeneratecps",
@@ -4807,7 +4807,7 @@
 		},
 		{
 			"id": "txt.asksavechanges",
-			"txt": "目前的專案已經改變。儲存對%0的更改？"
+			"txt": "目前的專案已變更。要將變更儲存至 %0 嗎？"
 		},
 		{
 			"id": "warn.overwriteptgui10",
@@ -4819,7 +4819,7 @@
 		},
 		{
 			"id": "txt.foundimagesinsamefolder",
-			"txt": "PTGui在同一個資料夾中找到%0影像，大約在同一時間拍攝。您是否也想將這些新增到您的專案中？"
+			"txt": "PTGui 在同一個資料夾中找到 %0 張大約同時拍攝的影像。要將這些影像也加入專案嗎？"
 		},
 		{
 			"id": "cubefacereconstructedpostfix",
@@ -4835,11 +4835,11 @@
 		},
 		{
 			"id": "err.notfoundaskforfolder2",
-			"txt": "在給定資料夾中找不到任何影像。您想試試另一個資料夾嗎？"
+			"txt": "在指定的資料夾中找不到任何影像。要試試其他資料夾嗎？"
 		},
 		{
 			"id": "err.notfoundaskforfolder3",
-			"txt": "仍然缺少一個或多個影像。您想試試另一個資料夾嗎？"
+			"txt": "仍有一張或多張影像找不到。要試試其他資料夾嗎？"
 		},
 		{
 			"id": "txt.folderforsearchingimages",
@@ -4871,7 +4871,7 @@
 		},
 		{
 			"id": "err.optimizerfailed",
-			"txt": "優化器無法實現影像的良好對齊。可能目前影像的錯位導致優化器卡住。在這種情況下執行'@menubar.project.initializeandoptimize@'可能有所幫助：這會將鏡頭設定和影像位置重設為初始狀態，並嘗試從頭開始重新定位影像。\n\n您想跑'@menubar.project.initializeandoptimize@'嗎？"
+			"txt": "優化器無法實現影像的良好對齊。可能目前影像的錯位導致優化器卡住。在這種情況下執行'@menubar.project.initializeandoptimize@'可能有所幫助：這會將鏡頭設定和影像位置重設為初始狀態，並嘗試從頭開始重新定位影像。\n\n要執行「@menubar.project.initializeandoptimize@」嗎？"
 		},
 		{
 			"id": "txt.confirmlinkhdrsets",
@@ -4887,15 +4887,15 @@
 		},
 		{
 			"id": "txt.confirmoverwrite.one",
-			"txt": "輸出檔案%0已存在。您想覆蓋它嗎？"
+			"txt": "輸出檔案 %0 已存在。要覆寫嗎？"
 		},
 		{
 			"id": "txt.confirmoverwrite.several",
-			"txt": "檔案已存在：\n\n%0\n您想覆蓋這些檔案嗎？"
+			"txt": "下列檔案已存在：\n\n%0\n要覆寫這些檔案嗎？"
 		},
 		{
 			"id": "txt.confirmoverwrite.many",
-			"txt": "%0檔案將被覆蓋。您確定？"
+			"txt": "將覆寫 %0 個檔案。確定要繼續嗎？"
 		},
 		{
 			"id": "err.pastemask.nomaskonclipboard",
@@ -4911,11 +4911,11 @@
 		},
 		{
 			"id": "err.removeworstcps.deletingoneworstcontrolpoint",
-			"txt": "將刪除一個最差的控制點（%0總控制點）。您想繼續並重新優化專案嗎？"
+			"txt": "將刪除一個最差的控制點（共 %0 個控制點）。要繼續並重新優化專案嗎？"
 		},
 		{
 			"id": "err.removeworstcps.deletingsomeworstcontrolpoint",
-			"txt": "最差的%0控制點（%1總控制點）將被刪除。您想繼續並重新優化專案嗎？"
+			"txt": "將刪除最差的 %0 個控制點（共 %1 個控制點）。要繼續並重新優化專案嗎？"
 		},
 		{
 			"id": "papywizardimport.noimages",
@@ -4943,7 +4943,7 @@
 		},
 		{
 			"id": "err.openclerroroccurred",
-			"txt": "使用OpenCL進行GPU加速時，PTGui遇到了問題。這可能是由於視訊卡驅動程式中的錯誤造成的。從製造商的網站安裝最新的GPU驅動程式可能會解決問題。\n\n如果問題仍然存在，則必須在沒有GPU加速的情況下執行PTGui。您想現在停用GPU加速嗎？"
+			"txt": "使用OpenCL進行GPU加速時，PTGui遇到了問題。這可能是由於視訊卡驅動程式中的錯誤造成的。從製造商的網站安裝最新的GPU驅動程式可能會解決問題。\n\n如果問題仍然存在，則必須在沒有GPU加速的情況下執行PTGui。要立即停用 GPU 加速嗎？"
 		},
 		{
 			"id": "txt.proceedanyway",
@@ -5063,7 +5063,7 @@
 		},
 		{
 			"id": "publishtowebsite.confirmoverwrite",
-			"txt": "一個或多個目標檔案已存在並將被覆蓋。您確定？"
+			"txt": "一個或多個目標檔案已存在並將被覆蓋。確定要繼續嗎？"
 		},
 		{
 			"id": "publishtowebsite.filename",
@@ -5099,7 +5099,7 @@
 		},
 		{
 			"id": "publishtowebsite.create.sizelimitmobile",
-			"txt": "移動裝置的大小限制："
+			"txt": "行動裝置的大小限制："
 		},
 		{
 			"id": "publishtowebsite.create.sizelimitmobile.txt",
@@ -5203,7 +5203,7 @@
 		},
 		{
 			"id": "cubicconverter.err.maxjpegsize",
-			"txt": "JPEG檔案不能寬於%0像素。請改為選擇TIFF輸出格式。"
+			"txt": "JPEG 檔案的寬度不能超過 %0 像素。請改選 TIFF 輸出格式。"
 		},
 		{
 			"id": "cubicconverter.converting",
@@ -5211,11 +5211,11 @@
 		},
 		{
 			"id": "cubicconverter.singlefilealreadyexists",
-			"txt": "輸出檔案已存在：\n%0\n想要覆蓋它嗎？"
+			"txt": "輸出檔案已存在：\n%0\n要覆寫嗎？"
 		},
 		{
 			"id": "cubicconverter.multiplefilesalreadyexist",
-			"txt": "%0檔案將被覆蓋。繼續？"
+			"txt": "將覆寫 %0 個檔案。要繼續嗎？"
 		},
 		{
 			"id": "cameradatabase.camera",
@@ -5416,7 +5416,7 @@
 		{
 			"id": "gridsetup.viewresult",
 			"format": "html",
-			"txt": "在<a href=0>全景編輯視窗中</a>檢視結果"
+			"txt": "在<a href=0>@panoramaeditor@</a>中檢視結果"
 		},
 		{
 			"id": "gridsetup.warn1image",
@@ -5440,11 +5440,11 @@
 		},
 		{
 			"id": "gridsetup.erremptyproject",
-			"txt": "目前的專案是空的;請先裝入一些影像。"
+			"txt": "目前的專案是空的，請先載入一些影像。"
 		},
 		{
 			"id": "gridsetup.errtoofewimages",
-			"txt": "套用於影像：%0影像的指定範圍大於實際影像數（%1）。"
+			"txt": "套用至影像：指定的 %0 張影像範圍大於實際的影像數量（%1）。"
 		},
 		{
 			"id": "gridsetup.erremptyrange",
@@ -5516,7 +5516,7 @@
 		},
 		{
 			"id": "activationdialog.tx1",
-			"txt": "註冊序號包含在您購買%0許可證后發送給您的訂單確認電子郵件中。"
+			"txt": "許可證序號包含在您購買 %0 許可證後收到的訂單確認電子郵件中。"
 		},
 		{
 			"id": "activationdialog.txt2_mac",
@@ -5533,7 +5533,7 @@
 		},
 		{
 			"id": "activationdialog.txt4",
-			"txt": "啟用需要網際網路連線。如果未連線此電腦或遇到連線問題，請按@activateoffline@按鈕。"
+			"txt": "啟用需要網際網路連線。如果此電腦未連線，或遇到連線問題，請按「@activateoffline@」按鈕。"
 		},
 		{
 			"id": "activationdialog.regname",
@@ -5553,7 +5553,7 @@
 		},
 		{
 			"id": "ptguiviewer.warnopenmanyfiles",
-			"txt": "您正在嘗試同時開啟%0檔案。您確定這是您想做的嗎？"
+			"txt": "您正在嘗試同時開啟%0檔案。確定要繼續嗎？"
 		},
 		{
 			"id": "ptguiviewer.openpanorama",
@@ -5601,15 +5601,15 @@
 		},
 		{
 			"id": "batchbuilder.alignmode.true",
-			"txt": "在建立全景圖之前，將為每個專案執行「@alignimages@」"
+			"txt": "拼接前，將為每個專案執行「@alignimages@」"
 		},
 		{
 			"id": "batchbuilder.alignmode.false",
-			"txt": "不會執行'@alignimages@'。每個全景圖的建立方式與模板完全相同。"
+			"txt": "不會執行「@alignimages@」。每個全景圖都會完全依照模板拼接。"
 		},
 		{
 			"id": "batchstitcher.err.nocpsfoundaborting",
-			"txt": "無法找到所有影像的控制點;不會產生全景圖。"
+			"txt": "無法為所有影像找到控制點"
 		},
 		{
 			"id": "cpassistant.shouldaddcps",
@@ -5630,7 +5630,7 @@
 		},
 		{
 			"id": "warn.alignimagesmissingcontrolpoints",
-			"txt": "PTGui已分析您的影像，但無法匹配所有影像。要對齊所有影像，您需要手動新增幾個控制點。這些控制點告訴指示哪些影像應該重疊。\n\n控制點助手提供有關哪些影像需要其他控制點的詳細資訊。\n\n您想現在新增控制點嗎？"
+			"txt": "PTGui已分析您的影像，但無法匹配所有影像。要對齊所有影像，您需要手動新增幾個控制點。這些控制點告訴指示哪些影像應該重疊。\n\n控制點助手提供有關哪些影像需要其他控制點的詳細資訊。\n\n要立即新增控制點嗎？"
 		},
 		{
 			"id": "trialversion.txt",
@@ -5749,7 +5749,7 @@
 		},
 		{
 			"id": "options.rawdecoder.dcraw",
-			"txt": "dcraw的"
+			"txt": "DCRaw"
 		},
 		{
 			"id": "menubar.file.mergeproject",
@@ -6046,7 +6046,7 @@
 		},
 		{
 			"id": "licenseinfo.expiretxt_v2",
-			"txt": "您的訂閱將於%0到期。 "
+			"txt": "您的訂閱將於 %0 到期。"
 		},
 		{
 			"id": "mainwindow.imageparamstab.helptext2",
@@ -6163,7 +6163,7 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12",
-			"txt": "PTGUI 12"
+			"txt": "PTGui 12"
 		},
 		{
 			"id": "err.lcms.couldntlinkprofiles",
@@ -6231,7 +6231,7 @@
 		},
 		{
 			"id": "patchwindow.asksave",
-			"txt": "該影像已被修改。您想儲存它嗎？"
+			"txt": "影像已修改。要儲存嗎？"
 		},
 		{
 			"id": "patchwindow.err.saveunsupportedfiletype",
@@ -6239,7 +6239,7 @@
 		},
 		{
 			"id": "patchwindow.err.multiplefilesdropped",
-			"txt": "拖放了多個檔案。一次只能開啟一個檔案。一次只能開啟一個文件。"
+			"txt": "拖放了多個檔案。一次只能開啟一個檔案。"
 		},
 		{
 			"id": "patchwindow.deletepoint",
@@ -6317,11 +6317,11 @@
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingonecontrolpoint",
-			"txt": "將刪除一個控制點（%0 總控制點）。您想繼續並重新優化該專案嗎？"
+			"txt": "將刪除一個控制點（共 %0 個控制點）。要繼續並重新優化專案嗎？"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.deletingsomecontrolpoint",
-			"txt": "%0 控制點（%1 總控制點）將會被刪除。您想繼續並重新優化該專案嗎？"
+			"txt": "將刪除 %0 個控制點（共 %1 個控制點）。要繼續並重新優化專案嗎？"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.enableblendplanes",
@@ -6365,7 +6365,7 @@
 		},
 		{
 			"id": "txt.unkowniccprofile",
-			"txt": "未知的 ICC 設定檔"
+			"txt": "未知的 ICC 描述檔"
 		},
 		{
 			"id": "err.unsupportediccprofile",
@@ -6599,7 +6599,7 @@
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
-			"txt": "您的許可證已升級至 PTGui Pro。要啟動 Pro 功能，PTGui 需要重新啟動。您想儲存您的工作並立即重新啟動 PTGui 嗎？"
+			"txt": "您的許可證已升級至 PTGui Pro。PTGui 需要重新啟動才能啟用 Pro 功能。要儲存您的工作並立即重新啟動 PTGui 嗎？"
 		},
 		{
 			"id": "menubar.help.upgrade",
@@ -6619,11 +6619,11 @@
 		},
 		{
 			"id": "err.saveprojectfilefirst",
-			"txt": "必須先儲存目前專案。您現在願意這樣做嗎？"
+			"txt": "必須先儲存目前的專案。要立即儲存嗎？"
 		},
 		{
 			"id": "txt.warnoptimizepatchimages",
-			"txt": "該專案包含補丁影像。優化專案會移動影像，導致補丁未對齊。您確定嗎？"
+			"txt": "專案包含補丁影像。將專案優化會移動影像，使補丁對不齊。確定要繼續嗎？"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifforcedhdrpreview",
@@ -6879,7 +6879,7 @@
 		},
 		{
 			"id": "menubar.tools.philosphere",
-			"helptext": "將球形全景圖列印，切割並粘合成「Philosphere」。"
+			"helptext": "將球形全景圖列印，切割並粘合成「PhiloSphere」。"
 		},
 		{
 			"id": "menubar.tools.converttocubic",
@@ -6968,7 +6968,7 @@
 		{
 			"id": "mainwindow.toolbar.newproject",
 			"label": "@menubar.file.newproject@",
-			"helptext": "啟動一個新的空PTGui專案。"
+			"helptext": "建立新的空白 PTGui 專案。"
 		},
 		{
 			"id": "mainwindow.toolbar.openproject",
@@ -7109,7 +7109,7 @@
 		},
 		{
 			"id": "lensparams.fisheyefactor",
-			"helptext": "存在不同種類的魚眼鏡頭投影;此參數設定使用的特定魚眼投影。 PTGui通過EXIF資料識別許多常見的鏡頭模型並自動設定該值。如果有疑問，輸入-0.5，這對應於大多數魚眼鏡頭的等分投影。",
+			"helptext": "存在不同種類的魚眼鏡頭投影;此參數設定使用的特定魚眼投影。 PTGui通過EXIF資料識別許多常見的鏡頭型號並自動設定該值。如果有疑問，輸入-0.5，這對應於大多數魚眼鏡頭的等分投影。",
 			"morehelptext": "<br><br>常見價值觀是：<br>等距離：0<br>立體攝影：0.5<br>正交：-1.0<br>Equisolid：-0.5<br>直線（非魚眼）：1.0<br>市場上大多數魚眼鏡頭都具有大致相等的投影。價值並不重要;自動鏡頭失真校正（a / b / c）將補償任何錯誤。<br><br>此值可由優化器計算：為此，將a / b / c鏡頭失真參數設定為零。將@mainwindow.tabs.optimizer@標籤頁切換到進階模式，啟用魚眼係數 (2×)的優化並停用a / b / c鏡頭失真參數的優化。使用沒有視差的影像，並確保控制點分佈在整個重疊區域。<br><br>數學背景：PTGui對魚眼鏡頭使用以下投影函數：<br>R = f / k tan（kθ）[0 &lt;k≤1]<br>R =fθ[對於k = 0]<br>R = f / k sin（kθ）[對於-1≤k&lt;0]<br>R是投影半徑，f焦距，θ入射光線角度，k是魚眼係數 (2×)。"
 		},
 		{
@@ -7306,13 +7306,13 @@
 		{
 			"id": "cptab.cptypetoadd",
 			"helptext": "接下來要新增的控制點類別。",
-			"morehelptext": "<br><br><b>@cptable.normal@：</b>常規控制點，用於對齊影像。優化器調整影像的位置和其他參數，使得兩個來源影像中的相同控制點在最終全景圖中重合。僅當左側和右側窗格中顯示不同的影像時，才能新增正常控制點。<br><br><b>@cptable.horizontalline@和@cptable.verticalline@：</b>這些是一種特殊類別的控制點，用於調平全景圖。通常，在左側和右側窗格中選擇相同的影像。在垂直或水平特徵的左窗格中按一下，然後在右窗格中按一下同一特徵上的其他位置。<br><br>優化器（以及全景編輯視窗中的@panoeditor.menubar.edit.level@功能）將調整全景圖，使得兩個點在全景投影中形成垂直或水平線。<br><br>因為equirectangular投影通常用於球形全景，並且因為equirectangular投影僅保留所有直線垂直線但不保留水平線，通常應使用@cptable.verticalline@類別控制點來平整全景。 @cptable.horizontalline@控制點應僅放置在場景的地平線上（例如，在海景全景圖中），因為地平線是唯一的水平線，在等長的全景中保持筆直。<br><br><b>@cptable.newline@：</b> PTGui還支援通用直線型控制點。優化器將嘗試對齊影像，使得這些點在全景圖中形成直線（不一定是水平或垂直）。這對於對齊諸如架空電線之類的功能非常有用，因為這些功能無法識別特定點。選擇@cptable.newline@開始新的一行。按一下左右手影像中的兩個點。名稱將更改為第1行，並且可以為同一行新增更多點。<br><br>在控制點標記上按右鍵可以變更現有控制點的類別。"
+			"morehelptext": "<br><br><b>@cptable.normal@：</b>常規控制點，用於對齊影像。優化器調整影像的位置和其他參數，使得兩個來源影像中的相同控制點在最終全景圖中重合。僅當左側和右側窗格中顯示不同的影像時，才能新增正常控制點。<br><br><b>@cptable.horizontalline@和@cptable.verticalline@：</b>這些是一種特殊類別的控制點，用於調平全景圖。通常，在左側和右側窗格中選擇相同的影像。在垂直或水平特徵的左窗格中按一下，然後在右窗格中按一下同一特徵上的其他位置。<br><br>優化器（以及全景編輯視窗中的@panoeditor.menubar.edit.level@功能）將調整全景圖，使得兩個點在全景投影中形成垂直或水平線。<br><br>因為等距長方投影通常用於球形全景，並且因為等距長方投影僅保留所有直線垂直線但不保留水平線，通常應使用@cptable.verticalline@類別控制點來平整全景。 @cptable.horizontalline@控制點應僅放置在場景的地平線上（例如，在海景全景圖中），因為地平線是唯一的水平線，在等長的全景中保持筆直。<br><br><b>@cptable.newline@：</b> PTGui還支援通用直線型控制點。優化器將嘗試對齊影像，使得這些點在全景圖中形成直線（不一定是水平或垂直）。這對於對齊諸如架空電線之類的功能非常有用，因為這些功能無法識別特定點。選擇@cptable.newline@開始新的一行。按一下左右手影像中的兩個點。名稱將更改為第1行，並且可以為同一行新增更多點。<br><br>在控制點標記上按右鍵可以變更現有控制點的類別。"
 		},
 		{
 			"id": "cptab.cptable",
 			"label": "控制點列表",
 			"helptext": "列出所選影像對的所有控制點。",
-			"morehelptext": "<br><br>'@cptable.dist@'列顯示控制點距離。控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以來源影像像素測量。可以通過按一下列上方的標題對錶進行排序。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。"
+			"morehelptext": "<br><br>'@cptable.dist@'列顯示控制點距離。控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以來源影像像素測量。可以通過按一下列上方的標題對錶進行排序。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景雲台是必要的。"
 		},
 		{
 			"id": "optimizertab.advancedbutton",
@@ -7330,7 +7330,7 @@
 		{
 			"id": "optimizertab.minimizelensdistortion",
 			"helptext": "啟用鏡頭失真和鏡頭偏移的優化。",
-			"morehelptext": "<br><br>啟用后，優化器將調整@mainwindow.tabs.lenssettings@標籤頁中的適用設定。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@：</b>鏡頭失真不會優化。當使用預校準的鏡頭資料時，這可能很有用。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@：</b>僅優化鏡頭失真'b'參數。如果只有很少的控制點，或者影像遭受視差錯誤，可以使用，以降低過度擬合的風險。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@：</b>完全優化鏡頭失真（a，b和c）。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@（推薦設定）：</b>完全優化鏡頭失真並優化鏡頭移位。這將產生最精確的拼接。"
+			"morehelptext": "<br><br>啟用后，優化器將調整@mainwindow.tabs.lenssettings@標籤頁中的適用設定。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@：</b>鏡頭失真不會優化。當使用預校準的鏡頭資料時，這可能很有用。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@：</b>僅優化鏡頭失真'b'參數。如果只有很少的控制點，或者影像遭受視差錯誤，可以使用，以降低過度擬合的風險。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@：</b>完全優化鏡頭失真（a，b和c）。<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@（建議設定）：</b>完全優化鏡頭失真並優化鏡頭移位。這將產生最精確的拼接。"
 		},
 		{
 			"id": "optimizertab.simplebutton",
@@ -7339,11 +7339,11 @@
 		{
 			"id": "optimizertab.optimizeglobally",
 			"helptext": "選擇要優化的全域鏡頭設定。",
-			"morehelptext": "<br><br>選中覈取方塊后，優化器將調整@mainwindow.tabs.lenssettings@標籤頁中的適用設定。<br><br><b>@mainwindow.optimizertab.fovfocallength@：</b>如果選擇，則優化視野（或焦距）。對於360°全景圖，應始終啟用此功能。從使用長焦鏡頭拍攝的影像拼接局部全景圖時，影像不包含優化器確定精確焦距的線索。在這種情況下，您可以選擇將焦距固定為預設值並停用優化。此外，有視差的影像可能會被優化成錯誤的焦距值。這可以通過停用焦距優化來防止。<br><br><b>a / b / c：</b>如果選擇，則優化鏡頭失真校正。如果使用預校準的鏡頭資料，則可以停用此功能。但一般來說，應優化a，b和c以獲得最精確的拼接。<br><br><b>@mainwindow.imageparameters.fisheyefactor@：</b>如果選擇此選項，請優化@mainwindow.tabs.lenssettings@標籤頁中的@mainwindow.imageparameters.fisheyefactor@參數（僅適用於使用魚眼鏡頭時）。通常這不應該優化，PTGui將根據EXIF資料中檢測到的鏡頭型號將魚眼因子設定為預設值。但是，如果您希望優化此參數，則必須避免鏡頭失真校正造成的干擾。因此，在優化魚眼因子之前，請在@mainwindow.tabs.lenssettings@標籤頁中將a，b和c重設為0。a/b/c 與魚眼係數只能擇一優化，不能同時優化，因為兩者會互相干擾。<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@：</b>如果選擇，則優化鏡頭移位參數。在大多數情況下，應啟用此功能。僅對於具有大視差的影像，可以停用移位優化以防止過度擬合。<br><br><b>@+shear@：</b>如果選擇，則優化@shear@。來自數位相機的影像不會出現@shear@失真;這應僅用於狹縫掃瞄相機或平板掃描器的影像。只應優化水平或垂直@shear@，而不是同時優化兩者。<br><br>如果在@mainwindow.tabs.lenssettings@標籤頁中建立了多個鏡頭設定檔，則可以分別控制每個鏡頭設定檔的優化。"
+			"morehelptext": "<br><br>選中覈取方塊后，優化器將調整@mainwindow.tabs.lenssettings@標籤頁中的適用設定。<br><br><b>@mainwindow.optimizertab.fovfocallength@：</b>如果選擇，則優化視野（或焦距）。對於360°全景圖，應始終啟用此功能。從使用長焦鏡頭拍攝的影像拼接局部全景圖時，影像不包含優化器確定精確焦距的線索。在這種情況下，您可以選擇將焦距固定為預設值並停用優化。此外，有視差的影像可能會被優化成錯誤的焦距值。這可以通過停用焦距優化來防止。<br><br><b>a / b / c：</b>如果選擇，則優化鏡頭失真校正。如果使用預校準的鏡頭資料，則可以停用此功能。但一般來說，應優化a，b和c以獲得最精確的拼接。<br><br><b>@mainwindow.imageparameters.fisheyefactor@：</b>如果選擇此選項，請優化@mainwindow.tabs.lenssettings@標籤頁中的@mainwindow.imageparameters.fisheyefactor@參數（僅適用於使用魚眼鏡頭時）。通常這不應該優化，PTGui將根據EXIF資料中檢測到的鏡頭型號將魚眼係數設定為預設值。但是，如果您希望優化此參數，則必須避免鏡頭失真校正造成的干擾。因此，在優化魚眼係數之前，請在@mainwindow.tabs.lenssettings@標籤頁中將a，b和c重設為0。a/b/c 與魚眼係數只能擇一優化，不能同時優化，因為兩者會互相干擾。<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@：</b>如果選擇，則優化鏡頭移位參數。在大多數情況下，應啟用此功能。僅對於具有大視差的影像，可以停用移位優化以防止過度擬合。<br><br><b>@+shear@：</b>如果選擇，則優化@shear@。來自數位相機的影像不會出現@shear@失真;這應僅用於狹縫掃瞄相機或平板掃描器的影像。只應優化水平或垂直@shear@，而不是同時優化兩者。<br><br>如果在@mainwindow.tabs.lenssettings@標籤頁中建立了多個鏡頭設定檔，則可以分別控制每個鏡頭設定檔的優化。"
 		},
 		{
 			"id": "optimizertab.optimizeperimage",
-			"helptext": "每影像優化設定。",
+			"helptext": "個別影像的優化設定。",
 			"morehelptext": "<br><br>一般情況下，@yaw@，@pitch@和@roll@必須針對除一個以外的所有影像（選擇的「主影像」影像）進行優化。<br><br><b>@+yaw@</b>是相機在水平面上的旋轉， <b>@+pitch@</b>對應上/下傾斜角度， <b>@+roll@</b>是相機繞鏡頭軸旋轉。 <optional product='pro'><br><br><b>@+viewpoint@</b>控制視點優化： <b>@+reset@</b>停用視點優化，並在下次優化時將視點參數重設為0。 <b>@+keep@</b>停用進一步的視點優化，但保留影像的目前視點設定。 <b>@+optimize@</b>可為此影像啟用視點優化。</optional><br><br>如果已啟用單個參數（請參閱@mainwindow.tabs.lenssettings@標籤頁 - '@mainwindow.lensparams.useindividual@'），則可以在優化中包含或排除這些參數。"
 		},
 		{
@@ -7483,7 +7483,7 @@
 		{
 			"id": "projectsettingstab.batchstitcher.align",
 			"helptext": "如果啟用，批次縫合器將在拼接全景圖之前執行「@alignimages@」。",
-			"morehelptext": "<br><br>如果啟用，批次縫合器將首先分析影像，產生控制點，優化專案等。上面在@mainwindow.projectsettings.alignimagesbehavior@中配置的具體操作。對齊后，更新的專案檔案將儲存到磁碟。<br><br>如果停用，專案將與現在完全拼接。<br><br>在批次產生器中為批次處理建立模板時，必須小心地設定此覈取方塊。基本上，批次產生器有兩種不同的用例：<br><br>1.使用完全相同的設定拼接許多全景圖，而不產生控制點。這可以用於例如多相機裝備，其中所有全景圖保證具有相同的影像取向。在這種情況下，必須跳過「@alignimages@」。<br>2.或者通過將PTGui指向包含影像的資料夾來自動拼接多個全景圖。例如通過在全景三腳架頭上旋轉相機來拍攝影像。<br><br>在後一種情況下，每個全景圖中的影像位置通常會略有不同。即使全景頭具有咔嗒聲停止，機械公差也會導致每個全景影像中的影像方向發生微小變化。爲了補償這一點，PTGui應分析每個全景影像並產生控制點，因此必須在拼接之前執行「@alignimages@」。<br><br>此覈取方塊為自動清除：執行「@alignimages@」后，此覈取方塊將被清除，磁碟上的專案檔案將使用對齊的全景圖進行更新。這可以防止同一專案多次執行'@alignimages@'。"
+			"morehelptext": "<br><br>如果啟用，批次縫合器將首先分析影像，產生控制點，優化專案等。上面在@mainwindow.projectsettings.alignimagesbehavior@中配置的具體操作。對齊后，更新的專案檔案將儲存到磁碟。<br><br>如果停用，專案將與現在完全拼接。<br><br>在批次產生器中為批次處理建立模板時，必須小心地設定此覈取方塊。基本上，批次產生器有兩種不同的用例：<br><br>1.使用完全相同的設定拼接許多全景圖，而不產生控制點。這可以用於例如多相機裝備，其中所有全景圖保證具有相同的影像取向。在這種情況下，必須跳過「@alignimages@」。<br>2.或者通過將PTGui指向包含影像的資料夾來自動拼接多個全景圖。例如通過在全景雲台上旋轉相機來拍攝影像。<br><br>在後一種情況下，每個全景圖中的影像位置通常會略有不同。即使全景頭具有咔嗒聲停止，機械公差也會導致每個全景影像中的影像方向發生微小變化。爲了補償這一點，PTGui應分析每個全景影像並產生控制點，因此必須在拼接之前執行「@alignimages@」。<br><br>此覈取方塊為自動清除：執行「@alignimages@」后，此覈取方塊將被清除，磁碟上的專案檔案將使用對齊的全景圖進行更新。這可以防止同一專案多次執行'@alignimages@'。"
 		},
 		{
 			"id": "projectsettingstab.batchstitcher.stitch",
@@ -7559,11 +7559,11 @@
 		{
 			"id": "projectsettingstab.misc.supportduallenscameras",
 			"helptext": "配置支援一次性360°相機。",
-			"morehelptext": "<br><br>存在幾種類別的360°一次全景相機，產生包含兩個並排的圓形魚眼影像的單個影像檔案。對於拼接，影像的每一半都需要作為單獨的來源影像載入到專案中。<br><br>如果啟用，當PTGui檢測到雙鏡頭魚眼影像新增到專案中時，它將載入相同的影像檔案兩次。兩個副本中的每一個將具有單獨的遮罩和裁切圓，以從組合影像中提取相應的部分。兩個副本背對背放置（@yaw@相差180°）：第一個位於全景圖中央，第二個位於其後方。Insta360 X3、X4、X5 和 X6 則相反。<br><br>批次產生器支援相同的行為。<br><br>仍然需要微調：由於製造公差，相同類別的各個相機之間將存在小的差異，導致影像圓的偏移略微不同。可以通過拍攝照片（外部，沒有物體靠近相機），新增控制點和優化來為每個單獨的相機建立模板。然後做@menubar.file@ | @menubar.file.saveastemplate@。此模板可以通過@menubar.file@ | @menubar.file.applytemplate@使用，也可以在批次產生器中使用。"
+			"morehelptext": "<br><br>存在幾種類別的360°一次全景相機，產生包含兩個並排的圓形魚眼影像的單個影像檔案。對於拼接，影像的每一半都需要作為單獨的來源影像載入到專案中。<br><br>如果啟用，當PTGui檢測到雙鏡頭魚眼影像新增到專案中時，它將載入相同的影像檔案兩次。兩個副本中的每一個將具有單獨的遮罩和裁切圓，以從組合影像中提取相應的部分。兩個副本背對背放置（@yaw@相差180°）：第一個位於全景圖中央，第二個位於其後方。Insta360 X3、X4、X5 和 X6 則相反。<br><br>批次產生器支援相同的行為。<br><br>仍然需要微調：由於製造公差，相同類別的各個相機之間將存在小的差異，導致影像圓的偏移略微不同。可以通過拍攝照片（在戶外，且相機附近沒有物體），新增控制點和優化來為每個單獨的相機建立模板。然後做@menubar.file@ | @menubar.file.saveastemplate@。此模板可以通過@menubar.file@ | @menubar.file.applytemplate@使用，也可以在批次產生器中使用。"
 		},
 		{
 			"id": "projectsettingstab.misc.switchtoequirectforwideanglesourceimages",
-			"helptext": "啟用后，只要載入了廣角或全形矩形全景圖，PTGui就會切換到360°x 180°equirectangular。這在執行'@alignimages@'之前發生。在重新對映已拼接的全景圖時，或從1張全景照相機載入影像時非常有用。"
+			"helptext": "啟用後，只要載入廣角或等距長方全景圖，PTGui 就會切換到 360° x 180° 等距長方投影。這會在執行「@alignimages@」之前發生。適用於重新對映已拼接的全景圖，或載入一次拍攝式全景相機的影像時。"
 		},
 		{
 			"id": "previewtab.size",
@@ -7593,7 +7593,7 @@
 		},
 		{
 			"id": "metadatatab.imagedirection",
-			"helptext": "指南針角度全景中心指向。北面0°，東面90°，南面180°，西面-90°。"
+			"helptext": "全景圖中心所指向的指南針角度。0° 為北，90° 為東，180° 為南，-90° 為西。"
 		},
 		{
 			"id": "metadatatab.resolution",
@@ -7617,7 +7617,7 @@
 		{
 			"id": "createpanoramatab.ldrfileformat",
 			"helptext": "用於拼接全景的檔案格式。 <optional product='pro'>對於HDR全景圖，用於色調對映輸出的檔案格式。</optional>",
-			"morehelptext": "<br><br>PTGui支援以下檔案格式：<br><br><b>JPEG：</b>最常用的影像格式。動態範圍有限（每通道8位）。不支援透明度：全景圖的空白部分將呈現為黑色。寬度和高度限制為65500像素。具有可配置品質的有失真壓縮。適合網路出版。如果要在影像編輯器中列印或后處理影像，最好使用每個通道16位的其他格式之一。<br><br><b>JPEG 2000：</b>支援每通道8位和16位以及透明度。壓縮品質可配置；品質為100%時為無損壓縮。適合非常大的全景圖。<br><br><b>TIFF：</b>支援多種選項的多功能影像格式。 PTGui可以輸出每通道8或16位的TIFF檔案。 <optional product='pro'>對於HDR全景圖，還支援32位浮點TIFF。</optional>PackBits、LZW和ZIP壓縮會縮小檔案大小並且無損（影像品質不會降低）。JPEG XL壓縮可產生更小的檔案，品質可配置；僅在品質為100%時才是無損的。傳統的TIFF限制為每個檔案4GB，但只要檔案變大，PTGui就會自動使用BigTIFF變體。這些大檔案只能在支援BigTIFF的應用程式中讀取。 TIFF格式支援透明度。<br><br><b>Photoshop（.psd和.psb）：</b>與TIFF一樣，它支援每通道8位和16位輸出<optional product='pro'>（和HDR的32位浮點）</optional>具有透明度和無失真壓縮。 photoshop格式的主要優點是分層輸出：PTGui可以在單獨的圖層中輸出包含混合全景圖和扭曲來源影像的單個檔案。這樣可以在Photoshop中輕鬆修飾全景圖。 .psd格式是經典的photoshop檔案格式，寬度和高度限制為30000像素。這是爲了向後相容而提供的。通常應使用.psb，它沒有任何大小限制（儘管Photoshop本身無法開啟寬度或高度超過300000像素的檔案）。<br><br><b>DNG：</b>每通道16位、支援透明度的線性類RAW影像，用於在Lightroom、Camera Raw或Capture One等RAW編輯器中進一步處理。適用於由RAW或DNG影像拼接的全景圖。不套用色調曲線、飽和度、色調對映和曝光融合。<br><br><b>QuickTime VR：</b> QTVR是Apple QuickTime .mov視訊格式的一種特殊變體，支援球形全景的互動式播放。多年來，這一直是在網頁中嵌入全景圖的首選格式：QuickTime外掛安裝在每臺Mac和許多Windows電腦上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了QuickTime的QTVR支援，並且QuickTime瀏覽器外掛已被放棄。因此QTVR應被視為傳統格式。在網路上發佈全景圖的現代替代方案是HTML5。 PTGui可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@將拼接的全景圖發佈到HTML5網頁。"
+			"morehelptext": "<br><br>PTGui支援以下檔案格式：<br><br><b>JPEG：</b>最常用的影像格式。動態範圍有限（每通道8位）。不支援透明度：全景圖的空白部分將呈現為黑色。寬度和高度限制為65500像素。具有可配置品質的有失真壓縮。適合網路出版。如果影像要用於列印，或要在影像編輯器中進行後製處理，最好使用每個通道16位的其他格式之一。<br><br><b>JPEG 2000：</b>支援每通道8位和16位以及透明度。壓縮品質可配置；品質為100%時為無損壓縮。適合非常大的全景圖。<br><br><b>TIFF：</b>支援多種選項的多功能影像格式。 PTGui可以輸出每通道8或16位的TIFF檔案。 <optional product='pro'>對於HDR全景圖，還支援32位浮點TIFF。</optional>PackBits、LZW和ZIP壓縮會縮小檔案大小並且無損（影像品質不會降低）。JPEG XL壓縮可產生更小的檔案，品質可配置；僅在品質為100%時才是無損的。傳統的TIFF限制為每個檔案4GB，但只要檔案變大，PTGui就會自動使用BigTIFF變體。這些大檔案只能在支援BigTIFF的應用程式中讀取。 TIFF格式支援透明度。<br><br><b>Photoshop（.psd和.psb）：</b>與TIFF一樣，它支援每通道8位和16位輸出<optional product='pro'>（和HDR的32位浮點）</optional>具有透明度和無失真壓縮。 photoshop格式的主要優點是分層輸出：PTGui可以在單獨的圖層中輸出包含混合全景圖和扭曲來源影像的單個檔案。這樣可以在Photoshop中輕鬆修飾全景圖。 .psd格式是經典的photoshop檔案格式，寬度和高度限制為30000像素。這是爲了向後相容而提供的。通常應使用.psb，它沒有任何大小限制（儘管Photoshop本身無法開啟寬度或高度超過300000像素的檔案）。<br><br><b>DNG：</b>每通道16位、支援透明度的線性類RAW影像，用於在Lightroom、Camera Raw或Capture One等RAW編輯器中進一步處理。適用於由RAW或DNG影像拼接的全景圖。不套用色調曲線、飽和度、色調對映和曝光融合。<br><br><b>QuickTime VR：</b> QTVR是Apple QuickTime .mov視訊格式的一種特殊變體，支援球形全景的互動式播放。多年來，這一直是在網頁中嵌入全景圖的首選格式：QuickTime外掛安裝在每臺Mac和許多Windows電腦上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了QuickTime的QTVR支援，並且QuickTime瀏覽器外掛已被放棄。因此QTVR應被視為傳統格式。在網路上發佈全景圖的現代替代方案是HTML5。 PTGui可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@將拼接的全景圖發佈到HTML5網頁。"
 		},
 		{
 			"id": "createpanoramatab.ldrfileformatsettings",
@@ -7672,7 +7672,7 @@
 		},
 		{
 			"id": "createpanoramatab.components.blendplanes",
-			"helptext": "儲存混合平面。 PTGui將為每個曝光級別建立混合全景，這些稱為混合平面。然後將混合平面合併在一起以建立最終的全景圖。"
+			"helptext": "儲存混合平面。 PTGui將為每個曝光等級建立混合全景，這些稱為混合平面。然後將混合平面合併在一起以建立最終的全景圖。"
 		},
 		{
 			"id": "createpanoramatab.components.hdrpanorama",
@@ -7702,7 +7702,7 @@
 		},
 		{
 			"id": "createpanoramatab.blendertype",
-			"helptext": "選擇要使用的軟體。",
+			"helptext": "選擇要使用的混合器。",
 			"morehelptext": "<br><br>除了自己的軟體，PTGui還支援兩個拼接外掛：Smartblend和Enblend。這些必須首先在@optionspreferences@ | @options.plugins@中配置。請記住，拼接外掛有一些限制：它們比PTGui縫合器慢，可能在天底和天頂產生混合瑕疵，並且不支援非常大的全景圖。 <optional product='pro'>此外，只有 PTGui 混合器支援綠色遮罩。</optional>"
 		},
 		{
@@ -7757,13 +7757,13 @@
 		},
 		{
 			"id": "panoeditor.toolbar.centerpano",
-			"label": "中心全景",
-			"helptext": "將全景中心放在框架中。"
+			"label": "全景置中",
+			"helptext": "將全景圖在畫面中置中。"
 		},
 		{
 			"id": "panoeditor.toolbar.straightenpano",
 			"label": "拉直全景",
-			"helptext": "移動或旋轉全景圖，移動或旋轉全景圖，使其端正顯示。"
+			"helptext": "移動或旋轉全景圖，使其端正顯示。"
 		},
 		{
 			"id": "panoeditor.toolbar.rectilinear",
@@ -7778,7 +7778,7 @@
 		{
 			"id": "panoeditor.toolbar.equirectangular",
 			"label": "@+projection.equirectangular@投影",
-			"helptext": "切換到equirectangular投影。這是用於球形360°x 180°全景圖的投影。"
+			"helptext": "切換到等距長方投影。這是用於球形360°x 180°全景圖的投影。"
 		},
 		{
 			"id": "panoeditor.toolbar.otherprojection",
@@ -7899,7 +7899,7 @@
 		},
 		{
 			"id": "tonemapsettings.boostshadows",
-			"helptext": "將應用的亮度最大增加。小心，增強陰影也會放大影像噪聲。"
+			"helptext": "要套用的最大亮度提升量。請注意，提亮陰影也會放大影像雜訊。"
 		},
 		{
 			"id": "tonemapsettings.reducelights",
@@ -7927,7 +7927,7 @@
 		},
 		{
 			"id": "exposurefusionsettings.boostshadows",
-			"helptext": "另外增加陰影。這也將放大影像噪聲。"
+			"helptext": "額外提亮陰影。這也會放大影像雜訊。"
 		},
 		{
 			"id": "exposurefusionsettings.reducelights",
@@ -7952,22 +7952,22 @@
 		{
 			"id": "projectionpanel.projection",
 			"helptext": "全景圖所使用的投影。",
-			"morehelptext": "<br><br>見<a href='helppage:projections'>預測</a>"
+			"morehelptext": "<br><br>請參閱<a href='helppage:projections'>投影</a>"
 		},
 		{
 			"id": "projectionpanel.hfov",
 			"helptext": "水平FOV。",
-			"morehelptext": "<br><br>也可以使用此視窗底部的滑塊進行調整。見<a href='helppage:projections'>預測</a>"
+			"morehelptext": "<br><br>也可以使用此視窗底部的滑塊進行調整。請參閱<a href='helppage:projections'>投影</a>"
 		},
 		{
 			"id": "projectionpanel.vfov",
 			"helptext": "垂直視野。",
-			"morehelptext": "<br><br>也可以使用此視窗左側的滑塊進行調整。見<a href='helppage:projections'>預測</a>"
+			"morehelptext": "<br><br>也可以使用此視窗左側的滑塊進行調整。請參閱<a href='helppage:projections'>投影</a>"
 		},
 		{
 			"id": "projectionpanel.compression",
 			"helptext": "投影壓縮。",
-			"morehelptext": "<br><br>見<a href='helppage:projections'>預測</a>"
+			"morehelptext": "<br><br>請參閱<a href='helppage:projections'>投影</a>"
 		},
 		{
 			"id": "projectionpanel.preset",
@@ -7995,7 +7995,7 @@
 		{
 			"id": "publishtoweb.sourcefiles.remove",
 			"label": "去掉",
-			"helptext": "從列表中刪除所選檔案。"
+			"helptext": "從清單中移除所選檔案。"
 		},
 		{
 			"id": "publishtoweb.projection",
@@ -8040,8 +8040,8 @@
 		},
 		{
 			"id": "publishtowebsettings.mobileresolution",
-			"helptext": "在移動裝置（Android，iOS）上使用較小的圖塊。",
-			"morehelptext": "<br><br>移動裝置的記憶體有限。如果全景圖太大（即像素太多），則裝置上的Web瀏覽器記憶體不足，可能會在沒有警告的情況下關閉。此設定指示瀏覽器在顯示之前縮小影像大小。在實踐中，4.5百萬像素是一個安全的限制。"
+			"helptext": "在行動裝置（Android，iOS）上使用較小的圖塊。",
+			"morehelptext": "<br><br>行動裝置的記憶體有限。如果全景圖太大（即像素太多），則裝置上的Web瀏覽器記憶體不足，可能會在沒有警告的情況下關閉。此設定指示瀏覽器在顯示之前縮小影像大小。在實踐中，4.5百萬像素是一個安全的限制。"
 		},
 		{
 			"id": "publishtowebsettings.jpegquality",
@@ -8075,12 +8075,12 @@
 		},
 		{
 			"id": "publishtowebsettings.enablegyroscope",
-			"helptext": "在移動裝置上，通過旋轉和傾斜裝置來導航全景圖。"
+			"helptext": "在行動裝置上，通過旋轉和傾斜裝置來導航全景圖。"
 		},
 		{
 			"id": "publishtowebsettings.navigatemode",
 			"helptext": "如何使用滑鼠導航全景圖。",
-			"morehelptext": "<br><br><b>@publishtowebsite.mousenav.drag@：</b>按住滑鼠按鈕並沿所需方向拖曳全景圖。<br><br><b>@publishtowebsite.mousenav.moveto@：</b>按住並移開滑鼠：全景圖將開始向相反方向旋轉，直到鬆開滑鼠按鈕。<br><br>此設定僅適用於基於滑鼠的裝置;在移動裝置上，無論此設定如何，都可以通過滑動來導航全景圖。"
+			"morehelptext": "<br><br><b>@publishtowebsite.mousenav.drag@：</b>按住滑鼠按鈕並沿所需方向拖曳全景圖。<br><br><b>@publishtowebsite.mousenav.moveto@：</b>按住並移開滑鼠：全景圖將開始向相反方向旋轉，直到鬆開滑鼠按鈕。<br><br>此設定僅適用於基於滑鼠的裝置;在行動裝置上，無論此設定如何，都可以通過滑動來導航全景圖。"
 		},
 		{
 			"id": "publishtowebsettings.webpage.title",
@@ -8123,7 +8123,7 @@
 		{
 			"id": "converttocubic.sourcefiles.remove",
 			"label": "去掉",
-			"helptext": "從列表中刪除所選檔案。"
+			"helptext": "從清單中移除所選檔案。"
 		},
 		{
 			"id": "converttocubic.projection",
@@ -8227,7 +8227,7 @@
 		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "配置批次縫合器是否應在拼接前分析和對齊影像。",
-			"morehelptext": "<br><br>預設情況下，這對應于模板專案中@mainwindow.tabs.projectsettings@  -  @mainwindow.projectsettings.batchstitcheractions@下的設定。由於此設定經常造成混淆，因此在此重複列出且可覆寫。<br><br>可以將批處理縫合器配置為在拼接全景圖之前執行「@alignimages@」。如果啟用，批次縫合器將首先分析影像，產生控制點，優化專案等。在@mainwindow.tabs.projectsettings@  - 對齊影像行為下的模板中將配置完成的具體操作。對齊后，更新的專案檔案將儲存到磁碟。<br><br>若停用，專案會完全依照模板的設定拼接，因此模板應包含正確對齊的影像。<br><br>基本上，批次產生器有兩種不同的用例：<br><br>1.使用完全相同的設定拼接許多全景圖，而不產生控制點。這可以用於例如多相機裝備，其中所有全景圖保證具有相同的影像取向。在這種情況下，必須跳過「@alignimages@」。<br><br>2.或者通過將PTGui指向包含影像的資料夾來自動拼接多個全景圖。例如通過在全景三腳架頭上旋轉相機來拍攝影像。在這種情況下，每個全景圖中的影像位置通常會略有不同。即使全景雲台具有定位卡榫，機械公差也會導致每個全景影像中的影像方向發生微小變化。爲了補償這一點，PTGui應該分析每個全景影像並產生控制點，因此必須在拼接之前執行「@alignimages@」。"
+			"morehelptext": "<br><br>預設情況下，這對應于模板專案中@mainwindow.tabs.projectsettings@  -  @mainwindow.projectsettings.batchstitcheractions@下的設定。由於此設定經常造成混淆，因此在此重複列出且可覆寫。<br><br>可以將批處理縫合器配置為在拼接全景圖之前執行「@alignimages@」。如果啟用，批次縫合器將首先分析影像，產生控制點，優化專案等。在@mainwindow.tabs.projectsettings@  - 對齊影像行為下的模板中將配置完成的具體操作。對齊后，更新的專案檔案將儲存到磁碟。<br><br>若停用，專案會完全依照模板的設定拼接，因此模板應包含正確對齊的影像。<br><br>基本上，批次產生器有兩種不同的用例：<br><br>1.使用完全相同的設定拼接許多全景圖，而不產生控制點。這可以用於例如多相機裝備，其中所有全景圖保證具有相同的影像取向。在這種情況下，必須跳過「@alignimages@」。<br><br>2.或者通過將PTGui指向包含影像的資料夾來自動拼接多個全景圖。例如通過在全景雲台上旋轉相機來拍攝影像。在這種情況下，每個全景圖中的影像位置通常會略有不同。即使全景雲台具有定位卡榫，機械公差也會導致每個全景影像中的影像方向發生微小變化。爲了補償這一點，PTGui應該分析每個全景影像並產生控制點，因此必須在拼接之前執行「@alignimages@」。"
 		},
 		{
 			"id": "batchbuilder.savetobatchlist",
@@ -8267,7 +8267,7 @@
 		},
 		{
 			"id": "batchbuilderdetect.secondsbetweenshots",
-			"helptext": "兩次連續拍攝之間的最長時間如果下一張影像的拍攝時間較長，則會將其新增到下一個專案中。"
+			"helptext": "兩次連續拍攝之間的最長間隔時間。如果下一張影像與前一張的拍攝間隔較長，則會加入下一個專案。"
 		},
 		{
 			"id": "batchbuilderdetect.focallength",
@@ -8465,7 +8465,7 @@
 		},
 		{
 			"id": "focallengthdialog.focallength",
-			"helptext": "鏡頭的焦距以毫米為單位。",
+			"helptext": "鏡頭焦距（單位：毫米）。",
 			"morehelptext": "<br><br>輸入實際焦距，而不是35mm等效焦距。<br><br>輸入焦距后，「@focallengthdialog.lenstype@」列表將使用匹配鏡頭進行更新。從列表中選擇合適的鏡頭類別。"
 		},
 		{
@@ -8475,7 +8475,7 @@
 		{
 			"id": "focallengthdialog.lenstype",
 			"helptext": "選擇鏡頭類別。此列表按上面輸入的焦距進行過濾，因此請先輸入焦距。",
-			"morehelptext": "<br><br>根據輸入的焦距，此列表可能會顯示以下鏡頭類別：<br><br><b>@focallengthdialog.regularlens@：</b>對於非魚眼鏡頭，除焦距外，PTGui不需要知道任何特定資料。因此，所有非魚眼鏡頭都應選擇此項目。<br><br><b>@txt.genericfisheye@：</b>如果您的鏡頭是魚眼鏡頭但是特定鏡頭型號未在列表中顯示，請選擇此選項。 PTGui將鏡頭參數初始化為@projection.fullframefisheye@或@projection.circularfisheye@，具體取決於裁切圓是否在影像中可見。對於等固體魚眼投影，魚眼因子將設定為-0.5;這是最常見的類別。<br><br><b>特定的魚眼鏡頭型號：</b>根據輸入的焦距，顯示可能的魚眼鏡頭列表。如果您的鏡頭在列表中，請在此處選擇它。 PTGui會將鏡頭參數初始化為@projection.fullframefisheye@或@projection.circularfisheye@，具體取決於裁切圓是否在影像中可見。魚眼係數和裁切圓將從已知值適當初始化。如果您的鏡頭是魚眼鏡頭並且此處未顯示，請向我們發送樣本影像，以便我們將其包含在下一版本的PTGui中。<br><br>有關鏡頭參數的更多資訊：轉到主視窗中的@mainwindow.tabs.lenssettings@標籤頁。如果未顯示@mainwindow.tabs.lenssettings@標籤頁，請先按一下@advanced@。"
+			"morehelptext": "<br><br>根據輸入的焦距，此列表可能會顯示以下鏡頭類別：<br><br><b>@focallengthdialog.regularlens@：</b>對於非魚眼鏡頭，除焦距外，PTGui不需要知道任何特定資料。因此，所有非魚眼鏡頭都應選擇此項目。<br><br><b>@txt.genericfisheye@：</b>如果您的鏡頭是魚眼鏡頭但是特定鏡頭型號未在列表中顯示，請選擇此選項。 PTGui將鏡頭參數初始化為@projection.fullframefisheye@或@projection.circularfisheye@，具體取決於裁切圓是否在影像中可見。對於等立體角魚眼投影，魚眼係數會設為 -0.5；這是最常見的類別。<br><br><b>特定的魚眼鏡頭型號：</b>根據輸入的焦距，顯示可能的魚眼鏡頭列表。如果您的鏡頭在列表中，請在此處選擇它。 PTGui會將鏡頭參數初始化為@projection.fullframefisheye@或@projection.circularfisheye@，具體取決於裁切圓是否在影像中可見。魚眼係數和裁切圓將從已知值適當初始化。如果您的鏡頭是魚眼鏡頭並且此處未顯示，請向我們發送樣本影像，以便我們將其包含在下一版本的PTGui中。<br><br>有關鏡頭參數的更多資訊：轉到主視窗中的@mainwindow.tabs.lenssettings@標籤頁。如果未顯示@mainwindow.tabs.lenssettings@標籤頁，請先按一下@advanced@。"
 		},
 		{
 			"id": "focallengthdialog.alwaysuse",
@@ -8508,7 +8508,7 @@
 		},
 		{
 			"id": "options.showroundedvalues",
-			"helptext": "如果啟用，則未編輯的欄位顯示截斷值。例如，當游標不在編輯框中時，28.1876將四捨五入為28.2。"
+			"helptext": "如果啟用，則未編輯的欄位顯示四捨五入後的值。例如，當游標不在編輯框中時，28.1876將四捨五入為28.2。"
 		},
 		{
 			"id": "options.checkforupdates",
@@ -8541,7 +8541,7 @@
 		},
 		{
 			"id": "options.mousewheelaction",
-			"helptext": "控制@mainwindow.tabs.controlpoints@標籤頁中的滑鼠滾輪行為，<optional product='pro'> @mainwindow.tabs.mask@標籤，</optional> @mainwindow.tabs.crop@標籤頁和詳細資訊檢視器。",
+			"helptext": "控制@mainwindow.tabs.controlpoints@標籤頁中的滑鼠滾輪行為，<optional product='pro'> @mainwindow.tabs.mask@標籤，</optional> @mainwindow.tabs.crop@標籤頁和細節檢視器。",
 			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>向所有方向移動影像<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>：</b>使用滑鼠滾輪<optional platform='mac'>（或兩指觸控板輕掃）</optional>放大或縮小。<br><br>壓低了<optional platform='windows linux'>Ctrl鍵</optional><optional platform='mac'>Cmd鍵</optional>執行其他操作。"
 		},
 		{
@@ -8640,13 +8640,13 @@
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",
-			"helptext": "如果啟用，拼接外掛Enblend和Smartblend將在拼接期間在單獨的命令提示符（DOS）視窗中執行。",
-			"morehelptext": "<br><br>這可能對除錯Enblend或Smartblend的問題很有用。如果啟用，外掛將在命令提示符視窗（「DOS框」）中執行，因此您可以看到詳細的進度。<br><br>建議您停用此設定：通過讓外掛在後臺執行，PTGui將能夠捕獲並顯示任何錯誤訊息。如果在命令提示符視窗中執行外掛時發生錯誤，PTGui將無法捕獲錯誤訊息，並且在您有機會閱讀錯誤訊息之前將關閉視窗。"
+			"helptext": "如果啟用，拼接外掛Enblend和Smartblend將在拼接期間在單獨的命令提示字元（DOS）視窗中執行。",
+			"morehelptext": "<br><br>這可能對除錯Enblend或Smartblend的問題很有用。如果啟用，外掛將在命令提示字元視窗（「DOS框」）中執行，因此您可以看到詳細的進度。<br><br>建議您停用此設定：通過讓外掛在後臺執行，PTGui將能夠捕獲並顯示任何錯誤訊息。如果在命令提示字元視窗中執行外掛時發生錯誤，PTGui將無法捕獲錯誤訊息，並且在您有機會閱讀錯誤訊息之前將關閉視窗。"
 		},
 		{
 			"id": "options.advanced.maxram",
 			"helptext": "PTGui使用的最大RAM量。使用'@options.automatic@'或將其設定為遠小於電腦中安裝的RAM量。",
-			"morehelptext": "<br><br>在拼接和處理專案時，PTGui需要保留大量暫存資料。最初，PTGui會將暫存資料儲存在RAM記憶體中。只有當記憶體使用量達到此處配置的數量時，暫存資料才會開始寫入暫存檔案。因為存取檔案比存取RAM要慢得多，所以使用更多 RAM 可提升效能，但有其上限。應注意不要為PTGui分配太多RAM，否則操作系統將開始將其他執行中的應用程式交換到磁碟。如果您發現電腦在 PTGui 拼接時停止回應，這通常意味著PTGui正在嘗試使用比可用RAM更多的RAM。在這種情況下，在這種情況下，降低此數值可能會有幫助。選擇「@options.automatic@」可讓 PTGui 自動選擇預設數量。"
+			"morehelptext": "<br><br>在拼接和處理專案時，PTGui需要保留大量暫存資料。最初，PTGui會將暫存資料儲存在RAM記憶體中。只有當記憶體使用量達到此處配置的數量時，暫存資料才會開始寫入暫存檔案。因為存取檔案比存取RAM要慢得多，所以使用更多 RAM 可提升效能，但有其上限。應注意不要為PTGui分配太多RAM，否則操作系統將開始將其他執行中的應用程式交換到磁碟。如果您發現電腦在 PTGui 拼接時停止回應，這通常意味著PTGui正在嘗試使用比可用RAM更多的RAM。在這種情況下，降低此數值可能會有幫助。選擇「@options.automatic@」可讓 PTGui 自動選擇預設數量。"
 		},
 		{
 			"id": "options.advanced.automaxram",
@@ -8689,7 +8689,7 @@
 		{
 			"id": "photometricsettings.optimizevignetting",
 			"helptext": "配置是否優化漸暈。",
-			"morehelptext": "<br><br>漸暈也被稱為光線衰減。漸暈導致影像朝向角落變暗。這是鏡頭的神器;通常，在較大的光圈（較小的 f 值）下效果更強。漸暈是全景曝光不匹配的主要原因。<br><br><b>停用：</b>漸暈不會被優化，漸暈曲線將在下一次優化時重設為零。<br><br><b>@photometricsettings.enabled@：</b>將優化漸暈。<br><br><b>@photometricsettings.keepcurrent@：</b>將保留目前的漸暈參數。"
+			"morehelptext": "<br><br>漸暈也被稱為光線衰減。漸暈導致影像朝向角落變暗。這是鏡頭造成的瑕疵；通常，在較大的光圈（較小的 f 值）下效果更強。漸暈是全景曝光不匹配的主要原因。<br><br><b>停用：</b>漸暈不會被優化，漸暈曲線將在下一次優化時重設為零。<br><br><b>@photometricsettings.enabled@：</b>將優化漸暈。<br><br><b>@photometricsettings.keepcurrent@：</b>將保留目前的漸暈參數。"
 		},
 		{
 			"id": "photometricsettings.optimizecameracurve",
@@ -8724,7 +8724,7 @@
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"helptext": "點擊“@batchbuilder.generateprojects@”後，將啟動批次縫合器處理項目。"
+			"helptext": "按一下“@batchbuilder.generateprojects@”後，將啟動批次縫合器處理項目。"
 		},
 		{
 			"id": "menubar.file.mergeproject",
@@ -8754,7 +8754,7 @@
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.redmaskmode",
 			"helptext": "控制紅色遮罩的行為（位於@mainwindow.tabs.mask@標籤頁中）。",
-			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent@</b>：@mainwindow.tabs.mask@標籤頁中的紅色區域將在全景圖中變為透明。如果沒有其他重疊的影像，則在拼接的全景圖中會出現一個孔。在分層輸出（使用@mainwindow.createpanoramatab.output.individuallayers@選項建立）中，紅色遮罩的區域將變為透明。<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@</b>：紅色遮罩僅用於指示哪些區域在混合全景圖中不可見。混合器透過將接縫移開而避開這些區域。但是，如果沒有其他重疊的影像可以填補空白，則紅色的遮罩區域仍將出現在混合全景圖中。分層輸出不受紅色遮罩的影響。"
+			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.maketransparent@</b>：@mainwindow.tabs.mask@標籤頁中的紅色區域將在全景圖中變為透明。如果沒有其他重疊的影像，則在拼接的全景圖中會出現一個孔。在分層輸出（使用@mainwindow.createpanoramatab.output.individuallayers@選項建立）中，紅色遮罩的區域將變為透明。<br><br><b>@panoramaeditor.sidebar.blendsettings.redmaskmode.onlyforseamplacement@</b>：紅色遮罩僅用於標示哪些區域不應出現在混合全景圖中。混合器透過將接縫移開而避開這些區域。但是，如果沒有其他重疊的影像可以填補空白，則紅色的遮罩區域仍將出現在混合全景圖中。分層輸出不受紅色遮罩的影響。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.fillholes",
@@ -8764,7 +8764,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
 			"helptext": "為生成的全景圖選擇ICC色彩設定檔。",
-			"morehelptext": "<br><br>通常通過組合不同數量的紅色，綠色和藍色來產生數位影像中的色彩。但是，紅色，綠色和藍色值的給定組合並不能唯一地描述物理色彩：實際再現的色彩取決於顯示器的物理屬性。換句話說：不同的顯示裝置使用略有不同的紅色，綠色和藍色基色。沒有更多資訊，影像在每個螢幕上看起來可能會有所不同。通過包括色彩設定檔，影像中的像素值與實際的物理色彩匹配。 PTGui會將所有色彩轉換為所選色彩空間，並將ICC色彩設定檔包含在影像檔案中。<br><br>常見的色彩設定檔是：<br><br><b>sRGB</b> ：這是數位影像的事實標準色彩空間。在未經校準的顯示器上以及未進行色彩管理的應用程式中，該影像將具有合理的外觀。如果您的全景圖將發佈在網際網路上，則sRGB是一個不錯的選擇。另一方面，sRGB是相對狹窄的色彩空間。某些可以列印在紙上的色彩不屬於sRGB色彩空間。<br><br><b>Adobe RGB（1998）</b> ：此色彩空間具有比sRGB更大的色域，並且涵蓋了幾乎所有可以在紙上列印的色彩。如果要列印全景圖，這是一個不錯的選擇。<br><br><b>ProPhoto RGB</b>和<b>寬色域RGB</b> ：這些色彩空間的色域非常大，涵蓋了人類可以感知的幾乎所有可能的色彩。但是，由於它們涵蓋的色彩範圍比sRGB大得多，因此必須在色彩管理的應用程式中查看生成的影像，否則色彩將顯得很暗淡。<br><br>寬色域色彩空間通常應與16位輸出一起使用。 8位解析度不足以覆蓋所有可用的色彩，並且平滑的色彩漸變可能具有「色調分離」現象。因此，JPEG是不合適的格式，因為它被限制為8位。<br><br>請記住，輸出到比來源影像的色彩空間更寬的色彩空間沒有任何好處。將sRGB影像轉換為寬色域的色彩空間不會改善影像。選擇「@options.automatic@」（預設）時，PTGui會在sRGB、Adobe RGB (1998)和ProPhoto RGB中選用能涵蓋所有來源影像色彩設定檔的最小色彩空間。RAW影像按Adobe RGB (1998)計算，因此包含RAW影像的專案會使用Adobe RGB (1998)。"
+			"morehelptext": "<br><br>通常通過組合不同數量的紅色，綠色和藍色來產生數位影像中的色彩。但是，紅色，綠色和藍色值的給定組合並不能唯一地描述物理色彩：實際再現的色彩取決於顯示器的物理屬性。換句話說：不同的顯示裝置使用略有不同的紅色，綠色和藍色基色。沒有更多資訊，影像在每個螢幕上看起來可能會有所不同。通過包括色彩設定檔，影像中的像素值與實際的物理色彩匹配。 PTGui會將所有色彩轉換為所選色彩空間，並將ICC色彩設定檔包含在影像檔案中。<br><br>常見的色彩設定檔是：<br><br><b>sRGB</b> ：這是數位影像的事實標準色彩空間。在未經校準的顯示器上以及未進行色彩管理的應用程式中，該影像將具有合理的外觀。如果您的全景圖將發佈在網際網路上，則sRGB是一個不錯的選擇。另一方面，sRGB是相對狹窄的色彩空間。某些可以列印在紙上的色彩不屬於sRGB色彩空間。<br><br><b>Adobe RGB（1998）</b> ：此色彩空間具有比sRGB更大的色域，並且涵蓋了幾乎所有可以在紙上列印的色彩。如果要列印全景圖，這是一個不錯的選擇。<br><br><b>ProPhoto RGB</b>和<b>Wide Gamut RGB</b> ：這些色彩空間的色域非常大，涵蓋了人類可以感知的幾乎所有可能的色彩。但是，由於它們涵蓋的色彩範圍比sRGB大得多，因此必須在色彩管理的應用程式中查看生成的影像，否則色彩將顯得很暗淡。<br><br>寬色域色彩空間通常應與16位輸出一起使用。 8位解析度不足以覆蓋所有可用的色彩，並且平滑的色彩漸變可能具有「色調分離」現象。因此，JPEG是不合適的格式，因為它被限制為8位。<br><br>請記住，輸出到比來源影像的色彩空間更寬的色彩空間沒有任何好處。將sRGB影像轉換為寬色域的色彩空間不會改善影像。選擇「@options.automatic@」（預設）時，PTGui會在sRGB、Adobe RGB (1998)和ProPhoto RGB中選用能涵蓋所有來源影像色彩設定檔的最小色彩空間。RAW影像按Adobe RGB (1998)計算，因此包含RAW影像的專案會使用Adobe RGB (1998)。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
@@ -8774,7 +8774,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
 			"helptext": "配置如何處理包圍曝光。",
-			"morehelptext": "<br><br>包圍曝光可以通過兩種方式處理：<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGui首先將每組包圍曝光的影像組合到HDR影像中（或使用曝光融合將其合併）。然後，將合併的影像混合成全景圖。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>首先，建立所謂的“混合平面”。混合平面是一種曝光水平下的完整全景圖（即，所有在相同曝光時間，光圈和ISO下拍攝的影像）。最後，將單獨的混合平面合併為HDR影像或曝光融合影像。此方法僅適用於以手動曝光模式拍攝的全景圖。它要求在每個曝光級別都完全覆蓋整個全景。<br><br><b>@options.automatic@：</b>為目前專案選擇最佳選項。使用@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@時，如果影像是在手動曝光模式下拍攝的，則建立混合平面；否則先合併包圍曝光的影像，然後再混合。使用@mainwindow.exposurehdrpanel.mergemethod.truehdr@時，總是先將包圍曝光的影像合併為HDR，然後再混合。"
+			"morehelptext": "<br><br>包圍曝光可以通過兩種方式處理：<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.mergethenblend@：</b> PTGui首先將每組包圍曝光的影像組合到HDR影像中（或使用曝光融合將其合併）。然後，將合併的影像混合成全景圖。<br><br><b>@mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@：</b>首先，建立所謂的“混合平面”。混合平面是一種曝光水平下的完整全景圖（即，所有在相同曝光時間，光圈和ISO下拍攝的影像）。最後，將單獨的混合平面合併為HDR影像或曝光融合影像。此方法僅適用於以手動曝光模式拍攝的全景圖。它要求在每個曝光等級都完全覆蓋整個全景。<br><br><b>@options.automatic@：</b>為目前專案選擇最佳選項。使用@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@時，如果影像是在手動曝光模式下拍攝的，則建立混合平面；否則先合併包圍曝光的影像，然後再混合。使用@mainwindow.exposurehdrpanel.mergemethod.truehdr@時，總是先將包圍曝光的影像合併為HDR，然後再混合。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
@@ -8788,8 +8788,8 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"helptext": "使用Exposure Fusion組合包圍曝光",
-			"morehelptext": "<br><br>曝光融合用於將多個包圍曝光組合成單個影像，並且動態範圍減小。通過為同一張影像建立人造的較暗和較亮的副本，也可以在單個非包圍式影像上使用Exposure Fusion。與色調對映類似，這會增加陰影和高光中的可見細節。"
+			"helptext": "使用曝光融合合併包圍曝光",
+			"morehelptext": "<br><br>曝光融合用於將多個包圍曝光組合成單個影像，並且動態範圍減小。通過為同一張影像建立人造的較暗和較亮的副本，也可以在單個非包圍式影像上使用曝光融合。與色調對映類似，這會增加陰影和高光中的可見細節。"
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
@@ -8814,7 +8814,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
-			"helptext": "處理管道的內部精度。",
+			"helptext": "處理管線的內部精度。",
 			"morehelptext": "<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.halffloat@：</b>所有內部處理<b>均以</b>每通道16位（每像素64位）“半”浮點格式完成。<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.float@：</b>所有內部處理<b>均以</b>每個通道32位（每個像素128位）浮點格式進行。<br><br>通常，“ @mainwindow.exposurehdrpanel.blenddatatype.halffloat@”就足夠了。僅當使用極高的動態範圍影像（16檔或更多）時，才可能需要使用“ @mainwindow.exposurehdrpanel.blenddatatype.float@”以避免亮部被截斷，但是處理將花費更長的時間，並且需要兩倍的記憶體和暫存磁碟空間。"
 		},
 		{
@@ -8910,7 +8910,7 @@
 		{
 			"id": "toningcurve.shapeshift",
 			"helptext": "調整曲線",
-			"morehelptext": "<br><br>使用“形狀”和“移動”滑桿調整曲線。形狀參數可調整曲線以使其大致呈S形。 Shift參數應用指數函數，有效地將曲線向左或向右移動。"
+			"morehelptext": "<br><br>使用「形狀」和「偏移」滑桿調整曲線。「形狀」參數可調整曲線呈 S 形的程度。「偏移」參數會套用指數函數，等同於將曲線向左或向右移動。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess.saturation",
@@ -8936,11 +8936,11 @@
 		},
 		{
 			"id": "proxysettings.proxyserverusername",
-			"helptext": "如果代理伺服器需要身份驗證，請輸入使用者名稱。"
+			"helptext": "如果代理伺服器需要身分驗證，請輸入使用者名稱。"
 		},
 		{
 			"id": "proxysettings.proxyserverpassword",
-			"helptext": "如果代理伺服器需要身份驗證，請輸入密碼。"
+			"helptext": "如果代理伺服器需要身分驗證，請輸入密碼。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.maskpushseams",
@@ -8965,7 +8965,7 @@
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
 			"helptext": "用於曝光融合的演算法",
-			"morehelptext": "<br><br>PTGui 12.0 至 12.20 使用與 PTGui 11 及更早版本不同的曝光融合演算法。在 PTGui 12.21 及更高版本中，舊演算法再次可用，並且預設使用它，因為它提供了更好的結果。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12@：</b>使用 PTGui 12.0 到 12.20 中使用的曝光融合演算法。出於與在 PTGui 12.0 至 12.20 中建立的專案的相容性原因，此選項可用，不應用於新專案。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.default@：</b>這是原始的曝光融合演算法。這會提供最佳結果，並且是新專案的推薦選項。"
+			"morehelptext": "<br><br>PTGui 12.0 至 12.20 使用與 PTGui 11 及更早版本不同的曝光融合演算法。在 PTGui 12.21 及更高版本中，舊演算法再次可用，並且預設使用它，因為它提供了更好的結果。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.ptgui12@：</b>使用 PTGui 12.0 到 12.20 中使用的曝光融合演算法。提供此選項是為了與 PTGui 12.0 至 12.20 建立的專案相容，不建議用於新專案。<br><br><b>@panoramaeditor.sidebar.exposurefusionsettings.algorithm.default@：</b>這是原始的曝光融合演算法。這會提供最佳結果，並且是新專案的推薦選項。"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
@@ -9064,7 +9064,7 @@
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"label": "方式: 切割孔",
+			"label": "模式：切孔",
 			"helptext": "在影像上切割一個洞以去除不需要的部分。",
 			"morehelptext": "<br><br>按一下影像以建立一個封閉區域。影像的這部分將變得透明。在新增補丁之前，使用此功能刪除影像中不需要的部分。"
 		},
@@ -9124,8 +9124,8 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposureoffset",
-			"helptext": "在 EV 中對 HDR 影像的亮度套用額外的偏移。",
-			"morehelptext": "<br><br>正值會增加亮度，類似相機上的曝光補償。"
+			"helptext": "對 HDR 影像的亮度套用額外的偏移。",
+			"morehelptext": "<br><br>偏移每增加 1 EV，亮度就會加倍，類似相機上的曝光補償。"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
@@ -9144,8 +9144,8 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.hdroutputnotavailablewithexpfuseinfo",
-			"helptext": "使用 Exposure Fusion 時，HDR 輸出不可用。",
-			"morehelptext": "<br><br>透過 Exposure Fusion，包圍式影像會合併到 LDR，而無需先生成高動態範圍影像。若要啟用 HDR 輸出，請在 @panoramaeditor@ 側欄中停用曝光融合。"
+			"helptext": "使用 曝光融合 時，HDR 輸出不可用。",
+			"morehelptext": "<br><br>透過 曝光融合，包圍式影像會合併到 LDR，而無需先生成高動態範圍影像。若要啟用 HDR 輸出，請在 @panoramaeditor@ 側欄中停用曝光融合。"
 		},
 		{
 			"id": "panoramapreviewsettingspanel.hdrexposure",
@@ -9188,15 +9188,15 @@
 		},
 		{
 			"id": "projections",
-			"helptext": "<b>投影</b><br><br>全景，或實際上任何照片，是相機周圍場景的平面表示。有多種方法可將三維世界投影到平面上，因此PTGui提供多種全景投影選擇。每個都有自己的屬性和限制。<br><br>在全景圖編輯器，側欄的「投影」部分或使用工具欄中的投影按鈕中選擇所需的投影。PTGui 支援下列投影：<br><br><b>@+projection.rectilinear@「（「平面」）」：</b>這是全景球體投影到平面上的投影。這是我們的眼睛習慣的投影，普通相機的投影。直線投影具有保留所有直線的獨特屬性：任何在現實世界中直線的線在全景圖中顯示為直線。這使其成為建築影像的合適投影。相同的屬性限制了視野：在物理上不可能投射超過180°的視野，同時保留直線。在90°以上的視野中，在影像的側面和角落處拉伸變得明顯;超過 120° 時，直線投影便無法使用。<br><br>通過使用水平和/或垂直壓縮可以減少角部拉伸效果;請參閱「全景編輯器側欄「投影」區段中的」「@panoramaeditor.sidebar.projectionpanel.compression@」滑桿。通過壓縮直線檢視，可以建立接近180°x 180°的全景圖而不會出現極端失真。直線不再保留：水平和垂直線仍保持筆直，但使用壓縮時對角線會彎曲。<br><br>對於寬度超過180°的全景圖，應使用其他投影之一：<br><br><b>@+projection.cylindrical@：</b>這是將全景球投射到圓柱體表面上的結果。圓柱形全景圖支援360°水平FOV。在垂直方向上，此投影的表現與直線投影類似：垂直視野的物理極限為180°，實際極限約為120°。因此，圓柱投影主要適用於單列 360° 全景圖。<br><br>保留所有垂直直線。水平直線通常是彎曲的。只有地平線仍然是直的。<br><br>與直線投影一樣，圓柱形投影可以垂直壓縮。增加垂直壓縮會降低全景頂部和底部附近的拉伸效果。在完全垂直壓縮時，結果等於等角投影。<br><br><b>@+projection.mercator@：</b>此投影類似於@+projection.cylindrical@，但在較高的垂直視野範圍內，頂部和底部的拉伸不太嚴重。這是圓柱形和等角形投影之間的良好折衷，適用於具有更高垂直視野（超過90°）的360°全景圖。除此之外，其特性與圓柱投影相同：垂直視野限制為180°;只有垂直的直線和地平線在全景圖中保持筆直。<br><br><b>@+projection.equirectangular@：</b>這是全景球體的緯度/經度投影。 Equirectangular投影可以具有高達360°x 180°的視野，使其適用於全球面全景圖。<br><br>與圓柱投影和麥卡托投影一樣，等距長方投影中只有垂直線和地平線會投影為直線。所有其他線條都變得彎曲。<br><br>等距長方投影, 360° x 180° 等距長方, 等距長方影像在應用程式之間交換球形全景圖的標準格式。許多互動式全景檢視器直接支援equirectangular影像。<br><br><b>@+projection.transversecylindrical@，@+projection.transversemercator@和@+projection.transverseequirectangular@：</b>這些投影分別等於@+projection.cylindrical@，@+projection.mercator@和@+projection.equirectangular@，但旋轉90°。它們支援高達360°的垂直視野，而水平視野限制為180°。這些投影適用於高垂直全景圖。<br><br><b>@+projection.circularfisheye@和@+projection.fullframefisheye@：</b>這些投影模擬魚眼鏡頭。兩個投影都給出相同的結果，但@projection.circularfisheye@輸出被裁切為圓形，而@projection.fullframefisheye@輸出被裁切為矩形。所有方向的視野可達360°。<br><br>此投影可使用壓縮設定。在預設的完全壓縮時，結果是真正的魚眼投影。當壓縮減小（滑桿向左移動）時，投影變形為直線投影。壓縮減小的魚眼檢視可用作廣角直線檢視的折衷方案：在全景中心附近保留直線，但朝向邊緣變得更加彎曲。<br><br><b>@+projection.vedutismo@：</b>以18世紀的繪畫風格命名，這個投影保留了通過全景中心的所有對角直線。它最適合具有清晰「消失點」的廣角場景：如果消失點移動到全景中心，則進入消失點的所有線都保持筆直。<br><br>Vedutismo投影支援高達360°的水平FOV，儘管對於非常寬的全景圖，邊緣處的一些垂直拉伸變得明顯。垂直視野限制為180°。任何不通過全景中心點的直線都會彎曲。<br><br><b>@+projection.transversevedutismo@：</b>具有相同的屬性，但水平限制為180°，垂直方向限制為360°，可用於高垂直全景圖。<br><br><b>@+projection.stereographic@：</b>這是從極點觀看球體，並將其投影到平面上的結果。它以「小星球」的觀點而聞名。爲了便於建立小行星，提供了另一個名為「@+projection.stereographicdown@」的投影，它是相同的投影，但是旋轉使得場景的最低點位於全景的中心。<br><br>立體投影具有額外的壓縮參數。在最大壓縮時，結果是真實的立體投影;減小壓縮將視點從極點移動到球體的中心，有效地將檢視變形為直線投影。"
+			"helptext": "<b>投影</b><br><br>全景，或實際上任何照片，是相機周圍場景的平面表示。有多種方法可將三維世界投影到平面上，因此PTGui提供多種全景投影選擇。每個都有自己的屬性和限制。<br><br>在全景圖編輯器，側欄的「投影」部分或使用工具欄中的投影按鈕中選擇所需的投影。PTGui 支援下列投影：<br><br><b>@+projection.rectilinear@「（「平面」）」：</b>這是全景球體投影到平面上的投影。這是我們的眼睛習慣的投影，普通相機的投影。直線投影具有保留所有直線的獨特屬性：任何在現實世界中直線的線在全景圖中顯示為直線。這使其成為建築影像的合適投影。相同的屬性限制了視野：在物理上不可能投射超過180°的視野，同時保留直線。在90°以上的視野中，在影像的側面和角落處拉伸變得明顯;超過 120° 時，直線投影便無法使用。<br><br>通過使用水平和/或垂直壓縮可以減少角部拉伸效果;請參閱「全景編輯器側欄「投影」區段中的」「@panoramaeditor.sidebar.projectionpanel.compression@」滑桿。通過壓縮直線檢視，可以建立接近180°x 180°的全景圖而不會出現極端失真。直線不再保留：水平和垂直線仍保持筆直，但使用壓縮時對角線會彎曲。<br><br>對於寬度超過180°的全景圖，應使用其他投影之一：<br><br><b>@+projection.cylindrical@：</b>這是將全景球投射到圓柱體表面上的結果。圓柱形全景圖支援360°水平FOV。在垂直方向上，此投影的表現與直線投影類似：垂直視野的物理極限為180°，實際極限約為120°。因此，圓柱投影主要適用於單列 360° 全景圖。<br><br>保留所有垂直直線。水平直線通常是彎曲的。只有地平線仍然是直的。<br><br>與直線投影一樣，圓柱形投影可以垂直壓縮。增加垂直壓縮會降低全景頂部和底部附近的拉伸效果。在完全垂直壓縮時，結果等於等角投影。<br><br><b>@+projection.mercator@：</b>此投影類似於@+projection.cylindrical@，但在較高的垂直視野範圍內，頂部和底部的拉伸不太嚴重。這是圓柱形和等角形投影之間的良好折衷，適用於具有更高垂直視野（超過90°）的360°全景圖。除此之外，其特性與圓柱投影相同：垂直視野限制為180°;只有垂直的直線和地平線在全景圖中保持筆直。<br><br><b>@+projection.equirectangular@：</b>這是全景球體的緯度/經度投影。 等距長方投影可以具有高達360°x 180°的視野，使其適用於全球面全景圖。<br><br>與圓柱投影和麥卡托投影一樣，等距長方投影中只有垂直線和地平線會投影為直線。所有其他線條都變得彎曲。<br><br>等距長方投影, 360° x 180° 等距長方, 等距長方影像在應用程式之間交換球形全景圖的標準格式。許多互動式全景檢視器直接支援等距長方影像。<br><br><b>@+projection.transversecylindrical@，@+projection.transversemercator@和@+projection.transverseequirectangular@：</b>這些投影分別等於@+projection.cylindrical@，@+projection.mercator@和@+projection.equirectangular@，但旋轉90°。它們支援高達360°的垂直視野，而水平視野限制為180°。這些投影適用於高垂直全景圖。<br><br><b>@+projection.circularfisheye@和@+projection.fullframefisheye@：</b>這些投影模擬魚眼鏡頭。兩個投影都給出相同的結果，但@projection.circularfisheye@輸出被裁切為圓形，而@projection.fullframefisheye@輸出被裁切為矩形。所有方向的視野可達360°。<br><br>此投影可使用壓縮設定。在預設的完全壓縮時，結果是真正的魚眼投影。當壓縮減小（滑桿向左移動）時，投影變形為直線投影。壓縮減小的魚眼檢視可用作廣角直線檢視的折衷方案：在全景中心附近保留直線，但朝向邊緣變得更加彎曲。<br><br><b>@+projection.vedutismo@：</b>以18世紀的繪畫風格命名，這個投影保留了通過全景中心的所有對角直線。它最適合具有清晰「消失點」的廣角場景：如果消失點移動到全景中心，則進入消失點的所有線都保持筆直。<br><br>Vedutismo投影支援高達360°的水平FOV，儘管對於非常寬的全景圖，邊緣處的一些垂直拉伸變得明顯。垂直視野限制為180°。任何不通過全景中心點的直線都會彎曲。<br><br><b>@+projection.transversevedutismo@：</b>具有相同的屬性，但水平限制為180°，垂直方向限制為360°，可用於高垂直全景圖。<br><br><b>@+projection.stereographic@：</b>這是從極點觀看球體，並將其投影到平面上的結果。它以「小星球」的觀點而聞名。爲了便於建立小行星，提供了另一個名為「@+projection.stereographicdown@」的投影，它是相同的投影，但是旋轉使得場景的最低點位於全景的中心。<br><br>立體投影具有額外的壓縮參數。在最大壓縮時，結果是真實的立體投影;減小壓縮將視點從極點移動到球體的中心，有效地將檢視變形為直線投影。"
 		},
 		{
 			"id": "publishtowebsite",
-			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui包括一個「PTGui 檢視器」, as in 14外掛，用於在網站上發佈360°或全球形全景圖。該外掛使網站訪問者可以通過按一下並拖動滑鼠來「環顧四周」。有關此類互動式全景圖的示例，請訪問www.ptgui.com上的相簿。<br><br>PTGui可以產生所有必要的檔案，只需點選一下即可在網站上發佈全景圖。 「PTGui 檢視器」, as in 14相容所有現代Web瀏覽器，包括移動裝置上的瀏覽器。<br><br><b>用法</b><br><br>首先應將全景圖拼接成jpeg或tiff格式的常規平面影像。在@menubar.tools.publishtowebsite@中，將拼接的全景圖新增到列表中，然後按<b>@txt.convert@</b>建立Web發佈所需的檔案。最後，產生的檔案需要上傳到Web伺服器。<br><br><b>拼接全景</b><br><br>通常應該使用等距長方投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致「PTGui 檢視器」, as in 14不支援的非對稱裁切。<br><br>記下全景圖的水平FOV：這在全景編輯器側欄中顯示在「投影」下。建議僅將@menubar.tools.publishtowebsite@工具用於寬度超過180°的全景圖：內部全景圖轉換為完整的360°x 180°表示;如果全景的可視部分只是一小部分，則浪費了大量空間。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>上傳到網站</b><br><br>@menubar.tools.publishtowebsite@工具產生許多檔案;這些應該上傳到您的Web伺服器上的資料夾。通常，這是使用FTP，SFTP或SCP完成的。有關如何執行此操作的詳細資訊，請與您的網路託管公司聯繫。檔案發佈后，您可以連結到上傳的.htm檔案以顯示全景圖。<br><br><b>使用自定義模板</b><br><br>PTGui將產生一個具有預設佈局的基本網頁。如果您知道如何編輯「HTML 和 CSS」, 「HTML 檔案」，則可以像任何其他html檔案一樣自定義產生的網頁。或者，可以使用模板自定義@menubar.tools.publishtowebsite@工具產生的頁面佈局。<br><br>選擇<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。按一下@browse@並指向您自己的模板檔案（.htm格式）。或者按一下<b>@publishtowebsite.createtemplate@</b>以建立新模板檔案：這將建立PTGui預設模板的副本，您可以自定義該模板。<br><br>該模板是一個常規.htm檔案，其中包含3個自定義標記：<br><br>{{TITLE}}  - 將替換為網頁標題欄位中輸入的值<br>{{DESCRIPTION}}  - 替換為在「說明」欄位中輸入的文字<br>{{PARAMS}}  - 全景檢視器外掛的參數"
+			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui包括一個「PTGui 檢視器」, as in 14外掛，用於在網站上發佈360°或全球形全景圖。該外掛使網站訪問者可以通過按一下並拖動滑鼠來「環顧四周」。有關此類互動式全景圖的示例，請訪問www.ptgui.com上的相簿。<br><br>PTGui可以產生所有必要的檔案，只需點選一下即可在網站上發佈全景圖。 「PTGui 檢視器」, as in 14相容所有現代Web瀏覽器，包括行動裝置上的瀏覽器。<br><br><b>用法</b><br><br>首先應將全景圖拼接成jpeg或tiff格式的常規平面影像。在@menubar.tools.publishtowebsite@中，將拼接的全景圖新增到列表中，然後按<b>@txt.convert@</b>建立Web發佈所需的檔案。最後，產生的檔案需要上傳到Web伺服器。<br><br><b>拼接全景</b><br><br>通常應該使用等距長方投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致「PTGui 檢視器」, as in 14不支援的非對稱裁切。<br><br>記下全景圖的水平FOV：這在全景編輯器側欄中顯示在「投影」下。建議僅將@menubar.tools.publishtowebsite@工具用於寬度超過180°的全景圖：內部全景圖轉換為完整的360°x 180°表示;如果全景的可視部分只是一小部分，則浪費了大量空間。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>上傳到網站</b><br><br>@menubar.tools.publishtowebsite@工具產生許多檔案;這些應該上傳到您的Web伺服器上的資料夾。通常，這是使用FTP，SFTP或SCP完成的。有關如何執行此操作的詳細資訊，請與您的網路託管公司聯繫。檔案發佈后，您可以連結到上傳的.htm檔案以顯示全景圖。<br><br><b>使用自定義模板</b><br><br>PTGui將產生一個具有預設佈局的基本網頁。如果您知道如何編輯「HTML 和 CSS」, 「HTML 檔案」，則可以像任何其他html檔案一樣自定義產生的網頁。或者，可以使用模板自定義@menubar.tools.publishtowebsite@工具產生的頁面佈局。<br><br>選擇<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。按一下@browse@並指向您自己的模板檔案（.htm格式）。或者按一下<b>@publishtowebsite.createtemplate@</b>以建立新模板檔案：這將建立PTGui預設模板的副本，您可以自定義該模板。<br><br>該模板是一個常規.htm檔案，其中包含3個自定義標記：<br><br>{{TITLE}}  - 將替換為網頁標題欄位中輸入的值<br>{{DESCRIPTION}}  - 替換為在「說明」欄位中輸入的文字<br>{{PARAMS}}  - 全景檢視器外掛的參數"
 		},
 		{
 			"id": "converttocubic",
-			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>使用此工具可將現有的全景圖轉換為 6 個立方體面，或轉換為舊式的 QuickTime VR 格式。<br><br>立方體面是將全景圖投影到立方體 6 個面上所得的影像；許多全景檢視器都需要立方體面格式的來源影像。此外，立方體面可用於修飾拼接全景的最低點和天頂。<br><br>QTVR是QuickTime .mov視訊格式的一種特殊方言，支援球形全景的互動式播放。多年來，這一直是在網頁中嵌入全景圖的首選格式：QuickTime外掛安裝在每臺Mac和許多Windows電腦上（它包含在iTunes for Windows中）。 2009年，Apple已經放棄了對QuickTime的QTVR支援，所以現在應視為舊式格式。<br><br><b>拼接全景</b><br><br>要產生立方體面，首先應將全景圖拼接成單個平面影像。通常應該使用equirectangular投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致非對稱裁切，轉換工具不支援。<br><br>記下全景圖的水平FOV：這將顯示在全景編輯器側欄中的「投影」下。建議僅將此工具用於寬幅或球形全景圖，否則大部分立方體面將為黑色，並且將浪費大量空間以實現全景圖的解析度。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>天底／天頂修飾</b><br><br>立方體面是修飾天底或天頂的理想格式，PTGui以簡單的方式支援：簡單地將您的等距長方…轉換為立方體面（6個單獨的檔案）。在立方體面影像中進行任何必要的修飾。要重新組合equirectangular影像，只需啟動一個新的PTGui專案，將6個立方體面新增為來源影像，然後直接進入@mainwindow.tabs.createpanorama@。 PTGui將通過檢視檔名來確定哪個影像對應于哪個立方體面。檔名後綴（例如panorama.left.jpg，panorama.top.jpg）應與此視窗中「@cubicconverter.cubefacenaming@」配置的後綴相匹配。"
+			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>使用此工具可將現有的全景圖轉換為 6 個立方體面，或轉換為舊式的 QuickTime VR 格式。<br><br>立方體面是將全景圖投影到立方體 6 個面上所得的影像；許多全景檢視器都需要立方體面格式的來源影像。此外，立方體面可用於修飾拼接全景的最低點和天頂。<br><br>QTVR是QuickTime .mov視訊格式的一種特殊方言，支援球形全景的互動式播放。多年來，這一直是在網頁中嵌入全景圖的首選格式：QuickTime外掛安裝在每臺Mac和許多Windows電腦上（它包含在iTunes for Windows中）。 2009年，Apple已經放棄了對QuickTime的QTVR支援，所以現在應視為舊式格式。<br><br><b>拼接全景</b><br><br>要產生立方體面，首先應將全景圖拼接成單個平面影像。通常應該使用等距長方投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致非對稱裁切，轉換工具不支援。<br><br>記下全景圖的水平FOV：這將顯示在全景編輯器側欄中的「投影」下。建議僅將此工具用於寬幅或球形全景圖，否則大部分立方體面將為黑色，並且將浪費大量空間以實現全景圖的解析度。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>天底／天頂修飾</b><br><br>立方體面是修飾天底或天頂的理想格式，PTGui 讓這項工作變得很簡單。只要將等距長方全景圖轉換為立方體面（6 個獨立的檔案）。在立方體面影像中進行任何必要的修飾。要重新組合等距長方影像，只需啟動一個新的PTGui專案，將6個立方體面新增為來源影像，然後直接進入@mainwindow.tabs.createpanorama@。 PTGui將通過檢視檔名來確定哪個影像對應于哪個立方體面。檔名後綴（例如panorama.left.jpg，panorama.top.jpg）應與此視窗中「@cubicconverter.cubefacenaming@」配置的後綴相匹配。"
 		},
 		{
 			"id": "panoramaeditor",
@@ -9216,7 +9216,7 @@
 		},
 		{
 			"id": "mainwindow.lensparamstab",
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>爲了精確拼接，PTGui需要知道用於建立影像的相機和鏡頭的屬性。在大多數情況下，PTGui能夠通過檢查影像的EXIF資料自動確定鏡頭設定，然後幾乎不需要觸控這些設定。僅當未找到EXIF資料時（例如，使用手動對焦鏡頭時），必須在此處輸入相應的鏡頭設定。即便如此，PTGui只需要知道鏡頭的類別和焦距的粗略猜測。優化器將能夠在此處微調所有設定。<br><br>專案可以包含一個或多個鏡頭配置檔案。這允許來自不同鏡頭或相機的影像在同一專案中使用。最初，所有影像都有一個名為「@txt.globallensprofile@」的鏡頭配置檔案。如果將具有不同EXIF鏡頭資料的影像新增到專案中，則會自動建立多個鏡頭配置檔案。每個鏡頭配置檔案都有自己的鏡頭設定、漸暈曲線、移位和@shear@參數和裁切設定。<br><br>您可以使用鏡頭資料庫儲存並稍後檢索鏡頭的參數。鏡頭資料庫最初是空的，它僅用於您自己的資料。可以使用@menubar.tools@ | @lensdatabase@開啟它。鏡頭資料庫記錄可以與特定的EXIF資料相關聯，因此只要載入某個鏡頭的影像，您的設定就會自動載入。有關更多資訊，請參閱： <a href='helppage:lensdatabase'>使用鏡頭資料庫</a><br><br><b>鏡頭失真校正</b><br>所有鏡頭都會出現一定程度的失真（例如桶形失真或枕形失真）。爲了精確拼接，必須糾正這種失真;這是在拼接時即時完成的。 PTGui使用PanoTools鏡頭模型進行失真校正。這使用具有三個參數a，b和c的三階多項式函式。同樣，鏡頭失真由優化器精確確定，因此幾乎不需要觸控這些值。<br><br>PTGui還將補償鏡頭中心與影像中心的任何偏移（Shift）。對於平板掃描器，PTGui還可以補償@shear@。<br><br><b>個別設定</b><br>預設情況下，相同的鏡頭，移位，@shear@和裁切設定用於專案中的所有影像。通過在「@mainwindow.lensparams.useindividual@」列表中選擇特定影像，可以覆蓋特定影像的特定設定。"
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>爲了精確拼接，PTGui需要知道用於建立影像的相機和鏡頭的屬性。在大多數情況下，PTGui能夠通過檢查影像的EXIF資料自動確定鏡頭設定，然後幾乎不需要觸控這些設定。僅當未找到EXIF資料時（例如，使用手動對焦鏡頭時），必須在此處輸入相應的鏡頭設定。即便如此，PTGui只需要知道鏡頭的類別和焦距的粗略猜測。優化器將能夠在此處微調所有設定。<br><br>專案可以包含一個或多個鏡頭配置檔案。這允許來自不同鏡頭或相機的影像在同一專案中使用。最初，所有影像都有一個名為「@txt.globallensprofile@」的鏡頭配置檔案。如果將具有不同EXIF鏡頭資料的影像新增到專案中，則會自動建立多個鏡頭配置檔案。每個鏡頭配置檔案都有自己的鏡頭設定、漸暈曲線、移位和@shear@參數和裁切設定。<br><br>您可以使用鏡頭資料庫儲存並稍後檢索鏡頭的參數。鏡頭資料庫最初是空的，它僅用於您自己的資料。可以使用@menubar.tools@ | @lensdatabase@開啟它。鏡頭資料庫記錄可以與特定的EXIF資料相關聯，因此只要載入某個鏡頭的影像，您的設定就會自動載入。有關更多資訊，請參閱： <a href='helppage:lensdatabase'>使用鏡頭資料庫</a><br><br><b>鏡頭失真校正</b><br>所有鏡頭都會出現一定程度的失真（例如桶形失真或枕形失真）。爲了精確拼接，必須糾正這種失真;這是在拼接時即時完成的。 PTGui使用PanoTools鏡頭型號進行失真校正。這使用具有三個參數a，b和c的三階多項式函式。同樣，鏡頭失真由優化器精確確定，因此幾乎不需要觸控這些值。<br><br>PTGui還將補償鏡頭中心與影像中心的任何偏移（Shift）。對於平板掃描器，PTGui還可以補償@shear@。<br><br><b>個別設定</b><br>預設情況下，相同的鏡頭，移位，@shear@和裁切設定用於專案中的所有影像。通過在「@mainwindow.lensparams.useindividual@」列表中選擇特定影像，可以覆蓋特定影像的特定設定。"
 		},
 		{
 			"id": "mainwindow.croptab",
@@ -9232,11 +9232,11 @@
 		},
 		{
 			"id": "mainwindow.controlpointstab",
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制點用於指示來源影像中的哪些點重合。優化器使用控制點來對齊影像：優化器修改影像位置和鏡頭參數，使所有控制點儘可能匹配。<br><br>PTGui可以自動找到控制點：控制點作為「@alignimages@」的一部分產生（在@mainwindow.tabs.projectassistant@標籤頁中）。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@產生控制點。並且可以使用@mainwindow.cptab.generatecphere@在特定區域產生控制點（參見下文）。<br><br>有時PTGui無法自動產生控制點，在這種情況下，您需要手動新增一些控制點。 @controlpointassistant@視窗（參見@menubar.tools@ | @controlpointassistant@）可幫助您確定哪些影像需要額外的控制點。<br><br>根據經驗，每對重疊影像應至少有4個控制點。控制點應盡量分散在影像對的整個重疊區域中。<br><br>編輯控制點很簡單：<br><br>要<b>新增</b>控制點，請通過按一下每個窗格上方的縮圖選擇兩個重疊的影像。然後按一下左側影像中的一個點，然後按一下右側影像中的相應點。 PTGui將為每個控制點新增一個帶編號的標記。如果啟用了@menubar.controlpoints.autojump@（參見底部工具欄），則在按一下第一個點后，滑鼠指針將跳轉到另一個影像中的預期位置。<br><br>要在特定區域中<b>產生</b>控制點：在按住Shift鍵的同時通過滑鼠拖動來選擇其中一個影像中的矩形。然後右鍵按一下<optional platform='mac'>（或按住Ctrl鍵並按一下）</optional>在所選區域中選擇@mainwindow.cptab.generatecphere@。 PTGui將嘗試在其他影像中查詢匹配的詳細資訊。這要求影像已經對齊：換句話說，全景編輯器應該已經顯示了正確的全景預覽。<br><br>要<b>移動</b>控制點：用滑鼠抓住它並拖動到所需位置。要<b>刪除</b>控制點或更改類別：右鍵按一下標記，或右鍵按一下控制點列表。<br><br>要刪除多個控制點：在按住Shift鍵的同時用滑鼠拖動來選擇影像中的矩形區域。選定的控制點將開始閃爍。然後按Delete鍵，或右鍵按一下<optional platform='mac'>（或按住Ctrl鍵並按一下）</optional>在其中一個選定的控制點上，選擇「刪除」。<br><br>@mainwindow.tabs.controlpoints@標籤頁中的其他滑鼠和鍵盤命令：<br>•使用滑鼠右鍵<optional platform='mac'>（或按Ctrl +拖動或雙指滑動）</optional>拖動和滾動影像。另外，按住Alt鍵可快速拖動。 <optional platform='windows linux'><br>•移動控制點時，按住Ctrl鍵可使滑鼠減速8倍<br>• 按一下滑鼠中鍵可在 100% 縮放和符合視窗大小之間切換。</optional><br>•可以使用鍵盤移動控制點：按一下控制點標記，然後使用方向鍵移動標記。<br><br>在視窗的右側是控制點表。這顯示了所選影像對的所有控制點的列表。「「@cptable.dist@」欄顯示控制點距離。」控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以來源影像像素測量。按一下欄標題即可排序表格。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。<br><br>@mainwindow.imageparamstab.helptext2@"
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制點用於指示來源影像中的哪些點重合。優化器使用控制點來對齊影像：優化器修改影像位置和鏡頭參數，使所有控制點儘可能匹配。<br><br>PTGui可以自動找到控制點：控制點作為「@alignimages@」的一部分產生（在@mainwindow.tabs.projectassistant@標籤頁中）。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@產生控制點。並且可以使用@mainwindow.cptab.generatecphere@在特定區域產生控制點（參見下文）。<br><br>有時PTGui無法自動產生控制點，在這種情況下，您需要手動新增一些控制點。 @controlpointassistant@視窗（參見@menubar.tools@ | @controlpointassistant@）可幫助您確定哪些影像需要額外的控制點。<br><br>根據經驗，每對重疊影像應至少有4個控制點。控制點應盡量分散在影像對的整個重疊區域中。<br><br>編輯控制點很簡單：<br><br>要<b>新增</b>控制點，請通過按一下每個窗格上方的縮圖選擇兩個重疊的影像。然後按一下左側影像中的一個點，然後按一下右側影像中的相應點。 PTGui將為每個控制點新增一個帶編號的標記。如果啟用了@menubar.controlpoints.autojump@（參見底部工具欄），則在按一下第一個點后，滑鼠指針將跳轉到另一個影像中的預期位置。<br><br>要在特定區域中<b>產生</b>控制點：在按住Shift鍵的同時通過滑鼠拖動來選擇其中一個影像中的矩形。然後右鍵按一下<optional platform='mac'>（或按住Ctrl鍵並按一下）</optional>在所選區域中選擇@mainwindow.cptab.generatecphere@。 PTGui將嘗試在其他影像中查詢匹配的詳細資訊。這要求影像已經對齊：換句話說，全景編輯器應該已經顯示了正確的全景預覽。<br><br>要<b>移動</b>控制點：用滑鼠抓住它並拖動到所需位置。要<b>刪除</b>控制點或更改類別：右鍵按一下標記，或右鍵按一下控制點列表。<br><br>要刪除多個控制點：在按住Shift鍵的同時用滑鼠拖動來選擇影像中的矩形區域。選定的控制點將開始閃爍。然後按Delete鍵，或右鍵按一下<optional platform='mac'>（或按住Ctrl鍵並按一下）</optional>在其中一個選定的控制點上，選擇「刪除」。<br><br>@mainwindow.tabs.controlpoints@標籤頁中的其他滑鼠和鍵盤命令：<br>•使用滑鼠右鍵<optional platform='mac'>（或按Ctrl +拖動或雙指滑動）</optional>拖動和滾動影像。另外，按住Alt鍵可快速拖動。 <optional platform='windows linux'><br>•移動控制點時，按住Ctrl鍵可使滑鼠減速8倍<br>• 按一下滑鼠中鍵可在 100% 縮放和符合視窗大小之間切換。</optional><br>•可以使用鍵盤移動控制點：按一下控制點標記，然後使用方向鍵移動標記。<br><br>在視窗的右側是控制點表。這顯示了所選影像對的所有控制點的列表。「「@cptable.dist@」欄顯示控制點距離。」控制點距離表示全景對齊的程度：較低的距離意味著更好的對齊。距離以來源影像像素測量。按一下欄標題即可排序表格。<br><br>通常，低於5的距離是好的。需要注意距離為20或更高的點;這些可能是未對齊的控制點，例如在移動物體上。<br><br>如果有很多高距離的控制點，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景雲台是必要的。<br><br>@mainwindow.imageparamstab.helptext2@"
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",
-			"helptext": "<b>@mainwindow.tabs.optimizer@</b><br><br>PTGui使用兩步處理來對齊影像：首先，在不同影像中的匹配特徵上產生控制點。然後執行優化器，改變影像和鏡頭參數，使控制點儘可能匹配。<br><br>優化器可以通過簡單或高級介面進行控制;使用@mainwindow.tabs.optimizer@標籤頁頂部的@simple@或@advanced@按鈕進行切換。在大多數情況下，簡單的介面就足夠了。 PTGui會將優化器參數設定為通常會產生良好結果的值。<br><br>使用「高級」介面可以對每個優化的參數進行詳細控制。若要深入了解，請將滑鼠指標停留在各參數上以檢視其工具提示。<br><br><b>優化結果</b><br>執行優化器后，PTGui會讓您知道影像的對齊情況。如果優化器報告的結果不太好，則可能存在錯位的控制點。要找到這些控制點，請開啟@controlpointstable@視窗（@menubar.tools@選單）並檢查具有最高距離值的控制點。按兩下表格中的控制點以檢查@mainwindow.tabs.controlpoints@標籤頁中的控制點。執行@menubar.controlpoints@ | @menubar.controlpoints.deleteworst@也可能有幫助。<br><br>如果您一直在獲得平庸的優化結果，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景三腳架頭是必要的。"
+			"helptext": "<b>@mainwindow.tabs.optimizer@</b><br><br>PTGui使用兩步處理來對齊影像：首先，在不同影像中的匹配特徵上產生控制點。然後執行優化器，改變影像和鏡頭參數，使控制點儘可能匹配。<br><br>優化器可以通過簡單或高級介面進行控制;使用@mainwindow.tabs.optimizer@標籤頁頂部的@simple@或@advanced@按鈕進行切換。在大多數情況下，簡單的介面就足夠了。 PTGui會將優化器參數設定為通常會產生良好結果的值。<br><br>使用「高級」介面可以對每個優化的參數進行詳細控制。若要深入了解，請將滑鼠指標停留在各參數上以檢視其工具提示。<br><br><b>優化結果</b><br>執行優化器后，PTGui會讓您知道影像的對齊情況。如果優化器報告的結果不太好，則可能存在錯位的控制點。要找到這些控制點，請開啟@controlpointstable@視窗（@menubar.tools@選單）並檢查具有最高距離值的控制點。按兩下表格中的控制點以檢查@mainwindow.tabs.controlpoints@標籤頁中的控制點。執行@menubar.controlpoints@ | @menubar.controlpoints.deleteworst@也可能有幫助。<br><br>如果您一直在獲得平庸的優化結果，這通常是視差的標誌。具有視差的影像無法完美拼接。應該通過從完全相同的視點拍攝所有影像來避免視差。特別是在室內，使用全景雲台是必要的。"
 		},
 		{
 			"id": "mainwindow.exposuretab",
@@ -9252,7 +9252,7 @@
 		},
 		{
 			"id": "mainwindow.metadatatab",
-			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>影像可以包含嵌入資料，提供有關影像的其他資訊。這叫做@mainwindow.tabs.metadata@。預設情況下，PTGui會將來源影像中的某些中繼資料複製到產生的全景圖：<br><br>•全景拍攝日期：PTGui將使用全景圖的所有來源影像中找到的最早時間戳記。<br><br>•曝光資料：曝光時間，光圈和ISO感光度。僅當所有影像具有相同曝光時才會嵌入此資料。 <optional product='pro'>如果輸出單獨的混合平面，則拼接平面將具有用於該拼接平面的來源影像的曝光資料。</optional><br><br>•ICC色彩配置檔案：全景圖將使用在@mainwindow.tabs.createpanorama@標籤頁的「@mainwindow.createpanoramatab.outputcolorprofile@」中選擇的色彩配置檔案。預設情況下，PTGui會選擇一個能容納所有來源影像色彩的色彩空間。<br><br>•GPS位置：如果可用，則從來源影像複製相機GPS座標。如果來源影像具有不同的座標，則取平均值。如果來源影像中沒有可用的GPS資料，則可以在此標籤頁中輸入座標。<br><br>•影像方向：如果一個或多個來源影像中有拍攝方向（指南針角度），則會將其嵌入全景中。 PTGui將校正每個來源影像的偏航偏移，因此影像方向中繼資料指的是全景中心的觀察方向。如果來源影像中沒有可用的方向資料，則可以在此標籤頁中輸入值。<br><br>•Google PhotoSphere中繼資料：對於equirectangular投影中的全景圖，PTGui將嵌入'gpano'xmp中繼資料。這將確保Facebook，Google和其他網站將影像辨識為球形全景圖。<br><br>•對於直線全景圖，PTGui將嵌入FocalLength和FocalLengthIn35mm標記。<br><br>PTGui會將中繼資料寫入JPEG、TIFF、DNG、Photoshop（.psd和.psb）以及JPEG 2000檔案。<optional product='pro'>OpenEXR檔案會以標準OpenEXR屬性的形式寫入拍攝日期、曝光資料、相機資料和GPS位置。HDR Radiance（.hdr）檔案不包含中繼資料。</optional>"
+			"helptext": "<b>@mainwindow.tabs.metadata@</b><br><br>影像可以包含嵌入資料，提供有關影像的其他資訊。這叫做@mainwindow.tabs.metadata@。預設情況下，PTGui會將來源影像中的某些中繼資料複製到產生的全景圖：<br><br>•全景拍攝日期：PTGui將使用全景圖的所有來源影像中找到的最早時間戳記。<br><br>•曝光資料：曝光時間，光圈和ISO感光度。僅當所有影像具有相同曝光時才會嵌入此資料。 <optional product='pro'>如果輸出單獨的混合平面，則拼接平面將具有用於該拼接平面的來源影像的曝光資料。</optional><br><br>•ICC色彩配置檔案：全景圖將使用在@mainwindow.tabs.createpanorama@標籤頁的「@mainwindow.createpanoramatab.outputcolorprofile@」中選擇的色彩配置檔案。預設情況下，PTGui會選擇一個能容納所有來源影像色彩的色彩空間。<br><br>•GPS位置：如果可用，則從來源影像複製相機GPS座標。如果來源影像具有不同的座標，則取平均值。如果來源影像中沒有可用的GPS資料，則可以在此標籤頁中輸入座標。<br><br>•影像方向：如果一個或多個來源影像中有拍攝方向（指南針角度），則會將其嵌入全景中。 PTGui將校正每個來源影像的偏航偏移，因此影像方向中繼資料指的是全景中心的觀察方向。如果來源影像中沒有可用的方向資料，則可以在此標籤頁中輸入值。<br><br>•Google PhotoSphere中繼資料：對於等距長方投影中的全景圖，PTGui將嵌入'gpano'xmp中繼資料。這將確保Facebook，Google和其他網站將影像辨識為球形全景圖。<br><br>•對於直線全景圖，PTGui將嵌入FocalLength和FocalLengthIn35mm標記。<br><br>PTGui會將中繼資料寫入JPEG、TIFF、DNG、Photoshop（.psd和.psb）以及JPEG 2000檔案。<optional product='pro'>OpenEXR檔案會以標準OpenEXR屬性的形式寫入拍攝日期、曝光資料、相機資料和GPS位置。HDR Radiance（.hdr）檔案不包含中繼資料。</optional>"
 		},
 		{
 			"id": "mainwindow.createpanoramatab",

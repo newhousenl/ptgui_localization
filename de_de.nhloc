@@ -5723,7 +5723,7 @@
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"txt": "PTGui muss auf diesem Computer vor %0 erneut aktiviert werden."
+			"txt": "PTGui muss auf diesem Computer vor dem %0 erneut aktiviert werden."
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",

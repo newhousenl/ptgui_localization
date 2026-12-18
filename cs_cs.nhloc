@@ -865,7 +865,7 @@
 		},
 		{
 			"id": "menubar.project.initializeandoptimize",
-			"txt": "Obnovit parametry objektivu a znovu inicializovat polohu všech zdrojových snímků."
+			"txt": "Inicializovat a optimalizovat"
 		},
 		{
 			"id": "menubar.project.preview",
@@ -917,7 +917,7 @@
 		},
 		{
 			"id": "menubar.tools.philosphere",
-			"txt": "Vytiskne sférické panorama k vystřižení a slepení do „PhiloSphery“."
+			"txt": "Vytvořit PhiloSpheru"
 		},
 		{
 			"id": "menubar.tools.openfolder",
@@ -1054,7 +1054,7 @@
 		},
 		{
 			"id": "menubar.images.include",
-			"txt": "Zahrnout vybrané snímky do panoramatu."
+			"txt": "Zahrnout do panoramatu"
 		},
 		{
 			"id": "menubar.images.exclude",
@@ -1082,7 +1082,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"txt": "Zjistit expoziční řady a propojit je."
+			"txt": "Propojit expoziční řady HDR"
 		},
 		{
 			"id": "menubar.images.unlinkall",
@@ -6308,7 +6308,7 @@
 		},
 		{
 			"id": "menubar.controlpoints.deletenonadjacent",
-			"txt": "Ponechá kontrolní body jen mezi snímky, které přímo sousedí."
+			"txt": "Odstranit kontrolní body mezi nesousedícími snímky"
 		},
 		{
 			"id": "err.controlpoints.deletenonadjacent.didnothing",

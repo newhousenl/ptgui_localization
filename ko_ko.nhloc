@@ -785,7 +785,7 @@
 		},
 		{
 			"id": "menubar.help.licenseinfo",
-			"txt": "라이센스 정보"
+			"txt": "라이선스 정보"
 		},
 		{
 			"id": "menubar.help.systeminfo",
@@ -3197,11 +3197,11 @@
 		},
 		{
 			"id": "licenseinfo.expiredtxt1",
-			"txt": "만료된 임시 라이센스입니다."
+			"txt": "만료된 임시 라이선스입니다."
 		},
 		{
 			"id": "licenseinfo.invalidkey",
-			"txt": "유효한 라이센스 키가 아닙니다."
+			"txt": "유효한 라이선스 키가 아닙니다."
 		},
 		{
 			"id": "licenseinfo.deactivate",
@@ -3209,11 +3209,11 @@
 		},
 		{
 			"id": "licenseinfo.deactivatetxt",
-			"txt": "이 라이센스를 다른 컴퓨터로 이동하거나 이 컴퓨터에서 다른 라이센스 키를 사용하려면 @licenseinfo.deactivate@를 누르십시오."
+			"txt": "이 라이선스를 다른 컴퓨터로 이동하거나 이 컴퓨터에서 다른 라이선스 키를 사용하려면 @licenseinfo.deactivate@를 누르십시오."
 		},
 		{
 			"id": "licenseinfo.deactivatewarning",
-			"txt": "이 컴퓨터에서 PTGui 라이센스가 비활성화됩니다. PTGui를 다른 컴퓨터로 이동하거나 이 컴퓨터에서 다른 라이센스 키를 사용하려면 이 작업을 수행하세요.\n\n계속하면 PTGui가 종료되므로 먼저 작업을 저장하세요."
+			"txt": "이 컴퓨터에서 PTGui 라이선스가 비활성화됩니다. PTGui를 다른 컴퓨터로 이동하거나 이 컴퓨터에서 다른 라이선스 키를 사용하려면 이 작업을 수행하세요.\n\n계속하면 PTGui가 종료되므로 먼저 작업을 저장하세요."
 		},
 		{
 			"id": "licenseinfo.manageactivations",
@@ -3225,11 +3225,11 @@
 		},
 		{
 			"id": "licenseinfo.needprokey",
-			"txt": "라이센스 키는 표준 버전의 PTGui에만 유효합니다. PTGui Pro의 라이센스 키를 입력하거나 표준 버전을 다운로드하세요."
+			"txt": "라이선스 키는 표준 버전의 PTGui에만 유효합니다. PTGui Pro의 라이선스 키를 입력하거나 표준 버전을 다운로드하세요."
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
-			"txt": "라이센스 키가 이 제품에 유효하지 않습니다."
+			"txt": "라이선스 키가 이 제품에 유효하지 않습니다."
 		},
 		{
 			"id": "licenseinfo.trialexpired",
@@ -3253,7 +3253,7 @@
 		},
 		{
 			"id": "licenseinfo.checkinglicense",
-			"txt": "라이센스 확인"
+			"txt": "라이선스 확인"
 		},
 		{
 			"id": "licenseinfo.failedtocontactactivation",
@@ -3265,7 +3265,7 @@
 		},
 		{
 			"id": "licenseinfo.failure",
-			"txt": "라이센스를 활성화하지 못했습니다. 아마도 컴퓨터가 방화벽 상태이거나 인터넷 보안 소프트웨어가 정품 인증 서버에 대한 액세스를 차단하고있을 수 있습니다.\n\n문제가 지속되면 대신 오프라인 정품 인증을 사용하세요.이 창을 닫은 후 @activateoffline@를 누릅니다.\n\n오류 메시지: %0"
+			"txt": "라이선스를 활성화하지 못했습니다. 아마도 컴퓨터가 방화벽 상태이거나 인터넷 보안 소프트웨어가 정품 인증 서버에 대한 액세스를 차단하고있을 수 있습니다.\n\n문제가 지속되면 대신 오프라인 정품 인증을 사용하세요.이 창을 닫은 후 @activateoffline@를 누릅니다.\n\n오류 메시지: %0"
 		},
 		{
 			"id": "licenseinfo.deactivationfailed",
@@ -3285,7 +3285,7 @@
 		},
 		{
 			"id": "licenseinfo.installforallusers",
-			"txt": "이 컴퓨터의 모든 사용자에 대해 이 라이센스를 설치 하시겠습니까?"
+			"txt": "이 컴퓨터의 모든 사용자에 대해 이 라이선스를 설치 하시겠습니까?"
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errnostartmarker",
@@ -4227,7 +4227,7 @@
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
-			"txt": "이 카메라 응답 곡선는 이전 버전의 PTGui Pro에서 생성되었습니다. 카메라 곡선 형식이 변경되어 이전 곡선는 현재 버전과 호환되지 않습니다. 새 카메라 응답 곡선를 생성하세요."
+			"txt": "이 카메라 응답 곡선은 이전 버전의 PTGui Pro에서 생성되었습니다. 카메라 곡선 형식이 변경되어 이전 곡선은 현재 버전과 호환되지 않습니다. 새 카메라 응답 곡선을 생성하세요."
 		},
 		{
 			"id": "err.lensparamsincompatiblewithv10",
@@ -5516,15 +5516,15 @@
 		},
 		{
 			"id": "activationdialog.tx1",
-			"txt": "등록 키는 %0에 대한 라이센스를 구입하신 후 발송된 주문 확인 이메일에 포함되어 있습니다."
+			"txt": "등록 키는 %0에 대한 라이선스를 구입하신 후 발송된 주문 확인 이메일에 포함되어 있습니다."
 		},
 		{
 			"id": "activationdialog.txt2_mac",
-			"txt": "복사 / 붙여 넣기를 사용하여 라이센스 키를 입력하세요: 이메일 애플리케이션에서 키를 선택하고 Cmd + C를 누르십시오. 그런 다음 위의 텍스트 입력란을 클릭하고 Cmd + V를 눌러 코드를 붙여 넣습니다."
+			"txt": "복사 / 붙여 넣기를 사용하여 라이선스 키를 입력하세요: 이메일 애플리케이션에서 키를 선택하고 Cmd + C를 누르십시오. 그런 다음 위의 텍스트 입력란을 클릭하고 Cmd + V를 눌러 코드를 붙여 넣습니다."
 		},
 		{
 			"id": "activationdialog.txt2_nonmac",
-			"txt": "복사 / 붙여 넣기를 사용하여 라이센스 키를 입력하세요. 이메일 응용 프로그램에서 키를 선택하고 Ctrl + C를 누르십시오. 그런 다음 위의 텍스트 필드를 클릭하고 Ctrl + V를 눌러 코드를 붙여 넣습니다."
+			"txt": "복사 / 붙여 넣기를 사용하여 라이선스 키를 입력하세요. 이메일 응용 프로그램에서 키를 선택하고 Ctrl + C를 누르십시오. 그런 다음 위의 텍스트 필드를 클릭하고 Ctrl + V를 눌러 코드를 붙여 넣습니다."
 		},
 		{
 			"id": "activationdialog.txt3",
@@ -6029,7 +6029,7 @@
 		},
 		{
 			"id": "activationdialog.heading_v2",
-			"txt": "이 컴퓨터에서 %0를 활성화해야 합니다. 라이센스 키를 입력하세요:"
+			"txt": "이 컴퓨터에서 %0를 활성화해야 합니다. 라이선스 키를 입력하세요:"
 		},
 		{
 			"id": "activationdialog.txt2_mac_v2",
@@ -6123,7 +6123,7 @@
 		},
 		{
 			"id": "licenseinfo.floating.multipleecomputers",
-			"txt": "유동 라이센스를 사용하고 있습니다. PTGui는 %0대의 컴퓨터에서 동시에 실행할 수 있습니다."
+			"txt": "플로팅 라이선스를 사용하고 있습니다. PTGui는 %0대의 컴퓨터에서 동시에 실행할 수 있습니다."
 		},
 		{
 			"id": "txt.libraw.unsupportedcamera",
@@ -6135,11 +6135,11 @@
 		},
 		{
 			"id": "err.allkeysfailed",
-			"txt": "어떤 라이센스 키도 활성화에 성공하지 못했습니다. 마지막 라이센스 키를 사용하려고 하면 다음 오류가 발생했습니다.\n\n%0"
+			"txt": "어떤 라이선스 키도 활성화에 성공하지 못했습니다. 마지막 라이선스 키를 사용하려고 하면 다음 오류가 발생했습니다.\n\n%0"
 		},
 		{
 			"id": "err.errorforlicensekeynumber",
-			"txt": "라이센스 키 #%0 오류:\n\n%1"
+			"txt": "라이선스 키 #%0 오류:\n\n%1"
 		},
 		{
 			"id": "err.mustactivateingui",
@@ -6673,7 +6673,7 @@
 		},
 		{
 			"id": "about.thirdpartyinfo",
-			"txt": "감사의 말과 제3자 라이센스 정보:"
+			"txt": "감사의 말과 제3자 라이선스 정보:"
 		},
 		{
 			"id": "menubar.window",
@@ -7406,7 +7406,7 @@
 		},
 		{
 			"id": "exposurehdrtab.resetoptimizations",
-			"helptext": "모든 노출 최적화 특성 계수를 재설정하고 곡선를 기본값으로 재설정합니다."
+			"helptext": "모든 노출 최적화 특성 계수를 재설정하고 곡선을 기본값으로 재설정합니다."
 		},
 		{
 			"id": "exposurehdrtab.lensprofile",

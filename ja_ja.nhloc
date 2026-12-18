@@ -7554,7 +7554,7 @@
 		},
 		{
 			"id": "panoeditor.toolbar.equirectangular",
-			"label": "@+projection.equirectangular@投影",
+			"label": "@+projection.equirectangular@",
 			"helptext": "正距円筒投影に切り替えます。360°×180°の球面パノラマに使用する投影法です。"
 		},
 		{

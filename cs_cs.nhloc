@@ -4609,7 +4609,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "Soubor TIFF, který se má odeslat do pluginu pro prolínání, překračuje maximální velikost 4 GB. Panorama je příliš velké a musí být prolnuto interním blenderem.\n\nZvolte místo toho „@mainwindow.createpanoramatab.blendusing@: PTGui“."
+			"txt": "Soubor TIFF, který se má odeslat do pluginu pro prolínání, překračuje maximální velikost 4 GB. Panorama je příliš velké a musí být prolnuto interním blenderem.\n\nZvolte místo toho „@mainwindow.createpanoramatab.blendusing@ PTGui“."
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedsize",

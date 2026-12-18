@@ -4572,7 +4572,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "ブレンドプラグインに送信するTIFFファイルが最大サイズ4GBを超えています。パノラマが大きすぎるため、内部ブレンダーを使用してブレンドする必要があります。\n\n代わりに「@mainwindow.createpanoramatab.blendusing@：PTGui」を選択してください。"
+			"txt": "ブレンドプラグインに送信するTIFFファイルが最大サイズ4GBを超えています。パノラマが大きすぎるため、内部ブレンダーを使用してブレンドする必要があります。\n\n代わりに「@mainwindow.createpanoramatab.blendusing@PTGui」を選択してください。"
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedsize",

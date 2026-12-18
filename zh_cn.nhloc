@@ -4524,7 +4524,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "要发送到混合插件的 TIFF 文件超过最大大小 4 GB。全景图太大，必须使用内部混合器进行混合。\n\n请选择“@mainwindow.createpanoramatab.blendusing@：PTGui”。"
+			"txt": "要发送到混合插件的 TIFF 文件超过最大大小 4 GB。全景图太大，必须使用内部混合器进行混合。\n\n请选择“@mainwindow.createpanoramatab.blendusing@PTGui”。"
 		},
 		{
 			"id": "err.filenotfound",

@@ -4547,7 +4547,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "Een TIFF-bestand dat naar de blender-plug-in wordt verzonden, overschrijdt de maximale grootte van 4 GB. Het panorama is te groot en moet worden geblend met de interne blender.\n\nKies '@mainwindow.createpanoramatab.blendusing@: PTGui'."
+			"txt": "Een TIFF-bestand dat naar de blender-plug-in wordt verzonden, overschrijdt de maximale grootte van 4 GB. Het panorama is te groot en moet worden geblend met de interne blender.\n\nKies '@mainwindow.createpanoramatab.blendusing@ PTGui'."
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedsize",

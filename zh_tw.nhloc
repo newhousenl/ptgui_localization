@@ -4523,7 +4523,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "要傳送到混合外掛程式的 TIFF 檔案超過 4 GB 的大小上限。全景圖太大，必須使用內建的混合器進行混合。\n\n請改選「@mainwindow.createpanoramatab.blendusing@：PTGui」。"
+			"txt": "要傳送到混合外掛程式的 TIFF 檔案超過 4 GB 的大小上限。全景圖太大，必須使用內建的混合器進行混合。\n\n請改選「@mainwindow.createpanoramatab.blendusing@PTGui」。"
 		},
 		{
 			"id": "err.filenotfound",

@@ -4496,7 +4496,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "Um arquivo TIFF a ser enviado ao plugin de mesclagem excede o tamanho máximo de 4 GB. O panorama é grande demais e precisa ser mesclado com o mesclador interno.\n\nEscolha '@mainwindow.createpanoramatab.blendusing@: PTGui'."
+			"txt": "Um arquivo TIFF a ser enviado ao plugin de mesclagem excede o tamanho máximo de 4 GB. O panorama é grande demais e precisa ser mesclado com o mesclador interno.\n\nEscolha '@mainwindow.createpanoramatab.blendusing@ PTGui'."
 		},
 		{
 			"id": "err.filenotfound",

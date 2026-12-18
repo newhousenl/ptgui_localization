@@ -4505,7 +4505,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "Un archivo TIFF que se enviará al complemento de mezcla excede el tamaño máximo de 4 GB. El panorama es demasiado grande y debe combinarse utilizando el algoritmo de mezcla interno.\n\nElija «@mainwindow.createpanoramatab.blendusing@: PTGui»."
+			"txt": "Un archivo TIFF que se enviará al complemento de mezcla excede el tamaño máximo de 4 GB. El panorama es demasiado grande y debe combinarse utilizando el algoritmo de mezcla interno.\n\nElija «@mainwindow.createpanoramatab.blendusing@ PTGui»."
 		},
 		{
 			"id": "err.filenotfound",

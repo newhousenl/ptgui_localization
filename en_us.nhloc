@@ -4730,7 +4730,7 @@
 },
 {
     "id": "err.externalblender.tiffover4gb",
-    "txt": "A TIFF file to be sent to the blending plugin exceeds the maximum size of 4GB. The panorama is too large and must be blended using the internal blender.\n\nPlease choose '@mainwindow.createpanoramatab.blendusing@: PTGui' instead."
+    "txt": "A TIFF file to be sent to the blending plugin exceeds the maximum size of 4GB. The panorama is too large and must be blended using the internal blender.\n\nPlease choose '@mainwindow.createpanoramatab.blendusing@ PTGui' instead."
 },
 {
     "id": "err.stitcher.imagehasunexpectedsize",

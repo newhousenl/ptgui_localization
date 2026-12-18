@@ -4562,7 +4562,7 @@
 		},
 		{
 			"id": "err.externalblender.tiffover4gb",
-			"txt": "Eine TIFF-Datei, die an das Blending-Plug-in gesendet werden soll, überschreitet die maximale Größe von 4 GB. Das Panorama ist zu groß und muss mit dem internen Überblendalgorithmus zusammengefügt werden.\n\nBitte wählen Sie stattdessen '@mainwindow.createpanoramatab.blendusing@ : PTGui'."
+			"txt": "Eine TIFF-Datei, die an das Blending-Plug-in gesendet werden soll, überschreitet die maximale Größe von 4 GB. Das Panorama ist zu groß und muss mit dem internen Überblendalgorithmus zusammengefügt werden.\n\nBitte wählen Sie stattdessen '@mainwindow.createpanoramatab.blendusing@ PTGui'."
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedsize",

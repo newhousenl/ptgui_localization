@@ -2241,7 +2241,7 @@
 		{
 			"id": "mainwindow.metadata.latlongtxt1",
 			"format": "html",
-			"txt": "Entrez la latitude et la longitude séparées par une virgule. Par exemple : 40°46'52.92<br>Accédez à <a href=\"https://maps.google.com/\">Google Maps</a> pour trouver les coordonnées d'un lieu."
+			"txt": "Entrez la latitude et la longitude séparées par une virgule. Par exemple : 40°46'52.92\", -73°57'58.02\"<br>Accédez à <a href=\"https://maps.google.com/\">Google Maps</a> pour trouver les coordonnées d'un lieu."
 		},
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",

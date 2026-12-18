@@ -4048,7 +4048,7 @@
 		},
 		{
 			"id": "focallengthdialog.heading.unknownfocallength",
-			"txt": "无法从 EXIF 数据确定焦距和镜头类型。请选择使用的镜头："
+			"txt": "PTGui 需要知道焦距和镜头类型，但无法从 EXIF 数据中确定这些信息。请选择所用的镜头类型："
 		},
 		{
 			"id": "focallengthdialog.regularlens",
@@ -6125,7 +6125,7 @@
 		},
 		{
 			"id": "txt.libraw.unsupportedcamera",
-			"txt": "PTGui 中的RAW 转换器当前不支持来自此相机 (%0) 的 RAW 文件。要使用这些图像，请在 Adobe Photoshop 或 Adobe Lightroom 等 RAW 转换器中将它们转换为 16 位 TIFF 文件。转换后的 TIFF 文件可以在 PTGui 中加载。"
+			"txt": "PTGui 中的 RAW 转换器当前不支持来自此相机 (%0) 的 RAW 文件。要使用这些图像，请在 Adobe Photoshop 或 Adobe Lightroom 等 RAW 转换器中将它们转换为 16 位 TIFF 文件。转换后的 TIFF 文件可以在 PTGui 中加载。"
 		},
 		{
 			"id": "err.activationfromjsonfailed",

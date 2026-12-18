@@ -283,11 +283,11 @@
 		},
 		{
 			"id": "txt.savetonemapsettings",
-			"txt": "Guardar configuración de mapeo de tonos"
+			"txt": "Guardar ajustes de mapeo de tonos"
 		},
 		{
 			"id": "txt.loadtonemapsettings",
-			"txt": "Cargar configuración de mapeo de tonos"
+			"txt": "Cargar ajustes de mapeo de tonos"
 		},
 		{
 			"id": "txt.openpanorama",
@@ -343,15 +343,15 @@
 		},
 		{
 			"id": "makedefault.confirmation",
-			"txt": "¿Desea usar la configuración actual como predeterminada para los proyectos nuevos?"
+			"txt": "¿Desea usar los ajustes actuales como predeterminados para los proyectos nuevos?"
 		},
 		{
 			"id": "menubar.file.resetdefault",
-			"txt": "Restablecer la configuración predeterminada del proyecto"
+			"txt": "Restablecer los ajustes predeterminados del proyecto"
 		},
 		{
 			"id": "resetdefault.confirmation",
-			"txt": "Esto eliminará la configuración predeterminada guardada para nuevos proyectos. PTGui utilizará sus propios parámetros predeterminados cuando inicie un nuevo proyecto."
+			"txt": "Esto eliminará los ajustes predeterminados guardados para nuevos proyectos. PTGui utilizará sus propios parámetros predeterminados cuando inicie un nuevo proyecto."
 		},
 		{
 			"id": "menubar.file.newinstance",
@@ -1277,7 +1277,7 @@
 		{
 			"id": "mainwindow.projectassistant.multiplelenses",
 			"format": "html",
-			"txt": "Se usan varios objetivos; cambie la configuración en la pestaña <a href=0>@mainwindow.tabs.lenssettings@</a>."
+			"txt": "Se usan varios objetivos; cambie los ajustes en la pestaña <a href=0>@mainwindow.tabs.lenssettings@</a>."
 		},
 		{
 			"id": "mainwindow.projectassistant.projection",
@@ -1682,7 +1682,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.askreoptimize",
-			"txt": "La configuración cambió. ¿Desea ejecutar una nueva optimización con la configuración modificada?"
+			"txt": "Los ajustes han cambiado. ¿Desea ejecutar una nueva optimización con los ajustes modificados?"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.vignettingcurve",
@@ -1726,7 +1726,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusionsettings",
-			"txt": "configuración de fusión de exposición"
+			"txt": "ajustes de fusión de exposición"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.tonemapsettings",
@@ -1747,7 +1747,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnsingleblendplane",
-			"txt": "Todas las imágenes de origen se tomaron con la misma configuración de exposición. Para crear un panorama HDR, tome imágenes de horquillado (fotos de la misma escena con distintos tiempos de exposición)."
+			"txt": "Todas las imágenes de origen se tomaron con los mismos ajustes de exposición. Para crear un panorama HDR, tome imágenes de horquillado (fotos de la misma escena con distintos tiempos de exposición)."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numbracketsinfo",
@@ -1958,11 +1958,11 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.subheading",
-			"txt": "Cuando este proyecto se aplique como plantilla, copiar la siguiente configuración:"
+			"txt": "Cuando este proyecto se aplique como plantilla, copiar los siguientes ajustes:"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.lensandcrop",
-			"txt": "Configuración de objetivo y recorte"
+			"txt": "Ajustes de objetivo y recorte"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.imageparameters",
@@ -1974,7 +1974,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.panoramasettings",
-			"txt": "Configuración de panorama, HDR y salida"
+			"txt": "Ajustes de panorama, HDR y salida"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.projectsettings",
@@ -2014,11 +2014,11 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.batchbuilder.useexifshort",
-			"txt": "Inicializar la configuración del objetivo de cada proyecto con los datos EXIF de las imágenes"
+			"txt": "Inicializar los ajustes del objetivo de cada proyecto con los datos EXIF de las imágenes"
 		},
 		{
 			"id": "mainwindow.projectsettings.batchbuilder.useexif",
-			"txt": "@mainwindow.projectsettings.batchbuilder.useexifshort@ (anular la configuración del objetivo en esta plantilla)"
+			"txt": "@mainwindow.projectsettings.batchbuilder.useexifshort@ (anular los ajustes del objetivo en esta plantilla)"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc",
@@ -2030,7 +2030,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useexif",
-			"txt": "Inicializar automáticamente la configuración del objetivo con los datos EXIF al añadir imágenes (excepto en el @batchbuilder@)"
+			"txt": "Inicializar automáticamente los ajustes del objetivo con los datos EXIF al añadir imágenes (excepto en el @batchbuilder@)"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.askinitializeandoptimize",
@@ -2332,7 +2332,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.fileformatsettings",
-			"txt": "Configuración:"
+			"txt": "Ajustes:"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.fileformat",
@@ -2737,7 +2737,7 @@
 		},
 		{
 			"id": "photometricsettings.title",
-			"txt": "Configuración del ajuste de exposición y color"
+			"txt": "Ajustes de exposición y color"
 		},
 		{
 			"id": "previewappselector.openinptguiviewer",
@@ -2774,7 +2774,7 @@
 		},
 		{
 			"id": "options.defaultsettings",
-			"txt": "Configuración predeterminada"
+			"txt": "Ajustes predeterminados"
 		},
 		{
 			"id": "options.viewers",
@@ -2911,7 +2911,7 @@
 		{
 			"id": "options.defaultsettings.txt",
 			"format": "html",
-			"txt": "¿Busca una manera de cambiar la configuración predeterminada de los proyectos de PTGui, por ejemplo el formato de archivo de salida predeterminado? Puede hacerlo con la función @menubar.file.makedefault@, de la siguiente manera:<br><br>- Inicie un proyecto nuevo con @menubar.file@ | @menubar.file.newproject@<br>- Realice los cambios deseados en la configuración<br>- Seleccione @menubar.file@ | @menubar.file.makedefault@<br><br>Para restablecer toda la configuración predeterminada a los valores predeterminados de PTGui, use @menubar.file@ | @menubar.file.resetdefault@."
+			"txt": "¿Busca una manera de cambiar los ajustes predeterminados de los proyectos de PTGui, por ejemplo el formato de archivo de salida predeterminado? Puede hacerlo con la función @menubar.file.makedefault@, de la siguiente manera:<br><br>- Inicie un proyecto nuevo con @menubar.file@ | @menubar.file.newproject@<br>- Realice los cambios deseados en los ajustes<br>- Seleccione @menubar.file@ | @menubar.file.makedefault@<br><br>Para restablecer todos los ajustes predeterminados a los valores predeterminados de PTGui, use @menubar.file@ | @menubar.file.resetdefault@."
 		},
 		{
 			"id": "options.defaultfolders",
@@ -3151,7 +3151,7 @@
 		},
 		{
 			"id": "options.errtxttempfolders",
-			"txt": "Compruebe la configuración de la sección de archivos temporales. En caso de duda, simplemente deje la sección Archivos temporales en blanco. En ese caso, PTGui seleccionará una carpeta adecuada automáticamente."
+			"txt": "Compruebe los ajustes de la sección de archivos temporales. En caso de duda, simplemente deje la sección Archivos temporales en blanco. En ese caso, PTGui seleccionará una carpeta adecuada automáticamente."
 		},
 		{
 			"id": "about.version",
@@ -3434,11 +3434,11 @@
 		},
 		{
 			"id": "err.blendernotconfigured",
-			"txt": "%0 no está configurado. Compruebe la configuración en %1 - @options.plugins@."
+			"txt": "%0 no está configurado. Compruebe los ajustes en %1 - @options.plugins@."
 		},
 		{
 			"id": "err.blendernotfound",
-			"txt": "No se encontró la aplicación %0 configurada. Compruebe la configuración en %1 - @options.plugins@."
+			"txt": "No se encontró la aplicación %0 configurada. Compruebe los ajustes en %1 - @options.plugins@."
 		},
 		{
 			"id": "err.blenderfailed",
@@ -3614,7 +3614,7 @@
 		},
 		{
 			"id": "batchbuilderdetect.title",
-			"txt": "Configuración de detección de panoramas"
+			"txt": "Ajustes de detección de panoramas"
 		},
 		{
 			"id": "batchbuilderdetect.method",
@@ -4101,7 +4101,7 @@
 		},
 		{
 			"id": "lensdatabase.addmappingtxt",
-			"txt": "Para usar estas configuraciones de objetivos como configuraciones predeterminadas para imágenes con ciertos datos EXIF: cargue una imagen y vaya a la pestaña @mainwindow.tabs.lenssettings@ (PTGui debe estar en modo avanzado). Se puede añadir una asociación a través de «EXIF - @mainwindow.lensparams.makeexifassociation@»."
+			"txt": "Para usar estos ajustes de objetivos como ajustes predeterminados para imágenes con ciertos datos EXIF: cargue una imagen y vaya a la pestaña @mainwindow.tabs.lenssettings@ (PTGui debe estar en modo avanzado). Se puede añadir una asociación a través de «EXIF - @mainwindow.lensparams.makeexifassociation@»."
 		},
 		{
 			"id": "lensdatabase.confirmdeletesingleitem",
@@ -4145,7 +4145,7 @@
 		},
 		{
 			"id": "lensdatabase.exifassociationsheading",
-			"txt": "Estas configuraciones se aplicarán automáticamente cuando se cargue una imagen que contenga los siguientes datos EXIF:"
+			"txt": "Estos ajustes se aplicarán automáticamente cuando se cargue una imagen que contenga los siguientes datos EXIF:"
 		},
 		{
 			"id": "errorsframe.caption",
@@ -4205,11 +4205,11 @@
 		},
 		{
 			"id": "err.notanexposurefusionsettingsfile",
-			"txt": "Este no es un archivo de configuración de fusión de exposición de PTGui."
+			"txt": "Este no es un archivo de ajustes de fusión de exposición de PTGui."
 		},
 		{
 			"id": "err.tonemapsettingsincompatible",
-			"txt": "Esta configuración de mapeo de tonos no es compatible con esta versión de PTGui."
+			"txt": "Estos ajustes de mapeo de tonos no son compatibles con esta versión de PTGui."
 		},
 		{
 			"id": "err.oldcameraresponsecurve",
@@ -4841,7 +4841,7 @@
 		},
 		{
 			"id": "warn.saveandsendtobatchstitcher.projectwillbeclosed",
-			"txt": "Para este proyecto, el Cosido por lotes está configurado para generar puntos de control y alinear las imágenes. Después de la alineación, los resultados se volverán a escribir en el archivo de proyecto actual. Para evitar modificaciones simultáneas en el mismo archivo de proyecto, el proyecto en esta ventana se cerrará.\n\nSi no desea que el Cosido por lotes genere puntos de control y modifique el archivo del proyecto, pulse @cancel@ ahora y cambie la configuración en @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@.\n\nO pulse @ok@ para enviar el proyecto al Cosido por lotes; se cargará un nuevo proyecto vacío en esta ventana."
+			"txt": "Para este proyecto, el Cosido por lotes está configurado para generar puntos de control y alinear las imágenes. Después de la alineación, los resultados se volverán a escribir en el archivo de proyecto actual. Para evitar modificaciones simultáneas en el mismo archivo de proyecto, el proyecto en esta ventana se cerrará.\n\nSi no desea que el Cosido por lotes genere puntos de control y modifique el archivo del proyecto, pulse @cancel@ ahora y cambie los ajustes en @mainwindow.projectsettings.batchstitcheractions@ en la pestaña @mainwindow.tabs.projectsettings@.\n\nO pulse @ok@ para enviar el proyecto al Cosido por lotes; se cargará un nuevo proyecto vacío en esta ventana."
 		},
 		{
 			"id": "err.nothingtooptimize",
@@ -4853,7 +4853,7 @@
 		},
 		{
 			"id": "err.optimizerfailed",
-			"txt": "El optimizador no logró una buena alineación de las imágenes. Es posible que la desalineación actual de las imágenes haga que el optimizador se atasque. En ese caso, ejecutar «@menubar.project.initializeandoptimize@» puede ayudar: restablece la configuración del objetivo y las posiciones de las imágenes a su estado inicial e intenta reposicionar las imágenes desde cero.\n\n¿Desea ejecutar «@menubar.project.initializeandoptimize@»?"
+			"txt": "El optimizador no logró una buena alineación de las imágenes. Es posible que la desalineación actual de las imágenes haga que el optimizador se atasque. En ese caso, ejecutar «@menubar.project.initializeandoptimize@» puede ayudar: restablece los ajustes del objetivo y las posiciones de las imágenes a su estado inicial e intenta reposicionar las imágenes desde cero.\n\n¿Desea ejecutar «@menubar.project.initializeandoptimize@»?"
 		},
 		{
 			"id": "txt.confirmlinkhdrsets",
@@ -5033,7 +5033,7 @@
 		},
 		{
 			"id": "publishtowebsite.settings",
-			"txt": "Configuración:"
+			"txt": "Ajustes:"
 		},
 		{
 			"id": "publishtowebsite.converting",
@@ -5438,19 +5438,19 @@
 		},
 		{
 			"id": "gridsetup.errwiderthan360byoverlap",
-			"txt": "Con esta configuración, el panorama tendría más de 360° de ancho. Si se trata de un panorama de 360°, seleccione la opción «@gridsetup.stretch360@». De lo contrario, aumente el porcentaje de superposición horizontal para que las imágenes queden más juntas."
+			"txt": "Con estos ajustes, el panorama tendría más de 360° de ancho. Si se trata de un panorama de 360°, seleccione la opción «@gridsetup.stretch360@». De lo contrario, aumente el porcentaje de superposición horizontal para que las imágenes queden más juntas."
 		},
 		{
 			"id": "gridsetup.errwiderthan360byspacing",
-			"txt": "Con esta configuración, el panorama tendría más de 360° de ancho. Si se trata de un panorama de 360°, seleccione la opción «@gridsetup.stretch360@». De lo contrario, reduzca el ángulo de espaciado horizontal para que las imágenes queden más juntas."
+			"txt": "Con estos ajustes, el panorama tendría más de 360° de ancho. Si se trata de un panorama de 360°, seleccione la opción «@gridsetup.stretch360@». De lo contrario, reduzca el ángulo de espaciado horizontal para que las imágenes queden más juntas."
 		},
 		{
 			"id": "gridsetup.errhigherthan180byoverlap",
-			"txt": "Con esta configuración, el panorama tendría más de 180° de alto. Aumente el porcentaje de superposición vertical para que las imágenes queden más juntas."
+			"txt": "Con estos ajustes, el panorama tendría más de 180° de alto. Aumente el porcentaje de superposición vertical para que las imágenes queden más juntas."
 		},
 		{
 			"id": "gridsetup.errhigherthan180byspacing",
-			"txt": "Con esta configuración, el panorama tendría más de 180° de alto. Reduzca el ángulo de espaciado vertical para que las imágenes queden más juntas."
+			"txt": "Con estos ajustes, el panorama tendría más de 180° de alto. Reduzca el ángulo de espaciado vertical para que las imágenes queden más juntas."
 		},
 		{
 			"id": "qtvrsettings.cubefacesize",
@@ -5799,11 +5799,11 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.panoramasettings_nonpro",
-			"txt": "Configuración de panorama y salida"
+			"txt": "Ajustes de panorama y salida"
 		},
 		{
 			"id": "mainwindow.projectsettings.misc.useexif_nonpro",
-			"txt": "Inicializar automáticamente la configuración del objetivo con los datos EXIF al añadir imágenes"
+			"txt": "Inicializar automáticamente los ajustes del objetivo con los datos EXIF al añadir imágenes"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings",
@@ -6085,7 +6085,7 @@
 		},
 		{
 			"id": "options.monitorcolorprofile.windowsdefault",
-			"txt": "Usar la configuración de color de Windows"
+			"txt": "Usar los ajustes de color de Windows"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
@@ -6563,12 +6563,12 @@
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.warnifldrpreview",
 			"format": "html",
-			"txt": "Esta configuración solo afecta a la salida HDR. Ahora está viendo el panorama LDR. <a href=\"0\">Cambiar a la vista previa HDR</a>"
+			"txt": "Estos ajustes solo afectan a la salida HDR. Ahora está viendo el panorama LDR. <a href=\"0\">Cambiar a la vista previa HDR</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifhdrpreview",
 			"format": "html",
-			"txt": "Esta configuración solo afecta a la salida LDR. Ahora está viendo el panorama HDR. <a href=\"0\">Cambiar a la vista previa LDR</a>"
+			"txt": "Estos ajustes solo afectan a la salida LDR. Ahora está viendo el panorama HDR. <a href=\"0\">Cambiar a la vista previa LDR</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.warnifpreviewexposure",
@@ -6634,7 +6634,7 @@
 		{
 			"id": "panoramaeditor.sidebar.warnifforcedhdrpreview",
 			"format": "html",
-			"txt": "Esta configuración solo afecta a la salida LDR. Ahora está viendo el panorama HDR."
+			"txt": "Estos ajustes solo afectan a la salida LDR. Ahora está viendo el panorama HDR."
 		},
 		{
 			"id": "err.openfilewithappfailed",
@@ -6953,11 +6953,11 @@
 		},
 		{
 			"id": "menubar.file.makedefault",
-			"helptext": "Usar la configuración actual del proyecto como predeterminada para nuevos proyectos"
+			"helptext": "Usar los ajustes actuales del proyecto como predeterminados para nuevos proyectos"
 		},
 		{
 			"id": "menubar.file.resetdefault",
-			"helptext": "Restaurar la configuración de proyecto predeterminada original de PTGui. Esto elimina cualquier configuración personalizada realizada con @menubar.file.makedefault@."
+			"helptext": "Restaurar los ajustes de proyecto predeterminados originales de PTGui. Esto elimina cualquier ajuste personalizado realizado con @menubar.file.makedefault@."
 		},
 		{
 			"id": "menubar.file.newinstance",
@@ -7081,7 +7081,7 @@
 			"id": "lensparams.globallens",
 			"label": "Perfiles de objetivos",
 			"helptext": "Un proyecto puede contener uno o más perfiles de objetivos. Inicialmente, hay un solo perfil de objetivo llamado «@txt.globallensprofile@» para todas las imágenes.",
-			"morehelptext": "<br><br>Se puede añadir un perfil de objetivo haciendo clic en el botón + de abajo. Se crean automáticamente múltiples perfiles de objetivos si se añaden al proyecto imágenes con diferentes datos de objetivos EXIF. Si hay más de un perfil de objetivo, a cada imagen se le puede asignar un perfil de objetivo en la lista «@mainwindow.lensparams.useindividual@» de abajo.<br><br>Cada perfil de objetivo tiene su propia configuración de objetivo, curva de viñeteado, parámetros de desplazamiento y @shear@, y configuración de recorte."
+			"morehelptext": "<br><br>Se puede añadir un perfil de objetivo haciendo clic en el botón + de abajo. Se crean automáticamente múltiples perfiles de objetivos si se añaden al proyecto imágenes con diferentes datos de objetivos EXIF. Si hay más de un perfil de objetivo, a cada imagen se le puede asignar un perfil de objetivo en la lista «@mainwindow.lensparams.useindividual@» de abajo.<br><br>Cada perfil de objetivo tiene sus propios ajustes de objetivo, curva de viñeteado, parámetros de desplazamiento y @shear@, y ajustes de recorte."
 		},
 		{
 			"id": "lensparams.globallens.add",
@@ -7099,7 +7099,7 @@
 		{
 			"id": "lensparams.lensdatabasebutton",
 			"helptext": "Los parámetros del objetivo se pueden almacenar en la base de datos de objetivos para su uso futuro.",
-			"morehelptext": "<br><br>Inicialmente, la base de datos de objetivos está vacía; puede usarla para guardar su propia configuración. Cada registro consta de los parámetros del objetivo, los parámetros de desplazamiento y de @shear@, y los parámetros de recorte. Use @save@ para guardar la configuración seleccionada en la base de datos de objetivos, o @load@ para leerla de la base de datos de objetivos.<br><br>Un registro de la base de datos de objetivos se puede asociar con los datos EXIF de las imágenes cargadas actualmente, de modo que la configuración del objetivo se aplique automáticamente cuando se carga una imagen similar. Esto se puede hacer haciendo clic en el botón EXIF de abajo.<br><br>La base de datos de objetivos se puede abrir a través del menú @menubar.tools@. Ver también: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
+			"morehelptext": "<br><br>Inicialmente, la base de datos de objetivos está vacía; puede usarla para guardar sus propios ajustes. Cada registro consta de los parámetros del objetivo, los parámetros de desplazamiento y de @shear@, y los parámetros de recorte. Use @save@ para guardar los ajustes seleccionados en la base de datos de objetivos, o @load@ para leerlos de la base de datos de objetivos.<br><br>Un registro de la base de datos de objetivos se puede asociar con los datos EXIF de las imágenes cargadas actualmente, de modo que los ajustes del objetivo se apliquen automáticamente cuando se carga una imagen similar. Esto se puede hacer haciendo clic en el botón EXIF de abajo.<br><br>La base de datos de objetivos se puede abrir a través del menú @menubar.tools@. Ver también: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
 		},
 		{
 			"id": "lensparams.focallength",
@@ -7149,13 +7149,13 @@
 		},
 		{
 			"id": "lensparams.exifbutton",
-			"helptext": "Asociaciones EXIF:<br><br>• inicializar la configuración del objetivo o el tamaño del sensor a partir de los datos EXIF.<br>• asociar los datos EXIF de la imagen actual a un registro específico de la base de datos de objetivos: la configuración del objetivo se aplicará automáticamente cuando se cargue una imagen del mismo objetivo.",
+			"helptext": "Asociaciones EXIF:<br><br>• inicializar los ajustes del objetivo o el tamaño del sensor a partir de los datos EXIF.<br>• asociar los datos EXIF de la imagen actual a un registro específico de la base de datos de objetivos: los ajustes del objetivo se aplicarán automáticamente cuando se cargue una imagen del mismo objetivo.",
 			"morehelptext": "<br><br>Consulte también: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a> y <a href='helppage:cameradatabase'>Uso de la base de datos de cámaras</a>"
 		},
 		{
 			"id": "lensparams.individualparams",
 			"helptext": "Anula los ajustes anteriores para imágenes individuales.",
-			"morehelptext": "<br><br>De forma predeterminada, se usa la misma configuración de objetivo, desplazamiento, @shear@ y recorte para todas las imágenes del proyecto. Marque las casillas de abajo para usar una configuración distinta en imágenes individuales. Luego, los parámetros individuales se pueden configurar en la pestaña @mainwindow.tabs.imageparameters@. El optimizador optimizará los parámetros seleccionados individualmente.<br><br>Si se definen múltiples perfiles de objetivos, se puede seleccionar un perfil de objetivos para cada imagen de origen."
+			"morehelptext": "<br><br>De forma predeterminada, se usan los mismos ajustes de objetivo, desplazamiento, @shear@ y recorte para todas las imágenes del proyecto. Marque las casillas de abajo para usar ajustes distintos en imágenes individuales. Luego, los parámetros individuales se pueden configurar en la pestaña @mainwindow.tabs.imageparameters@. El optimizador optimizará los parámetros seleccionados individualmente.<br><br>Si se definen múltiples perfiles de objetivos, se puede seleccionar un perfil de objetivos para cada imagen de origen."
 		},
 		{
 			"id": "portraitorientation.shutterup",
@@ -7178,7 +7178,7 @@
 		{
 			"id": "croptab.individualcrop",
 			"helptext": "Usar un desplazamiento de recorte individual para esta imagen.",
-			"morehelptext": "<br><br>De forma predeterminada, todas las imágenes (o todas las imágenes que utilicen el mismo perfil de objetivo) utilizarán la misma configuración de recorte. Al marcar esta casilla, se puede mover el área de recorte para esta imagen específica. Esto puede ser útil para equipos de múltiples cámaras y cámaras 360° de una sola toma, donde cada objetivo tendrá la misma proyección pero un desplazamiento diferente.<br><br>Esto solo <b>mueve</b> el área de recorte; su tamaño seguirá siendo el mismo que el de las otras imágenes. Si se necesita un recorte de tamaño diferente, use parámetros de objetivo individuales para esta imagen.<br><br>Corresponde a la casilla de verificación «recortar» en la sección «@mainwindow.lensparams.useindividual@» en la pestaña @mainwindow.tabs.lenssettings@."
+			"morehelptext": "<br><br>De forma predeterminada, todas las imágenes (o todas las imágenes que utilicen el mismo perfil de objetivo) utilizarán los mismos ajustes de recorte. Al marcar esta casilla, se puede mover el área de recorte para esta imagen específica. Esto puede ser útil para equipos de múltiples cámaras y cámaras 360° de una sola toma, donde cada objetivo tendrá la misma proyección pero un desplazamiento diferente.<br><br>Esto solo <b>mueve</b> el área de recorte; su tamaño seguirá siendo el mismo que el de las otras imágenes. Si se necesita un recorte de tamaño diferente, use parámetros de objetivo individuales para esta imagen.<br><br>Corresponde a la casilla de verificación «recortar» en la sección «@mainwindow.lensparams.useindividual@» en la pestaña @mainwindow.tabs.lenssettings@."
 		},
 		{
 			"id": "croptab.nocrop",
@@ -7336,7 +7336,7 @@
 		{
 			"id": "optimizertab.minimizelensdistortion",
 			"helptext": "Habilitar la optimización de la distorsión del objetivo y el desplazamiento del objetivo.",
-			"morehelptext": "<br><br>Cuando está habilitado, el optimizador ajustará la configuración aplicable en la pestaña @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@:</b> la distorsión del objetivo no se optimizará. Esto puede ser útil cuando se usan datos de objetivos precalibrados.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@:</b> solo optimiza el parámetro «b» de la distorsión del objetivo. Puede usarse si solo hay pocos puntos de control, o si las imágenes sufren errores de paralaje, para reducir el riesgo de sobreajuste.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@:</b> optimiza completamente la distorsión del objetivo (a, b y c).<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@ (la configuración recomendada):</b> optimiza completamente la distorsión y también el desplazamiento del objetivo. Así se obtiene la unión más precisa."
+			"morehelptext": "<br><br>Cuando está habilitado, el optimizador modificará los ajustes correspondientes en la pestaña @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@:</b> la distorsión del objetivo no se optimizará. Esto puede ser útil cuando se usan datos de objetivos precalibrados.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@:</b> solo optimiza el parámetro «b» de la distorsión del objetivo. Puede usarse si solo hay pocos puntos de control, o si las imágenes sufren errores de paralaje, para reducir el riesgo de sobreajuste.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@:</b> optimiza completamente la distorsión del objetivo (a, b y c).<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@ (el ajuste recomendado):</b> optimiza completamente la distorsión y también el desplazamiento del objetivo. Así se obtiene la unión más precisa."
 		},
 		{
 			"id": "optimizertab.simplebutton",
@@ -7344,13 +7344,13 @@
 		},
 		{
 			"id": "optimizertab.optimizeglobally",
-			"helptext": "Seleccione la configuración global del objetivo que se optimizará.",
-			"morehelptext": "<br><br>Cuando se selecciona una casilla de verificación, el optimizador ajustará la configuración aplicable en la pestaña @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.fovfocallength@:</b> si se selecciona, optimiza el campo de visión (o la distancia focal). Para panoramas de 360° esto siempre debe estar habilitado. Al unir un panorama parcial de imágenes tomadas con un teleobjetivo largo, las imágenes no contienen ninguna pista para que el optimizador determine la distancia focal exacta. En este caso, puede optar por fijar la distancia focal a un valor preestablecido y desactivar la optimización. Además, las imágenes con paralaje pueden optimizarse a un valor de distancia focal incorrecto. Esto se puede prevenir desactivando la optimización de la distancia focal.<br><br><b>a / b / c:</b> si se selecciona, optimiza la corrección de la distorsión del objetivo. Esto se puede desactivar si se usan datos de objetivos precalibrados. Pero en general, a, b y c deben optimizarse para obtener la unión más precisa.<br><br><b>@mainwindow.imageparameters.fisheyefactor@:</b> si se selecciona, optimiza el parámetro @mainwindow.imageparameters.fisheyefactor@ en la pestaña @mainwindow.tabs.lenssettings@ (solo aplicable cuando se usa un objetivo de ojo de pez). Por lo general, no debe optimizarse; PTGui establecerá el factor de ojo de pez en un valor preestablecido basado en el modelo de objetivo detectado en los datos EXIF. Pero si desea habilitar la optimización de este parámetro, debe evitarse la interferencia causada por la corrección de la distorsión del objetivo. Por lo tanto, restablezca a, b y c a 0 en la pestaña @mainwindow.tabs.lenssettings@ antes de optimizar el factor de ojo de pez. Se puede optimizar a/b/c o el factor de ojo de pez, no ambos al mismo tiempo porque interfieren entre sí.<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@:</b> si se selecciona, optimiza los parámetros de desplazamiento del objetivo. En la mayoría de los casos esto debería estar habilitado. Solo en imágenes con mucho paralaje se puede desactivar la optimización del desplazamiento, para evitar el sobreajuste.<br><br><b>@+shear@:</b> si se selecciona, optimiza la @shear@. Las imágenes de una cámara digital no presentan distorsión de @shear@; esto solo debe usarse para imágenes de cámaras de barrido por rendija o escáneres planos. Solo se debe optimizar la @shear@ horizontal o la vertical, no ambas a la vez.<br><br>Si se han creado múltiples perfiles de objetivos en la pestaña @mainwindow.tabs.lenssettings@, la optimización se puede controlar para cada perfil de objetivo por separado."
+			"helptext": "Seleccione los ajustes globales del objetivo que se optimizarán.",
+			"morehelptext": "<br><br>Cuando se selecciona una casilla de verificación, el optimizador modificará los ajustes correspondientes en la pestaña @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.fovfocallength@:</b> si se selecciona, optimiza el campo de visión (o la distancia focal). Para panoramas de 360° esto siempre debe estar habilitado. Al unir un panorama parcial de imágenes tomadas con un teleobjetivo largo, las imágenes no contienen ninguna pista para que el optimizador determine la distancia focal exacta. En este caso, puede optar por fijar la distancia focal a un valor preestablecido y desactivar la optimización. Además, las imágenes con paralaje pueden optimizarse a un valor de distancia focal incorrecto. Esto se puede prevenir desactivando la optimización de la distancia focal.<br><br><b>a / b / c:</b> si se selecciona, optimiza la corrección de la distorsión del objetivo. Esto se puede desactivar si se usan datos de objetivos precalibrados. Pero en general, a, b y c deben optimizarse para obtener la unión más precisa.<br><br><b>@mainwindow.imageparameters.fisheyefactor@:</b> si se selecciona, optimiza el parámetro @mainwindow.imageparameters.fisheyefactor@ en la pestaña @mainwindow.tabs.lenssettings@ (solo aplicable cuando se usa un objetivo de ojo de pez). Por lo general, no debe optimizarse; PTGui establecerá el factor de ojo de pez en un valor preestablecido basado en el modelo de objetivo detectado en los datos EXIF. Pero si desea habilitar la optimización de este parámetro, debe evitarse la interferencia causada por la corrección de la distorsión del objetivo. Por lo tanto, restablezca a, b y c a 0 en la pestaña @mainwindow.tabs.lenssettings@ antes de optimizar el factor de ojo de pez. Se puede optimizar a/b/c o el factor de ojo de pez, no ambos al mismo tiempo porque interfieren entre sí.<br><br><b>@mainwindow.imageparameters.longshift@ / @mainwindow.imageparameters.shortshift@:</b> si se selecciona, optimiza los parámetros de desplazamiento del objetivo. En la mayoría de los casos esto debería estar habilitado. Solo en imágenes con mucho paralaje se puede desactivar la optimización del desplazamiento, para evitar el sobreajuste.<br><br><b>@+shear@:</b> si se selecciona, optimiza la @shear@. Las imágenes de una cámara digital no presentan distorsión de @shear@; esto solo debe usarse para imágenes de cámaras de barrido por rendija o escáneres planos. Solo se debe optimizar la @shear@ horizontal o la vertical, no ambas a la vez.<br><br>Si se han creado múltiples perfiles de objetivos en la pestaña @mainwindow.tabs.lenssettings@, la optimización se puede controlar para cada perfil de objetivo por separado."
 		},
 		{
 			"id": "optimizertab.optimizeperimage",
 			"helptext": "Ajustes de optimización por imagen.",
-			"morehelptext": "<br><br>En general, @yaw@, @pitch@ y @roll@ deben optimizarse para todas las imágenes, excepto una (la imagen de anclaje elegida).<br><br><b>@+yaw@</b> es la rotación de la cámara en el plano horizontal, <b>@+pitch@</b> corresponde al ángulo de inclinación hacia arriba o hacia abajo y <b>@+roll@</b> es la rotación de la cámara alrededor del eje del objetivo. <optional product='pro'><br><br><b>@+viewpoint@</b> controla la optimización del punto de vista: <b>@+reset@</b> deshabilita la optimización del punto de vista y restablecerá los parámetros del punto de vista a 0 en la próxima optimización. <b>@+keep@</b> desactiva la optimización posterior del punto de vista, pero conserva la configuración actual del punto de vista de la imagen. habilita la optimización del punto de vista para esta imagen.</optional><br><br>Si se han habilitado parámetros individuales (consulte la pestaña @mainwindow.tabs.lenssettings@ - «@mainwindow.lensparams.useindividual@»), estos parámetros pueden incluirse o excluirse de la optimización."
+			"morehelptext": "<br><br>En general, @yaw@, @pitch@ y @roll@ deben optimizarse para todas las imágenes, excepto una (la imagen de anclaje elegida).<br><br><b>@+yaw@</b> es la rotación de la cámara en el plano horizontal, <b>@+pitch@</b> corresponde al ángulo de inclinación hacia arriba o hacia abajo y <b>@+roll@</b> es la rotación de la cámara alrededor del eje del objetivo. <optional product='pro'><br><br><b>@+viewpoint@</b> controla la optimización del punto de vista: <b>@+reset@</b> deshabilita la optimización del punto de vista y restablecerá los parámetros del punto de vista a 0 en la próxima optimización. <b>@+keep@</b> desactiva la optimización posterior del punto de vista, pero conserva los ajustes actuales del punto de vista de la imagen. <b>@+optimize@</b> habilita la optimización del punto de vista para esta imagen.</optional><br><br>Si se han habilitado parámetros individuales (consulte la pestaña @mainwindow.tabs.lenssettings@ - «@mainwindow.lensparams.useindividual@»), estos parámetros pueden incluirse o excluirse de la optimización."
 		},
 		{
 			"id": "optimizertab.usecontrolpointsof",
@@ -7376,12 +7376,12 @@
 		{
 			"id": "exposurehdrtab.truehdrmode",
 			"helptext": "Combinar los planos de mezcla en una imagen de alto rango dinámico.",
-			"morehelptext": "<br><br>La imagen HDR captura el rango dinámico completo desde la parte más oscura hasta la más brillante del panorama. Opcionalmente, se le puede aplicar un mapeo de tonos para crear una imagen de bajo rango dinámico adecuada para mostrar o imprimir.<br><br>La configuración se puede ajustar en la barra lateral del Editor de panorama."
+			"morehelptext": "<br><br>La imagen HDR captura el rango dinámico completo desde la parte más oscura hasta la más brillante del panorama. Opcionalmente, se le puede aplicar un mapeo de tonos para crear una imagen de bajo rango dinámico adecuada para mostrar o imprimir.<br><br>Los ajustes se pueden cambiar en la barra lateral del Editor de panorama."
 		},
 		{
 			"id": "exposurehdrtab.exposurefusionmode",
 			"helptext": "Combinar los planos de mezcla mediante la fusión de exposición.",
-			"morehelptext": "<br><br>La fusión de exposición combina los planos de mezcla directamente en una imagen de bajo rango dinámico con mapeo de tonos. Esto evita el paso de crear primero una imagen de alto rango dinámico para el mapeo de tonos.<br><br>La configuración se puede ajustar en la barra lateral del Editor de panorama."
+			"morehelptext": "<br><br>La fusión de exposición combina los planos de mezcla directamente en una imagen de bajo rango dinámico con mapeo de tonos. Esto evita el paso de crear primero una imagen de alto rango dinámico para el mapeo de tonos.<br><br>Los ajustes se pueden cambiar en la barra lateral del Editor de panorama."
 		},
 		{
 			"id": "exposurehdrtab.dontgroupintoblendplanes",
@@ -7390,7 +7390,7 @@
 		{
 			"id": "exposurehdrtab.tonemapldrpanorama",
 			"helptext": "Habilitar mapeo de tonos.",
-			"morehelptext": "<br><br>El mapeo de tonos es generalmente conocido en el contexto de las imágenes HDR, pero también se puede usar para imágenes normales de rango dinámico bajo. El mapeo de tonos reduce el rango dinámico al aumentar las sombras y oscurecer las luces, similar a la corrección de sombras y luces en el software de edición de imágenes. Así se obtiene una imagen más agradable, especialmente para escenas de alto contraste.<br><br>La configuración se puede ajustar en la barra lateral del Editor de panorama."
+			"morehelptext": "<br><br>El mapeo de tonos es generalmente conocido en el contexto de las imágenes HDR, pero también se puede usar para imágenes normales de rango dinámico bajo. El mapeo de tonos reduce el rango dinámico al aumentar las sombras y oscurecer las luces, similar a la corrección de sombras y luces en el software de edición de imágenes. Así se obtiene una imagen más agradable, especialmente para escenas de alto contraste.<br><br>Los ajustes se pueden cambiar en la barra lateral del Editor de panorama."
 		},
 		{
 			"id": "exposurehdrtab.exposurecompensation",
@@ -7404,7 +7404,7 @@
 		},
 		{
 			"id": "exposurehdrtab.settings",
-			"helptext": "Cambiar la configuración de optimización de la exposición."
+			"helptext": "Cambiar los ajustes de optimización de la exposición."
 		},
 		{
 			"id": "exposurehdrtab.resetoptimizations",
@@ -7489,7 +7489,7 @@
 		{
 			"id": "projectsettingstab.batchstitcher.align",
 			"helptext": "Si está habilitado, el Cosido por lotes ejecutará «@alignimages@» antes de unir el panorama.",
-			"morehelptext": "<br><br>Si está habilitado, el Cosido por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura arriba en @mainwindow.projectsettings.alignimagesbehavior@. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se unirá tal como está ahora.<br><br>Al crear plantillas para el procesamiento por lotes en el Generador de lotes, se debe tener cuidado de establecer esta casilla de verificación de manera adecuada. Esencialmente hay dos casos de uso diferentes para el Generador de lotes:<br><br>1. Unir muchos panoramas con exactamente la misma configuración, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todos los panoramas tengan las mismas orientaciones de imagen. En este caso, se debe omitir «@alignimages@».<br>2. O bien, unir automáticamente varios panoramas con solo indicarle a PTGui una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre una cabezal panorámico para trípode.<br><br>En este último caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si el cabezal panorámico tiene topes de clic, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse «@alignimages@» antes de la unión.<br><br>Esta casilla de verificación se desmarca automáticamente: después de ejecutar «@alignimages@», esta casilla de verificación se desactiva y el archivo de proyecto en el disco se actualiza con el panorama alineado. Esto evita que se ejecute «@alignimages@» más de una vez para el mismo proyecto."
+			"morehelptext": "<br><br>Si está habilitado, el Cosido por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura arriba en @mainwindow.projectsettings.alignimagesbehavior@. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se unirá tal como está ahora.<br><br>Al crear plantillas para el procesamiento por lotes en el Generador de lotes, se debe tener cuidado de establecer esta casilla de verificación de manera adecuada. Esencialmente hay dos casos de uso diferentes para el Generador de lotes:<br><br>1. Unir muchos panoramas con exactamente los mismos ajustes, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todos los panoramas tengan las mismas orientaciones de imagen. En este caso, se debe omitir «@alignimages@».<br>2. O bien, unir automáticamente varios panoramas con solo indicarle a PTGui una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre una cabezal panorámico para trípode.<br><br>En este último caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si el cabezal panorámico tiene topes de clic, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse «@alignimages@» antes de la unión.<br><br>Esta casilla de verificación se desmarca automáticamente: después de ejecutar «@alignimages@», esta casilla de verificación se desactiva y el archivo de proyecto en el disco se actualiza con el panorama alineado. Esto evita que se ejecute «@alignimages@» más de una vez para el mismo proyecto."
 		},
 		{
 			"id": "projectsettingstab.batchstitcher.stitch",
@@ -7515,7 +7515,7 @@
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.lensandcrop",
-			"helptext": "Si está habilitado, se copiará al proyecto de destino la configuración de objetivo, desplazamiento, @shear@, recorte y orientación vertical de la cámara. Esto incluye la configuración individual de imágenes de origen específicas."
+			"helptext": "Si está habilitado, se copiarán al proyecto de destino los ajustes de objetivo, desplazamiento, @shear@, recorte y orientación vertical de la cámara. Esto incluye los ajustes individuales de imágenes de origen específicas."
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.imageparameters",
@@ -7528,39 +7528,39 @@
 		{
 			"id": "projectsettingstab.templatebehavior.panoramasettings",
 			"helptext": "Si está habilitado, copia todos los parámetros relacionados con la salida y la proyección al proyecto de destino.",
-			"morehelptext": "Se copian los siguientes parámetros:<br><br>• Proyección panorámica y campo de visión.<br>• recorte de salida<br>• Tamaño de salida (ancho x alto)<br>• Formato de archivo de salida y configuración asociada<br>• configuración del algoritmo de mezcla<br>• HDR, fusión de exposición y configuración de mapeo de tonos<br>• interpolador<br>• ajustes de optimización de la exposición (para la corrección de la exposición y el viñeteado)<br>• balance de blancos global y compensación de exposición<br>• Configuración de metadatos para el panorama."
+			"morehelptext": "Se copian los siguientes parámetros:<br><br>• Proyección panorámica y campo de visión.<br>• recorte de salida<br>• Tamaño de salida (ancho x alto)<br>• Formato de archivo de salida y ajustes asociados<br>• ajustes del algoritmo de mezcla<br>• ajustes de HDR, fusión de exposición y mapeo de tonos<br>• interpolador<br>• ajustes de optimización de la exposición (para la corrección de la exposición y el viñeteado)<br>• balance de blancos global y compensación de exposición<br>• Ajustes de metadatos para el panorama."
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.pojectsettings",
-			"helptext": "Si está habilitado, todas las configuraciones en esta pestaña se copiarán al proyecto de destino. Si se deshabilita, se mantendrán las configuraciones en la pestaña @mainwindow.tabs.projectsettings@ del proyecto de destino."
+			"helptext": "Si está habilitado, todos los ajustes de esta pestaña se copiarán al proyecto de destino. Si se deshabilita, se mantendrán los ajustes de la pestaña @mainwindow.tabs.projectsettings@ del proyecto de destino."
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.optimizersettings",
-			"helptext": "Si está habilitado, copia la configuración del optimizador al proyecto de destino."
+			"helptext": "Si está habilitado, copia los ajustes del optimizador al proyecto de destino."
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.linkimages",
 			"helptext": "Controla si la vinculación de imágenes se ve afectada y cómo se afecta al aplicar este proyecto como plantilla.",
-			"morehelptext": "<br><br>Para panoramas HDR las imágenes de horquillado pueden estar vinculadas. Las imágenes vinculadas se tratan como un conjunto de horquillado. La casilla de verificación @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@ controla si las imágenes de un conjunto comparten también la misma posición. Al aplicar una plantilla, es posible que las imágenes de horquillado en el proyecto de destino aún no estén vinculadas, o que el proyecto de destino tenga un número diferente de imágenes de horquillado en comparación con el proyecto de plantilla.<br><br>Por lo tanto, PTGui Pro puede cambiar la vinculación de las imágenes al aplicar una plantilla. Esta configuración también afecta al Generador de lotes: las imágenes se vinculan de acuerdo con esta configuración al generar archivos de proyecto.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@:</b> vincula las imágenes del proyecto de destino exactamente como en el proyecto de plantilla (es decir, supone que las imágenes del proyecto de destino tienen el mismo número de imágenes de horquillado).<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@:</b> detecta imágenes de horquillado buscando secuencias repetitivas en los parámetros de exposición de las imágenes de origen. Esto ejecuta la función @menubar.images@ | @menubar.images.linkbracketed@.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@:</b> mantiene el proyecto de destino tal como está.<br><br>Después de vincular las imágenes, la configuración de la plantilla se aplica al proyecto de destino para cada grupo de imágenes vinculadas. El número de imágenes de horquillado puede ser diferente en la plantilla y el proyecto de destino."
+			"morehelptext": "<br><br>Para panoramas HDR las imágenes de horquillado pueden estar vinculadas. Las imágenes vinculadas se tratan como un conjunto de horquillado. La casilla de verificación @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@ controla si las imágenes de un conjunto comparten también la misma posición. Al aplicar una plantilla, es posible que las imágenes de horquillado en el proyecto de destino aún no estén vinculadas, o que el proyecto de destino tenga un número diferente de imágenes de horquillado en comparación con el proyecto de plantilla.<br><br>Por lo tanto, PTGui Pro puede cambiar la vinculación de las imágenes al aplicar una plantilla. Este ajuste también afecta al Generador de lotes: las imágenes se vinculan de acuerdo con este ajuste al generar archivos de proyecto.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@:</b> vincula las imágenes del proyecto de destino exactamente como en el proyecto de plantilla (es decir, supone que las imágenes del proyecto de destino tienen el mismo número de imágenes de horquillado).<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@:</b> detecta imágenes de horquillado buscando secuencias repetitivas en los parámetros de exposición de las imágenes de origen. Esto ejecuta la función @menubar.images@ | @menubar.images.linkbracketed@.<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@:</b> mantiene el proyecto de destino tal como está.<br><br>Después de vincular las imágenes, los ajustes de la plantilla se aplican al proyecto de destino para cada grupo de imágenes vinculadas. El número de imágenes de horquillado puede ser diferente en la plantilla y el proyecto de destino."
 		},
 		{
 			"id": "projectsettingstab.batchbuilder.useexif",
-			"helptext": "Si está habilitado, el Generador de lotes utilizará la configuración automática de objetivos para los proyectos generados.",
-			"morehelptext": "<br><br>Esto reemplazará la configuración del objetivo del proyecto de plantilla y usará los mismos parámetros de objetivo predeterminados que resultarían de añadir las imágenes a un proyecto nuevo. Use esta opción si desea usar la misma plantilla para imágenes tomadas con distintas cámaras u objetivos.<br><br>El Generador de lotes respetará las asociaciones EXIF realizadas en la Base de datos de objetivos y en la Base de datos de cámaras.<br><br>Si está deshabilitado, se ignoran los datos EXIF de las imágenes y los parámetros del objetivo simplemente se copian del proyecto de plantilla."
+			"helptext": "Si está habilitado, el Generador de lotes utilizará los ajustes automáticos de objetivos para los proyectos generados.",
+			"morehelptext": "<br><br>Esto reemplazará los ajustes del objetivo del proyecto de plantilla y usará los mismos parámetros de objetivo predeterminados que resultarían de añadir las imágenes a un proyecto nuevo. Use esta opción si desea usar la misma plantilla para imágenes tomadas con distintas cámaras u objetivos.<br><br>El Generador de lotes respetará las asociaciones EXIF realizadas en la Base de datos de objetivos y en la Base de datos de cámaras.<br><br>Si está deshabilitado, se ignoran los datos EXIF de las imágenes y los parámetros del objetivo simplemente se copian del proyecto de plantilla."
 		},
 		{
 			"id": "projectsettingstab.misc.useexiforientation",
 			"helptext": "Controla cómo manejar imágenes con la etiqueta de orientación vertical EXIF.",
-			"morehelptext": "<br><br>Al tomar una imagen en orientación vertical, muchas cámaras generan una imagen en orientación horizontal con una etiqueta de orientación EXIF añadida. La etiqueta Orientación informa al lector de imágenes de la orientación real de la imagen. Esta configuración controla cómo PTGui maneja estas imágenes:<br><br><b>No seleccionado:</b> la orientación se ignora, la imagen se carga como una imagen horizontal. Cuando se añade una imagen de este tipo a un nuevo proyecto PTGui, se aplica un ángulo @roll@ apropiado para colocar la imagen en orientación vertical, pero técnicamente se trata como una imagen horizontal.<br><br><b>Seleccionado:</b> se aplica la orientación correcta al cargar la imagen, de modo que se carga en orientación vertical.<br><br>Esta configuración se añadió originalmente por compatibilidad con otras aplicaciones que no admiten la etiqueta de orientación. Debido a que en la actualidad la mayoría de las aplicaciones admiten la etiqueta Orientación, se recomienda dejar esta configuración habilitada.<br><br>Esta configuración no se puede cambiar una vez que se hayan cargado las imágenes; se debe establecer antes de cargar la primera imagen."
+			"morehelptext": "<br><br>Al tomar una imagen en orientación vertical, muchas cámaras generan una imagen en orientación horizontal con una etiqueta de orientación EXIF añadida. La etiqueta Orientación informa al lector de imágenes de la orientación real de la imagen. Este ajuste controla cómo PTGui maneja estas imágenes:<br><br><b>No seleccionado:</b> la orientación se ignora, la imagen se carga como una imagen horizontal. Cuando se añade una imagen de este tipo a un nuevo proyecto PTGui, se aplica un ángulo @roll@ apropiado para colocar la imagen en orientación vertical, pero técnicamente se trata como una imagen horizontal.<br><br><b>Seleccionado:</b> se aplica la orientación correcta al cargar la imagen, de modo que se carga en orientación vertical.<br><br>Este ajuste se añadió originalmente por compatibilidad con otras aplicaciones que no admiten la etiqueta de orientación. Debido a que en la actualidad la mayoría de las aplicaciones admiten la etiqueta Orientación, se recomienda dejar este ajuste habilitado.<br><br>Este ajuste no se puede cambiar una vez que se hayan cargado las imágenes; se debe establecer antes de cargar la primera imagen."
 		},
 		{
 			"id": "projectsettingstab.misc.useexif",
-			"helptext": "Inicializar automáticamente la configuración del objetivo al añadir imágenes al proyecto.",
-			"morehelptext": "<br><br>Si se selecciona, PTGui analiza los datos EXIF de la imagen para determinar el tipo de cámara y objetivo. Los ajustes del objetivo se inicializarán de acuerdo con estos datos. La configuración predeterminada se puede personalizar o anular creando asociaciones en la Base de datos de objetivos y en la Base de datos de cámaras.<br><br>Esto solo se aplica a las imágenes añadidas a un proyecto pulsando el botón «@mainwindow.projectassistant.loadimages@» o arrastrando y soltando imágenes en la ventana de PTGui.<br><br>Si está deshabilitado, los datos EXIF se ignoran y la configuración actual del objetivo se mantendrá al añadir imágenes a este proyecto.<br><br>Para el Generador de lotes hay una configuración separada disponible, consulte @mainwindow.projectsettings.batchbuilder@ más arriba."
+			"helptext": "Inicializar automáticamente los ajustes del objetivo al añadir imágenes al proyecto.",
+			"morehelptext": "<br><br>Si se selecciona, PTGui analiza los datos EXIF de la imagen para determinar el tipo de cámara y objetivo. Los ajustes del objetivo se inicializarán de acuerdo con estos datos. Los ajustes predeterminados se pueden personalizar o anular creando asociaciones en la Base de datos de objetivos y en la Base de datos de cámaras.<br><br>Esto solo se aplica a las imágenes añadidas a un proyecto pulsando el botón «@mainwindow.projectassistant.loadimages@» o arrastrando y soltando imágenes en la ventana de PTGui.<br><br>Si está deshabilitado, los datos EXIF se ignoran y los ajustes actuales del objetivo se mantendrán al añadir imágenes a este proyecto.<br><br>Para el Generador de lotes hay un ajuste aparte, consulte @mainwindow.projectsettings.batchbuilder@ más arriba."
 		},
 		{
 			"id": "projectsettingstab.misc.askinitializeandoptimize",
-			"helptext": "Si las imágenes están completamente desalineadas, es posible que el optimizador se atasque. Si esta configuración está habilitada, PTGui le preguntará en ese caso si debe ejecutar @menubar.project@ | @menubar.project.initializeandoptimize@ para que las imágenes vuelvan a estar en la disposición adecuada."
+			"helptext": "Si las imágenes están completamente desalineadas, es posible que el optimizador se atasque. Si este ajuste está habilitado, PTGui le preguntará en ese caso si debe ejecutar @menubar.project@ | @menubar.project.initializeandoptimize@ para que las imágenes vuelvan a estar en la disposición adecuada."
 		},
 		{
 			"id": "projectsettingstab.misc.supportduallenscameras",
@@ -7627,7 +7627,7 @@
 		},
 		{
 			"id": "createpanoramatab.ldrfileformatsettings",
-			"helptext": "Configuraciones adicionales para el formato de archivo seleccionado"
+			"helptext": "Ajustes adicionales para el formato de archivo seleccionado"
 		},
 		{
 			"id": "createpanoramatab.hdrfileformat",
@@ -7636,7 +7636,7 @@
 		},
 		{
 			"id": "createpanoramatab.hdrfileformatsettings",
-			"helptext": "Configuraciones adicionales para el formato de archivo HDR seleccionado"
+			"helptext": "Ajustes adicionales para el formato de archivo HDR seleccionado"
 		},
 		{
 			"id": "createpanoramatab.outputfile",
@@ -8038,7 +8038,7 @@
 		{
 			"id": "publishtowebsettings.resolution",
 			"helptext": "El tamaño combinado en megapíxeles de las teselas .jpg generadas.",
-			"morehelptext": "<br><br>Utilice @options.automatic@ para elegir el tamaño óptimo en el que no se produce pérdida de calidad. El uso de un tamaño más pequeño acorta el tiempo de descarga antes de que se muestre completamente el panorama, pero también reduce la calidad de la imagen. Cuando se utiliza la configuración @options.automatic@, el tamaño del panorama de salida se limita a 60 megapíxeles. Esto puede anularse deseleccionando @options.automatic@, pero panoramas tan grandes no se pueden mostrar de manera confiable en todas los ordenadores. El tiempo de descarga también se puede reducir al disminuir la calidad de JPEG a continuación."
+			"morehelptext": "<br><br>Utilice @options.automatic@ para elegir el tamaño óptimo en el que no se produce pérdida de calidad. El uso de un tamaño más pequeño acorta el tiempo de descarga antes de que se muestre completamente el panorama, pero también reduce la calidad de la imagen. Cuando se utiliza el ajuste @options.automatic@, el tamaño del panorama de salida se limita a 60 megapíxeles. Esto puede anularse deseleccionando @options.automatic@, pero panoramas tan grandes no se pueden mostrar de manera confiable en todos los ordenadores. El tiempo de descarga también se puede reducir al disminuir la calidad de JPEG a continuación."
 		},
 		{
 			"id": "publishtowebsettings.automaticresolution",
@@ -8047,7 +8047,7 @@
 		{
 			"id": "publishtowebsettings.mobileresolution",
 			"helptext": "Usar teselas más pequeñas en dispositivos móviles (Android, iOS).",
-			"morehelptext": "<br><br>Los dispositivos móviles tienen memoria limitada. Si el panorama es demasiado grande (es decir, demasiados píxeles), el navegador web del dispositivo se queda sin memoria y puede cerrarse sin previo aviso. Esta configuración le indica al navegador que reduzca el tamaño de la imagen antes de mostrarla. En la práctica 4,5 megapíxeles es un límite seguro."
+			"morehelptext": "<br><br>Los dispositivos móviles tienen memoria limitada. Si el panorama es demasiado grande (es decir, demasiados píxeles), el navegador web del dispositivo se queda sin memoria y puede cerrarse sin previo aviso. Este ajuste le indica al navegador que reduzca el tamaño de la imagen antes de mostrarla. En la práctica 4,5 megapíxeles es un límite seguro."
 		},
 		{
 			"id": "publishtowebsettings.jpegquality",
@@ -8068,7 +8068,7 @@
 		},
 		{
 			"id": "publishtowebsettings.autorotate.resume",
-			"helptext": "La rotación automática se detiene cuando el usuario hace clic en el panorama. Si esta configuración está habilitada, continuará girando después de algún tiempo."
+			"helptext": "La rotación automática se detiene cuando el usuario hace clic en el panorama. Si este ajuste está habilitado, continuará girando después de algún tiempo."
 		},
 		{
 			"id": "publishtowebsettings.autorotate.resumedelay",
@@ -8086,7 +8086,7 @@
 		{
 			"id": "publishtowebsettings.navigatemode",
 			"helptext": "Cómo navegar por el panorama con el ratón.",
-			"morehelptext": "<br><br><b>@publishtowebsite.mousenav.drag@:</b> mantenga pulsado el botón del ratón y arrastre el panorama en la dirección deseada.<br><br><b>@publishtowebsite.mousenav.moveto@:</b> mantenga pulsado el botón y aleje el ratón: el panorama comenzará a girar en la dirección opuesta, hasta que se suelte el botón del ratón.<br><br>Esta configuración solo se aplica a dispositivos con ratón; en dispositivos móviles, se puede recorrer el panorama deslizando el dedo, independientemente de esta configuración."
+			"morehelptext": "<br><br><b>@publishtowebsite.mousenav.drag@:</b> mantenga pulsado el botón del ratón y arrastre el panorama en la dirección deseada.<br><br><b>@publishtowebsite.mousenav.moveto@:</b> mantenga pulsado el botón y aleje el ratón: el panorama comenzará a girar en la dirección opuesta, hasta que se suelte el botón del ratón.<br><br>Este ajuste solo se aplica a dispositivos con ratón; en dispositivos móviles, se puede recorrer el panorama deslizando el dedo, independientemente de este ajuste."
 		},
 		{
 			"id": "publishtowebsettings.webpage.title",
@@ -8220,7 +8220,7 @@
 		{
 			"id": "batchbuilder.templatelist",
 			"helptext": "Plantilla a utilizar para generar los archivos del proyecto.",
-			"morehelptext": "<br><br>El Generador de lotes genera proyectos al cargar primero un grupo de imágenes de origen y luego aplicar la plantilla seleccionada aquí. El proyecto resultante se guarda como un nuevo archivo de proyecto.<br><br>Todas las plantillas en la carpeta de plantillas predeterminada se muestran en la lista. Adicionalmente se muestran las siguientes opciones:<br><br><b>@batchbuilder.newemptyproject@:</b> no aplicar ninguna plantilla. Esto da el mismo resultado que iniciar un nuevo proyecto y añadir las imágenes de origen. Cuando se envía al Cosido por lotes, se ejecutará «@alignimages@» y luego se unirá el panorama. Si se ha cambiado la configuración predeterminada utilizando @menubar.file@ | @menubar.file.makedefault@, se usarán los valores predeterminados modificados.<br><br><b>@batchbuilder.usecurrentastemplate@:</b> use el proyecto abierto actualmente y aplíquelo como plantilla después de añadir las imágenes de origen.<br><br><b>@menubar.file.applytemplate.other@:</b> seleccione un archivo de proyecto del disco para usarlo como plantilla."
+			"morehelptext": "<br><br>El Generador de lotes genera proyectos al cargar primero un grupo de imágenes de origen y luego aplicar la plantilla seleccionada aquí. El proyecto resultante se guarda como un nuevo archivo de proyecto.<br><br>Todas las plantillas en la carpeta de plantillas predeterminada se muestran en la lista. Adicionalmente se muestran las siguientes opciones:<br><br><b>@batchbuilder.newemptyproject@:</b> no aplicar ninguna plantilla. Esto da el mismo resultado que iniciar un nuevo proyecto y añadir las imágenes de origen. Cuando se envía al Cosido por lotes, se ejecutará «@alignimages@» y luego se unirá el panorama. Si se han cambiado los ajustes predeterminados utilizando @menubar.file@ | @menubar.file.makedefault@, se usarán los valores predeterminados modificados.<br><br><b>@batchbuilder.usecurrentastemplate@:</b> use el proyecto abierto actualmente y aplíquelo como plantilla después de añadir las imágenes de origen.<br><br><b>@menubar.file.applytemplate.other@:</b> seleccione un archivo de proyecto del disco para usarlo como plantilla."
 		},
 		{
 			"id": "batchbuilder.templatefilename",
@@ -8233,7 +8233,7 @@
 		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "Configure si el Cosido por lotes debe analizar y alinear las imágenes antes de unir.",
-			"morehelptext": "<br><br>De forma predeterminada, esto corresponde a la configuración en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ en el proyecto de plantilla. Esta configuración se repite aquí y puede anularse porque es una fuente común de confusión.<br><br>El Cosido por lotes se puede configurar para ejecutar «@alignimages@» antes de unir el panorama. Si está habilitado, el Cosido por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura en la plantilla en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.alignimagesbehavior@. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se unirá exactamente como en la plantilla, por lo que la plantilla debe contener imágenes correctamente alineadas.<br><br>Esencialmente hay dos casos de uso diferentes para el Generador de lotes:<br><br>1. unir muchos panoramas con exactamente la misma configuración, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todos los panoramas tengan las mismas orientaciones de imagen. En este caso, se debe omitir «@alignimages@».<br><br>2. o para unir automáticamente una serie de panoramas simplemente apuntando PTGui a una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre un cabezal panorámico. En este caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si el cabezal panorámico tiene topes de clic, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse «@alignimages@» antes de la unión."
+			"morehelptext": "<br><br>De forma predeterminada, esto corresponde al ajuste en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ en el proyecto de plantilla. Este ajuste se repite aquí y puede anularse porque es una fuente común de confusión.<br><br>El Cosido por lotes se puede configurar para ejecutar «@alignimages@» antes de unir el panorama. Si está habilitado, el Cosido por lotes analizará primero las imágenes, generará puntos de control, optimizará el proyecto, etc. Lo que se hará exactamente se configura en la plantilla en @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.alignimagesbehavior@. Después de alinear, el archivo del proyecto actualizado se guardará en el disco.<br><br>Si está deshabilitado, el proyecto se unirá exactamente como en la plantilla, por lo que la plantilla debe contener imágenes correctamente alineadas.<br><br>Esencialmente hay dos casos de uso diferentes para el Generador de lotes:<br><br>1. unir muchos panoramas con exactamente los mismos ajustes, sin generar puntos de control. Esto se puede usar, por ejemplo, con equipos de múltiples cámaras, donde se garantiza que todos los panoramas tengan las mismas orientaciones de imagen. En este caso, se debe omitir «@alignimages@».<br><br>2. o para unir automáticamente una serie de panoramas simplemente apuntando PTGui a una carpeta con imágenes. Las imágenes se toman, por ejemplo, girando la cámara sobre un cabezal panorámico. En este caso, las posiciones de la imagen en cada panorama serán generalmente ligeramente diferentes. Incluso si el cabezal panorámico tiene topes de clic, las tolerancias mecánicas provocarán pequeñas variaciones en las orientaciones de la imagen en cada panorama. Para compensar esto, PTGui debe analizar las imágenes de cada panorama y generar puntos de control, por lo que debe ejecutarse «@alignimages@» antes de la unión."
 		},
 		{
 			"id": "batchbuilder.savetobatchlist",
@@ -8438,7 +8438,7 @@
 		{
 			"id": "lensdatabase.mappings",
 			"helptext": "Asociaciones EXIF para el registro de base de datos de objetivos seleccionado.",
-			"morehelptext": "<br><br>Los registros de la base de datos de objetivos pueden asociarse con los datos EXIF para aplicar automáticamente una configuración personalizada a las imágenes de una combinación específica de cámara/objetivo. Consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
+			"morehelptext": "<br><br>Los registros de la base de datos de objetivos pueden asociarse con los datos EXIF para aplicar automáticamente ajustes personalizados a las imágenes de una combinación específica de cámara/objetivo. Consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
 		},
 		{
 			"id": "lensdatabase.mappings.add",
@@ -8448,7 +8448,7 @@
 		{
 			"id": "lensdatabase.mappings.remove",
 			"label": "Eliminar asociación EXIF",
-			"morehelptext": "Eliminar la asociación seleccionada. La configuración del objetivo ya no se aplicará automáticamente al cargar una imagen desde esta cámara/objetivo. Consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
+			"morehelptext": "Eliminar la asociación seleccionada. Los ajustes del objetivo ya no se aplicarán automáticamente al cargar una imagen desde esta cámara/objetivo. Consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
 		},
 		{
 			"id": "cameradatabase.entries",
@@ -8467,7 +8467,7 @@
 		{
 			"id": "focallengthdialog.loadfromlensdb",
 			"helptext": "Usar datos de objetivos de la base de datos de objetivos.",
-			"morehelptext": "<br><br>Puede utilizar la base de datos de objetivos para almacenar la configuración personalizada de sus objetivos. Seleccione de esta lista para inicializar todos los parámetros de objetivos desde la base de datos de objetivos. La base de datos de objetivos se puede abrir a través de @menubar.tools@ | @lensdatabase@. Ver también: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
+			"morehelptext": "<br><br>Puede utilizar la base de datos de objetivos para almacenar los ajustes personalizados de sus objetivos. Seleccione de esta lista para inicializar todos los parámetros de objetivos desde la base de datos de objetivos. La base de datos de objetivos se puede abrir a través de @menubar.tools@ | @lensdatabase@. Ver también: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
 		},
 		{
 			"id": "focallengthdialog.focallength",
@@ -8485,8 +8485,8 @@
 		},
 		{
 			"id": "focallengthdialog.alwaysuse",
-			"helptext": "Añadir una asociación a la base de datos de objetivos para esta configuración de objetivo y los datos EXIF de la imagen.",
-			"morehelptext": "<br><br>Al hacer una asociación en la Base de datos de objetivos, esta configuración se cargará automáticamente la próxima vez que se cargue una imagen del mismo objetivo o cámara. Para obtener más información, consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
+			"helptext": "Añadir una asociación a la base de datos de objetivos para estos ajustes de objetivo y los datos EXIF de la imagen.",
+			"morehelptext": "<br><br>Al hacer una asociación en la Base de datos de objetivos, estos ajustes se cargarán automáticamente la próxima vez que se cargue una imagen del mismo objetivo o cámara. Para obtener más información, consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a>"
 		},
 		{
 			"id": "sensorsizedialog.sensorsize",
@@ -8500,7 +8500,7 @@
 		{
 			"id": "sensorsizedialog.alwaysuse",
 			"helptext": "Añadir un registro a la base de datos de cámaras para el tamaño del sensor dado y los datos EXIF de la imagen.",
-			"morehelptext": "<br><br>Al añadir un registro a la base de datos de cámaras, esta configuración se cargará automáticamente la próxima vez que se cargue una imagen de la misma cámara. Para obtener más información, consulte: <a href='helppage:cameradatabase'>Uso de la base de datos de cámaras</a>"
+			"morehelptext": "<br><br>Al añadir un registro a la base de datos de cámaras, estos ajustes se cargarán automáticamente la próxima vez que se cargue una imagen de la misma cámara. Para obtener más información, consulte: <a href='helppage:cameradatabase'>Uso de la base de datos de cámaras</a>"
 		},
 		{
 			"id": "options.tooltipmode",
@@ -8543,7 +8543,7 @@
 		},
 		{
 			"id": "options.showintaskbar",
-			"morehelptext": "<b>@options.showintaskbar.mainwindow@:</b> solo se mostrará un botón en la barra de tareas de la ventana principal de PTGui.<br><br><b>@options.showintaskbar.all@:</b> cada ventana tendrá un botón separado en la barra de tareas. Tenga en cuenta que las Opciones de la barra de tareas de Windows tienen una configuración para combinar todos los botones de la barra de tareas de la misma aplicación en un solo botón. Esto debe estar deshabilitado para ver los iconos de la barra de tareas por separado."
+			"morehelptext": "<b>@options.showintaskbar.mainwindow@:</b> solo se mostrará un botón en la barra de tareas de la ventana principal de PTGui.<br><br><b>@options.showintaskbar.all@:</b> cada ventana tendrá un botón separado en la barra de tareas. Tenga en cuenta que las Opciones de la barra de tareas de Windows tienen un ajuste para combinar todos los botones de la barra de tareas de la misma aplicación en un solo botón. Esto debe estar deshabilitado para ver los iconos de la barra de tareas por separado."
 		},
 		{
 			"id": "options.mousewheelaction",
@@ -8605,7 +8605,7 @@
 		{
 			"id": "options.cpeditor.resetcptabwhenswitchingimages",
 			"helptext": "Controla el comportamiento de «@cptypetoadd@» cuando se cambia a diferentes imágenes en la pestaña @mainwindow.tabs.controlpoints@.",
-			"morehelptext": "<br><br>Si está habilitado, «@cptypetoadd@» se restablecerá a la configuración predeterminada cada vez que se muestren imágenes diferentes. La configuración predeterminada es @cptable.normal@, o si se muestra la misma imagen en ambos paneles, @cptable.verticalline@.<br><br>Si está desactivado, la configuración actual se mantendrá."
+			"morehelptext": "<br><br>Si está habilitado, «@cptypetoadd@» se restablecerá al ajuste predeterminado cada vez que se muestren imágenes diferentes. El ajuste predeterminado es @cptable.normal@, o si se muestra la misma imagen en ambos paneles, @cptable.verticalline@.<br><br>Si está desactivado, el ajuste actual se mantendrá."
 		},
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
@@ -8619,7 +8619,7 @@
 		{
 			"id": "options.cpgenerator.maxcpsperproject",
 			"helptext": "El número máximo de puntos de control que se generarán para todo el proyecto.",
-			"morehelptext": "<br><br>Para proyectos que consisten en muchas imágenes, se necesitan menos puntos de control por par de imágenes. Esto se debe a que los puntos de control de todas las imágenes se utilizan para estimar los parámetros del objetivo. Limitar el número total de puntos de control reducirá el tiempo que necesita el optimizador.<br><br>Independientemente de esta configuración, PTGui mantendrá al menos 5 puntos de control por par de imágenes, ya que son necesarios para posicionar las imágenes con precisión. Entonces, para proyectos grandes, en realidad se pueden generar más puntos de control que los configurados aquí."
+			"morehelptext": "<br><br>Para proyectos que consisten en muchas imágenes, se necesitan menos puntos de control por par de imágenes. Esto se debe a que los puntos de control de todas las imágenes se utilizan para estimar los parámetros del objetivo. Limitar el número total de puntos de control reducirá el tiempo que necesita el optimizador.<br><br>Independientemente de este ajuste, PTGui mantendrá al menos 5 puntos de control por par de imágenes, ya que son necesarios para posicionar las imágenes con precisión. Entonces, para proyectos grandes, en realidad se pueden generar más puntos de control que los configurados aquí."
 		},
 		{
 			"id": "options.plugins.enblend.application",
@@ -8647,7 +8647,7 @@
 		{
 			"id": "options.advanced.showconsolewindowforplugins",
 			"helptext": "Si está habilitado, los complementos de mezcla Enblend y Smartblend se ejecutarán en una ventana separada del símbolo del sistema (DOS) durante la unión.",
-			"morehelptext": "<br><br>Esto puede ser útil para depurar problemas con Enblend o Smartblend. Si está habilitado, el complemento se ejecutará en una ventana del símbolo del sistema («cuadro de DOS»), para que pueda ver el progreso detallado.<br><br>Sin embargo, se recomienda deshabilitar esta configuración: al hacer que los complementos se ejecuten en segundo plano, PTGui podrá detectar y mostrar cualquier mensaje de error. Si se produce un error al ejecutar un complemento en una ventana del símbolo del sistema, PTGui no podrá detectar el mensaje de error y la ventana se cerrará antes de que tenga la oportunidad de leer el mensaje de error."
+			"morehelptext": "<br><br>Esto puede ser útil para depurar problemas con Enblend o Smartblend. Si está habilitado, el complemento se ejecutará en una ventana del símbolo del sistema («cuadro de DOS»), para que pueda ver el progreso detallado.<br><br>Sin embargo, se recomienda deshabilitar este ajuste: al hacer que los complementos se ejecuten en segundo plano, PTGui podrá detectar y mostrar cualquier mensaje de error. Si se produce un error al ejecutar un complemento en una ventana del símbolo del sistema, PTGui no podrá detectar el mensaje de error y la ventana se cerrará antes de que tenga la oportunidad de leer el mensaje de error."
 		},
 		{
 			"id": "options.advanced.maxram",
@@ -8690,7 +8690,7 @@
 		},
 		{
 			"id": "photometricsettings.lensprofile",
-			"helptext": "Se utilizan múltiples perfiles de objetivos; seleccione un perfil de objetivo de la lista para editar la configuración en el lado derecho"
+			"helptext": "Se utilizan múltiples perfiles de objetivos; seleccione un perfil de objetivo de la lista para editar los ajustes en el lado derecho"
 		},
 		{
 			"id": "photometricsettings.optimizevignetting",
@@ -8704,12 +8704,12 @@
 		},
 		{
 			"id": "photometricsettings.defaults",
-			"helptext": "Restablecer todas las configuraciones a los valores predeterminados."
+			"helptext": "Restablecer todos los ajustes a los valores predeterminados."
 		},
 		{
 			"id": "optimizertab.horvertcpmode",
 			"helptext": "Controla cómo el optimizador maneja los puntos de control @cptable.horizontalline@ y @cptable.verticalline@.",
-			"morehelptext": "<br><br>Los puntos de control del tipo «@cptable.horizontalline@» y «@cptable.verticalline@» se pueden usar para nivelar un panorama. Se pueden añadir seleccionando el tipo correspondiente en el cuadro «@cptypetoadd@» en la pestaña @mainwindow.tabs.controlpoints@. Esta configuración solo se aplica a los tipos @cptable.horizontalline@ y @cptable.verticalline@, no a los puntos de control de tipo de línea genéricos.<br><br><b>@mainwindow.optimizertab.horvertcp.ignore@:</b> el optimizador ignorará los puntos de control @cptable.horizontalline@ y @cptable.verticalline@.<br><br><b>@mainwindow.optimizertab.horvertcp.levelinsecondpass@:</b> el optimizador inicialmente solo usará los puntos de control regulares para alinear las imágenes. Luego, @panoeditor.menubar.edit.level@ se ejecutará como un paso separado. Esto rota y desplaza el panorama en su totalidad hasta que los puntos de control @cptable.horizontalline@ y @cptable.verticalline@ se alineen horizontal y verticalmente. Esta es la opción recomendada: los puntos de control @cptable.horizontalline@ y @cptable.verticalline@ solo se utilizarán para nivelar, no afectan la alineación de las imágenes ni los parámetros del objetivo.<br><br><b>@mainwindow.optimizertab.horvertcp.includeinsinglepass@:</b> el optimizador utiliza todos los puntos de control, incluidos los puntos de control @cptable.horizontalline@ y @cptable.verticalline@, para alinear las imágenes y determinar los parámetros del objetivo. Utilice esta opción, por ejemplo, si está enderezando líneas horizontales y verticales en una sola imagen, y los parámetros del objetivo deben ajustarse para lograr un enderezamiento perfecto."
+			"morehelptext": "<br><br>Los puntos de control del tipo «@cptable.horizontalline@» y «@cptable.verticalline@» se pueden usar para nivelar un panorama. Se pueden añadir seleccionando el tipo correspondiente en el cuadro «@cptypetoadd@» en la pestaña @mainwindow.tabs.controlpoints@. Este ajuste solo se aplica a los tipos @cptable.horizontalline@ y @cptable.verticalline@, no a los puntos de control de tipo de línea genéricos.<br><br><b>@mainwindow.optimizertab.horvertcp.ignore@:</b> el optimizador ignorará los puntos de control @cptable.horizontalline@ y @cptable.verticalline@.<br><br><b>@mainwindow.optimizertab.horvertcp.levelinsecondpass@:</b> el optimizador inicialmente solo usará los puntos de control regulares para alinear las imágenes. Luego, @panoeditor.menubar.edit.level@ se ejecutará como un paso separado. Esto rota y desplaza el panorama en su totalidad hasta que los puntos de control @cptable.horizontalline@ y @cptable.verticalline@ se alineen horizontal y verticalmente. Esta es la opción recomendada: los puntos de control @cptable.horizontalline@ y @cptable.verticalline@ solo se utilizarán para nivelar, no afectan la alineación de las imágenes ni los parámetros del objetivo.<br><br><b>@mainwindow.optimizertab.horvertcp.includeinsinglepass@:</b> el optimizador utiliza todos los puntos de control, incluidos los puntos de control @cptable.horizontalline@ y @cptable.verticalline@, para alinear las imágenes y determinar los parámetros del objetivo. Utilice esta opción, por ejemplo, si está enderezando líneas horizontales y verticales en una sola imagen, y los parámetros del objetivo deben ajustarse para lograr un enderezamiento perfecto."
 		},
 		{
 			"id": "options.advanced.gpuacceleration.dontaskdisableopenclifcrashed",
@@ -8718,7 +8718,7 @@
 		{
 			"id": "projectsettingstab.templatebehavior.preservepanoramaorientation",
 			"helptext": "Después de aplicar la plantilla, todo el panorama se gira de manera que el @yaw@, el @pitch@ y el @roll@ de las imágenes coincidan lo más posible con los valores originales.",
-			"morehelptext": "<br><br>La alineación relativa de las imágenes se copiará de la plantilla, pero la orientación general del panorama se mantendrá igual en la medida de lo posible.<br><br>Habilite esta configuración si la plantilla se utilizará para las imágenes que se colocan de antemano (por ejemplo, en función de los metadatos del sensor de orientación)."
+			"morehelptext": "<br><br>La alineación relativa de las imágenes se copiará de la plantilla, pero la orientación general del panorama se mantendrá igual en la medida de lo posible.<br><br>Habilite este ajuste si la plantilla se utilizará para las imágenes que se colocan de antemano (por ejemplo, en función de los metadatos del sensor de orientación)."
 		},
 		{
 			"id": "projectsettingstab.misc.useorientationsensor",
@@ -8775,7 +8775,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
 			"helptext": "Si todas las imágenes tienen el mismo espacio de color, se utilizará este espacio de color (en lugar del espacio de color seleccionado anteriormente).",
-			"morehelptext": "<br><br>Tenga en cuenta que esta configuración se ignora para las imágenes de origen RAW. Las imágenes RAW siempre se convertirán al espacio de color seleccionado anteriormente."
+			"morehelptext": "<br><br>Tenga en cuenta que este ajuste se ignora para las imágenes de origen RAW. Las imágenes RAW siempre se convertirán al espacio de color seleccionado anteriormente."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow",
@@ -8785,7 +8785,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
 			"helptext": "Configura cómo se combinan las imágenes de horquillado.",
-			"morehelptext": "Las imágenes de horquillado (para HDR) se combinarán en una sola imagen. PTGui puede hacer esto de dos maneras diferentes:<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@:</b> las imágenes de horquillado se combinan primero en una verdadera imagen de alto rango dinámico. Esta imagen HDR cubre todo el rango dinámico de todas las imágenes de origen, desde las imágenes más oscuras hasta las más brillantes. Luego, generalmente se utilizará el mapeo de tonos para convertir esto en una imagen de bajo rango dinámico adecuada para mostrar o imprimir.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@:</b> las imágenes de horquillado se combinan directamente en una imagen de bajo rango dinámico con mapeo de tonos. Esto evita el paso de crear primero una imagen de alto rango dinámico para el mapeo de tonos.<br><br>La configuración del mapeo de tonos y de la fusión de exposición se puede ajustar en la barra lateral del Editor de panorama."
+			"morehelptext": "Las imágenes de horquillado (para HDR) se combinarán en una sola imagen. PTGui puede hacer esto de dos maneras diferentes:<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.truehdr@:</b> las imágenes de horquillado se combinan primero en una verdadera imagen de alto rango dinámico. Esta imagen HDR cubre todo el rango dinámico de todas las imágenes de origen, desde las imágenes más oscuras hasta las más brillantes. Luego, generalmente se utilizará el mapeo de tonos para convertir esto en una imagen de bajo rango dinámico adecuada para mostrar o imprimir.<br><br><b>@mainwindow.exposurehdrpanel.mergemethod.exposurefusion@:</b> las imágenes de horquillado se combinan directamente en una imagen de bajo rango dinámico con mapeo de tonos. Esto evita el paso de crear primero una imagen de alto rango dinámico para el mapeo de tonos.<br><br>Los ajustes del mapeo de tonos y de la fusión de exposición se pueden cambiar en la barra lateral del Editor de panorama."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
@@ -8800,7 +8800,7 @@
 		{
 			"id": "photometricsettings.optimizewhitebalance",
 			"helptext": "Controla si se ajustará el balance de blancos de las imágenes de origen individuales, para minimizar las diferencias de color entre las imágenes.",
-			"morehelptext": "<br><br>Si está habilitado, la columna «@mainwindow.imageparameters.whitebalance@» en la pestaña @mainwindow.tabs.imageparameters@ se ajustará.<br><br><b>@photometricsettings.onlyifnecessary@:</b> si los datos EXIF de una o más imágenes indican que se utilizó el balance de blancos automático, se realizará la optimización del balance de blancos. Si (de acuerdo con los datos EXIF) las imágenes se tomaron con un preajuste de balance de blancos específico, se supone que todas las imágenes tienen la misma configuración de balance de blancos, por lo tanto, el balance de blancos no se optimizará.<br><br><b>@photometricsettings.disabled@:</b> el balance de blancos no se optimizará y se mantendrán los parámetros actuales del balance de blancos.<br><br><b>@photometricsettings.enabled@:</b> se optimizará el balance de blancos."
+			"morehelptext": "<br><br>Si está habilitado, la columna «@mainwindow.imageparameters.whitebalance@» en la pestaña @mainwindow.tabs.imageparameters@ se ajustará.<br><br><b>@photometricsettings.onlyifnecessary@:</b> si los datos EXIF de una o más imágenes indican que se utilizó el balance de blancos automático, se realizará la optimización del balance de blancos. Si (de acuerdo con los datos EXIF) las imágenes se tomaron con un preajuste de balance de blancos específico, se supone que todas las imágenes tienen los mismos ajustes de balance de blancos, por lo tanto, el balance de blancos no se optimizará.<br><br><b>@photometricsettings.disabled@:</b> el balance de blancos no se optimizará y se mantendrán los parámetros actuales del balance de blancos.<br><br><b>@photometricsettings.enabled@:</b> se optimizará el balance de blancos."
 		},
 		{
 			"id": "createpanoramapanel.warnsourceimageprofilenotused.hasraw",
@@ -8836,7 +8836,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.blendplanesnotavailableinfo",
 			"helptext": "Los planos de mezcla no se generan porque las imágenes de origen de horquillado se combinan primero en HDR y luego se unen.",
-			"morehelptext": "<br><br>PTGui puede procesar imágenes de horquillado de dos maneras diferentes. Los planos de mezcla se generan solo si '@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@' está configurado en la pestaña @mainwindow.tabs.exposurehdr@. Para obtener más información, consulte la información sobre herramientas para esta configuración en la pestaña @mainwindow.tabs.exposurehdr@."
+			"morehelptext": "<br><br>PTGui puede procesar imágenes de horquillado de dos maneras diferentes. Los planos de mezcla se generan solo si '@mainwindow.exposurehdrpanel.hdrflow@ @mainwindow.exposurehdrpanel.hdrflow.blendthenmerge@' está configurado en la pestaña @mainwindow.tabs.exposurehdr@. Para obtener más información, consulte la información sobre herramientas para este ajuste en la pestaña @mainwindow.tabs.exposurehdr@."
 		},
 		{
 			"id": "photometricsettings.optimizeexposure",
@@ -8882,7 +8882,7 @@
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode",
 			"helptext": "Determina el comportamiento al hacer clic en «@alignimages@» en la pestaña @mainwindow.tabs.projectassistant@, si se detectan imágenes de horquillado.",
-			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@:</b> se mostrará un cuadro de diálogo que preguntará si las imágenes deben vincularse o no.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@:</b> la configuración definida arriba (después de «@mainwindow.projectsettings.hdrdefaults.subheading_v2@») se aplicará automáticamente.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@:</b> no hacer nada; se continúa con @alignimages@ de la forma habitual."
+			"morehelptext": "<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ask@:</b> se mostrará un cuadro de diálogo que preguntará si las imágenes deben vincularse o no.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking@:</b> los ajustes definidos arriba (después de «@mainwindow.projectsettings.hdrdefaults.subheading_v2@») se aplicarán automáticamente.<br><br><b>@mainwindow.projectsettings.hdrdefaults.askmode.ignore@:</b> no hacer nada; se continúa con @alignimages@ de la forma habitual."
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
@@ -8955,18 +8955,18 @@
 		},
 		{
 			"id": "options.monitorcolorprofile",
-			"helptext": "Elija el perfil de color que se utilizará para las imágenes que se muestran en la interfaz de usuario de PTGui. Esta configuración se usa solo para visualización, los panoramas generados no se ven afectados.",
-			"morehelptext": "<br><br>Si su ordenador tiene una pantalla calibrada, puede cargar su perfil de color aquí para que la interfaz de usuario de PTGui muestre los colores correctos.<br><br>En Windows, se puede lograr lo mismo configurando el perfil de color en Configuración de color de Windows.<br><br>PTGui para Linux utilizará sRGB si no se carga ningún perfil de color aquí."
+			"helptext": "Elija el perfil de color que se utilizará para las imágenes que se muestran en la interfaz de usuario de PTGui. Este ajuste se usa solo para visualización, los panoramas generados no se ven afectados.",
+			"morehelptext": "<br><br>Si su ordenador tiene una pantalla calibrada, puede cargar su perfil de color aquí para que la interfaz de usuario de PTGui muestre los colores correctos.<br><br>En Windows, se puede lograr lo mismo configurando el perfil de color en los ajustes de color de Windows.<br><br>PTGui para Linux utilizará sRGB si no se carga ningún perfil de color aquí."
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.cameracurve",
 			"helptext": "Controla si la curva de respuesta de la cámara se copia de la plantilla.",
-			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@:</b> todas las curvas de respuesta de la cámara se copian del proyecto de plantilla y los campos @mainwindow.imageparameters.cameracurve@ de la pestaña @mainwindow.tabs.imageparameters@ se copian de la plantilla.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@:</b> las curvas de respuesta de la cámara se copian de la plantilla y los campos @mainwindow.imageparameters.cameracurve@ de la pestaña @mainwindow.tabs.imageparameters@ se copian, excepto en las imágenes RAW. Para imágenes RAW, el campo @mainwindow.imageparameters.cameracurve@ en la pestaña @mainwindow.tabs.imageparameters@ permanecerá establecido en @txt.cameracurve.linear@ incluso si la plantilla usa una curva de cámara optimizada. Esta es la configuración recomendada; así, la misma plantilla se puede usar para imágenes RAW y normales.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@:</b> la configuración de la curva de respuesta de la cámara en el proyecto de destino no se modificará."
+			"morehelptext": "<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.yes@:</b> todas las curvas de respuesta de la cámara se copian del proyecto de plantilla y los campos @mainwindow.imageparameters.cameracurve@ de la pestaña @mainwindow.tabs.imageparameters@ se copian de la plantilla.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.nonraw@:</b> las curvas de respuesta de la cámara se copian de la plantilla y los campos @mainwindow.imageparameters.cameracurve@ de la pestaña @mainwindow.tabs.imageparameters@ se copian, excepto en las imágenes RAW. Para imágenes RAW, el campo @mainwindow.imageparameters.cameracurve@ en la pestaña @mainwindow.tabs.imageparameters@ permanecerá establecido en @txt.cameracurve.linear@ incluso si la plantilla usa una curva de cámara optimizada. Este es el ajuste recomendado; así, la misma plantilla se puede usar para imágenes RAW y normales.<br><br><b>@mainwindow.projectsettings.templatebehavior.cameracurve.no@:</b> los ajustes de la curva de respuesta de la cámara en el proyecto de destino no se modificarán."
 		},
 		{
 			"id": "projectsettingstab.alignimages.hdrdefaultmode",
 			"helptext": "Ajustes predeterminados cuando se detectan imágenes de horquillado.",
-			"morehelptext": "<br><br>Controla la configuración predeterminada de la ventana emergente que aparece cuando se ejecuta «@alignimages@» en imágenes de horquillado.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b> las imágenes de horquillado se combinan (para formar un panorama HDR). Además, se fuerza a que las imágenes de cada conjunto de horquillado tengan la misma configuración de @yaw@/@pitch@/@roll@, marcando las casillas @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@. Utilice esta opción si se utilizó un trípode estable durante la toma.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b> las imágenes de horquillado se combinan para formar un panorama HDR, pero las casillas @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@ no se marcan. Esto significa que cada imagen tendrá su propio ángulo de @yaw@/@pitch@/@roll@. Úselo si las imágenes de horquillado no se superponen exactamente, por ejemplo, al disparar a pulso.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b> se ignora que se hayan detectado imágenes de horquillado. Las imágenes no se combinan y no se genera ningún panorama HDR."
+			"morehelptext": "<br><br>Controla el ajuste predeterminado de la ventana emergente que aparece cuando se ejecuta «@alignimages@» en imágenes de horquillado.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link@:</b> las imágenes de horquillado se combinan (para formar un panorama HDR). Además, se fuerza a que las imágenes de cada conjunto de horquillado tengan los mismos ajustes de @yaw@/@pitch@/@roll@, marcando las casillas @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@. Utilice esta opción si se utilizó un trípode estable durante la toma.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink@:</b> las imágenes de horquillado se combinan para formar un panorama HDR, pero las casillas @mainwindow.imageparameters.linked@ de la pestaña @mainwindow.tabs.imageparameters@ no se marcan. Esto significa que cada imagen tendrá su propio ángulo de @yaw@/@pitch@/@roll@. Úselo si las imágenes de horquillado no se superponen exactamente, por ejemplo, al disparar a pulso.<br><br><b>@mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr@:</b> se ignora que se hayan detectado imágenes de horquillado. Las imágenes no se combinan y no se genera ningún panorama HDR."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.algorithm",
@@ -9031,7 +9031,7 @@
 		{
 			"id": "detailviewer.sidebar.patch.format.settings",
 			"label": "Ajustes",
-			"helptext": "Configuración adicional del formato de archivo seleccionado"
+			"helptext": "Ajustes adicionales del formato de archivo seleccionado"
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -9122,7 +9122,7 @@
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.exposurereference",
 			"helptext": "Establece el brillo de la imagen HDR generada.",
-			"morehelptext": "<br><br>Las imágenes HDR tienen un rango dinámico (prácticamente) ilimitado. Para imágenes normales de bajo rango dinámico, el color blanco corresponde al valor máximo de píxeles que se puede almacenar. Pero para las imágenes HDR no existe el «blanco» y es necesario seleccionar un brillo de referencia. PTGui puede escalar el brillo de la imagen HDR generada de las siguientes maneras:<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle@:</b> Si el panorama se genera a partir de imágenes de horquillado, el valor 1,0 en el panorama HDR corresponde al blanco en la exposición media. Por ejemplo, si se utilizó el horquillado 0/-2/+2, los píxeles blancos en la exposición 0EV tendrán un valor de píxel de 1,0 en el panorama. El panorama HDR resultante generalmente contendrá píxeles más brillantes que 1. Esta es la configuración predeterminada.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest@:</b> Si el panorama se genera a partir de imágenes de horquillado, el color blanco en la imagen de origen más brillante corresponderá a 1,0 en el panorama HDR. Por lo tanto, todos los píxeles de la imagen HDR estarán entre 0 y 1.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute@:</b> @panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@<br><br>Tenga en cuenta que esto solo establece un brillo de referencia arbitrario para la imagen HDR. Las imágenes HDR no se pueden mostrar directamente y el significado real de un valor de píxel de 1,0 depende de la aplicación. No hay riesgo de sobreexposición en las imágenes HDR: si la imagen HDR es demasiado brillante, se puede reducir una vez generada. A diferencia de las imágenes normales, en las imágenes HDR no se producirá el recorte de las luces."
+			"morehelptext": "<br><br>Las imágenes HDR tienen un rango dinámico (prácticamente) ilimitado. Para imágenes normales de bajo rango dinámico, el color blanco corresponde al valor máximo de píxeles que se puede almacenar. Pero para las imágenes HDR no existe el «blanco» y es necesario seleccionar un brillo de referencia. PTGui puede escalar el brillo de la imagen HDR generada de las siguientes maneras:<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.middle@:</b> Si el panorama se genera a partir de imágenes de horquillado, el valor 1,0 en el panorama HDR corresponde al blanco en la exposición media. Por ejemplo, si se utilizó el horquillado 0/-2/+2, los píxeles blancos en la exposición 0EV tendrán un valor de píxel de 1,0 en el panorama. El panorama HDR resultante generalmente contendrá píxeles más brillantes que 1. Este es el ajuste predeterminado.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.brightest@:</b> Si el panorama se genera a partir de imágenes de horquillado, el color blanco en la imagen de origen más brillante corresponderá a 1,0 en el panorama HDR. Por lo tanto, todos los píxeles de la imagen HDR estarán entre 0 y 1.<br><br><b>@panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute@:</b> @panoramaeditor.sidebar.hdrpostprocess.exposurereference.absolute.helptext@<br><br>Tenga en cuenta que esto solo establece un brillo de referencia arbitrario para la imagen HDR. Las imágenes HDR no se pueden mostrar directamente y el significado real de un valor de píxel de 1,0 depende de la aplicación. No hay riesgo de sobreexposición en las imágenes HDR: si la imagen HDR es demasiado brillante, se puede reducir una vez generada. A diferencia de las imágenes normales, en las imágenes HDR no se producirá el recorte de las luces."
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess.absexposure",
@@ -9146,7 +9146,7 @@
 		{
 			"id": "panoramapreviewsettingspanel.previewmode",
 			"helptext": "Cambiar entre vista previa HDR y LDR.",
-			"morehelptext": "<br><br>Al generar panoramas HDR, elija si el @panoramaeditor@ y el @detailviewer@ muestran el panorama de alto rango dinámico o el de bajo rango dinámico.<br><br><b>@panoramapreviewsettingspanel.previewmode.ldr@:</b> muestra la salida de bajo rango dinámico, que corresponde a la opción de salida «@mainwindow.createpanoramatab.output.ldr@ @mainwindow.createpanoramatab.blendedpanorama@» de la pestaña @mainwindow.tabs.createpanorama@. Esto muestra una vista previa del resultado del mapeo de tonos y de la configuración aplicada en el panel @panoramaeditor.sidebar.postprocess@ del @panoramaeditor@.<br><br><b>@panoramapreviewsettingspanel.previewmode.hdr@:</b> muestra una vista previa de la salida de alto rango dinámico, que corresponde a la opción de salida «@mainwindow.createpanoramatab.output.hdrblended@» de la pestaña @mainwindow.tabs.createpanorama@. Se puede inspeccionar todo el rango dinámico de la imagen HDR ajustando el control deslizante «Exposición» de abajo. Se aplica la configuración del panel @panoramaeditor.sidebar.hdrpostprocess@ del @panoramaeditor@. No se aplican curvas de tono, por lo que la imagen se verá apagada en comparación con la vista previa LDR."
+			"morehelptext": "<br><br>Al generar panoramas HDR, elija si el @panoramaeditor@ y el @detailviewer@ muestran el panorama de alto rango dinámico o el de bajo rango dinámico.<br><br><b>@panoramapreviewsettingspanel.previewmode.ldr@:</b> muestra la salida de bajo rango dinámico, que corresponde a la opción de salida «@mainwindow.createpanoramatab.output.ldr@ @mainwindow.createpanoramatab.blendedpanorama@» de la pestaña @mainwindow.tabs.createpanorama@. Esto muestra una vista previa del resultado del mapeo de tonos y de los ajustes aplicados en el panel @panoramaeditor.sidebar.postprocess@ del @panoramaeditor@.<br><br><b>@panoramapreviewsettingspanel.previewmode.hdr@:</b> muestra una vista previa de la salida de alto rango dinámico, que corresponde a la opción de salida «@mainwindow.createpanoramatab.output.hdrblended@» de la pestaña @mainwindow.tabs.createpanorama@. Se puede inspeccionar todo el rango dinámico de la imagen HDR ajustando el control deslizante «Exposición» de abajo. Se aplican los ajustes del panel @panoramaeditor.sidebar.hdrpostprocess@ del @panoramaeditor@. No se aplican curvas de tono, por lo que la imagen se verá apagada en comparación con la vista previa LDR."
 		},
 		{
 			"id": "mainwindow.createpanoramatab.hdroutputnotavailablewithexpfuseinfo",
@@ -9178,7 +9178,7 @@
 	"helppages": [
 		{
 			"id": "batchstitcher",
-			"helptext": "<b>@batchstitcher@</b><br><br>Unir panoramas grandes puede llevar bastante tiempo. El Cosido por lotes le permite preparar varios proyectos y unirlos por lotes. Los proyectos se ponen en la cola del Cosido por lotes con el botón «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» de la pestaña @mainwindow.tabs.createpanorama@ y con @menubar.project.sendtemporarycopytobatchstitcher@ del menú @menubar.project@. También puede abrir el Cosido por lotes con @menubar.tools@ | @batchstitcher@ y añadir proyectos a la cola manualmente.<br><br><b>Uso del Cosido por lotes</b><br><br>La parte principal del Cosido por lotes (directamente debajo de la barra de herramientas) es la cola de trabajos. Muestra los trabajos pendientes y los terminados. Los trabajos finalizados correctamente se indican con una marca de verificación verde a la derecha. Los trabajos interrumpidos por un error se indican con un signo de exclamación rojo; el mensaje de error se muestra en el panel Registro, en la parte inferior. Si se está procesando un trabajo, se muestra una barra de progreso.<br><br>Los trabajos se pueden añadir con @menubar.file@ | @batchstitcher.menubar.addprojects@, con el botón @batchstitcher.menubar.addprojects@ de la barra de herramientas o arrastrando un archivo .pts a la ventana del Cosido por lotes. Los trabajos también se añaden al usar «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» en la ventana principal. Para seleccionar uno o más proyectos, arrastre con el ratón. Los proyectos seleccionados se pueden quitar con la tecla Supr. Para reordenar la lista de proyectos, arrastre el encabezado de la fila (a la izquierda) hacia arriba o hacia abajo.<br><br>Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en la lista para abrir un menú contextual. Use «@batchstitcher.contextmenu.markasdone@» y «@batchstitcher.contextmenu.markasnotdone@» para cambiar el estado de un proyecto. Si un proyecto está marcado como «@batchstitcher.contextmenu.deletewhendone@», el archivo de proyecto correspondiente (.pts) se eliminará al terminar (el panorama generado, por supuesto, se conserva). @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@ usa esta opción.<br><br>El Cosido por lotes se puede iniciar y detener con el menú @batchstitcher.menubar.process@ y con los botones de la barra de herramientas. Haga doble clic en un trabajo (o pulse la tecla Enter) para abrir el proyecto en una nueva ventana de PTGui.<optional product='pro'><br><br><b>Configuración del proyecto para el Cosido por lotes</b><br><br>El Cosido por lotes no solo puede unir panoramas, sino también generar puntos de control y alinear imágenes. Este comportamiento se controla con las opciones de @mainwindow.projectsettings.batchstitcheractions@ de la pestaña @mainwindow.tabs.projectsettings@ del proyecto: si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.align@</b>, el Cosido por lotes generará puntos de control y configurará el panorama. Si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b>, el Cosido por lotes unirá el panorama.</optional><br><br><b>Listas de lotes</b><br><br>Una lista de lotes almacena una lista de trabajos junto con el estado Finalizado / No finalizado de cada uno. Con las listas de lotes puede cerrar el Cosido por lotes y continuar donde lo dejó. El Cosido por lotes no puede reanudar trabajos terminados a medias (hay que reiniciar todo el trabajo), pero recordará qué proyectos de la lista de lotes ya se completaron y cuáles no.<br><br>Para crear una lista de lotes, cargue uno o más trabajos en el Cosido por lotes y elija @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Las listas de lotes existentes se pueden abrir con @batchstitcher.menubar.openbatchlist@ o @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>La herramienta Generador de lotes (consulte más abajo) también crea listas de lotes que se pueden cargar en el Cosido por lotes.</optional><br><br>Solo puede haber una lista de lotes activa a la vez. Cuando hay una lista de lotes activa y se selecciona «@batchstitcher.menubar.autosavebatchlist@», cualquier cambio en la lista de proyectos (por ejemplo, cuando se completa un proyecto o cuando se añade un proyecto a la lista) se guarda inmediatamente en la lista de lotes. Si la lista de lotes es muy grande (miles de proyectos o más), guardarla en cada cambio llevará bastante tiempo. En ese caso, es mejor desactivar «@batchstitcher.menubar.autosavebatchlist@» y usar @batchstitcher.menubar.savebatchlist@ manualmente para escribir la lista de lotes modificada en el disco de vez en cuando.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>Generador de lotes</b><br><br>La combinación del Cosido por lotes y el Generador de lotes convierte a PTGui Pro en una poderosa herramienta para alinear y unir cientos de panoramas de forma rápida y casi totalmente automática. Para obtener más información, elija @menubar.tools@ | @batchbuilder@ y pulse el botón @help@ de esa ventana.</optional>"
+			"helptext": "<b>@batchstitcher@</b><br><br>Unir panoramas grandes puede llevar bastante tiempo. El Cosido por lotes le permite preparar varios proyectos y unirlos por lotes. Los proyectos se ponen en la cola del Cosido por lotes con el botón «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» de la pestaña @mainwindow.tabs.createpanorama@ y con @menubar.project.sendtemporarycopytobatchstitcher@ del menú @menubar.project@. También puede abrir el Cosido por lotes con @menubar.tools@ | @batchstitcher@ y añadir proyectos a la cola manualmente.<br><br><b>Uso del Cosido por lotes</b><br><br>La parte principal del Cosido por lotes (directamente debajo de la barra de herramientas) es la cola de trabajos. Muestra los trabajos pendientes y los terminados. Los trabajos finalizados correctamente se indican con una marca de verificación verde a la derecha. Los trabajos interrumpidos por un error se indican con un signo de exclamación rojo; el mensaje de error se muestra en el panel Registro, en la parte inferior. Si se está procesando un trabajo, se muestra una barra de progreso.<br><br>Los trabajos se pueden añadir con @menubar.file@ | @batchstitcher.menubar.addprojects@, con el botón @batchstitcher.menubar.addprojects@ de la barra de herramientas o arrastrando un archivo .pts a la ventana del Cosido por lotes. Los trabajos también se añaden al usar «@mainwindow.createpanoramatab.saveandsendtobatchstitcher@» en la ventana principal. Para seleccionar uno o más proyectos, arrastre con el ratón. Los proyectos seleccionados se pueden quitar con la tecla Supr. Para reordenar la lista de proyectos, arrastre el encabezado de la fila (a la izquierda) hacia arriba o hacia abajo.<br><br>Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en la lista para abrir un menú contextual. Use «@batchstitcher.contextmenu.markasdone@» y «@batchstitcher.contextmenu.markasnotdone@» para cambiar el estado de un proyecto. Si un proyecto está marcado como «@batchstitcher.contextmenu.deletewhendone@», el archivo de proyecto correspondiente (.pts) se eliminará al terminar (el panorama generado, por supuesto, se conserva). @menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@ usa esta opción.<br><br>El Cosido por lotes se puede iniciar y detener con el menú @batchstitcher.menubar.process@ y con los botones de la barra de herramientas. Haga doble clic en un trabajo (o pulse la tecla Enter) para abrir el proyecto en una nueva ventana de PTGui.<optional product='pro'><br><br><b>Ajustes del proyecto para el Cosido por lotes</b><br><br>El Cosido por lotes no solo puede unir panoramas, sino también generar puntos de control y alinear imágenes. Este comportamiento se controla con las opciones de @mainwindow.projectsettings.batchstitcheractions@ de la pestaña @mainwindow.tabs.projectsettings@ del proyecto: si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.align@</b>, el Cosido por lotes generará puntos de control y configurará el panorama. Si se selecciona <b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b>, el Cosido por lotes unirá el panorama.</optional><br><br><b>Listas de lotes</b><br><br>Una lista de lotes almacena una lista de trabajos junto con el estado Finalizado / No finalizado de cada uno. Con las listas de lotes puede cerrar el Cosido por lotes y continuar donde lo dejó. El Cosido por lotes no puede reanudar trabajos terminados a medias (hay que reiniciar todo el trabajo), pero recordará qué proyectos de la lista de lotes ya se completaron y cuáles no.<br><br>Para crear una lista de lotes, cargue uno o más trabajos en el Cosido por lotes y elija @menubar.file@ | @batchstitcher.menubar.savebatchlistas@. Las listas de lotes existentes se pueden abrir con @batchstitcher.menubar.openbatchlist@ o @batchstitcher.menubar.recentbatchlists@. <optional product='pro'>La herramienta Generador de lotes (consulte más abajo) también crea listas de lotes que se pueden cargar en el Cosido por lotes.</optional><br><br>Solo puede haber una lista de lotes activa a la vez. Cuando hay una lista de lotes activa y se selecciona «@batchstitcher.menubar.autosavebatchlist@», cualquier cambio en la lista de proyectos (por ejemplo, cuando se completa un proyecto o cuando se añade un proyecto a la lista) se guarda inmediatamente en la lista de lotes. Si la lista de lotes es muy grande (miles de proyectos o más), guardarla en cada cambio llevará bastante tiempo. En ese caso, es mejor desactivar «@batchstitcher.menubar.autosavebatchlist@» y usar @batchstitcher.menubar.savebatchlist@ manualmente para escribir la lista de lotes modificada en el disco de vez en cuando.<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>Generador de lotes</b><br><br>La combinación del Cosido por lotes y el Generador de lotes convierte a PTGui Pro en una poderosa herramienta para alinear y unir cientos de panoramas de forma rápida y casi totalmente automática. Para obtener más información, elija @menubar.tools@ | @batchbuilder@ y pulse el botón @help@ de esa ventana.</optional>"
 		},
 		{
 			"id": "aligntogrid",
@@ -9186,11 +9186,11 @@
 		},
 		{
 			"id": "batchbuilder",
-			"helptext": "<b>@batchbuilder@</b><br><br>En combinación con el Cosido por lotes, el Generador de lotes es una herramienta para unir una gran cantidad de panoramas por lotes. Normalmente, se proporcionan al Generador de lotes una o más carpetas con imágenes de origen y, opcionalmente, un proyecto de plantilla. El Generador de lotes analiza las carpetas de imágenes de origen para encontrar grupos de imágenes que forman un panorama. Se crea un archivo de proyecto para cada grupo de imágenes. Luego, los archivos de proyecto generados se pueden enviar al Cosido por lotes para su procesamiento.<br><br><b>Uso</b><br><br>Pulse <b>@batchbuilder.detectpanoramas@</b> para buscar panoramas en una carpeta con imágenes de origen. El Generador de lotes propone entonces una lista de proyectos. Esto todavía no crea archivos de proyecto; los grupos de imágenes aún se pueden modificar. Pulse el botón de la cruz negra para quitar imágenes de un proyecto. Pulse el icono de las tijeras para dividir un proyecto en dos. Seleccione uno o más proyectos y haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> para abrir un menú contextual con opciones adicionales: los proyectos seleccionados se pueden combinar en un solo proyecto o quitar de la lista. También se pueden añadir archivos de imagen manualmente a un proyecto.<br><br>Cuando las imágenes de cada proyecto estén configuradas correctamente, seleccione la plantilla que desea usar y pulse <b>@batchbuilder.generateprojects@</b>. Así se crean los archivos de proyecto de PTGui, uno para cada grupo de imágenes, y se envían al Cosido por lotes para su procesamiento.<br><br><b>Plantillas</b><br><br>Normalmente, el Generador de lotes se usa junto con una plantilla. La plantilla configura, por ejemplo, el tamaño de salida, el formato del archivo y la ubicación donde se guardan el archivo del proyecto y el panorama unido. Una plantilla también puede reemplazar la configuración predeterminada del objetivo o configurar la posición exacta de las imágenes de origen en el panorama.<br><br>Para crear una plantilla, inicie un nuevo proyecto de PTGui Pro, establezca los parámetros deseados y elija @menubar.file@ | @menubar.file.saveastemplate@. Algunas pautas para crear plantillas para el Generador de lotes:<br><br>• No introduzca un nombre de archivo de salida en la pestaña @mainwindow.tabs.createpanorama@. En su lugar, seleccione «@mainwindow.createpanoramatab.usedefault@» para el nombre del archivo de salida y configure el nombre de archivo de salida deseado en la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@. De lo contrario, todos los proyectos generados escribirían en el mismo archivo de panorama.<br><br>• En la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@, elija «@panorama@: @mainwindow.projectsettings.filenaming.saveas@: @mainwindow.projectsettings.filenaming.sameasprojectname@». El Generador de lotes se asegura de que los nombres de los proyectos sean únicos añadiendo, si es necesario, (1), (2), etc. al nombre. Como así se generan nombres de archivo de proyecto únicos, los nombres de archivo de los panoramas unidos también serán únicos.<br><br>• A menudo, todos los panoramas se habrán tomado con el mismo objetivo conocido. En ese caso, puede ser conveniente usar una configuración de objetivo predefinida en lugar de dejar que PTGui Pro la determine automáticamente a partir de los datos EXIF. Para ello, desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - «@mainwindow.projectsettings.batchbuilder.useexifshort@».<br><br>• Las imágenes de ojo de pez circular deben recortarse, pero el círculo de recorte es diferente para cada cámara y objetivo. Para predefinir el círculo de recorte:<br>- Cargue una de las imágenes de origen en el proyecto de plantilla (para ajustar el recorte, el proyecto debe tener al menos una imagen)<br>- Ajuste el círculo de recorte en la pestaña @mainwindow.tabs.crop@<br>- Vuelva a quitar la imagen de origen del proyecto. La configuración de recorte se conserva aunque se quite la imagen.<br>- Desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - «@mainwindow.projectsettings.batchbuilder.useexifshort@» (de lo contrario, la configuración de recorte se reemplazaría según los datos EXIF)<br><br>• Si desea crear panoramas con una proyección y un campo de visión predefinidos, desactive «@mainwindow.projectsettings.alignimagesbehavior.fit@» y «@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@» en la pestaña @mainwindow.tabs.projectsettings@. Cambie a la proyección y el campo de visión deseados en el Editor de panorama.<br><br>• Si desea crear un panorama con dimensiones específicas en píxeles, vaya a la pestaña @mainwindow.tabs.createpanorama@ y seleccione «@mainwindow.createpanoramatab.fixsize@ … @mainwindow.createpanoramatab.fixsize.megapixels@». De lo contrario, PTGui seleccionará un tamaño óptimo, que puede ser diferente para cada panorama debido a pequeñas variaciones en los parámetros del objetivo optimizados.<br><br>• Asegúrese de elegir el valor adecuado para @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@. Consulte la información sobre herramientas de esa opción para obtener más detalles.<br><br>• Si desea revisar los proyectos generados antes de unirlos, desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - «@mainwindow.projectsettings.batchstitcheractions.createpanorama@». Así, el Cosido por lotes solo generará puntos de control, configurará los panoramas y guardará los proyectos modificados. Después de revisar y, si es necesario, retocar los proyectos, vuelva a enviarlos al Cosido por lotes para la unión final.<br><br>Cuando haya configurado la plantilla, elija @menubar.file@ | @menubar.file.saveastemplate@ para guardarla. Luego aparecerá en la lista «@batchbuilder.usetemplate@» del Generador de lotes.<br><br>Ver también: <a href='helppage:workingwithtemplates'>Trabajar con plantillas</a><br><br>"
+			"helptext": "<b>@batchbuilder@</b><br><br>En combinación con el Cosido por lotes, el Generador de lotes es una herramienta para unir una gran cantidad de panoramas por lotes. Normalmente, se proporcionan al Generador de lotes una o más carpetas con imágenes de origen y, opcionalmente, un proyecto de plantilla. El Generador de lotes analiza las carpetas de imágenes de origen para encontrar grupos de imágenes que forman un panorama. Se crea un archivo de proyecto para cada grupo de imágenes. Luego, los archivos de proyecto generados se pueden enviar al Cosido por lotes para su procesamiento.<br><br><b>Uso</b><br><br>Pulse <b>@batchbuilder.detectpanoramas@</b> para buscar panoramas en una carpeta con imágenes de origen. El Generador de lotes propone entonces una lista de proyectos. Esto todavía no crea archivos de proyecto; los grupos de imágenes aún se pueden modificar. Pulse el botón de la cruz negra para quitar imágenes de un proyecto. Pulse el icono de las tijeras para dividir un proyecto en dos. Seleccione uno o más proyectos y haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> para abrir un menú contextual con opciones adicionales: los proyectos seleccionados se pueden combinar en un solo proyecto o quitar de la lista. También se pueden añadir archivos de imagen manualmente a un proyecto.<br><br>Cuando las imágenes de cada proyecto estén configuradas correctamente, seleccione la plantilla que desea usar y pulse <b>@batchbuilder.generateprojects@</b>. Así se crean los archivos de proyecto de PTGui, uno para cada grupo de imágenes, y se envían al Cosido por lotes para su procesamiento.<br><br><b>Plantillas</b><br><br>Normalmente, el Generador de lotes se usa junto con una plantilla. La plantilla configura, por ejemplo, el tamaño de salida, el formato del archivo y la ubicación donde se guardan el archivo del proyecto y el panorama unido. Una plantilla también puede reemplazar los ajustes predeterminados del objetivo o configurar la posición exacta de las imágenes de origen en el panorama.<br><br>Para crear una plantilla, inicie un nuevo proyecto de PTGui Pro, establezca los parámetros deseados y elija @menubar.file@ | @menubar.file.saveastemplate@. Algunas pautas para crear plantillas para el Generador de lotes:<br><br>• No introduzca un nombre de archivo de salida en la pestaña @mainwindow.tabs.createpanorama@. En su lugar, seleccione «@mainwindow.createpanoramatab.usedefault@» para el nombre del archivo de salida y configure el nombre de archivo de salida deseado en la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@. De lo contrario, todos los proyectos generados escribirían en el mismo archivo de panorama.<br><br>• En la sección @mainwindow.projectsettings.filenaming@ de la pestaña @mainwindow.tabs.projectsettings@, elija «@panorama@: @mainwindow.projectsettings.filenaming.saveas@: @mainwindow.projectsettings.filenaming.sameasprojectname@». El Generador de lotes se asegura de que los nombres de los proyectos sean únicos añadiendo, si es necesario, (1), (2), etc. al nombre. Como así se generan nombres de archivo de proyecto únicos, los nombres de archivo de los panoramas unidos también serán únicos.<br><br>• A menudo, todos los panoramas se habrán tomado con el mismo objetivo conocido. En ese caso, puede ser conveniente usar ajustes de objetivo predefinidos en lugar de dejar que PTGui Pro los determine automáticamente a partir de los datos EXIF. Para ello, desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - «@mainwindow.projectsettings.batchbuilder.useexifshort@».<br><br>• Las imágenes de ojo de pez circular deben recortarse, pero el círculo de recorte es diferente para cada cámara y objetivo. Para predefinir el círculo de recorte:<br>- Cargue una de las imágenes de origen en el proyecto de plantilla (para ajustar el recorte, el proyecto debe tener al menos una imagen)<br>- Ajuste el círculo de recorte en la pestaña @mainwindow.tabs.crop@<br>- Vuelva a quitar la imagen de origen del proyecto. Los ajustes de recorte se conservan aunque se quite la imagen.<br>- Desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - «@mainwindow.projectsettings.batchbuilder.useexifshort@» (de lo contrario, los ajustes de recorte se reemplazarían según los datos EXIF)<br><br>• Si desea crear panoramas con una proyección y un campo de visión predefinidos, desactive «@mainwindow.projectsettings.alignimagesbehavior.fit@» y «@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@» en la pestaña @mainwindow.tabs.projectsettings@. Cambie a la proyección y el campo de visión deseados en el Editor de panorama.<br><br>• Si desea crear un panorama con dimensiones específicas en píxeles, vaya a la pestaña @mainwindow.tabs.createpanorama@ y seleccione «@mainwindow.createpanoramatab.fixsize@ … @mainwindow.createpanoramatab.fixsize.megapixels@». De lo contrario, PTGui seleccionará un tamaño óptimo, que puede ser diferente para cada panorama debido a pequeñas variaciones en los parámetros del objetivo optimizados.<br><br>• Asegúrese de elegir el valor adecuado para @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@. Consulte la información sobre herramientas de esa opción para obtener más detalles.<br><br>• Si desea revisar los proyectos generados antes de unirlos, desmarque @mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - «@mainwindow.projectsettings.batchstitcheractions.createpanorama@». Así, el Cosido por lotes solo generará puntos de control, configurará los panoramas y guardará los proyectos modificados. Después de revisar y, si es necesario, retocar los proyectos, vuelva a enviarlos al Cosido por lotes para la unión final.<br><br>Cuando haya configurado la plantilla, elija @menubar.file@ | @menubar.file.saveastemplate@ para guardarla. Luego aparecerá en la lista «@batchbuilder.usetemplate@» del Generador de lotes.<br><br>Ver también: <a href='helppage:workingwithtemplates'>Trabajar con plantillas</a><br><br>"
 		},
 		{
 			"id": "workingwithtemplates",
-			"helptext": "<b>Trabajar con plantillas</b><br><br>Con las plantillas, se puede aplicar rápidamente a un proyecto un conjunto de opciones de configuración de uso frecuente. Una plantilla es solo un archivo de proyecto de PTGui normal (con la extensión .pts), y cualquier proyecto se puede usar como plantilla.<br><br>Para crear rápidamente una plantilla a partir del proyecto activo y guardarla en la carpeta Plantillas, use @menubar.file@ | @menubar.file.saveastemplate@. Pero como una plantilla es solo un archivo de proyecto normal, también se puede guardar con @menubar.file@ | @menubar.file.saveproject@.<br><br>Para aplicar una plantilla al proyecto actual, use @menubar.file@ | @menubar.file.applytemplate@, o haga clic en el botón @menubar.file.applytemplate@ de la barra de herramientas.<br><br>En @optionspreferences@ se puede configurar una carpeta de plantillas predeterminada para guardar las plantillas. @menubar.file.saveastemplate@ y @menubar.file.applytemplate@ abren esta carpeta de forma predeterminada. Con @menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@, las plantillas se pueden cargar desde cualquier carpeta.<br><br>De forma predeterminada, @menubar.file.applytemplate@ copia toda la configuración de la plantilla, excepto los puntos de control y las imágenes de origen. Los puntos de control nunca se copian, ya que son específicos de las imágenes de origen reales: un punto de control que apunta a la esquina de un edificio en el proyecto original podría apuntar a un cielo azul liso en otro proyecto. Si desea unir un proyecto exactamente igual que otro, los puntos de control no son necesarios: el proceso de unión ignora los puntos de control y solo usa la configuración de las imágenes y del panorama para crear el panorama.<br><br><optional product='pro'>En la pestaña @mainwindow.tabs.projectsettings@, sección @mainwindow.projectsettings.templatebehavior@, se puede limitar una plantilla para que solo se aplique a partes específicas de un proyecto. Así, por ejemplo, es posible crear una plantilla que solo cambie la configuración del optimizador.<br><br></optional>Si siempre usa la misma plantilla, considere usar @menubar.file@ | @menubar.file.makedefault@, que cambia la configuración predeterminada de todos los proyectos nuevos.<optional product='pro'><br><br>Ver también: <a href='helppage:batchbuilder'>@batchbuilder@</a></optional>"
+			"helptext": "<b>Trabajar con plantillas</b><br><br>Con las plantillas, se puede aplicar rápidamente a un proyecto un conjunto de ajustes de uso frecuente. Una plantilla es solo un archivo de proyecto de PTGui normal (con la extensión .pts), y cualquier proyecto se puede usar como plantilla.<br><br>Para crear rápidamente una plantilla a partir del proyecto activo y guardarla en la carpeta Plantillas, use @menubar.file@ | @menubar.file.saveastemplate@. Pero como una plantilla es solo un archivo de proyecto normal, también se puede guardar con @menubar.file@ | @menubar.file.saveproject@.<br><br>Para aplicar una plantilla al proyecto actual, use @menubar.file@ | @menubar.file.applytemplate@, o haga clic en el botón @menubar.file.applytemplate@ de la barra de herramientas.<br><br>En @optionspreferences@ se puede configurar una carpeta de plantillas predeterminada para guardar las plantillas. @menubar.file.saveastemplate@ y @menubar.file.applytemplate@ abren esta carpeta de forma predeterminada. Con @menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@, las plantillas se pueden cargar desde cualquier carpeta.<br><br>De forma predeterminada, @menubar.file.applytemplate@ copia todos los ajustes de la plantilla, excepto los puntos de control y las imágenes de origen. Los puntos de control nunca se copian, ya que son específicos de las imágenes de origen reales: un punto de control que apunta a la esquina de un edificio en el proyecto original podría apuntar a un cielo azul liso en otro proyecto. Si desea unir un proyecto exactamente igual que otro, los puntos de control no son necesarios: el proceso de unión ignora los puntos de control y solo usa los ajustes de las imágenes y del panorama para crear el panorama.<br><br><optional product='pro'>En la pestaña @mainwindow.tabs.projectsettings@, sección @mainwindow.projectsettings.templatebehavior@, se puede limitar una plantilla para que solo se aplique a partes específicas de un proyecto. Así, por ejemplo, es posible crear una plantilla que solo cambie los ajustes del optimizador.<br><br></optional>Si siempre usa la misma plantilla, considere usar @menubar.file@ | @menubar.file.makedefault@, que cambia los ajustes predeterminados de todos los proyectos nuevos.<optional product='pro'><br><br>Ver también: <a href='helppage:batchbuilder'>@batchbuilder@</a></optional>"
 		},
 		{
 			"id": "projections",
@@ -9214,7 +9214,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant",
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>¡Bienvenido a PTGui! Actualmente se encuentra en la pestaña @mainwindow.tabs.projectassistant@. El Asistente de proyecto lo guía a través del proceso de creación de un panorama en tres sencillos pasos.<br><br>En el lado izquierdo de la ventana se ve la barra de pestañas. Cada pestaña abre una página con distintas opciones de configuración del panorama. Inicialmente, solo la pestaña @mainwindow.tabs.projectassistant@ es visible. Durante el proceso, otras pestañas se harán visibles cuando sean relevantes. Puede pulsar el botón <b>@advanced@</b> para mostrar todas las pestañas, pero para la mayoría de los panoramas no es necesario.<br><br>Para unir un panorama, siga estos tres pasos:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Pulse este botón para seleccionar las imágenes de origen. Puede abrir varios archivos a la vez, manteniendo pulsada la tecla <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional> mientras selecciona archivos. También puede arrastrar los archivos desde, por ejemplo, @txt.finderorexplorer@ y soltarlos en la ventana de PTGui.<br><br>El orden de las imágenes no es importante en absoluto: en el siguiente paso, PTGui determinará cómo se superponen las imágenes. PTGui admite varias filas de imágenes en el mismo panorama: simplemente cargue todas las imágenes a la vez.<br><br>Las imágenes se pueden girar utilizando los dos botones de rotación. Si lo hace después de alinear el panorama, se gira todo el panorama y las imágenes siguen alineadas.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>En el siguiente paso PTGui alineará las imágenes. La alineación se realiza en dos pasos: primero, PTGui analizará las imágenes y buscará detalles coincidentes en las imágenes superpuestas. En esos detalles coincidentes se añaden «puntos de control». A continuación, se ejecutará el optimizador. El optimizador intentará colocar las imágenes de modo que los puntos de control coincidan lo mejor posible.<br><br>Cuando las imágenes se hayan alineado, abra el @panoramaeditor@ para ver una vista previa del panorama unido. Si hay desalineaciones, vaya a la pestaña @mainwindow.tabs.controlpoints@ para añadir o editar puntos de control y luego ejecute el optimizador. <optional product='pro'>Los objetos en movimiento se pueden eliminar utilizando la pestaña @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Finalmente, pulse el botón @mainwindow.tabs.createpanorama@ para cambiar a la pestaña @mainwindow.tabs.createpanorama@. Aquí puede configurar las opciones de salida y unir el panorama."
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>¡Bienvenido a PTGui! Actualmente se encuentra en la pestaña @mainwindow.tabs.projectassistant@. El Asistente de proyecto lo guía a través del proceso de creación de un panorama en tres sencillos pasos.<br><br>En el lado izquierdo de la ventana se ve la barra de pestañas. Cada pestaña abre una página con distintos ajustes del panorama. Inicialmente, solo la pestaña @mainwindow.tabs.projectassistant@ es visible. Durante el proceso, otras pestañas se harán visibles cuando sean relevantes. Puede pulsar el botón <b>@advanced@</b> para mostrar todas las pestañas, pero para la mayoría de los panoramas no es necesario.<br><br>Para unir un panorama, siga estos tres pasos:<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>Pulse este botón para seleccionar las imágenes de origen. Puede abrir varios archivos a la vez, manteniendo pulsada la tecla <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional> mientras selecciona archivos. También puede arrastrar los archivos desde, por ejemplo, @txt.finderorexplorer@ y soltarlos en la ventana de PTGui.<br><br>El orden de las imágenes no es importante en absoluto: en el siguiente paso, PTGui determinará cómo se superponen las imágenes. PTGui admite varias filas de imágenes en el mismo panorama: simplemente cargue todas las imágenes a la vez.<br><br>Las imágenes se pueden girar utilizando los dos botones de rotación. Si lo hace después de alinear el panorama, se gira todo el panorama y las imágenes siguen alineadas.<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>En el siguiente paso PTGui alineará las imágenes. La alineación se realiza en dos pasos: primero, PTGui analizará las imágenes y buscará detalles coincidentes en las imágenes superpuestas. En esos detalles coincidentes se añaden «puntos de control». A continuación, se ejecutará el optimizador. El optimizador intentará colocar las imágenes de modo que los puntos de control coincidan lo mejor posible.<br><br>Cuando las imágenes se hayan alineado, abra el @panoramaeditor@ para ver una vista previa del panorama unido. Si hay desalineaciones, vaya a la pestaña @mainwindow.tabs.controlpoints@ para añadir o editar puntos de control y luego ejecute el optimizador. <optional product='pro'>Los objetos en movimiento se pueden eliminar utilizando la pestaña @mainwindow.tabs.mask@.</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>Finalmente, pulse el botón @mainwindow.tabs.createpanorama@ para cambiar a la pestaña @mainwindow.tabs.createpanorama@. Aquí puede configurar las opciones de salida y unir el panorama."
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9222,11 +9222,11 @@
 		},
 		{
 			"id": "mainwindow.lensparamstab",
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>Para una unión precisa, PTGui necesita conocer las propiedades de la cámara y el objetivo que se usaron para crear las imágenes. En la mayoría de los casos, PTGui puede determinar la configuración del objetivo automáticamente a partir de los datos EXIF de la imagen, y en ese caso casi nunca es necesario modificarla. Solo si no se encuentran datos EXIF (por ejemplo, con objetivos de enfoque manual) se debe introducir aquí la configuración del objetivo adecuada. Incluso entonces, PTGui solo necesita saber el tipo de objetivo y un valor aproximado de la distancia focal. El optimizador puede ajustar con precisión todos estos valores.<br><br>Un proyecto puede contener uno o más perfiles de objetivo. Esto permite usar en el mismo proyecto imágenes de distintos objetivos o cámaras. Inicialmente, hay un solo perfil de objetivo, llamado «@txt.globallensprofile@», para todas las imágenes. Se crean varios perfiles de objetivo automáticamente si se añaden al proyecto imágenes con datos EXIF de objetivo diferentes. Cada perfil de objetivo tiene su propia configuración de objetivo, curva de viñeteado, parámetros de desplazamiento y de @shear@, y configuración de recorte.<br><br>Puede usar la Base de datos de objetivos para almacenar y luego recuperar los parámetros del objetivo. La Base de datos de objetivos está vacía al principio; solo se utiliza para sus propios datos. Se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos, de modo que su configuración se cargue automáticamente cada vez que se cargue una imagen de un objetivo determinado. Para obtener más información, consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a><br><br><b>Corrección de la distorsión del objetivo</b><br>Todos los objetivos presentan cierta distorsión (por ejemplo, distorsión de barril o de cojín). Para una unión precisa, esta distorsión se debe corregir; esto se hace sobre la marcha durante la unión. PTGui utiliza el modelo de objetivo de PanoTools para corregir la distorsión. Este modelo usa una función polinómica de tercer orden con tres parámetros llamados a, b y c. También en este caso, el optimizador determina con precisión la distorsión del objetivo, por lo que casi nunca es necesario modificar estos valores.<br><br>PTGui también compensa cualquier desviación del centro del objetivo respecto al centro de la imagen (desplazamiento). Para los escáneres planos, PTGui también puede compensar la @shear@.<br><br><b>Configuración individual</b><br>De forma predeterminada, todas las imágenes del proyecto usan la misma configuración de objetivo, desplazamiento, @shear@ y recorte. Para usar valores propios en determinadas imágenes, selecciónelas en la lista «@mainwindow.lensparams.useindividual@»."
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>Para una unión precisa, PTGui necesita conocer las propiedades de la cámara y el objetivo que se usaron para crear las imágenes. En la mayoría de los casos, PTGui puede determinar los ajustes del objetivo automáticamente a partir de los datos EXIF de la imagen, y en ese caso casi nunca es necesario modificarlos. Solo si no se encuentran datos EXIF (por ejemplo, con objetivos de enfoque manual) se deben introducir aquí los ajustes del objetivo adecuados. Incluso entonces, PTGui solo necesita saber el tipo de objetivo y un valor aproximado de la distancia focal. El optimizador puede ajustar con precisión todos estos valores.<br><br>Un proyecto puede contener uno o más perfiles de objetivo. Esto permite usar en el mismo proyecto imágenes de distintos objetivos o cámaras. Inicialmente, hay un solo perfil de objetivo, llamado «@txt.globallensprofile@», para todas las imágenes. Se crean varios perfiles de objetivo automáticamente si se añaden al proyecto imágenes con datos EXIF de objetivo diferentes. Cada perfil de objetivo tiene sus propios ajustes de objetivo, curva de viñeteado, parámetros de desplazamiento y de @shear@, y ajustes de recorte.<br><br>Puede usar la Base de datos de objetivos para almacenar y luego recuperar los parámetros del objetivo. La Base de datos de objetivos está vacía al principio; solo se utiliza para sus propios datos. Se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos, de modo que sus ajustes se carguen automáticamente cada vez que se cargue una imagen de un objetivo determinado. Para obtener más información, consulte: <a href='helppage:lensdatabase'>Uso de la base de datos de objetivos</a><br><br><b>Corrección de la distorsión del objetivo</b><br>Todos los objetivos presentan cierta distorsión (por ejemplo, distorsión de barril o de cojín). Para una unión precisa, esta distorsión se debe corregir; esto se hace sobre la marcha durante la unión. PTGui utiliza el modelo de objetivo de PanoTools para corregir la distorsión. Este modelo usa una función polinómica de tercer orden con tres parámetros llamados a, b y c. También en este caso, el optimizador determina con precisión la distorsión del objetivo, por lo que casi nunca es necesario modificar estos valores.<br><br>PTGui también compensa cualquier desviación del centro del objetivo respecto al centro de la imagen (desplazamiento). Para los escáneres planos, PTGui también puede compensar la @shear@.<br><br><b>Ajustes individuales</b><br>De forma predeterminada, todas las imágenes del proyecto usan los mismos ajustes de objetivo, desplazamiento, @shear@ y recorte. Para usar valores propios en determinadas imágenes, selecciónelas en la lista «@mainwindow.lensparams.useindividual@»."
 		},
 		{
 			"id": "mainwindow.croptab",
-			"helptext": "<b>@mainwindow.tabs.crop@</b><br><br>Aquí puede recortar las imágenes de origen antes de unirlas. El recorte no es destructivo: las imágenes de origen no se modifican.<br><br>Por lo general, el recorte solo se usa con imágenes de ojo de pez circular. Este tipo de objetivo proyecta una imagen circular sobre el sensor de imagen; PTGui utiliza un círculo de recorte para que solo se usen los datos que están dentro del círculo de imagen.<br><br>Arrastre el límite de recorte con el ratón, o use los cuadros de entrada de la derecha para introducir las coordenadas de recorte manualmente. Es posible recortar fuera de la imagen original (lo que la agranda).<br><br>Use los accesos directos @menubar.view.previousimage@ / @menubar.view.nextimage@ del menú @menubar.view@ y de la barra de herramientas para cambiar a la imagen anterior o siguiente.<br><br>De forma predeterminada, todas las imágenes (o todas las imágenes que usan el mismo perfil de objetivo) usan la misma configuración de recorte. Use «@mainwindow.croptab.individualposition@» para recortar una imagen concreta de otra manera. Esto puede ser útil con rigs de varias cámaras y cámaras 360° de una sola toma, en los que cada objetivo tiene la misma proyección pero un desplazamiento diferente.<br><br>No intente usar la función de recorte para enmascarar partes no deseadas de las fotografías: como la configuración del objetivo se aplica a la parte recortada de la imagen, en la práctica cambiará la distancia focal utilizada para la imagen. <optional product='pro'>Use en su lugar la pestaña @mainwindow.tabs.mask@.</optional>"
+			"helptext": "<b>@mainwindow.tabs.crop@</b><br><br>Aquí puede recortar las imágenes de origen antes de unirlas. El recorte no es destructivo: las imágenes de origen no se modifican.<br><br>Por lo general, el recorte solo se usa con imágenes de ojo de pez circular. Este tipo de objetivo proyecta una imagen circular sobre el sensor de imagen; PTGui utiliza un círculo de recorte para que solo se usen los datos que están dentro del círculo de imagen.<br><br>Arrastre el límite de recorte con el ratón, o use los cuadros de entrada de la derecha para introducir las coordenadas de recorte manualmente. Es posible recortar fuera de la imagen original (lo que la agranda).<br><br>Use los accesos directos @menubar.view.previousimage@ / @menubar.view.nextimage@ del menú @menubar.view@ y de la barra de herramientas para cambiar a la imagen anterior o siguiente.<br><br>De forma predeterminada, todas las imágenes (o todas las imágenes que usan el mismo perfil de objetivo) usan los mismos ajustes de recorte. Use «@mainwindow.croptab.individualposition@» para recortar una imagen concreta de otra manera. Esto puede ser útil con rigs de varias cámaras y cámaras 360° de una sola toma, en los que cada objetivo tiene la misma proyección pero un desplazamiento diferente.<br><br>No intente usar la función de recorte para enmascarar partes no deseadas de las fotografías: como los ajustes del objetivo se aplican a la parte recortada de la imagen, en la práctica cambiará la distancia focal utilizada para la imagen. <optional product='pro'>Use en su lugar la pestaña @mainwindow.tabs.mask@.</optional>"
 		},
 		{
 			"id": "mainwindow.masktab",
@@ -9250,7 +9250,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettingstab",
-			"helptext": "<b>@mainwindow.tabs.projectsettings@</b><br><br>Esta página contiene varias opciones que afectan al comportamiento de PTGui y del @batchstitcher@. La configuración se guarda como parte del proyecto (o plantilla) actual. Para cambiar la configuración predeterminada para todos los proyectos nuevos, use @menubar.file@ | @menubar.file.makedefault@. Para restablecer PTGui para que use su propia configuración predeterminada, use @menubar.file@ | @menubar.file.resetdefault@.<br><br>Para obtener más información, coloque el puntero del ratón sobre cada parámetro para ver su información sobre herramientas.<br><br>Consulte también: <a href='helppage:workingwithtemplates'>trabajar con plantillas</a>"
+			"helptext": "<b>@mainwindow.tabs.projectsettings@</b><br><br>Esta página contiene varias opciones que afectan al comportamiento de PTGui y del @batchstitcher@. Los ajustes se guardan como parte del proyecto (o plantilla) actual. Para cambiar los ajustes predeterminados de todos los proyectos nuevos, use @menubar.file@ | @menubar.file.makedefault@. Para restablecer PTGui para que use sus propios ajustes predeterminados, use @menubar.file@ | @menubar.file.resetdefault@.<br><br>Para obtener más información, coloque el puntero del ratón sobre cada parámetro para ver su información sobre herramientas.<br><br>Consulte también: <a href='helppage:workingwithtemplates'>trabajar con plantillas</a>"
 		},
 		{
 			"id": "mainwindow.previewtab",
@@ -9278,7 +9278,7 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "<b>@lensdatabase@</b><br><br>Puede usar la @lensdatabase@ para almacenar y recuperar los parámetros de un objetivo. Inicialmente, la base de datos de objetivos está vacía; solo contiene sus propios datos. Se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos; así PTGui carga automáticamente una configuración de objetivo específica cada vez que se carga una imagen tomada con un objetivo determinado.<br><br>La base de datos de objetivos consta de dos paneles: el panel de la izquierda es una lista de registros de la base de datos de objetivos. Cuando se selecciona un registro, el panel de la derecha muestra sus propiedades.<br><br><b>Uso de la @lensdatabase@</b><br><br>La ventana @lensdatabase@ se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros no se cargan ni se guardan directamente desde la ventana @lensdatabase@, sino desde la pestaña @mainwindow.tabs.lenssettings@ de la ventana principal. Si no se muestra la pestaña @mainwindow.tabs.lenssettings@, pulse el botón @advanced@ de la barra lateral de la ventana principal. En la pestaña @mainwindow.tabs.lenssettings@, pulse el botón @lensdatabase@ para cargar la configuración actual del objetivo desde la base de datos de objetivos o guardarla en ella.<br><br>Los siguientes parámetros se almacenan en la base de datos de objetivos:<br>• proyección del objetivo (rectilínea, ojo de pez, etc.)<br>• distancia focal (para las proyecciones rectilínea y de ojo de pez) o campo de visión horizontal (para las proyecciones equirectangular y cilíndrica)<br>• factor de ojo de pez (para objetivos de ojo de pez)<br>• parámetros de recorte<br>• corrección de la distorsión del objetivo<br>• desplazamiento del objetivo<br>• corrección de @shear@<br><br><b>Asociaciones EXIF</b><br><br>Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos. Cuando hay una asociación, la configuración de la base de datos de objetivos se aplica automáticamente al cargar una imagen de esa combinación concreta de cámara y objetivo. Las asociaciones se pueden hacer de dos maneras:<br><br>Si se cargan imágenes de una combinación de cámara y objetivo no reconocida, PTGui le pedirá que introduzca el tipo de objetivo y la distancia focal. En la misma ventana hay una casilla «Usar siempre estos datos para… [combinación de cámara y objetivo]». Si se selecciona, se creará un nuevo registro en la base de datos de objetivos y se asociará con los datos EXIF de la imagen.<br><br>Las asociaciones también se pueden hacer manualmente desde la pestaña @mainwindow.tabs.lenssettings@: después de cargar una imagen, haga clic en el botón EXIF y elija «@mainwindow.lensparams.makeexifassociation@» para hacer una asociación.<br><br>Para eliminar una asociación, abra la ventana @lensdatabase@, seleccione la asociación en la tabla de la derecha y pulse el botón Eliminar."
+			"helptext": "<b>@lensdatabase@</b><br><br>Puede usar la @lensdatabase@ para almacenar y recuperar los parámetros de un objetivo. Inicialmente, la base de datos de objetivos está vacía; solo contiene sus propios datos. Se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos; así PTGui carga automáticamente unos ajustes de objetivo específicos cada vez que se carga una imagen tomada con un objetivo determinado.<br><br>La base de datos de objetivos consta de dos paneles: el panel de la izquierda es una lista de registros de la base de datos de objetivos. Cuando se selecciona un registro, el panel de la derecha muestra sus propiedades.<br><br><b>Uso de la @lensdatabase@</b><br><br>La ventana @lensdatabase@ se puede abrir con @menubar.tools@ | @lensdatabase@. Los registros no se cargan ni se guardan directamente desde la ventana @lensdatabase@, sino desde la pestaña @mainwindow.tabs.lenssettings@ de la ventana principal. Si no se muestra la pestaña @mainwindow.tabs.lenssettings@, pulse el botón @advanced@ de la barra lateral de la ventana principal. En la pestaña @mainwindow.tabs.lenssettings@, pulse el botón @lensdatabase@ para cargar los ajustes actuales del objetivo desde la base de datos de objetivos o guardarlos en ella.<br><br>Los siguientes parámetros se almacenan en la base de datos de objetivos:<br>• proyección del objetivo (rectilínea, ojo de pez, etc.)<br>• distancia focal (para las proyecciones rectilínea y de ojo de pez) o campo de visión horizontal (para las proyecciones equirectangular y cilíndrica)<br>• factor de ojo de pez (para objetivos de ojo de pez)<br>• parámetros de recorte<br>• corrección de la distorsión del objetivo<br>• desplazamiento del objetivo<br>• corrección de @shear@<br><br><b>Asociaciones EXIF</b><br><br>Los registros de la base de datos de objetivos se pueden asociar con datos EXIF específicos. Cuando hay una asociación, los ajustes de la base de datos de objetivos se aplican automáticamente al cargar una imagen de esa combinación concreta de cámara y objetivo. Las asociaciones se pueden hacer de dos maneras:<br><br>Si se cargan imágenes de una combinación de cámara y objetivo no reconocida, PTGui le pedirá que introduzca el tipo de objetivo y la distancia focal. En la misma ventana hay una casilla «Usar siempre estos datos para… [combinación de cámara y objetivo]». Si se selecciona, se creará un nuevo registro en la base de datos de objetivos y se asociará con los datos EXIF de la imagen.<br><br>Las asociaciones también se pueden hacer manualmente desde la pestaña @mainwindow.tabs.lenssettings@: después de cargar una imagen, haga clic en el botón EXIF y elija «@mainwindow.lensparams.makeexifassociation@» para hacer una asociación.<br><br>Para eliminar una asociación, abra la ventana @lensdatabase@, seleccione la asociación en la tabla de la derecha y pulse el botón Eliminar."
 		},
 		{
 			"id": "cameradatabase",
@@ -9290,7 +9290,7 @@
 		},
 		{
 			"id": "mainwindow.preprocesstab",
-			"helptext": "<b>@mainwindow.tabs.preprocess@</b><br><br>En esta pestaña se puede ajustar la configuración del revelado de imágenes RAW:<br><br><b>Reducción de ruido:</b> especialmente con valores ISO más altos, los datos RAW de la cámara pueden contener cantidades significativas de ruido. PTGui puede aplicar reducción de ruido a los datos RAW durante la conversión RAW. La intensidad de la reducción de ruido se puede controlar por separado para la crominancia (color) y la luminancia (brillo).<br><br><b>Eliminación de la aberración cromática:</b> la aberración cromática es un tipo de distorsión del objetivo que provoca que diferentes colores se enfoquen de forma ligeramente diferente. Esto puede verse como una franja de color alrededor de los bordes de los objetos. Se puede ajustar la cantidad de reducción de la aberración cromática.<br><br>La configuración de esta pestaña se aplica a las imágenes de origen RAW y DNG antes de unirlas. Se pueden realizar más ajustes en el @panoramaeditor@, en las pestañas @panoramaeditor.sidebar.postprocess@ y @panoramaeditor.sidebar.whitebalance@; esos ajustes se aplican al panorama unido."
+			"helptext": "<b>@mainwindow.tabs.preprocess@</b><br><br>En esta pestaña se pueden cambiar los ajustes del revelado de imágenes RAW:<br><br><b>Reducción de ruido:</b> especialmente con valores ISO más altos, los datos RAW de la cámara pueden contener cantidades significativas de ruido. PTGui puede aplicar reducción de ruido a los datos RAW durante la conversión RAW. La intensidad de la reducción de ruido se puede controlar por separado para la crominancia (color) y la luminancia (brillo).<br><br><b>Eliminación de la aberración cromática:</b> la aberración cromática es un tipo de distorsión del objetivo que provoca que diferentes colores se enfoquen de forma ligeramente diferente. Esto puede verse como una franja de color alrededor de los bordes de los objetos. Se puede ajustar la cantidad de reducción de la aberración cromática.<br><br>Los ajustes de esta pestaña se aplican a las imágenes de origen RAW y DNG antes de unirlas. Se pueden realizar más ajustes en el @panoramaeditor@, en las pestañas @panoramaeditor.sidebar.postprocess@ y @panoramaeditor.sidebar.whitebalance@; esos ajustes se aplican al panorama unido."
 		}
 	]
 }

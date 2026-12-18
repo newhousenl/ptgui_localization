@@ -4526,6 +4526,10 @@
 			"txt": "декабря"
 		},
 		{
+			"id": "date.format",
+			"txt": "%0 %1 %2 года"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "Ошибка dcraw: преждевременный конец файла"
 		},

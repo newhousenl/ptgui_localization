@@ -4477,6 +4477,10 @@
 			"txt": "Dezember"
 		},
 		{
+			"id": "date.format",
+			"txt": "%0. %1 %2"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "dcraw error: Vorzeitiges Ende der Datei"
 		},

@@ -3326,7 +3326,7 @@
 },
 {
     "id": "licenseinfo.expiredtxt",
-    "txt": "This is a temporary license, which has expired at %0."
+    "txt": "This is a temporary license, which expired on %0."
 },
 {
     "id": "licenseinfo.expiredtxt1",
@@ -4596,53 +4596,57 @@
 },
 {
     "id": "month.january",
-    "txt": "january"
+    "txt": "January"
 },
 {
     "id": "month.february",
-    "txt": "february"
+    "txt": "February"
 },
 {
     "id": "month.march",
-    "txt": "march",
+    "txt": "March",
     "txtfortranslate": "march month"
 },
 {
     "id": "month.april",
-    "txt": "april"
+    "txt": "April"
 },
 {
     "id": "month.may",
-    "txt": "may",
+    "txt": "May",
     "txtfortranslate": "may month"
 },
 {
     "id": "month.june",
-    "txt": "june"
+    "txt": "June"
 },
 {
     "id": "month.july",
-    "txt": "july"
+    "txt": "July"
 },
 {
     "id": "month.august",
-    "txt": "august"
+    "txt": "August"
 },
 {
     "id": "month.september",
-    "txt": "september"
+    "txt": "September"
 },
 {
     "id": "month.october",
-    "txt": "october"
+    "txt": "October"
 },
 {
     "id": "month.november",
-    "txt": "november"
+    "txt": "November"
 },
 {
     "id": "month.december",
-    "txt": "december"
+    "txt": "December"
+},
+{
+    "id": "date.format",
+    "txt": "%0 %1 %2"
 },
 {
     "id": "dcraw.err.unexpectedeof",
@@ -6189,7 +6193,7 @@
 },
 {
     "id": "licenseinfo.expiretxt_v2",
-    "txt": "Your subscription expires at %0."
+    "txt": "Your subscription expires on %0."
 },
 {
     "id": "mainwindow.imageparamstab.helptext2",

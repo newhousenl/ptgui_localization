@@ -4434,6 +4434,10 @@
 			"txt": "12월"
 		},
 		{
+			"id": "date.format",
+			"txt": "%2년 %1 %0일"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "dcraw 오류: 파일의 조기 종료"
 		},

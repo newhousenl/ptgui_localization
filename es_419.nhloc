@@ -4420,6 +4420,10 @@
 			"txt": "diciembre"
 		},
 		{
+			"id": "date.format",
+			"txt": "%0 de %1 de %2"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "Error dcraw: final prematuro del archivo"
 		},
@@ -5711,7 +5715,7 @@
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"txt": "PTGui debe volver a activarse en esta computadora antes de %0."
+			"txt": "PTGui debe volver a activarse en esta computadora antes del %0."
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",

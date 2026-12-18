@@ -4487,6 +4487,10 @@
 			"txt": "12月"
 		},
 		{
+			"id": "date.format",
+			"txt": "%2年%1%0日"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "dcrawエラー：ファイルが途中で終わっています"
 		},

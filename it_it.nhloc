@@ -4523,6 +4523,10 @@
 			"txt": "dicembre"
 		},
 		{
+			"id": "date.format",
+			"txt": "%0 %1 %2"
+		},
+		{
 			"id": "dcraw.err.unexpectedeof",
 			"txt": "Errore dcraw: fine del file prematura"
 		},
@@ -5707,7 +5711,7 @@
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"txt": "PTGui deve essere riattivato su questo computer prima di %0."
+			"txt": "PTGui deve essere riattivato su questo computer prima del %0."
 		},
 		{
 			"id": "txt.reactivationwarning",

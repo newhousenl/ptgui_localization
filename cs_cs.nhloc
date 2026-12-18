@@ -4477,35 +4477,35 @@
 		},
 		{
 			"id": "month.january",
-			"txt": "leden"
+			"txt": "ledna"
 		},
 		{
 			"id": "month.february",
-			"txt": "únor"
+			"txt": "února"
 		},
 		{
 			"id": "month.march",
-			"txt": "březen"
+			"txt": "března"
 		},
 		{
 			"id": "month.april",
-			"txt": "duben"
+			"txt": "dubna"
 		},
 		{
 			"id": "month.may",
-			"txt": "květen"
+			"txt": "května"
 		},
 		{
 			"id": "month.june",
-			"txt": "červen"
+			"txt": "června"
 		},
 		{
 			"id": "month.july",
-			"txt": "červenec"
+			"txt": "července"
 		},
 		{
 			"id": "month.august",
-			"txt": "srpen"
+			"txt": "srpna"
 		},
 		{
 			"id": "month.september",
@@ -4513,15 +4513,19 @@
 		},
 		{
 			"id": "month.october",
-			"txt": "říjen"
+			"txt": "října"
 		},
 		{
 			"id": "month.november",
-			"txt": "listopad"
+			"txt": "listopadu"
 		},
 		{
 			"id": "month.december",
-			"txt": "prosinec"
+			"txt": "prosince"
+		},
+		{
+			"id": "date.format",
+			"txt": "%0. %1 %2"
 		},
 		{
 			"id": "dcraw.err.unexpectedeof",
@@ -5717,7 +5721,7 @@
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"txt": "PTGui musí být znovu aktivován v tomto počítači před %0."
+			"txt": "PTGui musí být v tomto počítači znovu aktivován do %0."
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",

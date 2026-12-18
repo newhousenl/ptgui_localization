@@ -6337,7 +6337,7 @@
 		},
 		{
 			"id": "trialversion.trystandard",
-			"txt": "PTGui(표준 버전) 사용해 보기"
+			"txt": "PTGui Standard 사용해 보기"
 		},
 		{
 			"id": "trialversion.trypro",

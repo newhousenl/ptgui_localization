@@ -5203,11 +5203,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Slepen"
+			"txt": "Slepen om te verplaatsen"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Verplaatsen"
+			"txt": "Slepen en vasthouden"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

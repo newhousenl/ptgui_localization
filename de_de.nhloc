@@ -5218,11 +5218,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Ziehen"
+			"txt": "Ziehen, um zu verschieben"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Bewegen nach"
+			"txt": "Ziehen und halten"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

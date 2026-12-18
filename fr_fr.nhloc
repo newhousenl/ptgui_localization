@@ -5163,11 +5163,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Glisser"
+			"txt": "Glisser pour déplacer"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Déplacer vers"
+			"txt": "Glisser et maintenir"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

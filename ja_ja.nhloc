@@ -5220,11 +5220,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "ドラッグ"
+			"txt": "ドラッグで移動"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "押したまま移動"
+			"txt": "押したままドラッグ"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

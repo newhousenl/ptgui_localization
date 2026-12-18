@@ -5161,11 +5161,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "拖动"
+			"txt": "拖动移动"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "移动"
+			"txt": "按住拖动"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

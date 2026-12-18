@@ -5263,7 +5263,7 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Отклонение"
+			"txt": "Перетаскивание и удержание"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

@@ -5256,11 +5256,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Trascina"
+			"txt": "Trascina per spostare"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Sposta a"
+			"txt": "Trascina e tieni premuto"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

@@ -5257,11 +5257,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Tažení"
+			"txt": "Přesun tažením"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Pohyb k ukazateli"
+			"txt": "Tažení a podržení"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

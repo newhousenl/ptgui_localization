@@ -5159,11 +5159,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "拖曳"
+			"txt": "拖曳移動"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "移至"
+			"txt": "按住拖曳"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

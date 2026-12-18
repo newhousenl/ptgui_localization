@@ -5155,11 +5155,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "드래그"
+			"txt": "드래그하여 이동"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "이동"
+			"txt": "드래그하여 유지"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

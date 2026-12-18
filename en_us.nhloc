@@ -5384,11 +5384,11 @@
 },
 {
     "id": "publishtowebsite.mousenav.drag",
-    "txt": "Drag"
+    "txt": "Drag to move"
 },
 {
     "id": "publishtowebsite.mousenav.moveto",
-    "txt": "Move To"
+    "txt": "Drag and hold"
 },
 {
     "id": "publishtowebsite.webpagetitle",

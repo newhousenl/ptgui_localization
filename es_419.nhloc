@@ -5133,11 +5133,11 @@
 		},
 		{
 			"id": "publishtowebsite.mousenav.drag",
-			"txt": "Arrastrar"
+			"txt": "Arrastrar para mover"
 		},
 		{
 			"id": "publishtowebsite.mousenav.moveto",
-			"txt": "Mover a"
+			"txt": "Arrastrar y mantener"
 		},
 		{
 			"id": "publishtowebsite.webpagetitle",

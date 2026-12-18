@@ -2248,7 +2248,7 @@
 		{
 			"id": "mainwindow.metadata.latlongtxt1",
 			"format": "html",
-			"txt": "Inserisci la latitudine e la longitudine separate da una virgola. Ad esempio: 40°46'52.92<br>Vai su <a href=\"https://maps.google.com/\">Google Maps</a> per trovare le coordinate di una posizione."
+			"txt": "Inserisci la latitudine e la longitudine separate da una virgola. Ad esempio: 40°46'52.92\", -73°57'58.02\"<br>Vai su <a href=\"https://maps.google.com/\">Google Maps</a> per trovare le coordinate di una posizione."
 		},
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",
@@ -4796,7 +4796,7 @@
 		},
 		{
 			"id": "err.mac.installtoapplicationsfolderfailed",
-			"txt": "Installazione di %0 nella cartella %1 non riuscita (possibile problema di permessi).\n\nPer continuare, trascinare %0 dal disco di installazione alla cartella %1. Successivamente è possibile avviare %0 dalla cartella %1.\n\nErrore:\n%0"
+			"txt": "Impossibile installare %0 nella cartella %1. Probabilmente si tratta di un problema di autorizzazioni.\n\nPer proseguire con l'installazione, trascina %0 dall'immagine disco di installazione nella cartella %1 del Mac. Potrai quindi eliminare l'immagine disco di installazione e avviare %0 dalla cartella %1.\n\nSi è verificato il seguente errore:"
 		},
 		{
 			"id": "err.unknownfiletype",

@@ -1876,7 +1876,7 @@
 		},
 		{
 			"id": "panorama",
-			"txt": "panorama"
+			"txt": "파노라마"
 		},
 		{
 			"id": "mainwindow.projectsettings.filenaming.subheading",
@@ -6579,11 +6579,11 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.prefix",
-			"txt": "그룹으로 연결:"
+			"txt": "브래킷 이미지를"
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"txt": "장의 브래킷 이미지"
+			"txt": "장씩 그룹으로 연결"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
@@ -7050,7 +7050,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "파노라마의 소스 이미지",
-			"morehelptext": "<br><br>소스 이미지를 추가, 제거 또는 재배치하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하세요.<br><br>X가 표시된 이미지는 파노라마에서 제외됩니다.<optional product='pro'> 'VP'로 표시된 이미지는 시점 교정 기능을 사용합니다.</optional> 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl+클릭)</optional>하면 이러한 설정을 변경하기 위한 컨텍스트 메뉴가 나타납니다.<br><br>참조: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>소스 이미지를 추가, 제거 또는 재배치하려면 @mainwindow.tabs.sourceimages@ 탭으로 이동하세요.<br><br>X가 표시된 이미지는 파노라마에서 제외됩니다.<optional product='pro'> '@mainwindow.imageparameters.vpprefix@'으로 표시된 이미지는 시점 교정 기능을 사용합니다.</optional> 마우스 오른쪽 버튼을 클릭<optional platform='mac'>(또는 Ctrl+클릭)</optional>하면 이러한 설정을 변경하기 위한 컨텍스트 메뉴가 나타납니다.<br><br>참조: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

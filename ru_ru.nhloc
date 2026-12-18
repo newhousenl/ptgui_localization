@@ -14,19 +14,19 @@
 		},
 		{
 			"id": "txt.yesbutton",
-			"txt": "Да (&Y)"
+			"txt": "&Да"
 		},
 		{
 			"id": "warn.overwriteptgui10.overwritebutton",
-			"txt": "Перезаписать (&O)"
+			"txt": "&Перезаписать"
 		},
 		{
 			"id": "warn.overwriteptgui10.renamebutton",
-			"txt": "Переименовать (&R)"
+			"txt": "Пере&именовать"
 		},
 		{
 			"id": "txt.applybutton",
-			"txt": "Применить (&A)"
+			"txt": "&Применить"
 		},
 		{
 			"id": "txt.apply",
@@ -38,19 +38,19 @@
 		},
 		{
 			"id": "txt.convertbutton",
-			"txt": "Конвертировать (&O)"
+			"txt": "&Конвертировать"
 		},
 		{
 			"id": "txt.savebutton",
-			"txt": "Сохранить (&S)"
+			"txt": "&Сохранить"
 		},
 		{
 			"id": "txt.dontsavebutton",
-			"txt": "Не сохранять (&D)"
+			"txt": "&Не сохранять"
 		},
 		{
 			"id": "txt.nobutton",
-			"txt": "Нет (&N)"
+			"txt": "&Нет"
 		},
 		{
 			"id": "upto",
@@ -2090,7 +2090,7 @@
 		},
 		{
 			"id": "mainwindow.imageparameters.vpprefix",
-			"txt": "@viewpoint@"
+			"txt": "VP"
 		},
 		{
 			"id": "mainwindow.imageparameters.vpx",
@@ -2444,7 +2444,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.savedas",
-			"txt": "сохранен как"
+			"txt": "файл"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.layersin",
@@ -4927,7 +4927,7 @@
 		},
 		{
 			"id": "cubefacereconstructedpostfix",
-			"txt": " восстановленный"
+			"txt": " (восстановлено)"
 		},
 		{
 			"id": "err.couldnotloadimage",
@@ -5384,27 +5384,27 @@
 		},
 		{
 			"id": "gridsetup.row",
-			"txt": "строка"
+			"txt": "стр."
 		},
 		{
 			"id": "gridsetup.rows",
-			"txt": "строк"
+			"txt": "стр."
 		},
 		{
 			"id": "gridsetup.column",
-			"txt": "столбец"
+			"txt": "столб."
 		},
 		{
 			"id": "gridsetup.columns",
-			"txt": "столбцов"
+			"txt": "столб."
 		},
 		{
 			"id": "gridsetup.image",
-			"txt": "изображению"
+			"txt": "изобр."
 		},
 		{
 			"id": "gridsetup.images",
-			"txt": "изображений"
+			"txt": "изобр."
 		},
 		{
 			"id": "gridsetup.of",
@@ -7052,7 +7052,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "Исходные изображения для панорамы.",
-			"morehelptext": "<br><br>Чтобы добавить, удалить исходные изображения или изменить их порядок, перейдите на вкладку «@mainwindow.tabs.sourceimages@».<br><br>Изображения с красным крестом исключаются из панорамы.<optional product='pro'> Для изображений с пометкой «VP» включена коррекция точки обзора.</optional> Чтобы изменить эти настройки, щелкните изображение правой кнопкой мыши<optional platform='mac'> (или щелкните, удерживая Ctrl)</optional> и воспользуйтесь контекстным меню.<br><br>См. также: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>Чтобы добавить, удалить исходные изображения или изменить их порядок, перейдите на вкладку «@mainwindow.tabs.sourceimages@».<br><br>Изображения с красным крестом исключаются из панорамы.<optional product='pro'> Для изображений с пометкой «@mainwindow.imageparameters.vpprefix@» включена коррекция точки обзора.</optional> Чтобы изменить эти настройки, щелкните изображение правой кнопкой мыши<optional platform='mac'> (или щелкните, удерживая Ctrl)</optional> и воспользуйтесь контекстным меню.<br><br>См. также: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

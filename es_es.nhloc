@@ -6687,7 +6687,7 @@
 		},
 		{
 			"id": "menubar.window.mac_zoom",
-			"txt": "Ampliar"
+			"txt": "Zoom"
 		},
 		{
 			"id": "menubar.window.mac_bringalltofront",
@@ -7052,7 +7052,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "Imágenes de origen del panorama.",
-			"morehelptext": "<br><br>Para añadir, quitar o reorganizar las imágenes de origen, vaya a la pestaña @mainwindow.tabs.sourceimages@.<br><br>Las imágenes marcadas con una cruz roja están excluidas del panorama.<optional product='pro'> Las imágenes marcadas con «VP» tienen habilitada la corrección del punto de vista.</optional> Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en una imagen para abrir un menú contextual en el que puede cambiar esta configuración.<br><br>Ver también: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>Para añadir, quitar o reorganizar las imágenes de origen, vaya a la pestaña @mainwindow.tabs.sourceimages@.<br><br>Las imágenes marcadas con una cruz roja están excluidas del panorama.<optional product='pro'> Las imágenes marcadas con «@mainwindow.imageparameters.vpprefix@» tienen habilitada la corrección del punto de vista.</optional> Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en una imagen para abrir un menú contextual en el que puede cambiar estos ajustes.<br><br>Ver también: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

@@ -6687,7 +6687,7 @@
 		},
 		{
 			"id": "menubar.window.mac_zoom",
-			"txt": "Ampliar"
+			"txt": "Zoom"
 		},
 		{
 			"id": "menubar.window.mac_bringalltofront",
@@ -7052,7 +7052,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "Imágenes de origen del panorama.",
-			"morehelptext": "<br><br>Para agregar, quitar o reorganizar las imágenes de origen, vaya a la pestaña @mainwindow.tabs.sourceimages@.<br><br>Las imágenes marcadas con una cruz roja están excluidas del panorama.<optional product='pro'> Las imágenes marcadas con «VP» tienen habilitada la corrección del punto de vista.</optional> Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en una imagen para abrir un menú contextual en el que puede cambiar esta configuración.<br><br>Ver también: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>Para agregar, quitar o reorganizar las imágenes de origen, vaya a la pestaña @mainwindow.tabs.sourceimages@.<br><br>Las imágenes marcadas con una cruz roja están excluidas del panorama.<optional product='pro'> Las imágenes marcadas con «@mainwindow.imageparameters.vpprefix@» tienen habilitada la corrección del punto de vista.</optional> Haga clic con el botón derecho<optional platform='mac'> (o Ctrl+clic)</optional> en una imagen para abrir un menú contextual en el que puede cambiar esta configuración.<br><br>Ver también: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",
@@ -7350,7 +7350,7 @@
 		{
 			"id": "optimizertab.optimizeperimage",
 			"helptext": "Parámetros de optimización por imagen.",
-			"morehelptext": "<br><br>En general, @yaw@, @pitch@ y @roll@ deben optimizarse para todas las imágenes, excepto una (la imagen de anclaje elegida).<br><br><b>@+yaw@</b> es la rotación de la cámara en el plano horizontal, <b>@+pitch@</b> corresponde al ángulo de inclinación hacia arriba o hacia abajo y <b>@+roll@</b> es la rotación de la cámara alrededor del eje de la lente. <optional product='pro'><br><br><b>@+viewpoint@</b> controla la optimización del punto de vista: <b>@+reset@</b> deshabilita la optimización del punto de vista y restablecerá los parámetros del punto de vista a 0 en la próxima optimización. <b>@+keep@</b> desactiva la optimización posterior del punto de vista, pero conserva la configuración actual del punto de vista de la imagen. habilita la optimización del punto de vista para esta imagen.</optional><br><br>Si se han habilitado parámetros individuales (consulte la pestaña @mainwindow.tabs.lenssettings@ - «@mainwindow.lensparams.useindividual@»), estos parámetros pueden incluirse o excluirse de la optimización."
+			"morehelptext": "<br><br>En general, @yaw@, @pitch@ y @roll@ deben optimizarse para todas las imágenes, excepto una (la imagen de anclaje elegida).<br><br><b>@+yaw@</b> es la rotación de la cámara en el plano horizontal, <b>@+pitch@</b> corresponde al ángulo de inclinación hacia arriba o hacia abajo y <b>@+roll@</b> es la rotación de la cámara alrededor del eje de la lente. <optional product='pro'><br><br><b>@+viewpoint@</b> controla la optimización del punto de vista: <b>@+reset@</b> deshabilita la optimización del punto de vista y restablecerá los parámetros del punto de vista a 0 en la próxima optimización. <b>@+keep@</b> desactiva la optimización posterior del punto de vista, pero conserva la configuración actual del punto de vista de la imagen. <b>@+optimize@</b> habilita la optimización del punto de vista para esta imagen.</optional><br><br>Si se han habilitado parámetros individuales (consulte la pestaña @mainwindow.tabs.lenssettings@ - «@mainwindow.lensparams.useindividual@»), estos parámetros pueden incluirse o excluirse de la optimización."
 		},
 		{
 			"id": "optimizertab.usecontrolpointsof",

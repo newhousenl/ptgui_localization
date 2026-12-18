@@ -7050,7 +7050,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "Imagens de origem para o panorama.",
-			"morehelptext": "<br><br>Para adicionar, remover ou reordenar imagens de origem, vá para o separador @mainwindow.tabs.sourceimages@.<br><br>As imagens marcadas com uma cruz vermelha estão excluídas do panorama.<optional product='pro'> As imagens marcadas com \"VP\" têm a correção do ponto de vista ativada.</optional> Clique com o botão direito<optional platform='mac'> (ou Ctrl+clique)</optional> numa imagem para abrir um menu de contexto onde pode alterar estas definições.<br><br>Consulte também: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>Para adicionar, remover ou reordenar imagens de origem, vá para o separador @mainwindow.tabs.sourceimages@.<br><br>As imagens marcadas com uma cruz vermelha estão excluídas do panorama.<optional product='pro'> As imagens marcadas com \"@mainwindow.imageparameters.vpprefix@\" têm a correção do ponto de vista ativada.</optional> Clique com o botão direito<optional platform='mac'> (ou Ctrl+clique)</optional> numa imagem para abrir um menu de contexto onde pode alterar estas definições.<br><br>Consulte também: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",
@@ -8546,11 +8546,11 @@
 		{
 			"id": "options.mousewheelaction",
 			"helptext": "Controla o comportamento da roda do rato nos separadores @mainwindow.tabs.controlpoints@<optional product='pro'>, @mainwindow.tabs.mask@</optional> e @mainwindow.tabs.crop@ e no @detailviewer@.",
-			"morehelptext": "<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.scrolling@</optional><optional platform='mac'>@options.mousewheelaction.mac.scrolling@</optional>:</b> utilize a roda do rato<optional platform='mac'> (ou deslize dois dedos no touchpad)</optional> para mover a imagem em todas as direções.<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.zooming@</optional><optional platform='mac'>@options.mousewheelaction.mac.zooming@</optional>:</b> utilize a roda do rato<optional platform='mac'> (ou deslize dois dedos no touchpad)</optional> para aumentar ou diminuir o zoom.<br><br>Mantendo premida a tecla <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>, a roda executa a outra ação."
+			"morehelptext": "<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.scrolling@</optional><optional platform='mac'>@options.mousewheelaction.mac.scrolling@</optional>:</b> utilize a roda do rato<optional platform='mac'> (ou deslize dois dedos no trackpad)</optional> para mover a imagem em todas as direções.<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.zooming@</optional><optional platform='mac'>@options.mousewheelaction.mac.zooming@</optional>:</b> utilize a roda do rato<optional platform='mac'> (ou deslize dois dedos no trackpad)</optional> para aumentar ou diminuir o zoom.<br><br>Mantendo premida a tecla <optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>, a roda executa a outra ação."
 		},
 		{
 			"id": "options.disablemouserepositioning",
-			"helptext": "Em determinadas funções, como \"@menubar.controlpoints.autojump@\" no separador @mainwindow.tabs.controlpoints@, o PTGui move o ponteiro do rato. Isto só funciona com um rato ou um trackpad. Se utilizar um tablet, uma caneta ou um ecrã tátil, tem de desativar o reposicionamento do ponteiro do rato."
+			"helptext": "Em determinadas funções, como \"@menubar.controlpoints.autojump@\" no separador @mainwindow.tabs.controlpoints@, o PTGui move o ponteiro do rato. Isto só funciona com um rato ou um painel tátil. Se utilizar um tablet, uma caneta ou um ecrã tátil, tem de desativar o reposicionamento do ponteiro do rato."
 		},
 		{
 			"id": "options.foldersandfiles.templatefolder",

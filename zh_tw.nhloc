@@ -5295,7 +5295,7 @@
 		},
 		{
 			"id": "gridsetup.of",
-			"txt": "的"
+			"txt": "×"
 		},
 		{
 			"id": "gridsetup.shootingconfiguration",
@@ -7050,7 +7050,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "全景圖的來源影像。",
-			"morehelptext": "<br><br>若要新增、移除或重新排列來源影像，請前往「@mainwindow.tabs.sourceimages@」標籤頁。<br><br>標有紅叉的影像會從全景中排除。<optional product='pro'>標有「VP」的影像已啟用視點校正。</optional>在影像上按一下右鍵<optional platform='mac'>（或按住 Ctrl 鍵並按一下）</optional>，即可從快顯選單變更這些設定。<br><br>另請參閱：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>若要新增、移除或重新排列來源影像，請前往「@mainwindow.tabs.sourceimages@」標籤頁。<br><br>標有紅叉的影像會從全景中排除。<optional product='pro'>標有「@mainwindow.imageparameters.vpprefix@」的影像已啟用視點校正。</optional>在影像上按一下右鍵<optional platform='mac'>（或按住 Ctrl 鍵並按一下）</optional>，即可從快顯選單變更這些設定。<br><br>另請參閱：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

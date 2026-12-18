@@ -2427,11 +2427,11 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.layersin",
-			"txt": "层中"
+			"txt": "作为图层保存在"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.layerin",
-			"txt": "层中"
+			"txt": "作为图层保存在"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.tonemappedpanorama",
@@ -7052,7 +7052,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "全景图的源图像。",
-			"morehelptext": "<br><br>要添加、移除或重新排列源图像，请转到@mainwindow.tabs.sourceimages@选项卡。<br><br>标有红叉的图像将从全景中排除。<optional product='pro'>标有“VP”的图像启用了视点校正。</optional>右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>图像，可在上下文菜单中更改这些设置。<br><br>另见：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>要添加、移除或重新排列源图像，请转到@mainwindow.tabs.sourceimages@选项卡。<br><br>标有红叉的图像将从全景中排除。<optional product='pro'>标有“@mainwindow.imageparameters.vpprefix@”的图像启用了视点校正。</optional>右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>图像，可在上下文菜单中更改这些设置。<br><br>另见：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

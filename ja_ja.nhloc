@@ -6818,7 +6818,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "パノラマのソース画像",
-			"morehelptext": "<br><br>ソース画像を追加、削除、または並べ替えるには、「@mainwindow.tabs.sourceimages@」タブに移動します。<br><br>赤い十字でマークされた画像は、パノラマから除外されます。<optional product='pro'>「VP」とマークされた画像は、視点補正が有効になっています。</optional>画像を右クリック<optional platform='mac'>（またはControlキーを押しながらクリック）</optional>すると表示されるコンテキストメニューで、これらの設定を変更できます。<br><br>参照：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>ソース画像を追加、削除、または並べ替えるには、「@mainwindow.tabs.sourceimages@」タブに移動します。<br><br>赤い十字でマークされた画像は、パノラマから除外されます。<optional product='pro'>「@mainwindow.imageparameters.vpprefix@」とマークされた画像は、視点補正が有効になっています。</optional>画像を右クリック<optional platform='mac'>（またはControlキーを押しながらクリック）</optional>すると表示されるコンテキストメニューで、これらの設定を変更できます。<br><br>参照：<a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

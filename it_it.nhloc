@@ -7049,7 +7049,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "Immagini sorgente per il panorama.",
-			"morehelptext": "<br><br>Per aggiungere, rimuovere o riorganizzare le immagini sorgente, vai alla scheda @mainwindow.tabs.sourceimages@.<br><br>Le immagini contrassegnate da una croce rossa sono escluse dal panorama.<optional product='pro'> Le immagini contrassegnate con 'VP' hanno la correzione del punto di vista abilitata.</optional> Fai clic con il pulsante destro<optional platform='mac'> (o Ctrl+clic)</optional> su un'immagine per aprire un menu contestuale con cui modificare queste impostazioni.<br><br>Vedi anche: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>Per aggiungere, rimuovere o riorganizzare le immagini sorgente, vai alla scheda @mainwindow.tabs.sourceimages@.<br><br>Le immagini contrassegnate da una croce rossa sono escluse dal panorama.<optional product='pro'> Le immagini contrassegnate con '@mainwindow.imageparameters.vpprefix@' hanno la correzione del punto di vista abilitata.</optional> Fai clic con il pulsante destro<optional platform='mac'> (o Ctrl+clic)</optional> su un'immagine per aprire un menu contestuale con cui modificare queste impostazioni.<br><br>Vedi anche: <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",

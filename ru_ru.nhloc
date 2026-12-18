@@ -6339,7 +6339,7 @@
 		},
 		{
 			"id": "trialversion.trystandard",
-			"txt": "Попробовать PTGui (стандартная версия)"
+			"txt": "Попробовать PTGui Standard"
 		},
 		{
 			"id": "trialversion.trypro",

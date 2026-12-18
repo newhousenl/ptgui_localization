@@ -1248,7 +1248,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.needoptimizemessage",
-			"txt": "控制點或其他設定已被修改，這可能會影響影像的對齊。\n您應該再次【執行優化器】，來使影像儘可能對齊匹配。"
+			"txt": "控制點或其他設定已變更，可能會影響影像的對齊。請先優化專案。優化器會調整影像的位置，使控制點盡可能重合。"
 		},
 		{
 			"id": "mainwindow.projectassistant.runoptimizer",
@@ -1516,7 +1516,7 @@
 		},
 		{
 			"id": "mainwindow.croptab.pixelspostfix",
-			"txt": "「 像素」"
+			"txt": " 像素"
 		},
 		{
 			"id": "mainwindow.croptab.individualposition",
@@ -1744,7 +1744,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warningmixhdrldr",
-			"txt": "您的專案包含HDR和低動態範圍來源影像的拼接。這很可能會導致意想不到的結果！"
+			"txt": "您的專案同時包含 HDR 和 LDR 來源影像。這很可能會導致非預期的結果！"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.shouldenablehdrmode",
@@ -1753,7 +1753,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.warnmissingexposuredata",
 			"format": "html",
-			"txt": "<red>部分或全部來源影像不包含曝光資訊。 需要知道所有來源影像的曝光時間。</red>您可以在<a href=0>@mainwindow.tabs.imageparameters@</a>標籤頁中輸入此資料。"
+			"txt": "<red>部分或全部來源影像缺少曝光資訊。PTGui 需要知道所有來源影像的曝光時間。</red>您可以在「<a href=0>@mainwindow.tabs.imageparameters@</a>」標籤頁中輸入這些資料。"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnsingleblendplane",
@@ -1844,7 +1844,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink",
-			"txt": "啟用HDR模式但不連結影像"
+			"txt": "將包圍曝光影像合併為 HDR，但分別對齊各張影像"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr",
@@ -2462,7 +2462,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendusing",
-			"txt": "拼接使用："
+			"txt": "混合方式："
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendusing.enblend",
@@ -2498,7 +2498,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator",
-			"txt": "重新取樣："
+			"txt": "內插器："
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.default",
@@ -2506,19 +2506,19 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.bilinear",
-			"txt": "縱橫增值法"
+			"txt": "雙線性"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.bicubicsofter",
-			"txt": "環迴增值法 - 柔和"
+			"txt": "雙三次（較柔和）"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.bicubicnormal",
-			"txt": "環迴增值法 - 正常"
+			"txt": "雙三次（一般）"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.bicubicsharper",
-			"txt": "環迴增值法 - 更銳利"
+			"txt": "雙三次（較銳利，Poly3）"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.restoredefaults",
@@ -4751,7 +4751,7 @@
 		},
 		{
 			"id": "err.cannotlinkdifferentsize",
-			"txt": "這些影像無法連結，因為它們具有不同的尺寸。連結的影像應具有相同的像素尺寸。"
+			"txt": "這些影像的尺寸不同，無法連結。若要連結一組包圍曝光影像，所有影像的像素尺寸和方向都必須相同（全部為直幅或全部為橫幅）。"
 		},
 		{
 			"id": "txt.openclcrashaskdisablegpuacceleration",
@@ -5609,7 +5609,7 @@
 		},
 		{
 			"id": "batchstitcher.err.nocpsfoundaborting",
-			"txt": "無法為所有影像找到控制點"
+			"txt": "未能為所有影像找到控制點，因此這次不拼接全景圖。"
 		},
 		{
 			"id": "cpassistant.shouldaddcps",
@@ -5997,7 +5997,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking",
-			"txt": "不再詢問"
+			"txt": "直接套用上述設定，不再詢問"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ignore",
@@ -6657,7 +6657,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.interpolator.nearest",
-			"txt": "最接近像素"
+			"txt": "最近鄰"
 		},
 		{
 			"id": "dng.outputwillbeover4gb",

@@ -2209,7 +2209,7 @@
 		{
 			"id": "mainwindow.metadata.latlongtxt1",
 			"format": "html",
-			"txt": "Introduza a latitude e a longitude separadas por uma vírgula. Por exemplo: 40° 46'52,92 &quot;, -73° 57'58,02&quot;<br>Vá para o <a href=\"https://maps.google.com/\">Google Maps</a> para encontrar as coordenadas de um local."
+			"txt": "Introduza a latitude e a longitude separadas por uma vírgula. Por exemplo: 40°46'52.92&quot;, -73°57'58.02&quot;<br>Vá para o <a href=\"https://maps.google.com/\">Google Maps</a> para encontrar as coordenadas de um local."
 		},
 		{
 			"id": "mainwindow.metadata.nolatlonginexif",
@@ -2442,7 +2442,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendusing",
-			"txt": "Misture utilizando:"
+			"txt": "Misturar com:"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendusing.enblend",
@@ -5997,7 +5997,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.applywithoutasking",
-			"txt": "Aplique o acima sem perguntar"
+			"txt": "Aplicar as definições acima sem perguntar"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.askmode.ignore",

@@ -505,7 +505,7 @@
 		},
 		{
 			"id": "projection.transverseequirectangular",
-			"txt": "橫向等距長方;"
+			"txt": "橫向等距長方"
 		},
 		{
 			"id": "projection.transversecylindrical",
@@ -6042,7 +6042,7 @@
 		{
 			"id": "activationdialog.txt3_v2",
 			"format": "html",
-			"txt": "如果您丟失了授權金鑰，<a href=0>請按一下此處檢索您的密鑰。</a>"
+			"txt": "如果您遺失了授權金鑰，<a href=0>請按一下此處取回授權金鑰。</a>"
 		},
 		{
 			"id": "licenseinfo.offlineactivation1_v2",
@@ -9180,7 +9180,7 @@
 		},
 		{
 			"id": "aligntogrid",
-			"helptext": "<b>@menubar.project.aligntogrid@</b><br><br>此工具將目前專案中影像的@yaw@和@pitch@角度由列和欄組成的網格。在使用電動全景頭建立「十億像素」, as in 14全景圖時，它非常有用。<br><br><b>用法</b><br><br>首先，載入全景圖的所有影像。然後，在<b>@gridsetup.grid@</b>部分中選擇應該應用網格的影像範圍（對於均勻網格，這將是'@gridsetup.allimages@'）。<br><br>在<b>@gridsetup.shootingconfiguration@</b>下配置移動方向。<br><br>對於水平軸和垂直軸，可以配置偏移量和重疊量。<br><br>最後按<b>@txt.apply@</b>將網格應用於專案。在全景編輯視窗中驗證結果。<br><br>「由於沒有任何全景雲台能達到 100% 精確，設定網格後仍需執行「@alignimages@」。」這將微調對齊。最佳化工具將嘗試為所有沒有控制點的影像保留網格結構。<br><br><b>非均勻網格</b><br><br>如果整個全景圖是以均勻網格拍攝的（即每列的欄數相同），則可以將網格應用於所有影像。但是也支援非均勻網格：只需將不同的網格應用於全景圖的不同部分。對於每個部分，選擇要應用網格的影像範圍，配置網格並按@txt.apply@。然後對下一個部分重複此操作。<br><br>如果相同的網格將用於多個全景圖，請使用@menubar.file@  -  @menubar.file.saveastemplate@。然後可以通過應用模板而不是使用@menubar.project.aligntogrid@來應用網格配置。"
+			"helptext": "<b>@menubar.project.aligntogrid@</b><br><br>此工具將目前專案中影像的@yaw@和@pitch@角度由列和欄組成的網格。在使用電動全景頭建立「十億像素」全景圖時，它非常有用。<br><br><b>用法</b><br><br>首先，載入全景圖的所有影像。然後，在<b>@gridsetup.grid@</b>部分中選擇應該應用網格的影像範圍（對於均勻網格，這將是'@gridsetup.allimages@'）。<br><br>在<b>@gridsetup.shootingconfiguration@</b>下配置移動方向。<br><br>對於水平軸和垂直軸，可以配置偏移量和重疊量。<br><br>最後按<b>@txt.apply@</b>將網格應用於專案。在全景編輯視窗中驗證結果。<br><br>「由於沒有任何全景雲台能達到 100% 精確，設定網格後仍需執行「@alignimages@」。」這將微調對齊。最佳化工具將嘗試為所有沒有控制點的影像保留網格結構。<br><br><b>非均勻網格</b><br><br>如果整個全景圖是以均勻網格拍攝的（即每列的欄數相同），則可以將網格應用於所有影像。但是也支援非均勻網格：只需將不同的網格應用於全景圖的不同部分。對於每個部分，選擇要應用網格的影像範圍，配置網格並按@txt.apply@。然後對下一個部分重複此操作。<br><br>如果相同的網格將用於多個全景圖，請使用@menubar.file@  -  @menubar.file.saveastemplate@。然後可以通過應用模板而不是使用@menubar.project.aligntogrid@來應用網格配置。"
 		},
 		{
 			"id": "batchbuilder",
@@ -9196,7 +9196,7 @@
 		},
 		{
 			"id": "publishtowebsite",
-			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui包括一個「PTGui 檢視器」, as in 14外掛，用於在網站上發佈360°或全球形全景圖。該外掛使網站訪問者可以通過按一下並拖動滑鼠來「環顧四周」。有關此類互動式全景圖的示例，請訪問www.ptgui.com上的相簿。<br><br>PTGui可以產生所有必要的檔案，只需點選一下即可在網站上發佈全景圖。 「PTGui 檢視器」, as in 14相容所有現代Web瀏覽器，包括行動裝置上的瀏覽器。<br><br><b>用法</b><br><br>首先應將全景圖拼接成jpeg或tiff格式的常規平面影像。在@menubar.tools.publishtowebsite@中，將拼接的全景圖新增到列表中，然後按<b>@txt.convert@</b>建立Web發佈所需的檔案。最後，產生的檔案需要上傳到Web伺服器。<br><br><b>拼接全景</b><br><br>通常應該使用等距長方投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致「PTGui 檢視器」, as in 14不支援的非對稱裁切。<br><br>記下全景圖的水平FOV：這在全景編輯器側欄中顯示在「投影」下。建議僅將@menubar.tools.publishtowebsite@工具用於寬度超過180°的全景圖：內部全景圖轉換為完整的360°x 180°表示;如果全景的可視部分只是一小部分，則浪費了大量空間。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>上傳到網站</b><br><br>@menubar.tools.publishtowebsite@工具產生許多檔案;這些應該上傳到您的Web伺服器上的資料夾。通常，這是使用FTP，SFTP或SCP完成的。有關如何執行此操作的詳細資訊，請與您的網路託管公司聯繫。檔案發佈后，您可以連結到上傳的.htm檔案以顯示全景圖。<br><br><b>使用自定義模板</b><br><br>PTGui將產生一個具有預設佈局的基本網頁。如果您知道如何編輯「HTML 和 CSS」, 「HTML 檔案」，則可以像任何其他html檔案一樣自定義產生的網頁。或者，可以使用模板自定義@menubar.tools.publishtowebsite@工具產生的頁面佈局。<br><br>選擇<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。按一下@browse@並指向您自己的模板檔案（.htm格式）。或者按一下<b>@publishtowebsite.createtemplate@</b>以建立新模板檔案：這將建立PTGui預設模板的副本，您可以自定義該模板。<br><br>該模板是一個常規.htm檔案，其中包含3個自定義標記：<br><br>{{TITLE}}  - 將替換為網頁標題欄位中輸入的值<br>{{DESCRIPTION}}  - 替換為在「說明」欄位中輸入的文字<br>{{PARAMS}}  - 全景檢視器外掛的參數"
+			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui包括一個「PTGui 檢視器」外掛，用於在網站上發佈360°或全球形全景圖。該外掛使網站訪問者可以通過按一下並拖動滑鼠來「環顧四周」。有關此類互動式全景圖的示例，請訪問www.ptgui.com上的相簿。<br><br>PTGui可以產生所有必要的檔案，只需點選一下即可在網站上發佈全景圖。 「PTGui 檢視器」相容所有現代Web瀏覽器，包括行動裝置上的瀏覽器。<br><br><b>用法</b><br><br>首先應將全景圖拼接成jpeg或tiff格式的常規平面影像。在@menubar.tools.publishtowebsite@中，將拼接的全景圖新增到列表中，然後按<b>@txt.convert@</b>建立Web發佈所需的檔案。最後，產生的檔案需要上傳到Web伺服器。<br><br><b>拼接全景</b><br><br>通常應該使用等距長方投影，因為這可以支援完全球形的全景圖。拼接全景圖時，可以在全景編輯器視窗中選擇投影。使用兩個滑塊調整視野，直到全景圖填滿整個畫布，完整球面全景圖則使用 360° x 180°。不要在全景編輯器中使用黃色裁切線：這會導致「PTGui 檢視器」不支援的非對稱裁切。<br><br>記下全景圖的水平FOV：這在全景編輯器側欄中顯示在「投影」下。建議僅將@menubar.tools.publishtowebsite@工具用於寬度超過180°的全景圖：內部全景圖轉換為完整的360°x 180°表示;如果全景的可視部分只是一小部分，則浪費了大量空間。最後轉到@mainwindow.tabs.createpanorama@並以TIFF或JPEG格式建立全景圖。<br><br><b>上傳到網站</b><br><br>@menubar.tools.publishtowebsite@工具產生許多檔案;這些應該上傳到您的Web伺服器上的資料夾。通常，這是使用FTP，SFTP或SCP完成的。有關如何執行此操作的詳細資訊，請與您的網路託管公司聯繫。檔案發佈后，您可以連結到上傳的.htm檔案以顯示全景圖。<br><br><b>使用自定義模板</b><br><br>PTGui將產生一個具有預設佈局的基本網頁。如果您知道如何編輯「HTML 和 CSS」, 「HTML 檔案」，則可以像任何其他html檔案一樣自定義產生的網頁。或者，可以使用模板自定義@menubar.tools.publishtowebsite@工具產生的頁面佈局。<br><br>選擇<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。按一下@browse@並指向您自己的模板檔案（.htm格式）。或者按一下<b>@publishtowebsite.createtemplate@</b>以建立新模板檔案：這將建立PTGui預設模板的副本，您可以自定義該模板。<br><br>該模板是一個常規.htm檔案，其中包含3個自定義標記：<br><br>{{TITLE}}  - 將替換為網頁標題欄位中輸入的值<br>{{DESCRIPTION}}  - 替換為在「說明」欄位中輸入的文字<br>{{PARAMS}}  - 全景檢視器外掛的參數"
 		},
 		{
 			"id": "converttocubic",

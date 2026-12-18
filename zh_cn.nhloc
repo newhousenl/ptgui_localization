@@ -3218,7 +3218,7 @@
 		},
 		{
 			"id": "licenseinfo.deactivatewarning",
-			"txt": "这将在当前计算机上禁用您的 PTGui 许可证。如果要将 PTGui 移动到其他计算机，或在此计算机上使用其他许可证密钥，请执行此操作。\n\n如果继续，PTGui 将退出，因此请先保存您的工作。"
+			"txt": "这将在当前计算机上停用您的 PTGui 许可证。如果要将 PTGui 移动到其他计算机，或在此计算机上使用其他许可证密钥，请执行此操作。\n\n如果继续，PTGui 将退出，因此请先保存您的工作。"
 		},
 		{
 			"id": "licenseinfo.manageactivations",
@@ -3274,7 +3274,7 @@
 		},
 		{
 			"id": "licenseinfo.deactivationfailed",
-			"txt": "禁用失败： %0 "
+			"txt": "停用失败：%0"
 		},
 		{
 			"id": "licenseinfo.offlineactivation1",

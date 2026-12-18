@@ -1122,7 +1122,7 @@
 		},
 		{
 			"id": "mainwindow.maskmenu.green",
-			"txt": "Blender dá zeleně namalovaným plochám přednost."
+			"txt": "Zelená (zahrnout do panoramatu)"
 		},
 		{
 			"id": "mainwindow.maskmenu.eraser",
@@ -2116,7 +2116,7 @@
 		},
 		{
 			"id": "mainwindow.imageparameters.hfov",
-			"txt": "Zorné pole"
+			"txt": "Vodor. zorné pole"
 		},
 		{
 			"id": "mainwindow.imageparameters.focallength",
@@ -2884,7 +2884,7 @@
 		},
 		{
 			"id": "options.autoaddrelatedimages.enabled",
-			"txt": "Pokud je tato volba zapnuta a do nového projektu přidáte jediný snímek, PTGui prohledá složku zdrojového snímku a hledá další snímky stejného typu pořízené přibližně ve stejnou dobu. Pokud další snímky najde, nabídne jejich přidání."
+			"txt": "Při přidání jednoho snímku navrhnout přidání dalších snímků pořízených přibližně ve stejnou dobu"
 		},
 		{
 			"id": "options.autoaddrelatedimages.threshold",
@@ -3033,7 +3033,7 @@
 		},
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
-			"txt": "Zapne nebo vypne bublinu, která se zobrazí při najetí myší na náhledy expozičních řad na kartě @mainwindow.tabs.controlpoints@."
+			"txt": "Při najetí myší na miniatury zobrazit bublinu s propojenými snímky"
 		},
 		{
 			"id": "options.cpgenerator.maxcps",
@@ -3709,7 +3709,7 @@
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefix",
-			"txt": "Prohledá pouze podsložky, jejichž názvy začínají těmito znaky."
+			"txt": "Předpona názvu podsložky:"
 		},
 		{
 			"id": "batchbuilderdetect.subfolderprefixtxt",
@@ -3733,7 +3733,7 @@
 		},
 		{
 			"id": "batchbuilderdetect.secondsbetweenshots",
-			"txt": "Pokud byl další snímek pořízen s delším odstupem, přidá se do dalšího projektu."
+			"txt": "Maximální interval mezi snímky:"
 		},
 		{
 			"id": "batchbuilderdetect.seconds",
@@ -4353,11 +4353,11 @@
 		},
 		{
 			"id": "err.couldnotreadprojectfile",
-			"txt": "Nepodařilo se přečíst soubor projektu:"
+			"txt": "Nepodařilo se přečíst tento soubor projektu PTGui:"
 		},
 		{
 			"id": "err.couldnotreadlensdbfile",
-			"txt": "Nepodařilo se přečíst soubor databáze objektivů:"
+			"txt": "Nepodařilo se přečíst tento soubor databáze objektivů PTGui:"
 		},
 		{
 			"id": "warn.compat.newerandpro",
@@ -5945,7 +5945,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"txt": "Přeskočí automatickou úpravu expozice a barev, pokud se snímky nepodařilo zarovnat."
+			"txt": "ale pouze při úspěšném zarovnání"
 		},
 		{
 			"id": "txt.startupwithshift",
@@ -6202,7 +6202,7 @@
 		},
 		{
 			"id": "detailviewer.sidebar.patch.createpatch",
-			"txt": "Vytvoří záplatu z aktuálního pohledu."
+			"txt": "Vytvořit záplatu"
 		},
 		{
 			"id": "patchwindow",

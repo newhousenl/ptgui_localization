@@ -1219,7 +1219,7 @@
 		},
 		{
 			"id": "mainwindow.projectassistant.removeorreorderimages",
-			"txt": "删除或重新排列图像"
+			"txt": "移除或重新排列图像"
 		},
 		{
 			"id": "mainwindow.projectassistant.cameraportraitorientation",
@@ -1693,7 +1693,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.askreoptimize",
-			"txt": "设置已更改。您想根据更改的设置进行新的优化吗？"
+			"txt": "设置已更改。是否使用新设置重新优化？"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.vignettingcurve",
@@ -1781,7 +1781,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.warnautoexposure",
 			"format": "html",
-			"txt": "<red>图像似乎是在相机处于自动曝光模式下拍摄的：相机已调整每组包围曝光的曝光。很可能 PTGui 无法将这些图像正确地拼接成 HDR 全景图。</red>您可以在<a href=0>@mainwindow.tabs.imageparameters@</a>选项卡中查看实际曝光数据。理想情况下，曝光时间应遵循重复模式（例如1 / 25,1 / 100,1 / 400,1 / 25,1 / 100,1 / 400等）。<br><br>拍摄 HDR 全景照片时，请将相机设置为手动曝光模式（相机转盘上的“M”模式），以确保在两次曝光方式曝光之间不会改变曝光。在每次曝光时间，应覆盖完整的全景图。"
+			"txt": "<red>这些图像似乎是在相机处于自动曝光模式下拍摄的：相机针对每组包围曝光调整了曝光。PTGui 很可能无法用这些图像创建正确的 HDR 全景图。</red>您可以在<a href=0>@mainwindow.tabs.imageparameters@</a>选项卡中查看实际曝光数据。理想情况下，曝光时间应遵循重复的模式（例如 1/25、1/100、1/400、1/25、1/100、1/400，依此类推）。<br><br>拍摄 HDR 全景图时，请将相机设置为手动曝光模式（相机转盘上的“M”档），以确保各组包围曝光之间的曝光不变。使用的每个曝光时间都应覆盖完整的全景范围。"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior",
@@ -2619,23 +2619,23 @@
 		},
 		{
 			"id": "cubefacenaming.right",
-			"txt": "右侧："
+			"txt": "右面："
 		},
 		{
 			"id": "cubefacenaming.back",
-			"txt": "背面："
+			"txt": "后面："
 		},
 		{
 			"id": "cubefacenaming.left",
-			"txt": "左侧："
+			"txt": "左面："
 		},
 		{
 			"id": "cubefacenaming.top",
-			"txt": "顶部："
+			"txt": "顶面："
 		},
 		{
 			"id": "cubefacenaming.bottom",
-			"txt": "底部："
+			"txt": "底面："
 		},
 		{
 			"id": "philosphere.heading",
@@ -2656,7 +2656,7 @@
 		},
 		{
 			"id": "philosphere.savepart",
-			"txt": "保存菲洛球（部分 %0 ）"
+			"txt": "保存 PhiloSphere（第 %0 部分）"
 		},
 		{
 			"id": "philosphere.jpgfiles",
@@ -2664,11 +2664,11 @@
 		},
 		{
 			"id": "philosphere.creating",
-			"txt": "创建菲洛球"
+			"txt": "正在创建菲洛球"
 		},
 		{
 			"id": "philosphere.title",
-			"txt": "创建菲洛球"
+			"txt": "创建 PhiloSphere"
 		},
 		{
 			"id": "photometricsettings.onlyifnecessary",
@@ -3210,7 +3210,7 @@
 		},
 		{
 			"id": "licenseinfo.deactivate",
-			"txt": "禁用"
+			"txt": "停用"
 		},
 		{
 			"id": "licenseinfo.deactivatetxt",
@@ -3226,11 +3226,11 @@
 		},
 		{
 			"id": "licenseinfo.hardwarechanges",
-			"txt": "由于硬件配置的更改，必须重新启用软件。"
+			"txt": "由于硬件配置已更改，必须重新激活软件。"
 		},
 		{
 			"id": "licenseinfo.needprokey",
-			"txt": "您的许可证密钥仅对标准版本的 PTGui 有效。请输入 PTGui Pro 的许可证密钥，或者下载标准版本。"
+			"txt": "您的许可证密钥仅适用于 PTGui 标准版。请输入 PTGui Pro 的许可证密钥，或者下载标准版。"
 		},
 		{
 			"id": "licenseinfo.invalidproduct",
@@ -3250,15 +3250,15 @@
 		},
 		{
 			"id": "licenseinfo.activating",
-			"txt": "激活"
+			"txt": "正在激活"
 		},
 		{
 			"id": "licenseinfo.deactivating",
-			"txt": "禁用"
+			"txt": "正在停用"
 		},
 		{
 			"id": "licenseinfo.checkinglicense",
-			"txt": "检查许可证"
+			"txt": "正在检查许可证"
 		},
 		{
 			"id": "licenseinfo.failedtocontactactivation",
@@ -3339,7 +3339,7 @@
 		},
 		{
 			"id": "txt.welcomevideotutorial",
-			"txt": "欢迎来到 %0 ！如果您是第一次使用 PTGui ，我们建议您观看我们的视频教程。您想现在就观看吗？"
+			"txt": "欢迎使用 %0！如果您是第一次使用 PTGui，建议您观看我们的视频教程。是否现在观看？"
 		},
 		{
 			"id": "txt.welcomevideotutorial.later",
@@ -3347,7 +3347,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "感谢您升级到 %0 版本 %1 ！\n\n您想看看这个版本中的新功能吗？"
+			"txt": "感谢您升级到 %0 %1 版！\n\n是否要查看此版本的新功能？"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3355,7 +3355,7 @@
 		},
 		{
 			"id": "txt.wouldyouliketogotooptions",
-			"txt": "您想转到 %0 来纠正这个问题吗？"
+			"txt": "是否转到 %0 进行更正？"
 		},
 		{
 			"id": "txt.dontcheckforupdatesanymore",
@@ -3367,7 +3367,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "新版本 %0 %1 可用！您想现在升级吗？"
+			"txt": "有新版本可用：%0 %1！是否立即升级？"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3477,7 +3477,7 @@
 		},
 		{
 			"id": "err.jpeg.exiftoolarge",
-			"txt": "无法写入 JPEG 文件：EXIF 大小超过 64 千字节"
+			"txt": "无法写入 JPEG 文件：EXIF 大小超过 64 KB"
 		},
 		{
 			"id": "err.jpeg.unsupportednumcomponents",
@@ -3533,7 +3533,7 @@
 		},
 		{
 			"id": "batchbuilder.generatingprojects",
-			"txt": "生成项目文件"
+			"txt": "正在生成项目文件"
 		},
 		{
 			"id": "batchbuilder.detectpanoramas",
@@ -3605,7 +3605,7 @@
 		},
 		{
 			"id": "batchbuilder.findingpanoramas",
-			"txt": "查找全景图"
+			"txt": "正在查找全景图"
 		},
 		{
 			"id": "batchbuilder.err.notemplateselected",
@@ -4052,7 +4052,7 @@
 		},
 		{
 			"id": "focallengthdialog.regularlens",
-			"txt": "普通镜头（非鱼眼）"
+			"txt": "标准镜头（非鱼眼）"
 		},
 		{
 			"id": "focallengthdialog.caption",
@@ -4180,11 +4180,11 @@
 		},
 		{
 			"id": "txt.analyzingimages",
-			"txt": "分析图像"
+			"txt": "正在分析图像"
 		},
 		{
 			"id": "txt.analyzingcontrolpoints",
-			"txt": "分析控制点"
+			"txt": "正在分析控制点"
 		},
 		{
 			"id": "txt.stitchingpanorama",
@@ -4192,19 +4192,19 @@
 		},
 		{
 			"id": "txt.convertingtoqtvr",
-			"txt": "转换为 QTVR"
+			"txt": "正在转换为 QTVR"
 		},
 		{
 			"id": "txt.compressingpsd",
-			"txt": "压缩 Photoshop 输出"
+			"txt": "正在压缩 Photoshop 输出"
 		},
 		{
 			"id": "txt.finishingoutputfiles",
-			"txt": "完成输出文件"
+			"txt": "正在完成输出文件"
 		},
 		{
 			"id": "txt.finishingoutputfile",
-			"txt": "完成输出文件"
+			"txt": "正在完成输出文件"
 		},
 		{
 			"id": "err.nooutputfilename",
@@ -4336,7 +4336,7 @@
 		},
 		{
 			"id": "txt.ptswrongextension",
-			"txt": "所选文件名的扩展名错误。您想把它改成 .pts 吗？"
+			"txt": "所选文件名的扩展名错误。是否更改为 .pts？"
 		},
 		{
 			"id": "txt.allfiles",
@@ -4496,7 +4496,7 @@
 		},
 		{
 			"id": "txt.busywouldyouliketoabort",
-			"txt": "操作仍在运行。您想中止吗？"
+			"txt": "操作仍在运行。是否中止？"
 		},
 		{
 			"id": "tiff.outputover4gb",
@@ -4692,11 +4692,11 @@
 		},
 		{
 			"id": "txt.mac.mustinstalltoapplicationsfolder",
-			"txt": "需要先将 %0 安装到计算机的 %1 文件夹中，然后才能运行它。您想现在就这样做吗？"
+			"txt": "需要先将 %0 安装到计算机的 %1 文件夹中，然后才能运行它。是否立即安装？"
 		},
 		{
 			"id": "txt.mac.installtoapplicationsfolderalreadyexists",
-			"txt": "%0 已存在于您的 %1 文件夹中。您想用这个版本替换它吗？"
+			"txt": "%0 已存在于您的 %1 文件夹中。是否用此版本替换它？"
 		},
 		{
 			"id": "txt.mac.installedtoapplicationsfolder",
@@ -4760,7 +4760,7 @@
 		},
 		{
 			"id": "txt.aligningimages",
-			"txt": "对齐图像"
+			"txt": "正在对齐图像"
 		},
 		{
 			"id": "txt.dontaskthisagain",
@@ -4784,7 +4784,7 @@
 		},
 		{
 			"id": "txt.savingproject",
-			"txt": "保存项目"
+			"txt": "正在保存项目"
 		},
 		{
 			"id": "txt.loadingproject",
@@ -4792,11 +4792,11 @@
 		},
 		{
 			"id": "txt.loadingtemplate",
-			"txt": "加载模板"
+			"txt": "正在加载模板"
 		},
 		{
 			"id": "txt.savingtemplate",
-			"txt": "保存模板"
+			"txt": "正在保存模板"
 		},
 		{
 			"id": "txt.exportingproject",
@@ -4836,11 +4836,11 @@
 		},
 		{
 			"id": "err.notfoundaskforfolder2",
-			"txt": "在给定文件夹中找不到任何图像。您想试试另一个文件夹吗？"
+			"txt": "在给定文件夹中找不到任何图像。是否尝试其他文件夹？"
 		},
 		{
 			"id": "err.notfoundaskforfolder3",
-			"txt": "仍然缺少一个或多个图像。您想试试另一个文件夹吗？"
+			"txt": "仍然缺少一张或多张图像。是否尝试其他文件夹？"
 		},
 		{
 			"id": "txt.folderforsearchingimages",
@@ -4868,7 +4868,7 @@
 		},
 		{
 			"id": "txt.optimizing",
-			"txt": "优化"
+			"txt": "正在优化"
 		},
 		{
 			"id": "err.optimizerfailed",
@@ -4881,7 +4881,7 @@
 		},
 		{
 			"id": "txt.confirmlinkhdrsetsshort",
-			"txt": "此项目似乎包含 %0 套 %1 张包围曝光。您想怎么做？"
+			"txt": "此项目似乎包含 %0 套 %1 张包围曝光。请选择要执行的操作。"
 		},
 		{
 			"id": "err.nobracketedfound",
@@ -4889,11 +4889,11 @@
 		},
 		{
 			"id": "txt.confirmoverwrite.one",
-			"txt": "输出文件 %0 已存在。您想覆盖它吗？"
+			"txt": "输出文件 %0 已存在。是否覆盖？"
 		},
 		{
 			"id": "txt.confirmoverwrite.several",
-			"txt": "文件已存在：\n\n %0 \n您想覆盖这些文件吗？"
+			"txt": "以下文件已存在：\n\n%0\n是否覆盖这些文件？"
 		},
 		{
 			"id": "txt.confirmoverwrite.many",
@@ -4925,7 +4925,7 @@
 		},
 		{
 			"id": "papywizardimport.numimagesmismatch",
-			"txt": "Papywizard 数据文件包含 %0 图像，而当前的 PTGui 项目包含 %1 图像。您确定这是对的吗？"
+			"txt": "Papywizard 数据文件包含 %0 张图像，而当前的 PTGui 项目包含 %1 张图像。是否确定无误？"
 		},
 		{
 			"id": "papywizardimport.numimagesmismatchbracketed",
@@ -4949,7 +4949,7 @@
 		},
 		{
 			"id": "txt.proceedanyway",
-			"txt": "您还想继续吗？"
+			"txt": "是否仍要继续？"
 		},
 		{
 			"id": "err.anotheroperationinprogress",
@@ -5209,7 +5209,7 @@
 		},
 		{
 			"id": "cubicconverter.converting",
-			"txt": "转换图像"
+			"txt": "正在转换图像"
 		},
 		{
 			"id": "cubicconverter.singlefilealreadyexists",
@@ -5522,11 +5522,11 @@
 		},
 		{
 			"id": "activationdialog.txt2_mac",
-			"txt": "请使用复制/粘贴输入许可证密钥：在电子邮件应用程序中选择密钥并按 Cmd+C。然后点击上方文本字段并按 Cmd+V 粘贴代码。"
+			"txt": "请使用复制/粘贴输入许可证密钥：在电子邮件应用程序中选择密钥并按 Cmd+C。然后单击上方文本字段并按 Cmd+V 粘贴代码。"
 		},
 		{
 			"id": "activationdialog.txt2_nonmac",
-			"txt": "请使用复制/粘贴输入许可证密钥：在电子邮件应用程序中选择密钥并按 Ctrl+C。然后点击上方文本字段并按 Ctrl+V 粘贴代码。"
+			"txt": "请使用复制/粘贴输入许可证密钥：在电子邮件应用程序中选择密钥并按 Ctrl+C。然后单击上方文本字段并按 Ctrl+V 粘贴代码。"
 		},
 		{
 			"id": "activationdialog.txt3",
@@ -5555,7 +5555,7 @@
 		},
 		{
 			"id": "ptguiviewer.warnopenmanyfiles",
-			"txt": "您正在尝试同时打开 %0 文件。您确定这是您想做的吗？"
+			"txt": "您正在尝试同时打开 %0 个文件。是否确定？"
 		},
 		{
 			"id": "ptguiviewer.openpanorama",
@@ -5637,7 +5637,7 @@
 		{
 			"id": "trialversion.txt",
 			"format": "html",
-			"txt": "<font size=2>%0试用版</font><br><br>这是%0全景拼接软件的免费试用版。此试用版允许您评估软件，并具有以下限制<br><br>- 拼接出的全景图将包含可见水印“www.ptgui.com”<br>- 试用版的项目文件只能由PTGui读取；无法导出到其他应用程序。<br><br>除上述限制外，试用版功能齐全。购买许可证可以消除试用限制。您的购买支持PTGui的未来发展！单击@trialversion.buyptgui@按钮以获取更多信息。<br><br><b>感谢您试用%0！</b>"
+			"txt": "<font size=2>%0 试用版</font><br><br>这是 %0 全景拼接软件的免费试用版。您可以通过此试用版评估软件，它有以下限制：<br><br>- 拼接出的全景图将包含可见的水印“www.ptgui.com”<br>- 试用版的项目文件只能由 PTGui 读取，无法导出到其他应用程序。<br><br>除上述限制外，试用版的功能完整。购买许可证即可解除试用限制。您的购买将支持 PTGui 的后续开发！单击“@trialversion.buyptgui@”按钮了解更多信息。<br><br><b>感谢您试用 %0！</b>"
 		},
 		{
 			"id": "gridsetup.order",
@@ -5715,11 +5715,11 @@
 		{
 			"id": "txt.licenseinfo.reactivationwarning",
 			"format": "html",
-			"txt": "@txt.mustbereactivated@立即<a href=0>续订启用...</a>"
+			"txt": "@txt.mustbereactivated@<a href=0>立即重新激活…</a>"
 		},
 		{
 			"id": "txt.mustbereactivated",
-			"txt": "在 %0 之前，必须在此计算机上重新启用 PTGui。"
+			"txt": "在 %0 之前，必须在此计算机上重新激活 PTGui。"
 		},
 		{
 			"id": "mainwindow.projectsettings.templatebehavior.preservepanoramaorientation",
@@ -5855,7 +5855,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.mergethenblend",
-			"txt": "将包围曝光的图像合并为 HDR，然后融合"
+			"txt": "将包围曝光的图像合并为 HDR，然后混合"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.hdrflow.blendthenmerge",
@@ -6411,7 +6411,7 @@
 		},
 		{
 			"id": "mainwindow.preprocesstab.notarawfile",
-			"txt": "此图像 (%0) 不是 RAW 文件。"
+			"txt": "此图像（%0）不是 RAW 文件。"
 		},
 		{
 			"id": "mainwindow.preprocesstab.hasalpha",
@@ -6489,7 +6489,7 @@
 		},
 		{
 			"id": "batchbuilder.generatingproject",
-			"txt": "生成项目文件"
+			"txt": "正在生成项目文件"
 		},
 		{
 			"id": "panoramaeditor.sidebar.hdrpostprocess",
@@ -6526,7 +6526,7 @@
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"txt": "颜色采样器"
+			"txt": "颜色取样器"
 		},
 		{
 			"id": "panoramaeditor.dropper.setwhitebalance",
@@ -6569,7 +6569,7 @@
 		{
 			"id": "panoramaeditor.sidebar.warnifpreviewexposure",
 			"format": "html",
-			"txt": "预览曝光调整已激活：<a href=\"0\">重置</a>"
+			"txt": "已启用预览曝光调整：<a href=\"0\">重置</a>"
 		},
 		{
 			"id": "panoramaeditor.sidebar.whitebalance",
@@ -6601,7 +6601,7 @@
 		},
 		{
 			"id": "licenseinfo.upgradedtopro",
-			"txt": "您的许可证已升级到 PTGui Pro。要激活 Pro 功能，PTGui 需要重新启动。您想保存您的工作并立即重新启动 PTGui 吗？"
+			"txt": "您的许可证已升级到 PTGui Pro。要激活 Pro 功能，PTGui 需要重新启动。是否保存当前工作并立即重新启动 PTGui？"
 		},
 		{
 			"id": "menubar.help.upgrade",
@@ -6829,7 +6829,7 @@
 		},
 		{
 			"id": "menubar.images.remove",
-			"helptext": "从项目中删除选定的图像。"
+			"helptext": "从项目中移除选定的图像。"
 		},
 		{
 			"id": "addimages",
@@ -6837,7 +6837,7 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "镜头数据库可用于保存和检索自定义镜头参数。"
+			"helptext": "<b>@lensdatabase@</b><br><br>您可以使用镜头数据库来保存和检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，这样，每当加载来自某个镜头的图像时，PTGui 就会自动加载特定的镜头设置。<br><br>镜头数据库由两个窗格组成：左侧窗格是镜头数据库记录列表。选择记录后，右侧窗格将显示所选镜头数据库记录的属性。<br><br><b>使用镜头数据库</b><br><br>镜头数据库窗口可以通过@menubar.tools@ | @lensdatabase@打开。记录不是直接在“镜头数据库”窗口中加载和保存的，而是在主窗口的@mainwindow.tabs.lenssettings@选项卡中进行。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏上的@advanced@按钮。在@mainwindow.tabs.lenssettings@选项卡中，按@lensdatabase@按钮从镜头数据库加载或保存当前镜头设置。<br><br>以下参数保存在镜头数据库中：<br>•镜头投影（直线，鱼眼等）<br>•焦距（用于直线和鱼眼投影）或水平视野（用于等距柱状和圆柱投影）<br>• 鱼眼因子（用于鱼眼镜头）<br>•裁剪设置<br>•镜头畸变校正<br>•镜头位移<br>•@shear@校正<br><br><b>EXIF 关联</b><br><br>镜头数据库记录可以与特定的 EXIF 数据相关联。建立关联后，每当加载来自该特定相机/镜头组合的图像时，就会自动应用镜头数据库中的设置。可以通过两种方式创建关联：<br><br>如果加载了无法识别的相机/镜头的图像，PTGui 将要求您输入镜头类型和焦距。在同一个窗口中有一个复选框'始终将此数据用于... [相机/镜头组合]'。如果选中此复选框，将创建新的镜头数据库记录并与图像的 EXIF 数据相关联。<br><br>也可以在@mainwindow.tabs.lenssettings@选项卡中手动创建关联：加载图像后，单击 EXIF 按钮并选择“@mainwindow.lensparams.makeexifassociation@”进行关联。<br><br>要删除关联，请打开“镜头数据库”窗口，在右侧表中选择关联，然后按“删除”按钮。"
 		},
 		{
 			"id": "cameradatabase",
@@ -6849,11 +6849,11 @@
 		},
 		{
 			"id": "batchbuilder",
-			"helptext": "批量生成器可用于为包含图像的文件夹自动生成项目文件。"
+			"helptext": "<b>@batchbuilder@</b><br><br>与批量拼接器结合使用时，批量生成器是一种用于批量拼接大量全景图的工具。您通常会为批量生成器提供一个或多个包含源图像的文件夹，并可选择提供一个模板项目。它会分析源图像文件夹，找出构成全景图的图像组。将为每组图像创建项目文件。然后可以将生成的项目文件发送到批量拼接器进行处理。<br><br><b>用法</b><br><br>按<b>@batchbuilder.detectpanoramas@</b>扫描包含源图像的文件夹，查找其中的全景图。批量生成器随后会给出一个建议的项目列表。这还没有真正创建项目文件；图像组仍然可以修改。按黑色十字按钮可从项目中移除图像。单击剪刀图标可将一个项目拆分为两个单独的项目。选择一个或多个项目并右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>，可打开包含更多选项的上下文菜单：可以将所选项目合并为一个项目，或将其从列表中移除。图像文件也可以手动添加到项目中。<br><br>正确设置每个项目的图像后，选择要使用的模板，然后按<b>@batchbuilder.generateprojects@</b> 。这将创建 PTGui 项目文件，每个图像组一个，并将它们发送到批量拼接器进行处理。<br><br><b>模板</b><br><br>通常，批量生成器与模板结合使用。模板可以配置诸如输出尺寸、文件格式，以及项目文件和拼接好的全景图的保存位置等设置。模板还可以覆盖默认镜头设置或配置全景中源图像的精确定位。<br><br>要创建模板，请启动新的 PTGui Pro项目，设置所需的参数并选择@menubar.file@ | @menubar.file.saveastemplate@。创建用于批量生成器的模板的一些准则：<br><br>•请勿在@mainwindow.tabs.createpanorama@选项卡中输入输出文件名。而是选择“@mainwindow.createpanoramatab.usedefault@”作为输出文件名，并在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中设置所需的输出文件名。否则，所有生成的项目都将写入相同的全景文件。<br><br>•在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中，选择：'@panorama@：@mainwindow.projectsettings.filenaming.saveas@：@mainwindow.projectsettings.filenaming.sameasprojectname@'。批量生成器会在必要时在名称后附加 (1)、(2) 等，以确保项目名称唯一。因为这会生成唯一的项目文件名，所以它还会为拼接的全景图生成唯一的文件名。<br><br>•通常所有全景照片都是使用相同的已知镜头拍摄的。如果是这样，可能需要使用预定义的镜头设置，而不是让 PTGui Pro根据 EXIF 数据选择自动镜头设置。这可以通过取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'来实现。<br><br>•圆形鱼眼图像需要裁剪，但裁剪圆因相机和镜头而异。要预先定义裁剪圆：<br>- 在模板项目中加载一张源图像（项目中至少要有一张图像才能调整裁剪）<br>- 调整@mainwindow.tabs.crop@选项卡中的裁剪圆<br>- 再次从项目中移除源图像。即使删除图像，也会保留裁剪设置。<br>- 取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'（否则您的裁剪设置将根据 EXIF 数据被覆盖）<br><br>•如果要输出具有预定义投影和视野的全景图，请在@mainwindow.tabs.projectsettings@选项卡中停用“@mainwindow.projectsettings.alignimagesbehavior.fit@”和“@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@”。在全景编辑器中切换到所需的投影和视野。<br><br>•如果要输出具有特定像素尺寸的全景图：转到@mainwindow.tabs.createpanorama@选项卡并选择“@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@”。否则 PTGui 将选择最佳尺寸，而由于优化后的镜头参数存在微小差异，各全景图的最佳尺寸可能不同。<br><br>•请务必为@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@选择适当的值。有关详细信息，请参阅该处的工具提示。<br><br>•如果您想在实际拼接之前检查生成的项目，请取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'。因此批量拼接器将仅生成控制点，设置全景图并保存修改后的项目。在检查并可能调整项目之后，再次将它们发送到批量拼接器以进行最终拼接。<br><br>设置模板后，选择@menubar.file@ | @menubar.file.saveastemplate@进行保存。之后，它将出现在批量生成器的“@batchbuilder.usetemplate@”列表中。<br><br>另请参阅： <a href='helppage:workingwithtemplates'>使用模板</a><br><br>"
 		},
 		{
 			"id": "batchstitcher",
-			"helptext": "批量拼接器可用于在后台处理多个项目。"
+			"helptext": "<b>@batchstitcher@</b><br><br>拼接大型全景图可能需要相当长的时间。 批量拼接器允许您准备多个项目并批量拼接。使用@mainwindow.tabs.createpanorama@选项卡中的“@mainwindow.createpanoramatab.saveandsendtobatchstitcher@”按钮或@menubar.project@菜单中的“@menubar.project.sendtemporarycopytobatchstitcher@”，可将项目加入批量拼接器的队列。您也可以使用@menubar.tools@ | @batchstitcher@启动批量拼接器，并手动将项目添加到队列中。<br><br><b>使用批量拼接器</b><br><br>批量拼接器的主要部分（工具栏正下方）是作业队列。其中列出待处理的作业和已完成的作业。成功完成的作业在右侧以绿色对勾标示。因出错而中止的作业以红色感叹号标示；错误消息显示在底部的“日志”窗格中。如果当前正在处理作业，则会显示进度条。<br><br>可以使用@menubar.file@ | @batchstitcher.menubar.addprojects@、工具栏中的“@batchstitcher.menubar.addprojects@”按钮，或将 .pts 文件拖到批量拼接器窗口上来添加作业。从主窗口运行'@mainwindow.createpanoramatab.saveandsendtobatchstitcher@'时也会添加作业。可以使用鼠标拖动选择一个或多个项目。可以使用 Del 键移除所选项目。可以通过向上或向下拖动行标题（在左侧）来重新排序项目列表。<br><br>在列表中右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>可打开上下文菜单。使用'@batchstitcher.contextmenu.markasdone@'和'@batchstitcher.contextmenu.markasnotdone@'来改变项目的状态。如果项目标记为“@batchstitcher.contextmenu.deletewhendone@”，则相应的项目文件（.pts）将在完成时删除（当然将保留生成的全景图）。@menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@使用的就是此选项。<br><br>批量拼接器可以通过@batchstitcher.menubar.process@菜单和工具栏中的按钮启动和停止。双击作业（或按 Enter 键）可在新的 PTGui 窗口中打开项目。 <optional product='pro'><br><br><b>批量拼接器项目设置</b><br><br>批量拼接器不仅可以拼接全景图，还可以生成控制点并对齐图像。该行为由项目的@mainwindow.tabs.projectsettings@选项卡中的@mainwindow.projectsettings.batchstitcheractions@设置控制：如果选择<b>@mainwindow.projectsettings.batchstitcheractions.align@</b> ，批量拼接器将生成控制点并设置全景图。如果选择了<b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> ，批量拼接器将拼接全景图。</optional><br><br><b>批处理列表</b><br><br>批处理列表保存作业列表，包括每个作业的完成/未完成状态。使用批处理列表，您可以关闭批量拼接器，之后从上次中断的地方继续。批量拼接器无法恢复部分完成的作业（您需要重新启动整个作业），但它会记住批处理列表中的哪些项目已经完成，哪些项目尚未完成。<br><br>通过在批量拼接器中加载一个或多个作业并选择@menubar.file@ | @batchstitcher.menubar.savebatchlistas@来创建批处理列表。可以使用@batchstitcher.menubar.openbatchlist@或@batchstitcher.menubar.recentbatchlists@打开现有批处理列表。 <optional product='pro'>批量生成器（见下文）也会创建可在批量拼接器中加载的批处理列表。</optional><br><br>任何时候只能有一个批处理列表处于活动状态。当批处理列表处于活动状态且选择了“@batchstitcher.menubar.autosavebatchlist@”时，对项目列表的任何更改（例如，项目完成时或项目添加到列表中）都会立即保存到批处理列表中。如果批处理列表非常大（数千个项目或更多），则在每次更改时保存批处理列表将花费相当长的时间。在这种情况下，最好停用“@batchstitcher.menubar.autosavebatchlist@”并手动运行@batchstitcher.menubar.savebatchlist@，以便每隔一段时间将修改后的批处理列表写入磁盘。<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>批量生成器</b><br><br>批量拼接器与批量生成器相结合，使 PTGui Pro 成为一款强大的工具，可以几乎全自动地快速对齐和拼接数百个全景图。有关更多信息，请选择@menubar.tools@ | @batchbuilder@，然后单击其中的“@help@”按钮。</optional>"
 		},
 		{
 			"id": "numericaltransform",
@@ -6998,7 +6998,7 @@
 		},
 		{
 			"id": "mainwindow.toolbar.preferences",
-			"label": "参数设置"
+			"label": "偏好设置"
 		},
 		{
 			"id": "mainwindow.toolbar.options",
@@ -7048,7 +7048,7 @@
 		{
 			"id": "projectassistant.images",
 			"helptext": "全景图的源图像。",
-			"morehelptext": "<br><br>要添加、移除或重新排列源图像，请转到@mainwindow.tabs.sourceimages@选项卡。<br><br>标有红叉的图像将从全景中排除。 <optional product='pro'>标有“VP”的图像启用了视点校正。</optional>右键点击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在上下文菜单的图像上更改这些设置。<br><br>另见： <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
+			"morehelptext": "<br><br>要添加、移除或重新排列源图像，请转到@mainwindow.tabs.sourceimages@选项卡。<br><br>标有红叉的图像将从全景中排除。 <optional product='pro'>标有“VP”的图像启用了视点校正。</optional>右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>图像，可在上下文菜单中更改这些设置。<br><br>另见： <a href='helppage:mainwindow.projectassistant'>@mainwindow.tabs.projectassistant@</a>"
 		},
 		{
 			"id": "projectassistant.rotateccw",
@@ -7112,17 +7112,17 @@
 		{
 			"id": "lensparams.fisheyefactor",
 			"helptext": "鱼眼镜头投影有多种类型；此参数设置使用的特定鱼眼投影。PTGui 可通过 EXIF 数据识别许多常见镜头模型并自动设置该值。如有疑问，请输入 -0.5，它对应于大多数鱼眼镜头采用的等立体角投影。",
-			"morehelptext": "<br><br>常见价值观是：<br>等距：0<br>立体摄影：0.5<br>正交：-1.0<br>Equisolid：-0.5<br>直线（非鱼眼）：1.0<br>市场上大多数鱼眼镜头都具有大致相等的投影。价值并不重要；自动镜头畸变校正（a / b / c）将补偿任何错误。<br><br>此值可由优化器计算：为此，将a / b / c镜头畸变参数设置为零。将@mainwindow.tabs.optimizer@选项卡切换到高级模式，启用鱼眼因子的优化并禁用a / b / c镜头畸变参数的优化。使用没有视差的图像，并确保控制点分布在整个重叠区域。<br><br>数学背景： PTGui 对鱼眼镜头使用以下投影功能：<br>R = f / k tan（kθ）[0 &lt;k≤1]<br>R =fθ[对于k = 0]<br>R = f / k sin（kθ）[对于-1≤k&lt;0]<br>R是投影半径，f焦距，θ入射光线角度，k是鱼眼因子。"
+			"morehelptext": "<br><br>常用值：<br>等距：0<br>立体：0.5<br>正交：-1.0<br>等立体角：-0.5<br>直线（非鱼眼）：1.0<br>市面上大多数鱼眼镜头大致采用等立体角投影。此值并不关键，自动镜头畸变校正（a/b/c）会补偿任何误差。<br><br>此值可由优化器计算：为此，请将 a/b/c 镜头畸变参数设为零。将@mainwindow.tabs.optimizer@选项卡切换到高级模式，启用鱼眼因子的优化，并禁用 a/b/c 镜头畸变参数的优化。请使用没有视差的图像，并确保控制点分布在整个重叠区域。<br><br>数学背景：PTGui 对鱼眼镜头使用以下投影函数：<br>R = f/k tan(kθ) [0 &lt; k ≤ 1]<br>R = fθ [k = 0]<br>R = f/k sin(kθ) [-1 ≤ k &lt; 0]<br>其中 R 为投影半径，f 为焦距，θ 为入射光线角度，k 为鱼眼因子。"
 		},
 		{
 			"id": "lensparams.abc",
 			"helptext": "径向镜头畸变参数（a / b / c）：补偿桶形和枕形畸变。PTGui 自动确定这些值。",
-			"morehelptext": "<br><br>使用三阶多项式映射函数（“a”是最高端系数）来补偿镜头畸变。默认情况下启用a / b / c优化；这可以在@mainwindow.tabs.optimizer@选项卡中配置。为了精确优化，请使用没有视差的图像，并确保控制点遍布整个重叠区域。"
+			"morehelptext": "<br><br>使用三阶多项式映射函数（“a”是最高阶系数）来补偿镜头畸变。默认情况下启用a / b / c优化；这可以在@mainwindow.tabs.optimizer@选项卡中配置。为了精确优化，请使用没有视差的图像，并确保控制点遍布整个重叠区域。"
 		},
 		{
 			"id": "lensparams.shift",
 			"helptext": "镜头位移补偿，用于补偿镜头光学中心与图像中心之间的偏移。PTGui 自动确定这些值。",
-			"morehelptext": "<br><br>必须相对于镜头的光学中心应用镜头畸变校正和全景变形。由于机械公差，镜头的光轴通常不会精确指向相机传感器的中心。为了精确拼接，必须补偿该偏移。<br><br>该偏移表示为图像的长边和短边的百分比。因此，相同的值可以用于不同尺寸的图像，以及横幅和竖幅图像。<br><br>默认情况下，PTGui 对项目中的所有图像（或使用相同镜头配置文件的所有图像）使用相同的位移值。如果使用每个图像具有不同移位设置的倾斜移位镜头，则可以在下面的“@mainwindow.lensparams.useindividual@”列表中启用每个图像的单独移位设置。"
+			"morehelptext": "<br><br>必须相对于镜头的光学中心应用镜头畸变校正和全景变形。由于机械公差，镜头的光轴通常不会精确指向相机传感器的中心。为了精确拼接，必须补偿该偏移。<br><br>该偏移表示为图像的长边和短边的百分比。因此，相同的值可以用于不同尺寸的图像，以及横幅和竖幅图像。<br><br>默认情况下，PTGui 对项目中的所有图像（或使用相同镜头配置文件的所有图像）使用相同的位移值。如果使用每个图像具有不同移位设置的移轴镜头，则可以在下面的“@mainwindow.lensparams.useindividual@”列表中启用每个图像的单独移位设置。"
 		},
 		{
 			"id": "lensparams.shear",
@@ -7255,7 +7255,7 @@
 			"id": "maskimagetoolbar.loadmask",
 			"label": "@loadmask@",
 			"helptext": "从文件加载蒙版。",
-			"morehelptext": "蒙板应保存为包含 3 种颜色的 PNG 文件：黑色表示未蒙板的区域，完全饱和的红色和绿色表示蒙板。这是“@savemask@”功能使用的格式。<br><br>可以同时为多个图像加载相同的蒙版：转到@mainwindow.tabs.sourceimages@选项卡，选择图像并从右键单击上下文菜单中选择@loadmask@。<br><br>加载的蒙版与任何现有蒙版合并。如果必须完全替换现有蒙版，请先使用@clearmask@功能将其清除。"
+			"morehelptext": "蒙版应保存为包含 3 种颜色的 PNG 文件：黑色表示未蒙版的区域，完全饱和的红色和绿色表示蒙版。这是“@savemask@”功能使用的格式。<br><br>可以同时为多个图像加载相同的蒙版：转到@mainwindow.tabs.sourceimages@选项卡，选择图像并从右键单击上下文菜单中选择@loadmask@。<br><br>加载的蒙版与任何现有蒙版合并。如果必须完全替换现有蒙版，请先使用@clearmask@功能将其清除。"
 		},
 		{
 			"id": "maskimagetoolbar.savemask",
@@ -7298,7 +7298,7 @@
 		{
 			"id": "cptoolbar.autocontrast",
 			"label": "@menubar.controlpoints.autocontrast@",
-			"helptext": "在浮动缩放器窗口中增加图像对比度。"
+			"helptext": "在浮动放大镜中增加图像对比度。"
 		},
 		{
 			"id": "cptoolbar.showmask",
@@ -7308,7 +7308,7 @@
 		{
 			"id": "cptab.cptypetoadd",
 			"helptext": "接下来要添加的控制点类型。",
-			"morehelptext": "<br><br><b>@cptable.normal@：</b>常规控制点，用于对齐图像。优化器调整图像的位置和其他参数，使得两个源图像中的相同控制点在最终全景图中重合。仅当左侧和右侧窗格中显示不同的图像时，才能添加正常控制点。<br><br><b>@cptable.horizontalline@和@cptable.verticalline@：</b>这些是一种特殊类别的控制点，用于调平全景图。通常，在左侧和右侧窗格中选择相同的图像。在垂直或水平特征的左窗格中单击，然后在右窗格中单击同一特征上的其他位置。<br><br>优化器（以及全景编辑器中的@panoeditor.menubar.edit.level@功能）将调整全景图，使得两个点在全景投影中形成垂直或水平线。<br><br>因为equirectangular投影通常用于球形全景，并且因为equirectangular投影仅保留所有直线垂直线但不保留水平线，通常应使用@cptable.verticalline@类别控制点来平整全景。 @cptable.horizontalline@控制点应仅放置在场景的地平线上（例如，在海景全景图中），因为地平线是唯一的水平线，在等长的全景中保持笔直。<br><br><b>@cptable.newline@：</b> PTGui 还支持通用直线型控制点。优化器将尝试对齐图像，使得这些点在全景图中形成直线（不一定是水平或垂直）。这对于对齐诸如架空电线之类的功能非常有用，因为这些功能无法识别特定点。选择@cptable.newline@开始新的一行。单击左右手图像中的两个点。名称将更改为第1行，并且可以为同一行添加更多点。<br><br>右键单击控制点标记可以更改现有控制点的类别。"
+			"morehelptext": "<br><br><b>@cptable.normal@：</b>普通控制点，用于对齐图像。优化器会调整图像的位置及其他参数，使两张源图像中的同一控制点在最终全景图中重合。只有当左右窗格显示不同的图像时，才能添加普通控制点。<br><br><b>@cptable.horizontalline@和@cptable.verticalline@：</b>这是用于调平全景图的特殊控制点类型。通常在左右窗格中选择同一张图像。先在左侧窗格中单击垂直或水平特征上的一点，再在右侧窗格中单击同一特征上的另一点。<br><br>优化器（以及全景编辑器中的@panoeditor.menubar.edit.level@功能）会调整全景图，使这两个点在全景投影中形成一条垂直线或水平线。<br><br>由于球形全景图通常使用等距柱状投影，而等距柱状投影只能使所有垂直直线保持笔直，不能使水平直线保持笔直，因此通常应使用@cptable.verticalline@类型的控制点来调平全景图。@cptable.horizontalline@控制点只应放在场景的地平线上（例如海景全景图中），因为在等距柱状全景图中，地平线是唯一保持笔直的水平线。<br><br><b>@cptable.newline@：</b>PTGui 还支持通用的直线类型控制点。优化器会尝试对齐图像，使这些点在全景图中形成一条直线（不一定是水平或垂直的）。这可用于对齐无法识别具体点的特征，例如架空电线。选择@cptable.newline@开始一条新直线，然后在左右两侧的图像中单击该直线上的两个点。名称将变为“线 1”，之后可以为同一条直线添加更多点。<br><br>右键单击控制点标记可以更改现有控制点的类型。"
 		},
 		{
 			"id": "cptab.cptable",
@@ -7322,7 +7322,7 @@
 		},
 		{
 			"id": "optimizertab.anchorimage",
-			"helptext": "优化期间锚点图像保持锁定位置，其他所有图像都与它对齐。"
+			"helptext": "优化期间锚定图像保持锁定位置，其他所有图像都与它对齐。"
 		},
 		{
 			"id": "optimizertab.optimizefocallength",
@@ -7391,12 +7391,12 @@
 		{
 			"id": "exposurehdrtab.exposurecompensation",
 			"helptext": "调整自动曝光引起的曝光差异。",
-			"morehelptext": "<br><br>搅拌器可以稍微补偿曝光差异，但是为了获得最佳结果，重叠图像应该具有大致相同的曝光。<br><br>如果启用了自动曝光（例如，使用相机的Av模式时），相邻图像可能具有不同的曝光等级。曝光补偿检查 EXIF 数据并将每张图像的曝光量调整为混合前的平均曝光量。可与色调映射结合使用以应对高对比度场景。"
+			"morehelptext": "<br><br>混合器可以在一定程度上补偿曝光差异，但为了获得最佳效果，重叠图像的曝光应大致相同。<br><br>如果启用了自动曝光（例如，使用相机的 Av 模式时），相邻图像的曝光级别可能不同。“@panoramaeditor.sidebar.blendsettings.exposurecompensation@”会检查 EXIF 数据，并在混合前将每张图像的曝光量调整为平均曝光量。可与色调映射结合使用，以应对高反差场景。<br><br>“@panoramaeditor.sidebar.blendsettings.exposurecompensation@”只使用图像的 EXIF 数据，在混合前将每张图像的曝光量调整为平均曝光量。如果没有可用的 EXIF 曝光信息，可以使用@mainwindow.tabs.exposurehdr@ 选项卡中的“@mainwindow.exposurehdrpanel.autoexpadjustmentsection@”分析图像并调整曝光差异。"
 		},
 		{
 			"id": "exposurehdrtab.optimizenow",
 			"helptext": "运行曝光优化。",
-			"morehelptext": "<br><br>分析来自不同图像的重叠像素。根据@settings@窗口中启用的内容，这将调整渐变，曝光，相机响应曲线，白平衡和@lensflare@补偿，直到重叠像素之间的差异最小化。<br><br>因为它需要分析实际的重叠像素，所以只有在全景图准确对齐后才能使用此功能。"
+			"morehelptext": "<br><br>分析来自不同图像的重叠像素。根据@settings@窗口（单击此按钮旁边的按钮可将其打开）中启用的选项，这将调整渐晕、曝光、相机响应曲线、白平衡和@lensflare@补偿，直到重叠像素之间的差异最小化。<br><br>因为它需要分析实际的重叠像素，所以只有在全景图准确对齐后才能使用此功能。"
 		},
 		{
 			"id": "exposurehdrtab.settings",
@@ -7462,7 +7462,7 @@
 		{
 			"id": "projectsettingstab.alignimages.straighten",
 			"helptext": "尝试拉直全景",
-			"morehelptext": "<br><br>矫直将移动或旋转全景图，使得所有图像具有大致相同的@roll@角度（对于多行全景图），或者所有图像具有大致相同的@pitch@角度（对于单行全景图）。如果相机已正确调平，则应生成水平图像。<br><br>如果相机未调平，则需要使用@cptable.verticalline@控制点进行额外调平（参见@mainwindow.tabs.controlpoints@选项卡）。<br><br>也可以从中访问此功能<optional platform='windows linux'>全景编辑器窗口中的菜单栏（@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@）。</optional><optional platform='mac'>菜单栏：全景编辑器 | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@。</optional>"
+			"morehelptext": "<br><br>拉直会移动或旋转全景图，使得所有图像具有大致相同的@roll@角度（对于多行全景图），或者所有图像具有大致相同的@pitch@角度（对于单行全景图）。如果相机已正确调平，则应生成水平图像。<br><br>如果相机未调平，则需要使用@cptable.verticalline@控制点进行额外调平（参见@mainwindow.tabs.controlpoints@选项卡）。<br><br>也可以从中访问此功能<optional platform='windows linux'>全景编辑器窗口中的菜单栏（@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@）。</optional><optional platform='mac'>菜单栏：全景编辑器 | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@。</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
@@ -7485,7 +7485,7 @@
 		{
 			"id": "projectsettingstab.batchstitcher.align",
 			"helptext": "如果启用，批量拼接器将在拼接全景图之前运行“@alignimages@”。",
-			"morehelptext": "<br><br>如果启用，批量拼接器将首先分析图像，生成控制点，优化项目等。上面在@mainwindow.projectsettings.alignimagesbehavior@中配置的具体操作。对齐后，更新的项目文件将保存到磁盘。<br><br>如果禁用，项目将与现在完全拼接。<br><br>在批量生成器中为批处理创建模板时，必须小心地设置此复选框。基本上，批量生成器有两种不同的用例：<br><br>1.使用完全相同的设置拼接许多全景图，而不生成控制点。这可以用于例如多相机装备，其中所有全景图保证具有相同的图像取向。在这种情况下，必须跳过“@alignimages@”。<br>2.或者通过将 PTGui 指向包含图像的文件夹来自动拼接多个全景图。例如通过在全景三脚架头上旋转相机来拍摄图像。<br><br>在后一种情况下，每个全景图中的图像位置通常会略有不同。即使全景头具有咔嗒声停止，机械公差也会导致每个全景图像中的图像方向发生微小变化。为了补偿这一点，PTGui 应分析每个全景图像并生成控制点，因此必须在拼接之前运行“@alignimages@”。<br><br>此复选框为自动清除：运行“@alignimages@”后，此复选框将被清除，磁盘上的项目文件将使用对齐的全景图进行更新。这可以防止同一项目多次运行'@alignimages@'。"
+			"morehelptext": "<br><br>如果启用，批量拼接器将首先分析图像、生成控制点、优化项目等。具体执行哪些操作，在上方的@mainwindow.projectsettings.alignimagesbehavior@中配置。对齐后，更新后的项目文件将保存到磁盘。<br><br>如果禁用，将完全按照项目当前的状态进行拼接。<br><br>在批量生成器中创建用于批处理的模板时，必须正确设置此复选框。批量生成器主要有两种不同的用法：<br><br>1. 使用完全相同的设置拼接大量全景图，不生成控制点。例如，可用于多相机支架，此时所有全景图的图像方向都保证相同。在这种情况下，必须跳过“@alignimages@”。<br>2. 只需将 PTGui 指向包含图像的文件夹，即可自动拼接多个全景图。例如，这些图像是在全景云台上转动相机拍摄的。<br><br>在后一种情况下，各全景图中的图像位置通常会略有不同。即使全景云台带有分度卡位，机械公差也会使各全景图中的图像方向产生细微差异。为了补偿这一点，PTGui 应分析每个全景图的图像并生成控制点，因此必须在拼接之前运行“@alignimages@”。<br><br>此复选框会自动清除：运行“@alignimages@”后，此复选框将被清除，磁盘上的项目文件将更新为已对齐的全景图。这样可以防止对同一项目多次运行“@alignimages@”。"
 		},
 		{
 			"id": "projectsettingstab.batchstitcher.stitch",
@@ -7537,7 +7537,7 @@
 		{
 			"id": "projectsettingstab.templatebehavior.linkimages",
 			"helptext": "控制将此项目用作模板时是否以及如何影响图像的链接。",
-			"morehelptext": "<br><br>对于 HDR 全景图，可以链接包围曝光。链接的图像被视为一组包围曝光。组内图像是否同时共享相同的位置，由@mainwindow.tabs.imageparameters@选项卡中的@mainwindow.imageparameters.linked@复选框控制。在应用模板时，目标项目中的包围曝光可能尚未链接，或者目标项目与模板项目相比具有不同数量的包围曝光。<br><br>因此，PTGui Pro可以在应用模板时更改图像的链接。此设置还会影响批量生成器：生成项目文件时，图像将根据此设置进行链接。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@：</b>完全按照模板项目链接目标项目中的图像（即假设目标项目中的图像具有相同数量的包围曝光）。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@：</b>通过查找源图像曝光参数中的重复串行来检测包围曝光。此操作执行@menubar.images@ | @menubar.images.linkbracketed@功能。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@：</b>保持目标项目不变。<br><br>链接图像后，模板的设置将按每个链接图像组应用到目标项目。在模板和目标项目中，包围曝光的数量可能不同。"
+			"morehelptext": "<br><br>对于 HDR 全景图，可以链接包围曝光。链接的图像被视为一组包围曝光。组内图像是否同时共享相同的位置，由@mainwindow.tabs.imageparameters@选项卡中的@mainwindow.imageparameters.linked@复选框控制。在应用模板时，目标项目中的包围曝光可能尚未链接，或者目标项目与模板项目相比具有不同数量的包围曝光。<br><br>因此，PTGui Pro可以在应用模板时更改图像的链接。此设置还会影响批量生成器：生成项目文件时，图像将根据此设置进行链接。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.asintemplate@：</b>完全按照模板项目链接目标项目中的图像（即假设目标项目中的图像具有相同数量的包围曝光）。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.autolink@：</b>通过查找源图像曝光参数中的重复序列来检测包围曝光。此操作执行@menubar.images@ | @menubar.images.linkbracketed@功能。<br><br><b>@mainwindow.projectsettings.templatebehavior.linkimages.dontchange@：</b>保持目标项目不变。<br><br>链接图像后，模板的设置将按每个链接图像组应用到目标项目。在模板和目标项目中，包围曝光的数量可能不同。"
 		},
 		{
 			"id": "projectsettingstab.batchbuilder.useexif",
@@ -7547,7 +7547,7 @@
 		{
 			"id": "projectsettingstab.misc.useexiforientation",
 			"helptext": "控制如何处理带有 EXIF 竖幅方向标记的图像。",
-			"morehelptext": "<br><br>当以纵向拍摄图像时，许多相机实际上以横向方向输出图像，并添加了 EXIF 方向标记。 Orientation标签通知图像阅读器图像的实际方向。此设置控制 PTGui 处理这些图像的方式：<br><br><b>取消选择：</b>忽略方向，将图像作为风景图像加载。将此类图像添加到新的 PTGui 项目时，会应用适当的@roll@角度将图像置于纵向，但从技术上讲，它被视为横向图像。<br><br><b>选中：</b>加载时应用正确的方向，因此图像将以纵向方式加载。<br><br>最初添加此设置是为了与不支持Orientation标记的其他应用程序兼容。因为现在大多数应用程序都支持Orientation标记，所以建议启用此设置。<br><br>加载图像后无法更改此设置，必须在加载第一张图像之前进行设置。"
+			"morehelptext": "<br><br>以竖幅方向拍摄图像时，许多相机实际输出的是横幅图像，并添加 EXIF 方向（Orientation）标记。该标记告诉图像读取程序图像的实际方向。此设置控制 PTGui 如何处理这些图像：<br><br><b>取消选中：</b>忽略方向标记，将图像作为横幅图像加载。将此类图像添加到新的 PTGui 项目时，会应用适当的@roll@角度使图像呈竖幅，但从技术上讲，它仍被视为横幅图像。<br><br><b>选中：</b>加载时应用正确的方向，因此图像将以竖幅方向加载。<br><br>添加此设置最初是为了与不支持方向标记的其他应用程序兼容。由于如今大多数应用程序都支持方向标记，建议保持启用此设置。<br><br>加载图像后无法再更改此设置，必须在加载第一张图像之前设置。"
 		},
 		{
 			"id": "projectsettingstab.misc.useexif",
@@ -7619,7 +7619,7 @@
 		{
 			"id": "createpanoramatab.ldrfileformat",
 			"helptext": "拼接全景图使用的文件格式。<optional product='pro'>对于 HDR 全景图，这是色调映射输出使用的文件格式。</optional>",
-			"morehelptext": "<br><br> PTGui 支持以下文件格式：<br><br><b> JPEG ：</b>最常用的图像格式。动态范围有限（每通道8位）。不支持透明度：全景图的空白部分将呈现为黑色。宽度和高度限制为 65500 像素。具有可配置质量的有损压缩。适合网络发布。如果要打印图像或在图像编辑器中进行后期处理，最好使用每个通道 16 位的其他格式之一。<br><br><b>JPEG 2000：</b>支持每通道 8 位和 16 位以及透明度。压缩质量可配置；质量为 100% 时为无损压缩。适合非常大的全景图。<br><br><b> TIFF ：</b>支持多种选项的多功能图像格式。PTGui 可以输出每通道 8 或 16 位的 TIFF 文件。 <optional product='pro'>对于 HDR 全景图，还支持 32 位浮点 TIFF 。</optional>PackBits、LZW 和 ZIP 压缩会缩小文件大小并且无损（图像质量不会降低）。JPEG XL 压缩可生成更小的文件，质量可配置；仅在质量为 100% 时才是无损的。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 BigTIFF 变体。这些大文件只能在支持 Big TIFF 的应用程序中读取。 TIFF 格式支持透明度。<br><br><b> Photoshop （.psd 和 .psb）：</b>与 TIFF 一样，它支持每通道8位和16位输出<optional product='pro'>（和 HDR 的 32 位浮点）</optional>具有透明度和无损压缩。 photoshop格式的主要优点是分层输出： PTGui 可以在单独的图层中输出包含混合全景图和变形后的源图像的单个文件。这样可以在 Photoshop 中轻松修饰全景图。 .psd 格式是经典的 photoshop 文件格式，宽度和高度限制为 30000 像素。这是为了向后兼容而提供的。通常应使用 .psb ，它没有任何大小限制（尽管 Photoshop 本身无法打开宽度或高度超过 300000 像素的文件）。<br><br><b>DNG：</b>每通道 16 位、支持透明度的线性类 RAW 图像，用于在 Lightroom、Camera Raw 或 Capture One 等 RAW 编辑器中进一步处理。适用于由 RAW 或 DNG 图像拼接的全景图。不应用色调曲线、饱和度、色调映射和曝光融合。<br><br><b> QuickTime VR：</b> QTVR 是 Apple QuickTime .mov 视频格式的一种特殊方言，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多 Windows 计算机上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了 QuickTime 的 QTVR 支持，并且 QuickTime 浏览器插件已被放弃。因此 QTVR 应被视为旧格式。在网络上发布全景图的现代替代方案是 HTML5 。PTGui 可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@将拼接的全景图发布到 HTML5 网页。"
+			"morehelptext": "<br><br> PTGui 支持以下文件格式：<br><br><b> JPEG ：</b>最常用的图像格式。动态范围有限（每通道8位）。不支持透明度：全景图的空白部分将呈现为黑色。宽度和高度限制为 65500 像素。具有可配置质量的有损压缩。适合网络发布。如果要打印图像或在图像编辑器中进行后期处理，最好使用每个通道 16 位的其他格式之一。<br><br><b>JPEG 2000：</b>支持每通道 8 位和 16 位以及透明度。压缩质量可配置；质量为 100% 时为无损压缩。适合非常大的全景图。<br><br><b> TIFF ：</b>支持多种选项的多功能图像格式。PTGui 可以输出每通道 8 或 16 位的 TIFF 文件。 <optional product='pro'>对于 HDR 全景图，还支持 32 位浮点 TIFF 。</optional>PackBits、LZW 和 ZIP 压缩会缩小文件大小并且无损（图像质量不会降低）。JPEG XL 压缩可生成更小的文件，质量可配置；仅在质量为 100% 时才是无损的。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 BigTIFF 变体。这些大文件只能在支持 BigTIFF 的应用程序中读取。 TIFF 格式支持透明度。<br><br><b> Photoshop （.psd 和 .psb）：</b>与 TIFF 一样，它支持每通道 8 位和 16 位输出<optional product='pro'>（HDR 还支持 32 位浮点）</optional>，并支持透明度和无损压缩。 photoshop格式的主要优点是分层输出： PTGui 可以在单独的图层中输出包含混合全景图和变形后的源图像的单个文件。这样可以在 Photoshop 中轻松修饰全景图。 .psd 格式是经典的 photoshop 文件格式，宽度和高度限制为 30000 像素。这是为了向后兼容而提供的。通常应使用 .psb ，它没有任何大小限制（尽管 Photoshop 本身无法打开宽度或高度超过 300000 像素的文件）。<br><br><b>DNG：</b>每通道 16 位、支持透明度的线性类 RAW 图像，用于在 Lightroom、Camera Raw 或 Capture One 等 RAW 编辑器中进一步处理。适用于由 RAW 或 DNG 图像拼接的全景图。不应用色调曲线、饱和度、色调映射和曝光融合。<br><br><b> QuickTime VR：</b> QTVR 是 Apple QuickTime .mov 视频格式的一种特殊变体，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多 Windows 计算机上（它包含在iTunes for Windows中）。不幸的是，Apple已完全取消了 QuickTime 的 QTVR 支持，并且 QuickTime 浏览器插件已被放弃。因此 QTVR 应被视为旧格式。在网络上发布全景图的现代替代方案是 HTML5 。PTGui 可以使用@menubar.tools@ | @menubar.tools.publishtowebsite@将拼接的全景图发布到 HTML5 网页。"
 		},
 		{
 			"id": "createpanoramatab.ldrfileformatsettings",
@@ -7628,7 +7628,7 @@
 		{
 			"id": "createpanoramatab.hdrfileformat",
 			"helptext": "用于 HDR 输出的文件格式。",
-			"morehelptext": "<br><br>由 PTGui 生成的 HDR 文件能够支持场景中光强度的整个动态范围。PTGui 支持 HDR 输出的以下文件格式：<br><br><b> TIFF ：</b>每通道 16 位“半浮点”或 32 位浮点，支持压缩和透明度。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 BigTIFF 变体。请注意，并非所有支持 TIFF 的应用程序都支持浮点图像或 Big TIFF 文件。<br><br><b> Photoshop （.psd 和 .psb）：</b>每通道 32 位浮点，不压缩，支持透明度。 photoshop 格式的主要优点是分层输出： PTGui 可以输出单个文件，将混合后的 HDR 全景图、变形后的 HDR 源图像和 HDR 混合平面分别放在不同的图层中。这样可以在 Photoshop 中轻松修饰全景图并进行 HDR 去鬼影。通常应使用 .psb 格式，因为 .psd 限制为 4GB 文件大小和30000 像素宽度和高度。<br><br><b>OpenEXR：</b>这种格式最初由卢卡斯影业（LucasFilm）旗下的 Industrial Light & Magic 为视觉效果行业开发。PTGui 可以创建16位“半浮点”和每通道 32 位浮点图像。支持透明度，以及几种不同的无损和有损压缩算法。这是 HDR 图像的行业标准格式。<br><br><b> HDR Radiance：</b>最初由 Greg Ward 为其 Radiance 软件套件的 HDR 支持而设计。像素保存为具有公共指数的红色/绿色/蓝色三元组，因此该格式也称为 RGBE。不支持透明度。公共指数编码无法表示某些饱和色，因此应将其视为有损压缩格式。<br><br><b>DNG：</b>每通道 16 位“半浮点”或 32 位浮点，支持透明度。一种线性的类 RAW 文件，适用于支持 HDR DNG 文件的 RAW 编辑器。"
+			"morehelptext": "<br><br>由 PTGui 生成的 HDR 文件能够支持场景中光强度的整个动态范围。PTGui 支持 HDR 输出的以下文件格式：<br><br><b> TIFF ：</b>每通道 16 位“半浮点”或 32 位浮点，支持压缩和透明度。传统的 TIFF 限制为每个文件 4GB ，但只要文件变大，PTGui 就会自动使用 BigTIFF 变体。请注意，并非所有支持 TIFF 的应用程序都支持浮点图像或 BigTIFF 文件。<br><br><b> Photoshop （.psd 和 .psb）：</b>每通道 32 位浮点，不压缩，支持透明度。 photoshop 格式的主要优点是分层输出： PTGui 可以输出单个文件，将混合后的 HDR 全景图、变形后的 HDR 源图像和 HDR 混合平面分别放在不同的图层中。这样可以在 Photoshop 中轻松修饰全景图并进行 HDR 去鬼影。通常应使用 .psb 格式，因为 .psd 限制为 4GB 文件大小和30000 像素宽度和高度。<br><br><b>OpenEXR：</b>这种格式最初由卢卡斯影业（LucasFilm）旗下的 Industrial Light & Magic 为视觉效果行业开发。PTGui 可以创建16位“半浮点”和每通道 32 位浮点图像。支持透明度，以及几种不同的无损和有损压缩算法。这是 HDR 图像的行业标准格式。<br><br><b> HDR Radiance：</b>最初由 Greg Ward 为其 Radiance 软件套件的 HDR 支持而设计。像素保存为具有公共指数的红色/绿色/蓝色三元组，因此该格式也称为 RGBE。不支持透明度。公共指数编码无法表示某些饱和色，因此应将其视为有损压缩格式。<br><br><b>DNG：</b>每通道 16 位“半浮点”或 32 位浮点，支持透明度。一种线性的类 RAW 文件，适用于支持 HDR DNG 文件的 RAW 编辑器。"
 		},
 		{
 			"id": "createpanoramatab.hdrfileformatsettings",
@@ -7705,7 +7705,7 @@
 		{
 			"id": "createpanoramatab.blendertype",
 			"helptext": "选择要使用的混合器。",
-			"morehelptext": "<br><br>除了自带的混合器，PTGui 还支持两个混合插件：Smartblend 和 Enblend。这些必须首先在@optionspreferences@ | @options.plugins@中配置。请记住，混合插件有一些限制：它们比 PTGui 混合器慢，可能在天底和天顶中提供混合工件，并且不支持非常大的全景图。 <optional product='pro'>此外，只有 PTGui 混合器支持绿色蒙版。</optional>"
+			"morehelptext": "<br><br>除了自带的混合器，PTGui 还支持两个混合插件：Smartblend 和 Enblend。这些必须首先在@optionspreferences@ | @options.plugins@中配置。请记住，混合插件有一些限制：它们比 PTGui 混合器慢，可能在天底和天顶处产生混合瑕疵，并且不支持非常大的全景图。 <optional product='pro'>此外，只有 PTGui 混合器支持绿色蒙版。</optional>"
 		},
 		{
 			"id": "createpanoramatab.blenderfeather",
@@ -7739,7 +7739,7 @@
 			"id": "panoeditor.toolbar.editimages",
 			"label": "编辑单个图像",
 			"helptext": "使用此模式可以移动或旋转单个图像。",
-			"morehelptext": "<br><br>通过使用鼠标左键拖动，可以在输出区域中移动图像。实际上，这会改变图像的@yaw@和@pitch@角度。<br><br>用鼠标右键拖动<optional platform='mac'>（或Ctrl +拖动）</optional>图像旋转。这会修改图像的@roll@角度。<br><br>工具栏左侧的“@panoeditor.menubar.mouseover@”按钮可切换图像的选择方式。如果启用，则将鼠标悬停在图像上时会选择图像。如果禁用，可以通过单击全景图上方的图像图标来选择图像。"
+			"morehelptext": "<br><br>通过使用鼠标左键拖动，可以在输出区域中移动图像。实际上，这会改变图像的@yaw@和@pitch@角度。<br><br>用鼠标右键拖动<optional platform='mac'>（或按住 Ctrl 键拖动）</optional>可旋转图像。这会修改图像的@roll@角度。<br><br>工具栏左侧的“@panoeditor.menubar.mouseover@”按钮可切换图像的选择方式。如果启用，则将鼠标悬停在图像上时会选择图像。如果禁用，可以通过单击全景图上方的图像图标来选择图像。"
 		},
 		{
 			"id": "panoeditor.toolbar.editpano",
@@ -7784,13 +7784,13 @@
 		},
 		{
 			"id": "panoeditor.toolbar.otherprojection",
-			"label": "更多预测"
+			"label": "更多投影"
 		},
 		{
 			"id": "panoeditor.toolbar.detailviewer",
-			"label": "显示详细信息查看器",
+			"label": "显示细节查看器",
 			"helptext": "细节查看器可用于放大全景图。",
-			"morehelptext": "<br><br>全景编辑器中将显示放大镜以指示详细信息查看器的位置。可以移动此图标以缩放特定位置。<br><br>对于球形全景图，细节查看器对于检查全景图的最低点和天顶非常有用，因为它显示了透视校正查看。"
+			"morehelptext": "<br><br>全景编辑器中将显示放大镜以指示细节查看器的位置。可以移动此图标以缩放特定位置。<br><br>对于球形全景图，细节查看器对于检查全景图的最低点和天顶非常有用，因为它显示了透视校正查看。"
 		},
 		{
 			"id": "panoeditor.toolbar.preview",
@@ -7929,7 +7929,7 @@
 		},
 		{
 			"id": "exposurefusionsettings.boostshadows",
-			"helptext": "另外增加阴影。这也将放大图像噪声。"
+			"helptext": "额外提亮阴影。这也会放大图像噪点。"
 		},
 		{
 			"id": "exposurefusionsettings.reducelights",
@@ -8034,7 +8034,7 @@
 		{
 			"id": "publishtowebsettings.resolution",
 			"helptext": "生成的 .jpg 图块的总大小（以百万像素为单位）。",
-			"morehelptext": "<br><br>使用@options.automatic@选择不会出现质量损失的最佳尺寸。使用较小的尺寸可以缩短全景图完全显示之前的下载时间，但也会降低图像质量。使用@options.automatic@设置时，输出全景尺寸限制为60万像素。这可以通过取消选择@options.automatic@来覆盖，但是这样的大型全景图无法在所有计算机上可靠地显示。通过降低下面的 JPEG 质量也可以减少下载时间。"
+			"morehelptext": "<br><br>使用@options.automatic@选择不会出现质量损失的最佳尺寸。使用较小的尺寸可以缩短全景图完全显示之前的下载时间，但也会降低图像质量。使用@options.automatic@设置时，输出全景图的尺寸限制为 6000 万像素。这可以通过取消选择@options.automatic@来覆盖，但是这样的大型全景图无法在所有计算机上可靠地显示。通过降低下面的 JPEG 质量也可以减少下载时间。"
 		},
 		{
 			"id": "publishtowebsettings.automaticresolution",
@@ -8064,7 +8064,7 @@
 		},
 		{
 			"id": "publishtowebsettings.autorotate.resume",
-			"helptext": "用户点击全景图时自动旋转停止。启用此设置后，将在一段时间后恢复旋转。"
+			"helptext": "用户单击全景图时自动旋转停止。启用此设置后，将在一段时间后恢复旋转。"
 		},
 		{
 			"id": "publishtowebsettings.autorotate.resumedelay",
@@ -8157,7 +8157,7 @@
 		{
 			"id": "converttocubic.targetformat",
 			"helptext": "要转换为的目标格式。",
-			"morehelptext": "<br><br><b>@cubicconverter.convertto.qtvr@：</b> QTVR 是 QuickTime .mov视频格式的一种特殊变体，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多Windows计算机上（它包含在iTunes for Windows中）。 2009 年，Apple 在 QuickTime 中取消了对 QTVR 的支持，所以现在应该将其视为旧格式。<br><br><b>@cubicconverter.convertto.cubefacestrip@：</b>转换为 6 个立方体面，以水平条带形式放在一张图像中。<br><br><b>@cubicconverter.convertto.cubefaces@：</b>转换为6个单独的立方体面部图像。"
+			"morehelptext": "<br><br><b>@cubicconverter.convertto.qtvr@：</b> QTVR 是 QuickTime .mov视频格式的一种特殊变体，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多Windows计算机上（它包含在iTunes for Windows中）。 2009 年，Apple 在 QuickTime 中取消了对 QTVR 的支持，所以现在应该将其视为旧格式。<br><br><b>@cubicconverter.convertto.cubefacestrip@：</b>转换为 6 个立方体面，以水平条带形式放在一张图像中。<br><br><b>@cubicconverter.convertto.cubefaces@：</b>转换为 6 张单独的立方体面图像。"
 		},
 		{
 			"id": "converttocubic.fileformat",
@@ -8229,7 +8229,7 @@
 		{
 			"id": "batchbuilder.alignimages",
 			"helptext": "配置批量拼接器是否应在拼接前分析和对齐图像。",
-			"morehelptext": "<br><br>默认情况下，这对应于模板项目中@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@下的设置。此处重复此设置，可以覆盖此设置，因为它是常见的混淆源。<br><br>可以将批处理拼接器配置为在拼接全景图之前运行“@alignimages@”。如果启用，批处理混合器将首先分析图像，生成控制点，优化项目等。在@mainwindow.tabs.projectsettings@ - 对齐图像行为下的模板中将配置完成的具体操作。对齐后，更新的项目文件将保存到磁盘。<br><br>如果禁用，项目将与模板中的完全拼接，因此模板应包含正确对齐的图像。<br><br>基本上，批量生成器有两种不同的用例：<br><br>1.使用完全相同的设置拼接许多全景图，而不生成控制点。这可以用于例如多相机装备，其中所有全景图保证具有相同的图像取向。在这种情况下，必须跳过“@alignimages@”。<br><br>2.或者通过将 PTGui 指向包含图像的文件夹来自动拼接多个全景图。例如通过在全景三脚架头上旋转相机来拍摄图像。在这种情况下，每个全景图中的图像位置通常会略有不同。即使全景头具有咔嗒声停止，机械公差也会导致每个全景图像中的图像方向发生微小变化。为了补偿这一点，PTGui 应该分析每个全景图像并生成控制点，因此必须在拼接之前运行“@alignimages@”。"
+			"morehelptext": "<br><br>默认情况下，此设置对应于模板项目中“@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@”下的设置。由于此设置经常引起混淆，因此在这里重复显示，并且可以覆盖。<br><br>可以将批量拼接器配置为在拼接全景图之前运行“@alignimages@”。如果启用，批量拼接器将首先分析图像、生成控制点、优化项目等。具体执行哪些操作，在模板的@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.alignimagesbehavior@中配置。对齐后，更新后的项目文件将保存到磁盘。<br><br>如果禁用，将完全按照模板拼接项目，因此模板中的图像应已正确对齐。<br><br>批量生成器主要有两种不同的用法：<br><br>1. 使用完全相同的设置拼接大量全景图，不生成控制点。例如，可用于多相机支架，此时所有全景图的图像方向都保证相同。在这种情况下，必须跳过“@alignimages@”。<br><br>2. 只需将 PTGui 指向包含图像的文件夹，即可自动拼接多个全景图。例如，这些图像是在全景云台上转动相机拍摄的。在这种情况下，各全景图中的图像位置通常会略有不同。即使全景云台带有分度卡位，机械公差也会使各全景图中的图像方向产生细微差异。为了补偿这一点，PTGui 应分析每个全景图的图像并生成控制点，因此必须在拼接之前运行“@alignimages@”。"
 		},
 		{
 			"id": "batchbuilder.savetobatchlist",
@@ -8246,7 +8246,7 @@
 		{
 			"id": "batchbuilderdetect.method",
 			"helptext": "用于查找全景图的方法。",
-			"morehelptext": "<br><br>批量生成器可以通过以下方式之一检测全景图：<br><br><b>@batchbuilderdetect.method.oneperfolder@：</b>如果您已将源图像组织在每个全景图的单独文件夹中，请使用此选项。PTGui Pro将查看所选文件夹，所有子文件夹、子文件夹的子文件夹等，并为包含一个或多个图像的每个文件夹生成项目文件。每个项目文件将包含该文件夹中找到的所有图像。<br><br><b>@batchbuilderdetect.method.fixednumimages@：</b>如果所有源图像都在一个文件夹中，并且所有全景图应具有固定数量的图像，请使用此方法。例如，如果文件夹包含 100 张图像，并且每个全景图的图像数量设置为 7，则结果将是 15 个项目，每个项目包含 7 张图像（最后一个除外）。图像按字母顺序排序和分组。<br><br><b>@batchbuilderdetect.method.shootingdate@：</b>将根据拍摄日期/时间检测项目：如果相邻图像的拍摄间隔在指定的秒数以内，则认为它们属于同一全景图。其他滤镜条件允许您根据焦距进行滤镜，并且仅限定具有相同焦距，曝光时间，光圈和/或ISO值的后续图像。<br><br><b>@batchbuilderdetect.method.subfolderpercamera@：</b>此方法可用于从多台相机创建延时全景图。可以将每台相机的存储卡内容复制到单独的子文件夹中。每个子文件夹应包含相同数量的图像，以相同的升序数字顺序排列。生成的项目文件将从每个子文件夹中获取一个图像（子文件夹名称按字母顺序排列）。"
+			"morehelptext": "<br><br>批量生成器可以通过以下方式之一检测全景图：<br><br><b>@batchbuilderdetect.method.oneperfolder@：</b>如果您已将源图像组织在每个全景图的单独文件夹中，请使用此选项。PTGui Pro将查看所选文件夹，所有子文件夹、子文件夹的子文件夹等，并为包含一个或多个图像的每个文件夹生成项目文件。每个项目文件将包含该文件夹中找到的所有图像。<br><br><b>@batchbuilderdetect.method.fixednumimages@：</b>如果所有源图像都在一个文件夹中，并且所有全景图应具有固定数量的图像，请使用此方法。例如，如果文件夹包含 100 张图像，并且每个全景图的图像数量设置为 7，则结果将是 15 个项目，每个项目包含 7 张图像（最后一个除外）。图像按字母顺序排序和分组。<br><br><b>@batchbuilderdetect.method.shootingdate@：</b>将根据拍摄日期/时间检测项目：如果相邻图像的拍摄间隔在指定的秒数以内，则认为它们属于同一全景图。其他筛选条件可让您按焦距筛选，并且只纳入焦距、曝光时间、光圈和/或 ISO 值相同的后续图像。<br><br><b>@batchbuilderdetect.method.subfolderpercamera@：</b>此方法可用于从多台相机创建延时全景图。可以将每台相机的存储卡内容复制到单独的子文件夹中。每个子文件夹应包含相同数量的图像，以相同的升序数字顺序排列。生成的项目文件将从每个子文件夹中获取一个图像（子文件夹名称按字母顺序排列）。"
 		},
 		{
 			"id": "batchbuilderdetect.folder",
@@ -8375,7 +8375,7 @@
 		{
 			"id": "batchstitcher.toolbar.removeproject",
 			"label": "@batchstitcher.menubar.removeprojects@",
-			"helptext": "从队列中删除所选项目。"
+			"helptext": "从队列中移除所选项目。"
 		},
 		{
 			"id": "batchstitcher.toolbar.openbatchlist",
@@ -8389,8 +8389,8 @@
 		},
 		{
 			"id": "batchstitcher.toolbar.start",
-			"label": "开始",
-			"helptext": "继续处理。 批量拼接器将开始处理队列中的第一个未完成的作业。"
+			"label": "运行",
+			"helptext": "继续处理。 批量拼接器将运行处理队列中的第一个未完成的作业。"
 		},
 		{
 			"id": "batchstitcher.toolbar.stop",
@@ -8510,7 +8510,7 @@
 		},
 		{
 			"id": "options.showroundedvalues",
-			"helptext": "启用后，未在编辑的字段显示截断值。例如，光标不在编辑框中时，28.1876 将四舍五入为 28.2。"
+			"helptext": "启用后，未在编辑的字段显示四舍五入后的值。例如，光标不在编辑框中时，28.1876 将四舍五入为 28.2。"
 		},
 		{
 			"id": "options.checkforupdates",
@@ -8544,7 +8544,7 @@
 		{
 			"id": "options.mousewheelaction",
 			"helptext": "控制@mainwindow.tabs.controlpoints@选项卡、<optional product='pro'>@mainwindow.tabs.mask@选项卡、</optional>@mainwindow.tabs.crop@选项卡和全景编辑器中的鼠标滚轮行为。",
-			"morehelptext": "<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.scrolling@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.scrolling@</b></optional> <b>：</b>使用鼠标滚轮<optional platform='mac'>（或两指触控板轻扫）</optional>向所有方向移动图像<br><br><optional platform='windows linux'><b>@options.mousewheelaction.nonmac.zooming@</b></optional><optional platform='mac'><b>@options.mousewheelaction.mac.zooming@</b></optional> <b>：</b>使用鼠标滚轮<optional platform='mac'>（或两指触控板轻扫）</optional>放大或缩小。<br><br>压低了<optional platform='windows linux'>Ctrl键</optional><optional platform='mac'>Cmd键</optional>运行其他操作。"
+			"morehelptext": "<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.scrolling@</optional><optional platform='mac'>@options.mousewheelaction.mac.scrolling@</optional>：</b>使用鼠标滚轮<optional platform='mac'>（或在触控板上双指轻扫）</optional>向各个方向移动图像。<br><br><b><optional platform='windows linux'>@options.mousewheelaction.nonmac.zooming@</optional><optional platform='mac'>@options.mousewheelaction.mac.zooming@</optional>：</b>使用鼠标滚轮<optional platform='mac'>（或在触控板上双指轻扫）</optional>放大或缩小。<br><br>按住<optional platform='windows linux'>Ctrl</optional><optional platform='mac'>Cmd</optional>键可执行另一种操作。"
 		},
 		{
 			"id": "options.disablemouserepositioning",
@@ -8606,7 +8606,7 @@
 		{
 			"id": "options.cpeditor.showimagepickerballoon",
 			"helptext": "对于包围曝光，启用或禁用将鼠标悬停在@mainwindow.tabs.controlpoints@选项卡中的缩略图上时出现的弹出提示框。",
-			"morehelptext": "<br><br>对于 HDR 项目，默认情况下 PTGui 将链接图像（包围曝光）组合成单个合并图像。在@mainwindow.tabs.controlpoints@选项卡中，可能需要显示单个图像而不是合并图像，因为控制点位于各个图像之间，而不是在链接图像组之间。因此，当鼠标悬停在缩略图上时，PTGui 会弹出一个气球，显示各个图像。<br><br>如果您发现气球妨碍了您，可以在此处禁用它。使用键盘快捷键仍可在@mainwindow.tabs.controlpoints@选项卡中选择一组包围曝光中的单独曝光<optional platform='windows'>Ctrl + Alt +向上和Ctrl + Alt +向下</optional><optional platform='linux'>Ctrl + Shift +向上和Ctrl + Shift +向下</optional><optional platform='mac'>Cmd + Alt + Up和Cmd + Alt + Down</optional> 。"
+			"morehelptext": "<br><br>对于 HDR 项目，PTGui 默认会将链接的图像（包围曝光）合并显示为一张图像。在@mainwindow.tabs.controlpoints@选项卡中，可能需要显示单张图像而不是合并后的图像，因为控制点是放在单张图像之间的，而不是放在链接的图像组之间。因此，将鼠标悬停在缩略图上时，PTGui 会弹出一个提示框，显示各张图像。<br><br>如果您觉得提示框碍事，可以在此处禁用。在@mainwindow.tabs.controlpoints@选项卡中，仍可使用键盘快捷键<optional platform='windows'>Ctrl+Alt+向上键和 Ctrl+Alt+向下键</optional><optional platform='linux'>Ctrl+Shift+向上键和 Ctrl+Shift+向下键</optional><optional platform='mac'>Cmd+Alt+向上键和 Cmd+Alt+向下键</optional>选择一组包围曝光中的单张曝光图像。"
 		},
 		{
 			"id": "options.cpgenerator.maxcpsperimagepair",
@@ -8678,7 +8678,7 @@
 		{
 			"id": "photometricsettings.optimizewhitebalance",
 			"helptext": "控制是否调整单张源图像的白平衡，以最小化图像之间的颜色差异。",
-			"morehelptext": "<br><br>如果启用，将调整@mainwindow.tabs.imageparameters@选项卡中的“WB红色/绿色/蓝色”列。<br><br><b>@photometricsettings.onlyifnecessary@：</b>如果一个或多个图像的 EXIF 数据表明使用了自动白平衡，则将进行白平衡优化。如果使用固定的白平衡拍摄图像，则不会优化白平衡。<br><br><b>@photometricsettings.disabled@：</b>不会优化白平衡，并且在下一次优化时，所有图像的白平衡参数将重置为零。<br><br><b>@photometricsettings.enabled@：</b>将优化白平衡。<br><br><b>@photometricsettings.keepcurrent@：</b>将保留当前的白平衡参数。"
+			"morehelptext": "<br><br>如果启用，将调整@mainwindow.tabs.imageparameters@选项卡中的“@mainwindow.imageparameters.whitebalance@”列。<br><br><b>@photometricsettings.onlyifnecessary@：</b>如果一张或多张图像的 EXIF 数据表明使用了自动白平衡，则会进行白平衡优化。如果（根据 EXIF 数据）图像是使用特定的白平衡预设拍摄的，则认为所有图像的白平衡设置相同，因此不会优化白平衡。<br><br><b>@photometricsettings.disabled@：</b>不会优化白平衡，并保留当前的白平衡参数。<br><br><b>@photometricsettings.enabled@：</b>将优化白平衡。"
 		},
 		{
 			"id": "photometricsettings.optimizeflare",
@@ -8696,7 +8696,7 @@
 		{
 			"id": "photometricsettings.optimizevignetting",
 			"helptext": "配置是否优化渐晕。",
-			"morehelptext": "<br><br>渐变也被称为“光线脱落”。渐变导致图像朝向角落变暗。这是镜头的神器；通常，在较大的孔径（较低的f值值）下效果更强。渐变是全景曝光不匹配的主要原因。<br><br><b>禁用：</b>渐变不会被优化，渐变曲线将在下一次优化时重置为零。<br><br><b>@photometricsettings.enabled@：</b>将优化渐变。<br><br><b>@photometricsettings.keepcurrent@：</b>将保留当前的渐变参数。"
+			"morehelptext": "<br><br>渐晕也称为“光线衰减”。渐晕会使图像越靠近四角越暗。它是由镜头造成的现象，通常光圈越大（f 值越小），效果越明显。渐晕是全景图中曝光不一致的主要原因。<br><br><b>@photometricsettings.disabled@：</b>不优化渐晕，并在下次优化时将渐晕曲线重置为零。<br><br><b>@photometricsettings.enabled@：</b>将优化渐晕。<br><br><b>@photometricsettings.keepcurrent@：</b>将保留当前的渐晕参数。"
 		},
 		{
 			"id": "photometricsettings.optimizecameracurve",
@@ -8731,7 +8731,7 @@
 		},
 		{
 			"id": "batchbuilder.sendtobatchstitcher",
-			"helptext": "点击“@batchbuilder.generateprojects@”后，将启动批量拼接器处理项目。"
+			"helptext": "单击“@batchbuilder.generateprojects@”后，将启动批量拼接器处理项目。"
 		},
 		{
 			"id": "menubar.file.mergeproject",
@@ -8744,7 +8744,7 @@
 		{
 			"id": "exposurehdrtab.noisefloor",
 			"helptext": "合并到 HDR 时，补偿源图像中的图像噪声。",
-			"morehelptext": "<br><br>将包围曝光的图像合并为 HDR 时，PTGui 从每个重叠的源图像中获取“最佳”像素。对于曝光时间最长的图像以外的所有图像，低于某个亮度的像素将被忽略，因为这些暗像素可能是图像噪点。此滑块设置用于丢弃那些有噪声像素的阈值。如果源图像有噪点（例如，以高ISO拍摄），并且在 HDR 全景中可见噪点，请向右移动滑块，直到噪点消失。但是请注意，这可能会增加运动对象周围的 HDR 伪像，因此为了获得最佳效果，请将滑块尽可能向左移动，直到开始出现噪点为止。可以在“详细信息查看器”中观察结果。<br><br>即使在最亮的曝光下，在黑色的全景部分中仍可能会看到图像噪点。为减少噪点，应在更长的曝光时间添加更多的包围曝光的图像。"
+			"morehelptext": "<br><br>将包围曝光的图像合并为 HDR 时，PTGui 从每个重叠的源图像中获取“最佳”像素。对于曝光时间最长的图像以外的所有图像，低于某个亮度的像素将被忽略，因为这些暗像素可能是图像噪点。此滑块设置用于丢弃那些有噪声像素的阈值。如果源图像有噪点（例如，以高ISO拍摄），并且在 HDR 全景中可见噪点，请向右移动滑块，直到噪点消失。但是请注意，这可能会增加运动对象周围的 HDR 伪像，因此为了获得最佳效果，请将滑块尽可能向左移动，直到开始出现噪点为止。可以在“细节查看器”中观察结果。<br><br>即使在最亮的曝光下，在黑色的全景部分中仍可能会看到图像噪点。为减少噪点，应在更长的曝光时间添加更多的包围曝光的图像。"
 		},
 		{
 			"id": "mainwindow.lensparams.mirrored",
@@ -8776,7 +8776,7 @@
 		{
 			"id": "mainwindow.createpanoramatab.outputcolorprofile",
 			"helptext": "为生成的全景图选择 ICC 颜色配置文件。",
-			"morehelptext": "<br><br>通常通过组合不同数量的红色，绿色和蓝色来产生数字图像中的颜色。但是，红色，绿色和蓝色值的给定组合并不能唯一地描述物理颜色：实际再现的颜色取决于显示器的物理属性。换句话说：不同的显示设备使用略有不同的红色，绿色和蓝色基色。没有更多信息，图像在每个屏幕上看起来可能会有所不同。通过包括颜色配置文件，图像中的像素值与实际的物理颜色匹配。 PTGui会将所有颜色转换为选定的颜色空间，并将ICC颜色配置文件包含在图像文件中。<br><br>常见的颜色配置文件是：<br><br><b>sRGB</b> ：这是数字图像事实上的标准色彩空间。该图像在未校准的显示器上以及未进行颜色管理的应用程序中看起来也比较正常。如果您的全景图将发布在Internet上，则sRGB是一个不错的选择。另一方面，sRGB是相对狭窄的色彩空间。某些可以打印在纸上的颜色不属于sRGB颜色空间。<br><br><b>Adobe RGB（1998）</b> ：此颜色空间具有比sRGB更大的色域，并且涵盖了几乎所有可以在纸上打印的颜色。如果要打印全景图，这是一个不错的选择。<br><br><b>ProPhoto RGB</b>和<b>宽色域RGB</b> ：这些色域具有很大的色域，涵盖了人类可以感知的几乎所有可能的颜色。但是，由于它们覆盖的颜色范围比sRGB大得多，因此必须在颜色管理的应用程序中查看生成的图像，否则颜色将显得很暗淡。<br><br>宽色域色彩空间通常应与16位输出一起使用。 8位分辨率不足以覆盖所有可用的颜色，并且平滑的颜色渐变可能出现“色调分离”现象。因此，JPEG是不合适的格式，因为它被限制为8位。<br><br>请记住，输出到比源图像的色彩空间更宽的色彩空间没有任何好处。将sRGB图像转换为宽色域色彩空间不会改善图像。选择“@options.automatic@”（默认）时，PTGui会在sRGB、Adobe RGB (1998)和ProPhoto RGB中选用能覆盖所有源图像颜色配置文件的最小色彩空间。RAW图像按Adobe RGB (1998)计算，因此包含RAW图像的项目会使用Adobe RGB (1998)。"
+			"morehelptext": "<br><br>通常通过组合不同数量的红色，绿色和蓝色来产生数字图像中的颜色。但是，红色，绿色和蓝色值的给定组合并不能唯一地描述物理颜色：实际再现的颜色取决于显示器的物理属性。换句话说：不同的显示设备使用略有不同的红色，绿色和蓝色基色。没有更多信息，图像在每个屏幕上看起来可能会有所不同。通过包括颜色配置文件，图像中的像素值与实际的物理颜色匹配。 PTGui会将所有颜色转换为选定的颜色空间，并将ICC颜色配置文件包含在图像文件中。<br><br>常见的颜色配置文件是：<br><br><b>sRGB</b> ：这是数字图像事实上的标准色彩空间。该图像在未校准的显示器上以及未进行颜色管理的应用程序中看起来也比较正常。如果您的全景图将发布在Internet上，则sRGB是一个不错的选择。另一方面，sRGB是相对狭窄的色彩空间。某些可以打印在纸上的颜色不属于sRGB颜色空间。<br><br><b>Adobe RGB（1998）</b> ：此颜色空间具有比sRGB更大的色域，并且涵盖了几乎所有可以在纸上打印的颜色。如果要打印全景图，这是一个不错的选择。<br><br><b>ProPhoto RGB</b>和<b>Wide Gamut RGB</b> ：这些色域具有很大的色域，涵盖了人类可以感知的几乎所有可能的颜色。但是，由于它们覆盖的颜色范围比sRGB大得多，因此必须在颜色管理的应用程序中查看生成的图像，否则颜色将显得很暗淡。<br><br>宽色域色彩空间通常应与16位输出一起使用。 8位分辨率不足以覆盖所有可用的颜色，并且平滑的颜色渐变可能出现“色调分离”现象。因此，JPEG是不合适的格式，因为它被限制为8位。<br><br>请记住，输出到比源图像的色彩空间更宽的色彩空间没有任何好处。将sRGB图像转换为宽色域色彩空间不会改善图像。选择“@options.automatic@”（默认）时，PTGui会在sRGB、Adobe RGB (1998)和ProPhoto RGB中选用能覆盖所有源图像颜色配置文件的最小色彩空间。RAW图像按Adobe RGB (1998)计算，因此包含RAW图像的项目会使用Adobe RGB (1998)。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.usesourcecolorprofile",
@@ -8796,7 +8796,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
 			"helptext": "为非包围曝光图像启用曝光融合",
-			"morehelptext": "<br><br>通常，“曝光融合”用于将多个包围曝光的曝光组合成一个动态范围减小的图像。但是，PTGui也可以通过为同一图像创建人造的较暗和较亮的副本来对单个图像使用曝光融合。与色调映射类似，这会增加阴影和高光中的可见细节。"
+			"morehelptext": "<br><br>通常，“曝光融合”用于将多张包围曝光图像合成为一张动态范围较小的图像。但是，PTGui也可以通过为同一图像创建人为生成的较暗和较亮的副本来对单个图像使用曝光融合。与色调映射类似，这会增加阴影和高光中的可见细节。"
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
@@ -8822,7 +8822,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype",
 			"helptext": "处理流程的内部精度。",
-			"morehelptext": "<br><br><b>处理流程的内部精度。：</b>所有内部处理<b>均以</b>每通道16位（每像素64位）“半”浮点格式完成。<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.float@：</b>所有内部处理<b>均以</b>每个通道32位（每个像素128位）浮点格式进行。<br><br>通常，“ 处理流程的内部精度。”就足够了。仅当使用极高的动态范围图像（16档或更多）时，才可能需要使用“ @mainwindow.exposurehdrpanel.blenddatatype.float@”来防止突出显示高光，但是处理将花费更长的时间，并且需要两倍的内存和临时磁盘空间。"
+			"morehelptext": "<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.halffloat@：</b>所有内部处理均以每通道 16 位（每像素 64 位）的“半”浮点格式进行。<br><br><b>@mainwindow.exposurehdrpanel.blenddatatype.float@：</b>所有内部处理均以每通道 32 位（每像素 128 位）的浮点格式进行。<br><br>通常，“@mainwindow.exposurehdrpanel.blenddatatype.halffloat@”就足够了。只有在处理动态范围极高的图像（16 档或以上）时，才可能需要使用“@mainwindow.exposurehdrpanel.blenddatatype.float@”来防止高光溢出，但处理时间会更长，并且需要两倍的内存和临时磁盘空间。"
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
@@ -8831,8 +8831,8 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision",
-			"helptext": "最佳接缝查找算法的精度",
-			"morehelptext": "<br><br>如果启用了<b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b> ，则PTGui尝试将接缝放置在最<b>不易</b>察觉的位置。 PTGui检查图像重叠的区域，并将接缝穿过重叠图像最相似的区域。该滑块将接缝查找算法的分辨率配置为全景图最佳尺寸的一部分。默认情况下，接缝查找以最佳尺寸的1/8进行。这足以修复大多数针迹错误，例如由移动物体引起的针迹错误。在某些情况下，可以通过更精细地调整接缝来进一步改善针迹。但是，以全分辨率执行最佳接缝查找需要很长时间，并且会占用大量内存。"
+			"helptext": "最佳接缝查找算法的精度。",
+			"morehelptext": "<br><br>如果启用了<b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>，PTGui 会尝试将接缝放在最不易察觉的位置。PTGui 会检查图像重叠的区域，并让接缝穿过重叠图像最相似的区域。此滑块以全景图最佳尺寸的几分之一来设置接缝查找算法的分辨率。默认情况下，接缝查找以最佳尺寸的 1/8 进行。这足以修复大多数拼接错误，例如由移动物体引起的错误。在某些情况下，更精细地调整接缝可以进一步改善拼接效果。但是，以全分辨率执行最佳接缝查找需要很长时间，并且会占用大量内存。"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.blendplanesnotavailableinfo",
@@ -9066,7 +9066,7 @@
 		},
 		{
 			"id": "patchwindow.mode.cut",
-			"label": "方式: 切孔",
+			"label": "模式：切孔",
 			"helptext": "在图像中切出一个孔以移除不需要的部分。",
 			"morehelptext": "<br><br>单击图像以创建一个封闭区域。图像的这部分将变得透明。在添加修补之前，使用此功能删除图像中不需要的部分。"
 		},
@@ -9078,7 +9078,7 @@
 		},
 		{
 			"id": "patchwindow.findoptimumseams",
-			"label": "找到最佳接缝",
+			"label": "寻找最佳接缝",
 			"helptext": "尝试找到修补和底层图像之间的最佳接缝。",
 			"morehelptext": "<br><br>如果启用，修补图像和底层图像之间的接缝将穿过修补图像和底层图像最相似的区域。这将创造最无缝的结果。您需要首先使用“切孔”模式来指示底层图像的哪些部分在最终结果中不可见。<br><br>如果禁用，修补将作为一个整体覆盖。边缘仍会混合，但结果不会那么无缝。"
 		},
@@ -9136,7 +9136,7 @@
 		},
 		{
 			"id": "panoramaeditor.toolbar.dropper",
-			"helptext": "颜色采样器",
+			"helptext": "颜色取样器",
 			"morehelptext": "<br><br>在全景图中单击以选择颜色。支持以下功能：<br><br><b>白平衡调整：</b>单击场景中的灰色物体。将调整白平衡，使所选对象变为中性灰色。<optional product='pro'><br><br><b>调整 HDR 曝光：</b>调整 HDR 全景图的曝光度，使所选像素具有一定的亮度。</optional>"
 		},
 		{
@@ -9174,7 +9174,7 @@
 	"helppages": [
 		{
 			"id": "batchstitcher",
-			"helptext": "<b>@batchstitcher@</b><br><br>拼接大型全景图可能需要相当长的时间。 批量拼接器允许您准备多个项目并批量拼接。使用@mainwindow.tabs.createpanorama@选项卡中的“@mainwindow.createpanoramatab.saveandsendtobatchstitcher@”按钮或@menubar.project@菜单中的“@menubar.project.sendtemporarycopytobatchstitcher@”，可将项目加入批量拼接器的队列。您也可以使用@menubar.tools@ | @batchstitcher@启动批量拼接器，并手动将项目添加到队列中。<br><br><b>使用批量拼接器</b><br><br>批量拼接器的主要部分（工具栏正下方）是作业队列。其中列出待处理的作业和已完成的作业。成功完成的作业在右侧以绿色对勾标示。因出错而中止的作业以红色感叹号标示；错误消息显示在底部的“日志”窗格中。如果当前正在处理作业，则会显示进度条。<br><br>可以使用@menubar.file@ | @batchstitcher.menubar.addprojects@、工具栏中的“@batchstitcher.menubar.addprojects@”按钮，或将 .pts 文件拖到批量拼接器窗口上来添加作业。从主窗口运行'@mainwindow.createpanoramatab.saveandsendtobatchstitcher@'时也会添加作业。可以使用鼠标拖动选择一个或多个项目。可以使用 Del 键移除所选项目。可以通过向上或向下拖动行标题（在左侧）来重新排序项目列表。<br><br>右键点击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在上下文菜单的列表中。使用'@batchstitcher.contextmenu.markasdone@'和'@batchstitcher.contextmenu.markasnotdone@'来改变项目的状态。如果项目标记为“@batchstitcher.contextmenu.deletewhendone@”，则相应的项目文件（.pts）将在完成时删除（当然将保留生成的全景图）。@menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@使用的就是此选项。<br><br>批量拼接器可以通过@batchstitcher.menubar.process@菜单和工具栏中的按钮启动和停止。双击作业（或按 Enter 键）可在新的 PTGui 窗口中打开项目。 <optional product='pro'><br><br><b>批量拼接器项目设置</b><br><br>批量拼接器不仅可以拼接全景图，还可以生成控制点并对齐图像。该行为由项目的@mainwindow.tabs.projectsettings@选项卡中的@mainwindow.projectsettings.batchstitcheractions@设置控制：如果选择<b>@mainwindow.projectsettings.batchstitcheractions.align@</b> ，批量拼接器将生成控制点并设置全景图。如果选择了<b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> ，批量拼接器将拼接全景图。</optional><br><br><b>批处理列表</b><br><br>批处理列表保存作业列表，包括每个作业的完成/未完成状态。使用批处理列表，您可以关闭批量拼接器，之后从上次中断的地方继续。批量拼接器无法恢复部分完成的作业（您需要重新启动整个作业），但它会记住批处理列表中的哪些项目已经完成，哪些项目尚未完成。<br><br>通过在批量拼接器中加载一个或多个作业并选择@menubar.file@ | @batchstitcher.menubar.savebatchlistas@来创建批处理列表。可以使用@batchstitcher.menubar.openbatchlist@或@batchstitcher.menubar.recentbatchlists@打开现有批处理列表。 <optional product='pro'>批量生成器（见下文）也会创建可在批量拼接器中加载的批处理列表。</optional><br><br>任何时候只能有一个批处理列表处于活动状态。当批处理列表处于活动状态且选择了“@batchstitcher.menubar.autosavebatchlist@”时，对项目列表的任何更改（例如，项目完成时或项目添加到列表中）都会立即保存到批处理列表中。如果批处理列表非常大（数千个项目或更多），则在每次更改时保存批处理列表将花费相当长的时间。在这种情况下，最好停用“@batchstitcher.menubar.autosavebatchlist@”并手动运行@batchstitcher.menubar.savebatchlist@，以便每隔一段时间将修改后的批处理列表写入磁盘。<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>批量生成器</b><br><br>批量拼接器与批量生成器相结合，使 PTGui Pro 成为一款强大的工具，可以几乎全自动地快速对齐和拼接数百个全景图。有关更多信息，请选择@menubar.tools@ | @batchbuilder@，然后单击其中的“@help@”按钮。</optional>"
+			"helptext": "<b>@batchstitcher@</b><br><br>拼接大型全景图可能需要相当长的时间。 批量拼接器允许您准备多个项目并批量拼接。使用@mainwindow.tabs.createpanorama@选项卡中的“@mainwindow.createpanoramatab.saveandsendtobatchstitcher@”按钮或@menubar.project@菜单中的“@menubar.project.sendtemporarycopytobatchstitcher@”，可将项目加入批量拼接器的队列。您也可以使用@menubar.tools@ | @batchstitcher@启动批量拼接器，并手动将项目添加到队列中。<br><br><b>使用批量拼接器</b><br><br>批量拼接器的主要部分（工具栏正下方）是作业队列。其中列出待处理的作业和已完成的作业。成功完成的作业在右侧以绿色对勾标示。因出错而中止的作业以红色感叹号标示；错误消息显示在底部的“日志”窗格中。如果当前正在处理作业，则会显示进度条。<br><br>可以使用@menubar.file@ | @batchstitcher.menubar.addprojects@、工具栏中的“@batchstitcher.menubar.addprojects@”按钮，或将 .pts 文件拖到批量拼接器窗口上来添加作业。从主窗口运行'@mainwindow.createpanoramatab.saveandsendtobatchstitcher@'时也会添加作业。可以使用鼠标拖动选择一个或多个项目。可以使用 Del 键移除所选项目。可以通过向上或向下拖动行标题（在左侧）来重新排序项目列表。<br><br>在列表中右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>可打开上下文菜单。使用'@batchstitcher.contextmenu.markasdone@'和'@batchstitcher.contextmenu.markasnotdone@'来改变项目的状态。如果项目标记为“@batchstitcher.contextmenu.deletewhendone@”，则相应的项目文件（.pts）将在完成时删除（当然将保留生成的全景图）。@menubar.project@ | @menubar.project.sendtemporarycopytobatchstitcher@使用的就是此选项。<br><br>批量拼接器可以通过@batchstitcher.menubar.process@菜单和工具栏中的按钮启动和停止。双击作业（或按 Enter 键）可在新的 PTGui 窗口中打开项目。 <optional product='pro'><br><br><b>批量拼接器项目设置</b><br><br>批量拼接器不仅可以拼接全景图，还可以生成控制点并对齐图像。该行为由项目的@mainwindow.tabs.projectsettings@选项卡中的@mainwindow.projectsettings.batchstitcheractions@设置控制：如果选择<b>@mainwindow.projectsettings.batchstitcheractions.align@</b> ，批量拼接器将生成控制点并设置全景图。如果选择了<b>@mainwindow.projectsettings.batchstitcheractions.createpanorama@</b> ，批量拼接器将拼接全景图。</optional><br><br><b>批处理列表</b><br><br>批处理列表保存作业列表，包括每个作业的完成/未完成状态。使用批处理列表，您可以关闭批量拼接器，之后从上次中断的地方继续。批量拼接器无法恢复部分完成的作业（您需要重新启动整个作业），但它会记住批处理列表中的哪些项目已经完成，哪些项目尚未完成。<br><br>通过在批量拼接器中加载一个或多个作业并选择@menubar.file@ | @batchstitcher.menubar.savebatchlistas@来创建批处理列表。可以使用@batchstitcher.menubar.openbatchlist@或@batchstitcher.menubar.recentbatchlists@打开现有批处理列表。 <optional product='pro'>批量生成器（见下文）也会创建可在批量拼接器中加载的批处理列表。</optional><br><br>任何时候只能有一个批处理列表处于活动状态。当批处理列表处于活动状态且选择了“@batchstitcher.menubar.autosavebatchlist@”时，对项目列表的任何更改（例如，项目完成时或项目添加到列表中）都会立即保存到批处理列表中。如果批处理列表非常大（数千个项目或更多），则在每次更改时保存批处理列表将花费相当长的时间。在这种情况下，最好停用“@batchstitcher.menubar.autosavebatchlist@”并手动运行@batchstitcher.menubar.savebatchlist@，以便每隔一段时间将修改后的批处理列表写入磁盘。<br><br>@batchbuilder.helptext.appendbatchlist@<optional product='pro'><br><br><b>批量生成器</b><br><br>批量拼接器与批量生成器相结合，使 PTGui Pro 成为一款强大的工具，可以几乎全自动地快速对齐和拼接数百个全景图。有关更多信息，请选择@menubar.tools@ | @batchbuilder@，然后单击其中的“@help@”按钮。</optional>"
 		},
 		{
 			"id": "aligntogrid",
@@ -9182,35 +9182,35 @@
 		},
 		{
 			"id": "batchbuilder",
-			"helptext": "<b>@batchbuilder@</b><br><br>与批量拼接器结合使用时，批量生成器是一种用于批量拼接大量全景图的工具。您通常会为批量生成器提供一个或多个包含源图像的文件夹，并可选择提供一个模板项目。它会分析源图像文件夹，找出构成全景图的图像组。将为每组图像创建项目文件。然后可以将生成的项目文件发送到批量拼接器进行处理。<br><br><b>用法</b><br><br>按<b>@batchbuilder.detectpanoramas@</b>扫描包含源图像的文件夹，查找其中的全景图。批量生成器随后会给出一个建议的项目列表。这还没有真正创建项目文件；图像组仍然可以修改。按黑色十字按钮可从项目中删除图像。单击剪刀图标可将一个项目拆分为两个单独的项目。选择一个或多个项目并右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>对于具有其他选项的上下文菜单：所选项目可以组合到单个项目中或从列表中删除。图像文件也可以手动添加到项目中。<br><br>正确设置每个项目的图像后，选择要使用的模板，然后按<b>@batchbuilder.generateprojects@</b> 。这将创建 PTGui 项目文件，每个图像组一个，并将它们发送到批量拼接器进行处理。<br><br><b>模板</b><br><br>通常，批量生成器与模板结合使用。模板可以配置诸如输出尺寸、文件格式，以及项目文件和拼接好的全景图的保存位置等设置。模板还可以覆盖默认镜头设置或配置全景中源图像的精确定位。<br><br>要创建模板，请启动新的 PTGui Pro项目，设置所需的参数并选择@menubar.file@ | @menubar.file.saveastemplate@。创建用于批量生成器的模板的一些准则：<br><br>•请勿在@mainwindow.tabs.createpanorama@选项卡中输入输出文件名。而是选择“@mainwindow.createpanoramatab.usedefault@”作为输出文件名，并在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中设置所需的输出文件名。否则，所有生成的项目都将写入相同的全景文件。<br><br>•在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中，选择：'@panorama@：@mainwindow.projectsettings.filenaming.saveas@：@mainwindow.projectsettings.filenaming.sameasprojectname@'。批量生成器会在必要时在名称后附加 (1)、(2) 等，以确保项目名称唯一。因为这会生成唯一的项目文件名，所以它还会为拼接的全景图生成唯一的文件名。<br><br>•通常所有全景照片都是使用相同的已知镜头拍摄的。如果是这样，可能需要使用预定义的镜头设置，而不是让 PTGui Pro根据 EXIF 数据选择自动镜头设置。这可以通过取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'来实现。<br><br>•需要裁剪圆形鱼眼图像，但每个相机和镜头的裁剪圆度会有所不同。预定义裁剪圈：<br>- 在模板项目中加载一张源图像（项目中至少要有一张图像才能调整裁剪）<br>- 调整@mainwindow.tabs.crop@选项卡中的裁剪圆<br>- 再次从项目中删除源图像。即使删除图像，也会保留裁剪设置。<br>- 取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'（否则您的裁剪设置将根据 EXIF 数据被覆盖）<br><br>•如果要输出具有预定义投影和视野的全景图，请在@mainwindow.tabs.projectsettings@选项卡中停用“@mainwindow.projectsettings.alignimagesbehavior.fit@”和“@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@”。在全景编辑器中切换到所需的投影和视野。<br><br>•如果要输出具有特定像素尺寸的全景图：转到@mainwindow.tabs.createpanorama@选项卡并选择“@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@”。否则 PTGui 将选择最佳尺寸，而由于优化后的镜头参数存在微小差异，各全景图的最佳尺寸可能不同。<br><br>•请务必为@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@选择适当的值。有关详细信息，请参阅该处的工具提示。<br><br>•如果您想在实际拼接之前检查生成的项目，请取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'。因此批量拼接器将仅生成控制点，设置全景图并保存修改后的项目。在检查并可能调整项目之后，再次将它们发送到批量拼接器以进行最终拼接。<br><br>设置模板后，选择@menubar.file@ | @menubar.file.saveastemplate@进行保存。之后，它将出现在批量生成器的“@batchbuilder.usetemplate@”列表中。<br><br>另请参阅： <a href='helppage:workingwithtemplates'>使用模板</a><br><br>"
+			"helptext": "<b>@batchbuilder@</b><br><br>与批量拼接器结合使用时，批量生成器是一种用于批量拼接大量全景图的工具。您通常会为批量生成器提供一个或多个包含源图像的文件夹，并可选择提供一个模板项目。它会分析源图像文件夹，找出构成全景图的图像组。将为每组图像创建项目文件。然后可以将生成的项目文件发送到批量拼接器进行处理。<br><br><b>用法</b><br><br>按<b>@batchbuilder.detectpanoramas@</b>扫描包含源图像的文件夹，查找其中的全景图。批量生成器随后会给出一个建议的项目列表。这还没有真正创建项目文件；图像组仍然可以修改。按黑色十字按钮可从项目中移除图像。单击剪刀图标可将一个项目拆分为两个单独的项目。选择一个或多个项目并右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>，可打开包含更多选项的上下文菜单：可以将所选项目合并为一个项目，或将其从列表中移除。图像文件也可以手动添加到项目中。<br><br>正确设置每个项目的图像后，选择要使用的模板，然后按<b>@batchbuilder.generateprojects@</b> 。这将创建 PTGui 项目文件，每个图像组一个，并将它们发送到批量拼接器进行处理。<br><br><b>模板</b><br><br>通常，批量生成器与模板结合使用。模板可以配置诸如输出尺寸、文件格式，以及项目文件和拼接好的全景图的保存位置等设置。模板还可以覆盖默认镜头设置或配置全景中源图像的精确定位。<br><br>要创建模板，请启动新的 PTGui Pro项目，设置所需的参数并选择@menubar.file@ | @menubar.file.saveastemplate@。创建用于批量生成器的模板的一些准则：<br><br>•请勿在@mainwindow.tabs.createpanorama@选项卡中输入输出文件名。而是选择“@mainwindow.createpanoramatab.usedefault@”作为输出文件名，并在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中设置所需的输出文件名。否则，所有生成的项目都将写入相同的全景文件。<br><br>•在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.filenaming@部分中，选择：'@panorama@：@mainwindow.projectsettings.filenaming.saveas@：@mainwindow.projectsettings.filenaming.sameasprojectname@'。批量生成器会在必要时在名称后附加 (1)、(2) 等，以确保项目名称唯一。因为这会生成唯一的项目文件名，所以它还会为拼接的全景图生成唯一的文件名。<br><br>•通常所有全景照片都是使用相同的已知镜头拍摄的。如果是这样，可能需要使用预定义的镜头设置，而不是让 PTGui Pro根据 EXIF 数据选择自动镜头设置。这可以通过取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'来实现。<br><br>•圆形鱼眼图像需要裁剪，但裁剪圆因相机和镜头而异。要预先定义裁剪圆：<br>- 在模板项目中加载一张源图像（项目中至少要有一张图像才能调整裁剪）<br>- 调整@mainwindow.tabs.crop@选项卡中的裁剪圆<br>- 再次从项目中移除源图像。即使删除图像，也会保留裁剪设置。<br>- 取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchbuilder@ - '@mainwindow.projectsettings.batchbuilder.useexifshort@'（否则您的裁剪设置将根据 EXIF 数据被覆盖）<br><br>•如果要输出具有预定义投影和视野的全景图，请在@mainwindow.tabs.projectsettings@选项卡中停用“@mainwindow.projectsettings.alignimagesbehavior.fit@”和“@mainwindow.projectsettings.alignimagesbehavior.chooseprojection@”。在全景编辑器中切换到所需的投影和视野。<br><br>•如果要输出具有特定像素尺寸的全景图：转到@mainwindow.tabs.createpanorama@选项卡并选择“@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@”。否则 PTGui 将选择最佳尺寸，而由于优化后的镜头参数存在微小差异，各全景图的最佳尺寸可能不同。<br><br>•请务必为@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - @mainwindow.projectsettings.batchstitcheractions.align@选择适当的值。有关详细信息，请参阅该处的工具提示。<br><br>•如果您想在实际拼接之前检查生成的项目，请取消选择@mainwindow.tabs.projectsettings@ - @mainwindow.projectsettings.batchstitcheractions@ - '@mainwindow.projectsettings.batchstitcheractions.createpanorama@'。因此批量拼接器将仅生成控制点，设置全景图并保存修改后的项目。在检查并可能调整项目之后，再次将它们发送到批量拼接器以进行最终拼接。<br><br>设置模板后，选择@menubar.file@ | @menubar.file.saveastemplate@进行保存。之后，它将出现在批量生成器的“@batchbuilder.usetemplate@”列表中。<br><br>另请参阅： <a href='helppage:workingwithtemplates'>使用模板</a><br><br>"
 		},
 		{
 			"id": "workingwithtemplates",
-			"helptext": "<b>使用模板</b><br><br>通过使用模板，可以将一组常用设置快速应用于项目。模板只是一个普通的 PTGui 项目文件（扩展名为.pts），任何项目都可以用作模板。<br><br>要从活动项目快速创建模板，并将其保存在模板文件夹中，请使用@menubar.file@ | @menubar.file.saveastemplate@。但由于模板只是一个常规项目文件，因此也可以使用@menubar.file@ | @menubar.file.saveproject@保存。<br><br>要将模板应用于当前项目，请使用@menubar.file@ | @menubar.file.applytemplate@，或单击工具栏中的@menubar.file.applytemplate@按钮。<br><br>在@optionspreferences@中，可以配置用于存放模板的默认文件夹。“@menubar.file.saveastemplate@”和“@menubar.file.applytemplate@”默认会打开此文件夹。使用@menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@，可以从任何文件夹加载模板。<br><br>默认情况下，@menubar.file.applytemplate@从模板复制除控制点和源图像之外的所有设置。控制点永远不会被复制，因为它们只适用于具体的源图像：指向原始项目中建筑物角落的控制点可能指向另一个项目中的纯蓝色天空。如果您想要象其他项目一样拼接项目，则控制点不是必需的：拼接器忽略控制点，仅使用图像和全景设置来创建全景图。<br><br><optional product='pro'>在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.templatebehavior@部分中，可以限制模板只应用于项目的特定部分。例如，可以创建一个只更改优化器设置的模板。<br><br></optional>如果您发现始终使用相同的模板，请考虑使用@menubar.file@ | @menubar.file.makedefault@，它会更改所有新项目的默认设置。 <optional product='pro'><br><br>另请参阅： <a href='helppage:batchbuilder'>@batchbuilder@</a></optional>"
+			"helptext": "<b>使用模板</b><br><br>通过使用模板，可以将一组常用设置快速应用于项目。模板只是一个普通的 PTGui 项目文件（扩展名为.pts），任何项目都可以用作模板。<br><br>要从活动项目快速创建模板，并将其保存在模板文件夹中，请使用@menubar.file@ | @menubar.file.saveastemplate@。但由于模板只是一个常规项目文件，因此也可以使用@menubar.file@ | @menubar.file.saveproject@保存。<br><br>要将模板应用于当前项目，请使用@menubar.file@ | @menubar.file.applytemplate@，或单击工具栏中的@menubar.file.applytemplate@按钮。<br><br>在@optionspreferences@中，可以配置用于存放模板的默认文件夹。“@menubar.file.saveastemplate@”和“@menubar.file.applytemplate@”默认会打开此文件夹。使用@menubar.file@ | @menubar.file.applytemplate@ | @menubar.file.applytemplate.other@，可以从任何文件夹加载模板。<br><br>默认情况下，@menubar.file.applytemplate@从模板复制除控制点和源图像之外的所有设置。控制点永远不会被复制，因为它们只适用于具体的源图像：指向原始项目中建筑物角落的控制点可能指向另一个项目中的纯蓝色天空。如果您想完全按照另一个项目的方式拼接某个项目，则不需要控制点：拼接器忽略控制点，仅使用图像和全景设置来创建全景图。<br><br><optional product='pro'>在@mainwindow.tabs.projectsettings@选项卡的@mainwindow.projectsettings.templatebehavior@部分中，可以限制模板只应用于项目的特定部分。例如，可以创建一个只更改优化器设置的模板。<br><br></optional>如果您发现始终使用相同的模板，请考虑使用@menubar.file@ | @menubar.file.makedefault@，它会更改所有新项目的默认设置。 <optional product='pro'><br><br>另请参阅： <a href='helppage:batchbuilder'>@batchbuilder@</a></optional>"
 		},
 		{
 			"id": "projections",
-			"helptext": "<b>投影</b><br><br>全景图（实际上任何照片都是如此）是相机周围场景在平面上的表示。将三维世界投影到平面上的方法有很多种，因此 PTGui 提供了多种全景投影可供选择。每种投影都有各自的特性和局限。<br><br>在全景编辑器中，可以通过侧栏的“投影”部分或工具栏中的投影按钮选择所需的投影。PTGui 支持以下投影：<br><br><b>@+projection.rectilinear@（“平面”）：</b>这是将全景球面投影到平面上的投影，也是我们的眼睛所习惯的投影，即普通相机的投影。直线投影具有保留所有直线的独特属性：任何在现实世界中直线的线在全景图中显示为直线。这使其成为建筑图像的合适投影。相同的属性限制了视野：在物理上不可能投射超过180°的视野，同时保留直线。在90°以上的视野中，在图像的侧面和角落处拉伸变得明显；直线在120°以上变得无法使用。<br><br>通过使用水平和/或垂直压缩可以减少角部拉伸效果；请参阅全景编辑器“投影”侧栏中的“@panoramaeditor.sidebar.projectionpanel.compression@”滑块。通过压缩直线投影视图，可以创建接近 180° × 180° 且没有严重变形的全景图。不过，直线将不再全部保持笔直：使用压缩时，水平线和垂直线仍保持笔直，但斜线会变弯。<br><br>对于宽度超过180°的全景图，应使用其他投影之一：<br><br><b>@+projection.cylindrical@：</b>这是将全景球投射到圆柱体表面上的结果。圆柱全景图支持360°水平视野。在垂直方向上，该投影的表现与直线投影类似：垂直视野的物理极限为180°，实际极限约为120°。因此，圆柱投影主要适用于单行360°全景图。<br><br>保留所有垂直直线。水平直线通常是弯曲的。只有地平线仍然是直的。<br><br>与直线投影一样，圆柱投影可以垂直压缩。增加垂直压缩会降低全景顶部和底部附近的拉伸效果。在完全垂直压缩时，结果等于等距柱状投影。<br><br><b>@+projection.mercator@：</b>此投影类似于@+projection.cylindrical@，但在较高的垂直视野范围内，顶部和底部的拉伸不太严重。这是圆柱和等角形投影之间的良好折衷，适用于具有更高垂直视野（超过90°）的360°全景图。除此之外，性能与圆柱投影相同：垂直视野限制为180°；只有垂直直线和水平线在全景图中保持直线。<br><br><b>@+projection.equirectangular@：</b>这是全景球体的纬度/经度投影。 等距柱状投影可以具有高达360°x 180°的视野，使其适用于全球面全景图。<br><br>与圆柱投影和墨卡托投影一样，在等距柱状投影中只有垂直线和地平线投影为直线。所有其他线条都变得弯曲。<br><br>360° × 180° 的等距柱状投影已成为在应用程序之间交换球形全景图的标准格式。许多交互式全景查看器都直接支持等距柱状投影图像。<br><br><b>@+projection.transversecylindrical@，@+projection.transversemercator@和@+projection.transverseequirectangular@：</b>这些投影分别与@+projection.cylindrical@、@+projection.mercator@和@+projection.equirectangular@投影相同，只是旋转了 90°。它们支持高达 360° 的垂直视野，而水平视野限制为 180°。这些投影适用于高度很大的竖幅全景图。<br><br><b>@+projection.circularfisheye@和@+projection.fullframefisheye@：</b>这些投影模拟鱼眼镜头。两种投影的结果相同，但@projection.circularfisheye@输出被裁剪为圆形，而@projection.fullframefisheye@输出被裁剪为矩形。所有方向的视野可达360°。<br><br>此投影可使用压缩设置。在默认的完全压缩时，结果是真正的鱼眼投影。减小压缩（向左移动滑块）时，投影会逐渐过渡为直线投影。减小压缩的鱼眼视图可以作为广角直线视图的折中方案：全景图中心附近的直线保持笔直，但越靠近边缘越弯曲。<br><br><b>@+projection.vedutismo@：</b>以18世纪的绘画风格命名，这个投影保留了通过全景中心的所有对角直线。它最适合具有清淅“消失点”的广角场景：如果消失点移动到全景中心，则进入消失点的所有线都保持笔直。<br><br>等效透视投影支持高达 360° 的水平视野，尽管对于非常宽的全景图，边缘处的一些垂直拉伸变得明显。垂直视野限制为180°。任何不通过全景中心点的直线都会弯曲。<br><br><b>@+projection.transversevedutismo@：</b>具有相同的属性，但水平限制为180°，垂直方向限制为360°，可用于高度很大的竖幅全景图。<br><br><b>@+projection.stereographic@：</b>这是从极点观察时球体在平面上的投影。它因“小行星”效果而闻名。为了便于创建小行星，PTGui 还提供了另一个名为“@+projection.stereographicdown@”的投影，它与此投影相同，只是经过旋转，使场景的天底位于全景图的中心。<br><br>立体投影还有一个压缩参数。压缩最大时，结果是真正的立体投影；减小压缩会将视点从极点移向球体中心，实际上就是将视图逐渐过渡为直线投影。"
+			"helptext": "<b>投影</b><br><br>全景图（实际上任何照片都是如此）是相机周围场景在平面上的表示。将三维世界投影到平面上的方法有很多种，因此 PTGui 提供了多种全景投影可供选择。每种投影都有各自的特性和局限。<br><br>在全景编辑器中，可以通过侧栏的“投影”部分或工具栏中的投影按钮选择所需的投影。PTGui 支持以下投影：<br><br><b>@+projection.rectilinear@（“平面”）：</b>这是将全景球面投影到平面上的投影，也是我们的眼睛所习惯的投影，即普通相机的投影。直线投影具有保留所有直线的独特属性：任何在现实世界中直线的线在全景图中显示为直线。这使其成为建筑图像的合适投影。相同的属性限制了视野：在物理上不可能投射超过180°的视野，同时保留直线。在90°以上的视野中，在图像的侧面和角落处拉伸变得明显；直线在120°以上变得无法使用。<br><br>通过使用水平和/或垂直压缩可以减少角部拉伸效果；请参阅全景编辑器“投影”侧栏中的“@panoramaeditor.sidebar.projectionpanel.compression@”滑块。通过压缩直线投影视图，可以创建接近 180° × 180° 且没有严重变形的全景图。不过，直线将不再全部保持笔直：使用压缩时，水平线和垂直线仍保持笔直，但斜线会变弯。<br><br>对于宽度超过180°的全景图，应使用其他投影之一：<br><br><b>@+projection.cylindrical@：</b>这是将全景球投射到圆柱体表面上的结果。圆柱全景图支持360°水平视野。在垂直方向上，该投影的表现与直线投影类似：垂直视野的物理极限为180°，实际极限约为120°。因此，圆柱投影主要适用于单行360°全景图。<br><br>保留所有垂直直线。水平直线通常是弯曲的。只有地平线仍然是直的。<br><br>与直线投影一样，圆柱投影可以垂直压缩。增加垂直压缩会降低全景顶部和底部附近的拉伸效果。在完全垂直压缩时，结果等于等距柱状投影。<br><br><b>@+projection.mercator@：</b>此投影类似于@+projection.cylindrical@，但在较高的垂直视野范围内，顶部和底部的拉伸不太严重。这是圆柱和等角形投影之间的良好折衷，适用于具有更高垂直视野（超过90°）的360°全景图。除此之外，性能与圆柱投影相同：垂直视野限制为180°；只有垂直直线和水平线在全景图中保持直线。<br><br><b>@+projection.equirectangular@：</b>这是全景球体的纬度/经度投影。 等距柱状投影可以具有高达360°x 180°的视野，使其适用于全球面全景图。<br><br>与圆柱投影和墨卡托投影一样，在等距柱状投影中只有垂直线和地平线投影为直线。所有其他线条都变得弯曲。<br><br>360° × 180° 的等距柱状投影已成为在应用程序之间交换球形全景图的标准格式。许多交互式全景查看器都直接支持等距柱状投影图像。<br><br><b>@+projection.transversecylindrical@，@+projection.transversemercator@和@+projection.transverseequirectangular@：</b>这些投影分别与@+projection.cylindrical@、@+projection.mercator@和@+projection.equirectangular@投影相同，只是旋转了 90°。它们支持高达 360° 的垂直视野，而水平视野限制为 180°。这些投影适用于高度很大的竖幅全景图。<br><br><b>@+projection.circularfisheye@和@+projection.fullframefisheye@：</b>这些投影模拟鱼眼镜头。两种投影的结果相同，但@projection.circularfisheye@输出被裁剪为圆形，而@projection.fullframefisheye@输出被裁剪为矩形。所有方向的视野可达360°。<br><br>此投影可使用压缩设置。在默认的完全压缩时，结果是真正的鱼眼投影。减小压缩（向左移动滑块）时，投影会逐渐过渡为直线投影。减小压缩的鱼眼视图可以作为广角直线视图的折中方案：全景图中心附近的直线保持笔直，但越靠近边缘越弯曲。<br><br><b>@+projection.vedutismo@：</b>此投影以 18 世纪的一种绘画流派命名，它使所有穿过全景图中心的斜向直线保持笔直。它最适合具有明显“消失点”的广角场景：如果将消失点移到全景图中心，所有汇聚到消失点的直线都会保持笔直。<br><br>等效透视投影支持高达 360° 的水平视野，尽管对于非常宽的全景图，边缘处的一些垂直拉伸变得明显。垂直视野限制为180°。任何不通过全景中心点的直线都会弯曲。<br><br><b>@+projection.transversevedutismo@：</b>具有相同的属性，但水平限制为180°，垂直方向限制为360°，可用于高度很大的竖幅全景图。<br><br><b>@+projection.stereographic@：</b>这是从极点观察时球体在平面上的投影。它因“小行星”效果而闻名。为了便于创建小行星，PTGui 还提供了另一个名为“@+projection.stereographicdown@”的投影，它与此投影相同，只是经过旋转，使场景的天底位于全景图的中心。<br><br>立体投影还有一个压缩参数。压缩最大时，结果是真正的立体投影；减小压缩会将视点从极点移向球体中心，实际上就是将视图逐渐过渡为直线投影。"
 		},
 		{
 			"id": "publishtowebsite",
-			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br> PTGui 包含一个 PTGui 查看器插件，用于在网站上发布360° 或球形全景图。该插件使网站访问者可以通过单击并拖动鼠标来“环顾四周”。有关此类交互式全景图的示例，请访问www.ptgui.com上的图库。<br><br> PTGui 只需单击一下即可生成在网站上发布全景图所需的所有文件。PTGui 查看器兼容所有现代 Web 浏览器，包括移动设备上的浏览器。<br><br><b>用法</b><br><br>首先应将全景图拼接成jpeg或tiff格式的常规平面图像。在“@menubar.tools.publishtowebsite@”窗口中，将拼接好的全景图添加到列表中，然后按<b>@txt.convert@</b>创建Web发布所需的文件。最后，生成的文件需要上传到Web服务器。<br><br><b>拼接全景</b><br><br>通常应使用等距柱状投影，因为它可以支持完整的球形全景图。拼接全景图时，可以在全景编辑器窗口中选择投影。使用两个滑块调整视野，直到全景图填满整个画布，或使用360°x 180°拍摄全球面全景图。不要在全景编辑器中使用黄色裁剪线：这会导致 PTGui 查看器不支持的非对称裁剪。<br><br>记下全景图的水平视野：这在全景编辑器侧栏中显示在“投影”下。建议仅将@menubar.tools.publishtowebsite@工具用于宽度超过180°的全景图：因为在内部，全景图会被转换为完整的 360° × 180° 表示；如果全景图的可视部分只占很小一部分，就会浪费大量空间。最后转到@mainwindow.tabs.createpanorama@并以 TIFF 或 JPEG 格式创建全景图。<br><br><b>上传到网站</b><br><br>@menubar.tools.publishtowebsite@工具生成许多文件；这些应该上传到您的Web服务器上的文件夹。通常，这是使用FTP，SFTP或SCP完成的。有关具体操作方法，请咨询您的网站托管服务商。文件发布后，您可以链接到上传的.htm文件以显示全景图。<br><br><b>使用自定义模板</b><br><br> PTGui 将生成一个具有默认布局的基本网页。如果您知道如何编辑html和css，则可以像编辑任何其他 HTML 文件一样自定义生成的网页。或者，可以使用模板自定义@menubar.tools.publishtowebsite@工具生成的页面布局。<br><br>选择<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。单击“@browse@”并选择您自己的模板文件（.htm格式）。或者单击<b>@publishtowebsite.createtemplate@</b>以创建新模板文件：这将创建 PTGui 默认模板的副本，您可以自定义该模板。<br><br>该模板是一个常规.htm文件，其中包含3个自定义标记：<br><br>{{TITLE}} - 将替换为网页标题字段中输入的值<br>{{DESCRIPTION}} - 替换为在“说明”字段中输入的文本<br>{{PARAMS}} - 全景查看器插件的参数"
+			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br> PTGui 包含一个 PTGui 查看器插件，用于在网站上发布360° 或球形全景图。该插件使网站访问者可以通过单击并拖动鼠标来“环顾四周”。有关此类交互式全景图的示例，请访问www.ptgui.com上的图库。<br><br> PTGui 只需单击一下即可生成在网站上发布全景图所需的所有文件。PTGui 查看器兼容所有现代 Web 浏览器，包括移动设备上的浏览器。<br><br><b>用法</b><br><br>首先应将全景图拼接成jpeg或tiff格式的常规平面图像。在“@menubar.tools.publishtowebsite@”窗口中，将拼接好的全景图添加到列表中，然后按<b>@txt.convert@</b>创建Web发布所需的文件。最后，生成的文件需要上传到Web服务器。<br><br><b>拼接全景</b><br><br>通常应使用等距柱状投影，因为它可以支持完整的球形全景图。拼接全景图时，可以在全景编辑器窗口中选择投影。使用两个滑块调整视野，直到全景图填满整个画布；对于完整的球形全景图，则使用 360° × 180°。不要在全景编辑器中使用黄色裁剪线：这会导致 PTGui 查看器不支持的非对称裁剪。<br><br>记下全景图的水平视野：这在全景编辑器侧栏中显示在“投影”下。建议仅将@menubar.tools.publishtowebsite@工具用于宽度超过180°的全景图：因为在内部，全景图会被转换为完整的 360° × 180° 表示；如果全景图的可视部分只占很小一部分，就会浪费大量空间。最后转到@mainwindow.tabs.createpanorama@并以 TIFF 或 JPEG 格式创建全景图。<br><br><b>上传到网站</b><br><br>@menubar.tools.publishtowebsite@工具生成许多文件；这些应该上传到您的Web服务器上的文件夹。通常，这是使用FTP，SFTP或SCP完成的。有关具体操作方法，请咨询您的网站托管服务商。文件发布后，您可以链接到上传的.htm文件以显示全景图。<br><br><b>使用自定义模板</b><br><br> PTGui 将生成一个具有默认布局的基本网页。如果您知道如何编辑html和css，则可以像编辑任何其他 HTML 文件一样自定义生成的网页。或者，可以使用模板自定义@menubar.tools.publishtowebsite@工具生成的页面布局。<br><br>选择<b>@publishtowebsite.usecustomtemplate@</b>以使用您自己的模板。单击“@browse@”并选择您自己的模板文件（.htm格式）。或者单击<b>@publishtowebsite.createtemplate@</b>以创建新模板文件：这将创建 PTGui 默认模板的副本，您可以自定义该模板。<br><br>该模板是一个常规.htm文件，其中包含3个自定义标记：<br><br>{{TITLE}} - 将替换为网页标题字段中输入的值<br>{{DESCRIPTION}} - 替换为在“说明”字段中输入的文本<br>{{PARAMS}} - 全景查看器插件的参数"
 		},
 		{
 			"id": "converttocubic",
-			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>使用此工具将现有全景图转换为 6 个立方体面或（旧版）QuickTime VR 格式。<br><br>立方体面是将全景图投影到立方体的 6 个面上得到的图像；许多全景查看器都需要立方体面格式的源图像。此外，立方体面还便于修饰拼接好的全景图的天底和天顶。<br><br> QTVR 是 QuickTime .mov 视频格式的一种特殊变体，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多Windows计算机上（它包含在iTunes for Windows中）。 2009年，Apple已经放弃了对 QuickTime 的 QTVR 支持，因此现在应将其视为旧格式。<br><br><b>拼接全景</b><br><br>要生成立方体面，首先应将全景图拼接成单个平面图像。通常应使用等距柱状投影，因为它可以支持完整的球形全景图。拼接全景图时，可以在全景编辑器窗口中选择投影。使用两个滑块调整视野，直到全景图填满整个画布；对于完整的球形全景图，则使用 360° × 180°。不要在全景编辑器中使用黄色裁剪线：这会导致非对称裁剪，转换工具不支持。<br><br>记下全景图的水平视野：这将显示在全景编辑器侧栏中的“投影”下。建议仅将此工具用于宽幅或球形全景图，否则立方体面的大部分区域将是黑色的，而且为了达到全景图的分辨率会浪费大量空间。最后转到@mainwindow.tabs.createpanorama@并以 TIFF 或 JPEG 格式创建全景图。<br><br><b>天底/天顶修饰</b><br><br>立方体面是修饰天底或天顶的理想格式，PTGui 以简单的方式支持：简单地将您的equirectangular 360°x 180°全景转换为立方体面（6个单独的文件）。在立方体面部图像中进行任何必要的修饰。要重新组合equirectangular图像，只需启动一个新的 PTGui 项目，将6个立方体面添加为源图像，然后直接进入@mainwindow.tabs.createpanorama@。PTGui 将通过查看文件名来确定哪个图像对应于哪个立方体面。文件名后缀（例如panorama.left.jpg，panorama.top.jpg）应与此窗口中“@cubicconverter.cubefacenaming@”配置的后缀相匹配。"
+			"helptext": "<b>@menubar.tools.converttocubic@</b><br><br>使用此工具将现有全景图转换为 6 个立方体面或（旧版）QuickTime VR 格式。<br><br>立方体面是将全景图投影到立方体的 6 个面上得到的图像；许多全景查看器都需要立方体面格式的源图像。此外，立方体面还便于修饰拼接好的全景图的天底和天顶。<br><br> QTVR 是 QuickTime .mov 视频格式的一种特殊变体，支持球形全景的交互式播放。多年来，这一直是在网页中嵌入全景图的首选格式： QuickTime 插件安装在每台Mac和许多Windows计算机上（它包含在iTunes for Windows中）。 2009年，Apple已经放弃了对 QuickTime 的 QTVR 支持，因此现在应将其视为旧格式。<br><br><b>拼接全景</b><br><br>要生成立方体面，首先应将全景图拼接成单个平面图像。通常应使用等距柱状投影，因为它可以支持完整的球形全景图。拼接全景图时，可以在全景编辑器窗口中选择投影。使用两个滑块调整视野，直到全景图填满整个画布；对于完整的球形全景图，则使用 360° × 180°。不要在全景编辑器中使用黄色裁剪线：这会导致非对称裁剪，转换工具不支持。<br><br>记下全景图的水平视野：这将显示在全景编辑器侧栏中的“投影”下。建议仅将此工具用于宽幅或球形全景图，否则立方体面的大部分区域将是黑色的，而且为了达到全景图的分辨率会浪费大量空间。最后转到@mainwindow.tabs.createpanorama@并以 TIFF 或 JPEG 格式创建全景图。<br><br><b>天底/天顶修饰</b><br><br>立方体面是修饰天底或天顶的理想格式，PTGui 以简单的方式支持：简单地将您的equirectangular 360°x 180°全景转换为立方体面（6个单独的文件）。在立方体面图像中进行任何必要的修饰。要重新组合equirectangular图像，只需启动一个新的 PTGui 项目，将6个立方体面添加为源图像，然后直接进入@mainwindow.tabs.createpanorama@。PTGui 将通过查看文件名来确定哪个图像对应于哪个立方体面。文件名后缀（例如panorama.left.jpg，panorama.top.jpg）应与此窗口中“@cubicconverter.cubefacenaming@”配置的后缀相匹配。"
 		},
 		{
 			"id": "panoramaeditor",
-			"helptext": "<b>@panoramaeditor@</b><br><br>全景编辑器显示全景图的实时预览。在这里可以更改全景图的投影、裁剪全景图，以及在全景图中移动单张图像。可通过@menubar.tools@ | @panoramaeditor@打开全景编辑器，或者<optional platform='windows linux'>按Ctrl+E</optional><optional platform='mac'>按Cmd+E</optional>。<br><br>全景编辑器可以在四种模式下操作，通过按相应的工具栏按钮启用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景图中单独重新定位图像。<br><b>@panoramaeditor.menubar.editpano@：</b>整体移动或旋转全景图。<br><b>@panoeditor.menubar.setcenter@：</b>将全景图围绕某个点居中。<br><b>@panoramaeditor.toolbar.dropper@：</b>单击灰色区域以调整白平衡<optional product='pro'>，或单击已知亮度的点以调整 HDR 曝光</optional>。<br><br>根据所选模式，可以移动整个全景图或单个图像。用鼠标左键拖动移动。用鼠标右键拖动<optional platform='mac'>（或Ctrl +拖动）</optional>旋转。<br><br>右键点击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在全景图中调出上下文菜单，对鼠标指针下方的图像运行操作。<br><br>在左侧和底部是两个<b>视野滑块：</b>使用这些滑块可加宽或收窄全景图。<br><br>在右侧有一个<b>侧栏</b>提供进一步的编辑选项。可以使用箭头按钮隐藏或锁定侧边栏。<br><br>单击放大镜以显示<b>细节查看器</b> ，这可用于放大全景图的特定部分。<br><br>向右拖动底部的小三角形按钮，可以叠加显示<b>网格</b> 。<br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
+			"helptext": "<b>@panoramaeditor@</b><br><br>全景编辑器显示全景图的实时预览。在这里可以更改全景图的投影、裁剪全景图，以及在全景图中移动单张图像。可通过@menubar.tools@ | @panoramaeditor@打开全景编辑器，或者<optional platform='windows linux'>按Ctrl+E</optional><optional platform='mac'>按Cmd+E</optional>。<br><br>全景编辑器可以在四种模式下操作，通过按相应的工具栏按钮启用：<br><b>@panoramaeditor.menubar.editindividualimages@：</b>在全景图中单独重新定位图像。<br><b>@panoramaeditor.menubar.editpano@：</b>整体移动或旋转全景图。<br><b>@panoeditor.menubar.setcenter@：</b>将全景图围绕某个点居中。<br><b>@panoramaeditor.toolbar.dropper@：</b>单击灰色区域以调整白平衡<optional product='pro'>，或单击已知亮度的点以调整 HDR 曝光</optional>。<br><br>根据所选模式，可以移动整个全景图或单个图像。按住鼠标左键拖动可移动，按住鼠标右键拖动<optional platform='mac'>（或按住 Ctrl 键拖动）</optional>可旋转。<br><br>右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在全景图中调出上下文菜单，对鼠标指针下方的图像运行操作。<br><br>在左侧和底部是两个<b>视野滑块：</b>使用这些滑块可加宽或收窄全景图。<br><br>在右侧有一个<b>侧栏</b>提供进一步的编辑选项。可以使用箭头按钮隐藏或锁定侧边栏。<br><br>单击放大镜以显示<b>细节查看器</b> ，这可用于放大全景图的特定部分。<br><br>向右拖动底部的小三角形按钮，可以叠加显示<b>网格</b> 。<br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
 		},
 		{
 			"id": "detailviewer",
-			"helptext": "<b>@detailviewer@</b><br><br>细节查看器显示全景图特定部分的实时预览。使用细节查看器可放大全景图以发现可能存在的拼接或混合错误。此外，在“透视”模式下，细节查看器可用于在拼接之前检查球形全景图的天底和天顶。<br><br>要打开细节查看器，请选择@menubar.tools@ | @detailviewer@，或按全景编辑器中的放大镜按钮。<br><br>在细节查看器中按住鼠标左键拖动即可浏览。支持两种导航模式，请参见下文。也可以使用方向键。还可以将全景编辑器中的放大镜拖到所需位置，使细节查看器以该点为中心。<br><br><optional platform='windows linux'>通过滚动鼠标滚轮来完成缩放，</optional><optional platform='mac'>在触控板上用双指捏合手势进行缩放，</optional>或者通过拖动左侧的滑块。也可以使用 + 和 - 键进行放大和缩小。<br><br>右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在详细信息查看器中显示上下文菜单。在此上下文菜单中，可以快速跳转到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@选项卡中的特定图像。<br><br>可以使用工具栏按钮选择两种投影模式：<br><b>缩放模式：</b>在此模式下，细节查看器显示全景图中的一个矩形区域，并以全景图的实际投影显示。<br><b>透视模式：</b>在此模式下，全景图的当前视图会被重新投影为平面（直线）投影，类似于交互式全景查看器。<br><br>使用工具栏按钮选择两种使用鼠标导航的方法：<br><b>拖动移动：</b>可以在每个方向拖动图像。<br><b>按住拖动：</b>单击并按住鼠标按钮，然后向所需方向拖动；视图会持续移动，直到松开鼠标按钮。 <optional platform='mac'>在任一模式下，也可以在触控板上用双指轻扫进行导航。</optional><br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
+			"helptext": "<b>@detailviewer@</b><br><br>细节查看器显示全景图特定部分的实时预览。使用细节查看器可放大全景图以发现可能存在的拼接或混合错误。此外，在“透视”模式下，细节查看器可用于在拼接之前检查球形全景图的天底和天顶。<br><br>要打开细节查看器，请选择@menubar.tools@ | @detailviewer@，或按全景编辑器中的放大镜按钮。<br><br>在细节查看器中按住鼠标左键拖动即可浏览。支持两种导航模式，请参见下文。也可以使用方向键。还可以将全景编辑器中的放大镜拖到所需位置，使细节查看器以该点为中心。<br><br><optional platform='windows linux'>通过滚动鼠标滚轮来完成缩放，</optional><optional platform='mac'>在触控板上用双指捏合手势进行缩放，</optional>或者通过拖动左侧的滑块。也可以使用 + 和 - 键进行放大和缩小。<br><br>在细节查看器中右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>可显示上下文菜单。在此上下文菜单中，可以快速跳转到@mainwindow.tabs.crop@，@mainwindow.tabs.mask@和@mainwindow.tabs.controlpoints@选项卡中的特定图像。<br><br>可以使用工具栏按钮选择两种投影模式：<br><b>缩放模式：</b>在此模式下，细节查看器显示全景图中的一个矩形区域，并以全景图的实际投影显示。<br><b>透视模式：</b>在此模式下，全景图的当前视图会被重新投影为平面（直线）投影，类似于交互式全景查看器。<br><br>使用工具栏按钮选择两种使用鼠标导航的方法：<br><b>拖动移动：</b>可以在每个方向拖动图像。<br><b>按住拖动：</b>单击并按住鼠标按钮，然后向所需方向拖动；视图会持续移动，直到松开鼠标按钮。 <optional platform='mac'>在任一模式下，也可以在触控板上用双指轻扫进行导航。</optional><br><br>在工具栏中，可以选择三种<b>混合模式</b>中的一种：@panoeditor.menubar.blended@，@panoeditor.menubar.unblended@和@panoeditor.menubar.showseams@。有关更多信息，请参阅工具提示。"
 		},
 		{
 			"id": "mainwindow.projectassistant",
-			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>欢迎使用 PTGui！您当前位于@mainwindow.tabs.projectassistant@选项卡中。项目助理通过三个简单的步骤引导您完成全景图的创建。<br><br>在窗口的左侧，您会看到选项卡栏。每个选项卡打开一个页面，其中包含不同的全景设置。最初只能看到@mainwindow.tabs.projectassistant@选项卡。在此过程中，其他选项卡在相关时将变为可见。您可以按<b>@advanced@</b>按钮显示所有选项卡，但对于大多数全景图，这不是必需的。<br><br>要拼接全景图，请按照以下三个步骤操作：<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>按此按钮选择源图像。您可以一次打开多个文件，方法是按住<optional platform='windows linux'>Ctrl键</optional><optional platform='mac'>Cmd键</optional>在选择文件时。或者，可以将文件从（例如）@txt.finderorexplorer@拖放到 PTGui 窗口中。<br><br>图像的顺序根本不重要：在下一步中，PTGui 将确定图像如何重叠。PTGui 可以在同一个全景图中处理多行图像，只需一次加载所有图像。<br><br>可以使用两个旋转按钮旋转图像。如果在对齐全景图后运行此操作，它将旋转整个全景图，图像将保持对齐。<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>在下一步中，PTGui 将对齐图像。对齐分两步完成：首先，PTGui 将分析图像并在重叠图像中查找匹配的特征。在这些匹配的特征处会添加“控制点”。接下来运行优化器。优化器将尝试放置图像，使控制点尽可能匹配。<br><br>对齐图像后，打开全景编辑器以查看拼接全景的预览。如果存在错位，请转到@mainwindow.tabs.controlpoints@选项卡以添加或编辑控制点，然后运行优化程序。 <optional product='pro'>可以使用@mainwindow.tabs.mask@选项卡去除移动的物体。</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>最后，按@mainwindow.tabs.createpanorama@按钮切换到@mainwindow.tabs.createpanorama@选项卡。您可以在此处配置输出选项并拼接全景图。"
+			"helptext": "<b>@mainwindow.tabs.projectassistant@</b><br><br>欢迎使用 PTGui！您当前位于@mainwindow.tabs.projectassistant@选项卡中。项目助理通过三个简单的步骤引导您完成全景图的创建。<br><br>在窗口的左侧，您会看到选项卡栏。每个选项卡打开一个页面，其中包含不同的全景设置。最初只能看到@mainwindow.tabs.projectassistant@选项卡。在此过程中，其他选项卡在相关时将变为可见。您可以按<b>@advanced@</b>按钮显示所有选项卡，但对于大多数全景图，这不是必需的。<br><br>要拼接全景图，请按照以下三个步骤操作：<br><br><b>1. @mainwindow.projectassistant.loadimages@</b><br>按此按钮选择源图像。选择文件时按住<optional platform='windows linux'>Ctrl 键</optional><optional platform='mac'>Cmd 键</optional>，即可一次打开多个文件。或者，可以将文件从（例如）@txt.finderorexplorer@拖放到 PTGui 窗口中。<br><br>图像的顺序根本不重要：在下一步中，PTGui 将确定图像如何重叠。PTGui 可以在同一个全景图中处理多行图像，只需一次加载所有图像。<br><br>可以使用两个旋转按钮旋转图像。如果在对齐全景图后运行此操作，它将旋转整个全景图，图像将保持对齐。<br><br><b>2. @mainwindow.projectassistant.setuppanorama@</b><br>在下一步中，PTGui 将对齐图像。对齐分两步完成：首先，PTGui 将分析图像并在重叠图像中查找匹配的特征。在这些匹配的特征处会添加“控制点”。接下来运行优化器。优化器将尝试放置图像，使控制点尽可能匹配。<br><br>对齐图像后，打开全景编辑器以查看拼接全景的预览。如果存在错位，请转到@mainwindow.tabs.controlpoints@选项卡以添加或编辑控制点，然后运行优化程序。 <optional product='pro'>可以使用@mainwindow.tabs.mask@选项卡去除移动的物体。</optional><br><br><b>3. @mainwindow.tabs.createpanorama@</b><br>最后，按@mainwindow.tabs.createpanorama@按钮切换到@mainwindow.tabs.createpanorama@选项卡。您可以在此处配置输出选项并拼接全景图。"
 		},
 		{
 			"id": "mainwindow.sourceimagestab",
@@ -9218,15 +9218,15 @@
 		},
 		{
 			"id": "mainwindow.lensparamstab",
-			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>为了精确拼接，PTGui 需要知道用于创建图像的相机和镜头的属性。在大多数情况下，PTGui 能够通过检查图像的 EXIF 数据自动确定镜头设置，然后几乎不需要触摸这些设置。仅当未找到 EXIF 数据时（例如，使用手动对焦镜头时），必须在此处输入相应的镜头设置。即便如此，PTGui 只需要知道镜头的类别和焦距的粗略猜测。优化器将能够在此处微调所有设置。<br><br>项目可以包含一个或多个镜头配置文件。这允许来自不同镜头或相机的图像在同一项目中使用。最初，所有图像都有一个名为“@txt.globallensprofile@”的镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。每个镜头配置文件都有自己的镜头设置、渐晕曲线、位移和@shear@参数以及裁剪设置。<br><br>您可以使用镜头数据库保存并稍后检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，因此只要加载某个镜头的图像，您的设置就会自动加载。有关更多信息，请参阅： <a href='helppage:lensdatabase'>使用镜头数据库</a><br><br><b>镜头畸变校正</b><br>所有镜头都会出现一定程度的失真（例如桶形畸变或枕形畸变）。为了精确拼接，必须纠正这种失真；这是在拼接时即时完成的。PTGui 使用PanoTools镜头模型进行失真校正。该模型使用带有 a、b、c 三个参数的三阶多项式函数。同样，镜头畸变由优化器精确确定，因此几乎不需要更改这些值。<br><br> PTGui 还将补偿镜头中心与图像中心的任何偏移（位移）。对于平板扫描仪，PTGui 还可以补偿@shear@。<br><br><b>单独设置</b><br>默认情况下，项目中的所有图像使用相同的镜头、位移、@shear@和裁剪设置。通过在“@mainwindow.lensparams.useindividual@”列表中选择特定图像，可以覆盖特定图像的特定设置。"
+			"helptext": "<b>@mainwindow.tabs.lenssettings@</b><br><br>为了精确拼接，PTGui 需要知道用于创建图像的相机和镜头的属性。在大多数情况下，PTGui 能够通过检查图像的 EXIF 数据自动确定镜头设置，因此几乎不需要更改这些设置。只有在找不到 EXIF 数据时（例如使用手动对焦镜头时），才需要在此处输入相应的镜头设置。即便如此，PTGui 也只需要知道镜头类型和焦距的粗略估计值。优化器将能够在此处微调所有设置。<br><br>项目可以包含一个或多个镜头配置文件。这允许来自不同镜头或相机的图像在同一项目中使用。最初，所有图像都有一个名为“@txt.globallensprofile@”的镜头配置文件。如果将具有不同 EXIF 镜头数据的图像添加到项目中，则会自动创建多个镜头配置文件。每个镜头配置文件都有自己的镜头设置、渐晕曲线、位移和@shear@参数以及裁剪设置。<br><br>您可以使用镜头数据库保存并稍后检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，因此只要加载某个镜头的图像，您的设置就会自动加载。有关更多信息，请参阅： <a href='helppage:lensdatabase'>使用镜头数据库</a><br><br><b>镜头畸变校正</b><br>所有镜头都会出现一定程度的失真（例如桶形畸变或枕形畸变）。为了精确拼接，必须纠正这种失真；这是在拼接时即时完成的。PTGui 使用PanoTools镜头模型进行失真校正。该模型使用带有 a、b、c 三个参数的三阶多项式函数。同样，镜头畸变由优化器精确确定，因此几乎不需要更改这些值。<br><br> PTGui 还将补偿镜头中心与图像中心的任何偏移（位移）。对于平板扫描仪，PTGui 还可以补偿@shear@。<br><br><b>单独设置</b><br>默认情况下，项目中的所有图像使用相同的镜头、位移、@shear@和裁剪设置。通过在“@mainwindow.lensparams.useindividual@”列表中选择特定图像，可以覆盖特定图像的特定设置。"
 		},
 		{
 			"id": "mainwindow.croptab",
-			"helptext": "<b>@mainwindow.tabs.crop@</b><br><br>在这里，您可以在拼接之前裁剪源图像。裁剪是非破坏性的，您的原始图像不会被修改。<br><br>裁剪通常仅用于圆形鱼眼图像。这种镜头将圆形图像投射到图像传感器上； PTGui 使用裁剪圆来确保只使用像圈内的数据。<br><br>使用鼠标拖动裁剪边界，或使用右侧的输入框手动输入裁剪坐标。可以在原始图像之外裁剪（使其更大）。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@快捷方式切换到上一个或下一个图像。<br><br>默认情况下，所有图像（或使用相同镜头配置文件的所有图像）将使用相同的裁剪设置。使用“@mainwindow.croptab.individualposition@”以不同方式裁剪特定图像。这对于多相机支架和一次成像的 360° 相机很有用，这些设备的每个镜头投影相同，但偏移不同。<br><br>请勿尝试使用裁剪功能遮挡照片中某些不需要的部分；由于镜头设置适用于图像的裁剪部分，因此您将有效地更改用于图像的焦距。 <optional product='pro'>相反，应使用@mainwindow.tabs.mask@功能。</optional>"
+			"helptext": "<b>@mainwindow.tabs.crop@</b><br><br>在这里，您可以在拼接之前裁剪源图像。裁剪是非破坏性的，您的原始图像不会被修改。<br><br>裁剪通常仅用于圆形鱼眼图像。这种镜头将圆形图像投射到图像传感器上； PTGui 使用裁剪圆来确保只使用像圈内的数据。<br><br>使用鼠标拖动裁剪边界，或使用右侧的输入框手动输入裁剪坐标。可以在原始图像之外裁剪（使其更大）。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@命令切换到上一张或下一张图像。<br><br>默认情况下，所有图像（或使用相同镜头配置文件的所有图像）将使用相同的裁剪设置。使用“@mainwindow.croptab.individualposition@”以不同方式裁剪特定图像。这对于多相机支架和一次成像的 360° 相机很有用，这些设备的每个镜头投影相同，但偏移不同。<br><br>请勿尝试使用裁剪功能遮挡照片中某些不需要的部分；由于镜头设置适用于图像的裁剪部分，因此实际上会改变图像所用的焦距。<optional product='pro'>请改用@mainwindow.tabs.mask@功能。</optional>"
 		},
 		{
 			"id": "mainwindow.masktab",
-			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>混合全景图时，PTGui 默认情况下将接缝放置在重叠图像差异最小的位置（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的“@panoramaeditor.sidebar.blendsettings.seamfinding@”），并尽可能让接缝绕开移动的物体。尽管如此，特别是当全景图包含移动的物体或人时，这仍可能偶尔导致拼接后的全景图中出现被部分截断的物体，或缺少肢体的人物。这可以通过使用蒙版来防止：蒙版告诉混合器源图像的哪些部分应该或不应该在最终的全景中可见。此外，还可以使用蒙版来防止在某些区域中生成控制点。<br><br>有两种类型的蒙版：<b>红色</b>蒙版表示源图像的一部分，在最终的全景图中应该是不可见的；混合器将使用其他源图像的重叠区域来覆盖缺失的部分。 <b>绿色</b>蒙版告诉搅拌器在混合全景图中必须显示某个部分，即它将优先于其他图像像素上的绿色蒙版像素。<br><br>控制点生成器（和“@alignimages@”）不会将控制点放在红色蒙版区域中。这可以防止在天空中移动的云朵上或三脚架上放置控制点。<br><br>绘制蒙版对混合全景图的影响可以在全景编辑器和细节查看器中实时观察。如果选择@panoeditor.menubar.blended@，则会考虑蒙版。在@panoeditor.menubar.showseams@模式下，红线将显示由于蒙版而导致的接缝位置变化。<br><br>要绘制蒙版，请使用鼠标左键在图像中绘制。按住 Shift 键单击可绘制直线。可以使用下方的滑块或 K 和 L 键更改画笔大小。可以使用@mainwindow.maskmenu.fill@工具填充封闭区域。<br><br>可以复制，粘贴，加载和保存蒙版。要一次将蒙版复制到多个图像，请转到@mainwindow.tabs.sourceimages@选项卡，选择图像，右键单击并选择@pastemask@。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@快捷方式切换到上一个或下一个图像。<br><br>可以在显示单张图像和并排显示两张图像之间切换。"
+			"helptext": "<b>@mainwindow.tabs.mask@</b><br><br>混合全景图时，PTGui 默认情况下将接缝放置在重叠图像差异最小的位置（@panoramaeditor@中@panoramaeditor.sidebar.blendsettings@面板的“@panoramaeditor.sidebar.blendsettings.seamfinding@”），并尽可能让接缝绕开移动的物体。尽管如此，特别是当全景图包含移动的物体或人时，这仍可能偶尔导致拼接后的全景图中出现被部分截断的物体，或缺少肢体的人物。这可以通过使用蒙版来防止：蒙版告诉混合器源图像的哪些部分应该或不应该在最终的全景中可见。此外，还可以使用蒙版来防止在某些区域中生成控制点。<br><br>有两种类型的蒙版：<b>红色</b>蒙版表示源图像的一部分，在最终的全景图中应该是不可见的；混合器将使用其他源图像的重叠区域来覆盖缺失的部分。 <b>绿色</b>蒙版告诉混合器某个部分必须在混合后的全景图中可见，即混合器会优先使用绿色蒙版区域的像素，而不是其他图像的像素。<br><br>控制点生成器（和“@alignimages@”）不会将控制点放在红色蒙版区域中。这可以防止在天空中移动的云朵上或三脚架上放置控制点。<br><br>绘制蒙版对混合全景图的影响可以在全景编辑器和细节查看器中实时观察。如果选择@panoeditor.menubar.blended@，则会考虑蒙版。在@panoeditor.menubar.showseams@模式下，红线将显示由于蒙版而导致的接缝位置变化。<br><br>要绘制蒙版，请使用鼠标左键在图像中绘制。按住 Shift 键单击可绘制直线。可以使用下方的滑块或 K 和 L 键更改画笔大小。可以使用@mainwindow.maskmenu.fill@工具填充封闭区域。<br><br>可以复制，粘贴，加载和保存蒙版。要一次将蒙版复制到多个图像，请转到@mainwindow.tabs.sourceimages@选项卡，选择图像，右键单击并选择@pastemask@。<br><br>使用@menubar.view@菜单和工具栏中的@menubar.view.previousimage@ / @menubar.view.nextimage@命令切换到上一张或下一张图像。<br><br>可以在显示单张图像和并排显示两张图像之间切换。"
 		},
 		{
 			"id": "mainwindow.imageparamstab",
@@ -9234,7 +9234,7 @@
 		},
 		{
 			"id": "mainwindow.controlpointstab",
-			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制点用于指示源图像中的哪些点重合。优化器使用控制点来对齐图像：优化器修改图像位置和镜头参数，使所有控制点尽可能匹配。<br><br>PTGui 可以自动查找控制点：控制点会作为“@alignimages@”（位于@mainwindow.tabs.projectassistant@选项卡中）的一部分生成。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@生成控制点。并且可以使用@mainwindow.cptab.generatecphere@在特定区域生成控制点（参见下文）。<br><br>有时 PTGui 无法自动生成控制点，在这种情况下，您需要手动添加一些控制点。 @controlpointassistant@窗口（参见@menubar.tools@ | @controlpointassistant@）可帮助您确定哪些图像需要额外的控制点。<br><br>根据经验，每对重叠图像应至少有4个控制点。请尽量将控制点分散在图像对的整个重叠区域中。<br><br>编辑控制点很简单：<br><br>要<b>添加</b>控制点，请通过单击每个窗格上方的缩略图选择两个重叠的图像。然后单击左侧图像中的一个点，然后单击右侧图像中的相应点。PTGui 将为每个控制点添加一个带编号的标记。如果启用了@menubar.controlpoints.autojump@（参见底部工具栏），则在单击第一个点后，鼠标指针将跳转到另一个图像中的预期位置。<br><br>要在特定区域中<b>生成</b>控制点：在按住Shift键的同时通过鼠标拖动来选择其中一个图像中的矩形。然后右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在所选区域中选择@mainwindow.cptab.generatecphere@。PTGui 将尝试在其他图像中查找匹配的详细信息。这要求图像已经对齐：换句话说，全景编辑器应该已经显示了正确的全景预览。<br><br>要<b>移动</b>控制点：用鼠标抓住它并拖动到所需位置。要<b>删除</b>控制点或更改类型：右键单击标记，或右键单击控制点列表。<br><br>要删除多个控制点：在按住Shift键的同时用鼠标拖动来选择图像中的矩形区域。选定的控制点将开始闪铄。然后按Delete键，或右键单击<optional platform='mac'>（或按住Ctrl键并单击）</optional>在其中一个选定的控制点上，选择“删除”。<br><br>@mainwindow.tabs.controlpoints@选项卡中的其他鼠标和键盘命令：<br>•使用鼠标右键<optional platform='mac'>（或按住 Ctrl 键拖动，或双指轻扫）</optional>拖动和滚动图像。另外，按住Alt键可快速拖动。 <optional platform='windows linux'><br>•移动控制点时，按住 Ctrl 键可使鼠标移动速度再降为原来的 1/8<br>•单击鼠标中键可在 100% 缩放和适合窗口大小之间切换。</optional><br>•可以使用键盘移动控制点：单击控制点标志，然后使用箭头键移动标记。<br><br>在窗口的右侧是控制点列表。这显示了所选图像对的所有控制点的列表。 '@cptable.dist@'列显示控制点距离。控制点距离表示全景图的对齐程度：距离越小，对齐越好。距离以源图像像素为单位。可以通过单击列上方的标题对表进行排序。<br><br>通常，低于5的距离是好的。需要注意距离为20或更高的点；这些可能是放错位置的控制点，例如位于移动物体上。<br><br>如果有很多距离较大的控制点，这通常表明存在视差。具有视差的图像无法完美拼接。应该通过从完全相同的视点拍摄所有图像来避免视差。特别是在室内，必须使用全景云台。"
+			"helptext": "<b>@mainwindow.tabs.controlpoints@</b><br><br>控制点用于指示源图像中的哪些点重合。优化器使用控制点来对齐图像：优化器修改图像位置和镜头参数，使所有控制点尽可能匹配。<br><br>PTGui 可以自动查找控制点：控制点会作为“@alignimages@”（位于@mainwindow.tabs.projectassistant@选项卡中）的一部分生成。也可以使用@menubar.controlpoints@ | @menubar.controlpoints.generate@生成控制点。并且可以使用@mainwindow.cptab.generatecphere@在特定区域生成控制点（参见下文）。<br><br>有时 PTGui 无法自动生成控制点，在这种情况下，您需要手动添加一些控制点。 @controlpointassistant@窗口（参见@menubar.tools@ | @controlpointassistant@）可帮助您确定哪些图像需要额外的控制点。<br><br>根据经验，每对重叠图像应至少有4个控制点。请尽量将控制点分散在图像对的整个重叠区域中。<br><br>编辑控制点很简单：<br><br>要<b>添加</b>控制点，请通过单击每个窗格上方的缩略图选择两个重叠的图像。然后单击左侧图像中的一个点，然后单击右侧图像中的相应点。PTGui 将为每个控制点添加一个带编号的标记。如果启用了@menubar.controlpoints.autojump@（参见底部工具栏），则在单击第一个点后，鼠标指针将跳转到另一个图像中的预期位置。<br><br>要在特定区域中<b>生成</b>控制点：在按住Shift键的同时通过鼠标拖动来选择其中一个图像中的矩形。然后在所选区域中右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>，并选择“@mainwindow.cptab.generatecphere@”。PTGui 将尝试在另一张图像中查找匹配的细节。这要求图像已经对齐：换句话说，全景编辑器应该已经显示了正确的全景预览。<br><br>要<b>移动</b>控制点：用鼠标抓住它并拖动到所需位置。要<b>删除</b>控制点或更改类型：右键单击标记，或右键单击控制点列表。<br><br>要删除多个控制点：在按住Shift键的同时用鼠标拖动来选择图像中的矩形区域。选定的控制点将开始闪烁。然后按 Delete 键，或在其中一个选定的控制点上右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>，然后选择“删除”。<br><br>@mainwindow.tabs.controlpoints@选项卡中的其他鼠标和键盘命令：<br>•使用鼠标右键<optional platform='mac'>（或按住 Ctrl 键拖动，或双指轻扫）</optional>拖动和滚动图像。另外，按住Alt键可快速拖动。 <optional platform='windows linux'><br>•移动控制点时，按住 Ctrl 键可使鼠标移动速度再降为原来的 1/8<br>•单击鼠标中键可在 100% 缩放和适合窗口大小之间切换。</optional><br>•可以使用键盘移动控制点：单击控制点标志，然后使用箭头键移动标记。<br><br>在窗口的右侧是控制点列表。这显示了所选图像对的所有控制点的列表。 '@cptable.dist@'列显示控制点距离。控制点距离表示全景图的对齐程度：距离越小，对齐越好。距离以源图像像素为单位。可以通过单击列上方的标题对表进行排序。<br><br>通常，低于5的距离是好的。需要注意距离为20或更高的点；这些可能是放错位置的控制点，例如位于移动物体上。<br><br>如果有很多距离较大的控制点，这通常表明存在视差。具有视差的图像无法完美拼接。应该通过从完全相同的视点拍摄所有图像来避免视差。特别是在室内，必须使用全景云台。"
 		},
 		{
 			"id": "mainwindow.optimizersettingstab",
@@ -9242,7 +9242,7 @@
 		},
 		{
 			"id": "mainwindow.exposuretab",
-			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br> PTGui Pro可以从包围曝光中拼接 HDR 全景图。这可以在 HDR 部分中启用。<br><br>在底部，配置曝光校正，渐变校正和颜色校正。<br><br>要了解更多信息，请将鼠标悬停在每个参数上方以查看工具提示。"
+			"helptext": "<b>@mainwindow.tabs.exposurehdr@</b><br><br> PTGui Pro可以从包围曝光中拼接 HDR 全景图。这可以在 HDR 部分中启用。<br><br>在底部部分中，可以配置曝光校正、渐晕校正和颜色校正。<br><br>要了解更多信息，请将鼠标悬停在每个参数上方以查看工具提示。"
 		},
 		{
 			"id": "mainwindow.projectsettingstab",
@@ -9262,7 +9262,7 @@
 		},
 		{
 			"id": "cptable",
-			"helptext": "<b>@controlpointstable@</b><br><br>此窗口显示项目中所有控制点的列表。使用顶部的过滤器选项，可以只显示某些类型的控制点，或某些图像的控制点。<br><br>默认情况下，表格按距离排序。距离表示控制点在全景图中的匹配质量：距离越低，对齐越好。<br><br>通常距离低于 5 即为良好。距离为 20 或更高的点需要留意；这些可能是放错位置的控制点，例如位于移动物体上的点。<br><br>如果许多控制点的距离都很高，通常是视差的标志。存在视差的图像无法完美拼接。应通过从完全相同的视点拍摄所有图像来避免视差。尤其在室内，使用全景云台是必要的。<br><br>单击表格顶部的列标题可按该列排序，再次单击可反转排序顺序。<br><br>双击控制点可在主窗口的@mainwindow.tabs.controlpoints@选项卡中聚焦该点。<br><br>可以通过拖动鼠标或按住 Shift 键单击来选择多个控制点。右键点击<optional platform=\"mac\">（或按住 Ctrl 键并单击）</optional>删除选定的点或更改其类别。"
+			"helptext": "<b>@controlpointstable@</b><br><br>此窗口显示项目中所有控制点的列表。使用顶部的过滤器选项，可以只显示某些类型的控制点，或某些图像的控制点。<br><br>默认情况下，表格按距离排序。距离表示控制点在全景图中的匹配质量：距离越低，对齐越好。<br><br>通常距离低于 5 即为良好。距离为 20 或更高的点需要留意；这些可能是放错位置的控制点，例如位于移动物体上的点。<br><br>如果许多控制点的距离都很高，通常是视差的标志。存在视差的图像无法完美拼接。应通过从完全相同的视点拍摄所有图像来避免视差。尤其在室内，使用全景云台是必要的。<br><br>单击表格顶部的列标题可按该列排序，再次单击可反转排序顺序。<br><br>双击控制点可在主窗口的@mainwindow.tabs.controlpoints@选项卡中聚焦该点。<br><br>可以通过拖动鼠标或按住 Shift 键单击来选择多个控制点。右键单击<optional platform='mac'>（或按住 Ctrl 键单击）</optional>可删除选定的点或更改其类型。"
 		},
 		{
 			"id": "cpassistant",
@@ -9274,7 +9274,7 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "<b>@lensdatabase@</b><br><br>您可以使用镜头数据库来保存和检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，这样，每当加载来自某个镜头的图像时，PTGui 就会自动加载特定的镜头设置。<br><br>镜头数据库由两个窗格组成：左侧窗格是镜头数据库记录列表。选择记录后，右侧窗格将显示所选镜头数据库记录的属性。<br><br><b>使用镜头数据库</b><br><br>镜头数据库窗口可以通过@menubar.tools@ | @lensdatabase@打开。记录不是直接在“镜头数据库”窗口中加载和保存的，而是在主窗口的@mainwindow.tabs.lenssettings@选项卡中进行。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏上的@advanced@按钮。在@mainwindow.tabs.lenssettings@选项卡中，按@lensdatabase@按钮从镜头数据库加载或保存当前镜头设置。<br><br>以下参数保存在镜头数据库中：<br>•镜头投影（直线，鱼眼等）<br>•焦距（用于直线和鱼眼投影）或水平视野（用于等距柱状和圆柱投影）<br>• 鱼眼因子（用于鱼眼镜头）<br>•裁剪设置<br>•镜头畸变校正<br>•镜头位移<br>•@shear@校正<br><br><b> EXIF 协会</b><br><br>镜头数据库记录可以与特定的 EXIF 数据相关联。建立关联后，每当加载来自该特定相机/镜头组合的图像时，就会自动应用镜头数据库中的设置。可以通过两种方式创建关联：<br><br>如果加载了无法识别的相机/镜头的图像，PTGui 将要求您输入镜头类型和焦距。在同一个窗口中有一个复选框'始终将此数据用于... [相机/镜头组合]'。如果选中此复选框，将创建新的镜头数据库记录并与图像的 EXIF 数据相关联。<br><br>也可以在@mainwindow.tabs.lenssettings@选项卡中手动创建关联：加载图像后，单击 EXIF 按钮并选择“@mainwindow.lensparams.makeexifassociation@”进行关联。<br><br>要删除关联，请打开“镜头数据库”窗口，在右侧表中选择关联，然后按“删除”按钮。"
+			"helptext": "<b>@lensdatabase@</b><br><br>您可以使用镜头数据库来保存和检索镜头的参数。镜头数据库最初是空的，它仅用于您自己的数据。可以使用@menubar.tools@ | @lensdatabase@打开它。镜头数据库记录可以与特定的 EXIF 数据相关联，这样，每当加载来自某个镜头的图像时，PTGui 就会自动加载特定的镜头设置。<br><br>镜头数据库由两个窗格组成：左侧窗格是镜头数据库记录列表。选择记录后，右侧窗格将显示所选镜头数据库记录的属性。<br><br><b>使用镜头数据库</b><br><br>镜头数据库窗口可以通过@menubar.tools@ | @lensdatabase@打开。记录不是直接在“镜头数据库”窗口中加载和保存的，而是在主窗口的@mainwindow.tabs.lenssettings@选项卡中进行。如果未显示@mainwindow.tabs.lenssettings@选项卡，请按主窗口侧栏上的@advanced@按钮。在@mainwindow.tabs.lenssettings@选项卡中，按@lensdatabase@按钮从镜头数据库加载或保存当前镜头设置。<br><br>以下参数保存在镜头数据库中：<br>•镜头投影（直线，鱼眼等）<br>•焦距（用于直线和鱼眼投影）或水平视野（用于等距柱状和圆柱投影）<br>• 鱼眼因子（用于鱼眼镜头）<br>•裁剪设置<br>•镜头畸变校正<br>•镜头位移<br>•@shear@校正<br><br><b>EXIF 关联</b><br><br>镜头数据库记录可以与特定的 EXIF 数据相关联。建立关联后，每当加载来自该特定相机/镜头组合的图像时，就会自动应用镜头数据库中的设置。可以通过两种方式创建关联：<br><br>如果加载了无法识别的相机/镜头的图像，PTGui 将要求您输入镜头类型和焦距。在同一个窗口中有一个复选框'始终将此数据用于... [相机/镜头组合]'。如果选中此复选框，将创建新的镜头数据库记录并与图像的 EXIF 数据相关联。<br><br>也可以在@mainwindow.tabs.lenssettings@选项卡中手动创建关联：加载图像后，单击 EXIF 按钮并选择“@mainwindow.lensparams.makeexifassociation@”进行关联。<br><br>要删除关联，请打开“镜头数据库”窗口，在右侧表中选择关联，然后按“删除”按钮。"
 		},
 		{
 			"id": "cameradatabase",
@@ -9282,7 +9282,7 @@
 		},
 		{
 			"id": "patchwindow",
-			"helptext": "<b>@patchwindow@</b><br><br>使用此工具可以修饰小的拼接错误、删除不需要的对象（如三脚架）或填充全景图中缺失的部分。修饰是通过克隆图像的某些部分并将它们混合到图像的另一部分来完成的。 @patchwindow@ 可以通过两种方式打开：<br><br>在<b>@detailviewer@</b>窗口中，导航至要修饰的全景图部分，打开 @detailviewer.sidebar.patch@ 侧栏并按 @detailviewer.sidebar.patch.createpatch@ 按钮。这将创建当前视图的快照并将其作为新的源图像添加到全景图中。添加的图像将具有全绿色蒙版，以确保使用修补图像代替原始源图像。然后 @patchwindow@ 将打开以编辑修补图像。<br><br>或者，直接从<b>@menubar.tools@ 菜单</b>将 @patchwindow@ 作为独立工具打开。这允许打开任何 JPEG、JPEG2000 或 TIFF 图像进行编辑。<br><br>@patchwindow@ 以两种可能的模式运行：<br><br><b>@patchwindow.mode.cut@：</b>使用此模式从图像中删除不需要的对象。单击图像以围绕对象绘制形状。封闭区域将变得透明。<br><br><b>@patchwindow.mode.patch@：</b>在此模式下，单击图像以在图像中应覆盖修补的部分周围绘制形状。然后将形状拖动到要用作修补来源的区域。目标区域将被克隆的源区域替换。<br><br>可以移动或编辑修补：在修补内部单击以将其激活。活动修补的源区域将由黄色虚线指示。可以通过拖动来移动修补或其源区域。可以通过拖动其顶点来编辑修补。可以通过右键单击边来添加新顶点。右键单击顶点可将其删除。在 macOS 上，可以使用 Ctrl+单击代替鼠标右键。<br><br>默认情况下， <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>已启用：修补图像和底层图像之间的接缝将穿过它们最相似的区域。这将创建最无缝的结果，但仅使用修补的一部分。将鼠标指针悬停在窗口上时，接缝线由红线指示。如果原始图像中不需要的部分仍然通过修补显示，请使用“@patchwindow.mode.cut@”模式使这些部分透明，如上所述。接缝将围绕透明区域布线。 <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>可以在底部工具栏中禁用。如果禁用，修补将作为一个整体覆盖。边缘仍将被混合，但结果可能不那么无缝。<br><br>如果选择<b>@patchwindow.autosave@</b> ，所有编辑都会立即保存到磁盘。否则，请使用“保存”按钮保存修补后的图像。<br><br>如果通过在 @detailviewer@ 窗口中创建修补来启动 @patchwindow@，则编辑后的修补图像将自动重新加载，并且项目将在几秒钟后更新。修补全景图后，不应再编辑控制点。运行优化器将修改图像的对齐方式，并且修补图像将不再反映图像的原始对齐方式。因此，修补应作为拼接过程的最后一步进行。只需转到 @mainwindow.tabs.sourceimages@ 选项卡并从项目中移除修补图像，即可从头开始。<br><br>除了将修补图像添加到 PTGui 项目中，也可以直接修饰已拼接的全景图：拼接全景图后，启动一个新项目并将拼接的全景图添加为源图像。然后打开 @detailviewer@ 窗口并从那里启动 @patchwindow@。"
+			"helptext": "<b>@patchwindow@</b><br><br>使用此工具可以修饰小的拼接错误、删除不需要的对象（如三脚架）或填充全景图中缺失的部分。修饰是通过克隆图像的某些部分并将它们混合到图像的另一部分来完成的。 @patchwindow@ 可以通过两种方式打开：<br><br>在<b>@detailviewer@</b>窗口中，导航至要修饰的全景图部分，打开 @detailviewer.sidebar.patch@ 侧栏并按 @detailviewer.sidebar.patch.createpatch@ 按钮。这将创建当前视图的快照并将其作为新的源图像添加到全景图中。添加的图像将具有全绿色蒙版，以确保使用修补图像代替原始源图像。然后 @patchwindow@ 将打开以编辑修补图像。<br><br>或者，直接从<b>@menubar.tools@ 菜单</b>将 @patchwindow@ 作为独立工具打开。这允许打开任何 JPEG、JPEG2000 或 TIFF 图像进行编辑。<br><br>@patchwindow@ 以两种可能的模式运行：<br><br><b>@patchwindow.mode.cut@：</b>使用此模式从图像中删除不需要的对象。单击图像以围绕对象绘制形状。封闭区域将变得透明。<br><br><b>@patchwindow.mode.patch@：</b>在此模式下，单击图像以在图像中应覆盖修补的部分周围绘制形状。然后将形状拖动到要用作修补来源的区域。目标区域将被克隆的源区域替换。<br><br>可以移动或编辑修补：在修补内部单击以将其激活。活动修补的源区域将由黄色虚线指示。可以通过拖动来移动修补或其源区域。可以通过拖动其顶点来编辑修补。可以通过右键单击边来添加新顶点。右键单击顶点可将其删除。在 macOS 上，可以使用 Ctrl+单击代替鼠标右键。<br><br>默认情况下， <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>已启用：修补图像和底层图像之间的接缝将穿过它们最相似的区域。这将创建最无缝的结果，但仅使用修补的一部分。将鼠标指针悬停在窗口上时，接缝线由红线指示。如果原始图像中不需要的部分仍然通过修补显示，请使用“@patchwindow.mode.cut@”模式使这些部分透明，如上所述。接缝会绕开透明区域。 <b>@panoramaeditor.sidebar.blendsettings.seamfinding@</b>可以在底部工具栏中禁用。如果禁用，修补将作为一个整体覆盖。边缘仍将被混合，但结果可能不那么无缝。<br><br>如果选择<b>@patchwindow.autosave@</b> ，所有编辑都会立即保存到磁盘。否则，请使用“保存”按钮保存修补后的图像。<br><br>如果通过在 @detailviewer@ 窗口中创建修补来启动 @patchwindow@，则编辑后的修补图像将自动重新加载，并且项目将在几秒钟后更新。修补全景图后，不应再编辑控制点。运行优化器将修改图像的对齐方式，并且修补图像将不再反映图像的原始对齐方式。因此，修补应作为拼接过程的最后一步进行。只需转到 @mainwindow.tabs.sourceimages@ 选项卡并从项目中移除修补图像，即可从头开始。<br><br>除了将修补图像添加到 PTGui 项目中，也可以直接修饰已拼接的全景图：拼接全景图后，启动一个新项目并将拼接的全景图添加为源图像。然后打开 @detailviewer@ 窗口并从那里启动 @patchwindow@。"
 		},
 		{
 			"id": "mainwindow.preprocesstab",

@@ -458,7 +458,7 @@
 		},
 		{
 			"id": "menubar.controlpoints",
-			"txt": "Pontos de controle"
+			"txt": "Pontos de Controle"
 		},
 		{
 			"id": "menubar.tools",
@@ -975,7 +975,7 @@
 		},
 		{
 			"id": "ptguiviewer",
-			"txt": "PTGui - Visualizador"
+			"txt": "PTGui Viewer"
 		},
 		{
 			"id": "lensdatabase",
@@ -1329,7 +1329,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.focallength",
-			"txt": "Comprimento focal:"
+			"txt": "Distância focal:"
 		},
 		{
 			"id": "mainwindow.lensparams.focallength.theoretical",
@@ -1337,7 +1337,7 @@
 		},
 		{
 			"id": "mainwindow.lensparams.focallength.hfov",
-			"txt": "Campo horizontal de visão:"
+			"txt": "Campo de visão horizontal:"
 		},
 		{
 			"id": "mainwindow.lensparams.fisheyefactor",
@@ -1645,7 +1645,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod",
-			"txt": "Unir os planos de mesclagem usando:"
+			"txt": "Combinar os planos de mesclagem usando:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod.truehdr",
@@ -1742,7 +1742,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.warnmissingexposuredata",
 			"format": "html",
-			"txt": "<red>Algumas ou todas as imagens de origem não contêm informações de exposição. O PTGui precisa saber o tempo de exposição de todas as suas imagens de origem.</red> Você pode inserir esses dados na aba <a href=0>@mainwindow.tabs.imageparameters@</a> ."
+			"txt": "<red>Algumas ou todas as imagens de origem não contêm informações de exposição. O PTGui precisa saber o tempo de exposição de todas as suas imagens de origem.</red> Você pode inserir esses dados na aba <a href=0>@mainwindow.tabs.imageparameters@</a>."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warnsingleblendplane",
@@ -1760,7 +1760,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.infounlinked",
 			"format": "html",
-			"txt": "As exposições em bracketing não estão vinculadas; o PTGui tentará alinhar as exposições em bracketing individualmente. Se as imagens foram tiradas de um tripé, você pode querer <a href=0>vincular as exposições em bracketing</a> ."
+			"txt": "As exposições em bracketing não estão vinculadas; o PTGui tentará alinhar as exposições em bracketing individualmente. Se as imagens foram tiradas de um tripé, você pode querer <a href=0>vincular as exposições em bracketing</a>."
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.numblendplanesinfo",
@@ -1769,7 +1769,7 @@
 		{
 			"id": "mainwindow.exposurehdrpanel.warnautoexposure",
 			"format": "html",
-			"txt": "<red>Parece que as imagens foram tiradas com a câmera no modo de exposição automática: a câmera ajustou a exposição para cada conjunto de exposições em bracketing. Provavelmente, o PTGui não conseguirá criar um panorama HDR adequado a partir dessas imagens.</red> Você pode ver os dados de exposição reais na aba <a href=0>@mainwindow.tabs.imageparameters@</a> . Idealmente, o tempo de exposição deve seguir um padrão de repetição (por exemplo, 1/25, 1/100, 1/400, 1/25, 1/100, 1/400, e assim por diante).<br><br>Ao fotografar panoramas HDR, configure a câmera para o modo de exposição manual (o modo 'M' no seletor de modos da câmera) para garantir que a exposição não seja alterada entre os conjuntos de exposições em bracketing. Em cada tempo de exposição usado, o panorama inteiro deve ser coberto."
+			"txt": "<red>Parece que as imagens foram tiradas com a câmera no modo de exposição automática: a câmera ajustou a exposição para cada conjunto de exposições em bracketing. Provavelmente, o PTGui não conseguirá criar um panorama HDR adequado a partir dessas imagens.</red> Você pode ver os dados de exposição reais na aba <a href=0>@mainwindow.tabs.imageparameters@</a>. Idealmente, o tempo de exposição deve seguir um padrão de repetição (por exemplo, 1/25, 1/100, 1/400, 1/25, 1/100, 1/400, e assim por diante).<br><br>Ao fotografar panoramas HDR, configure a câmera para o modo de exposição manual (o modo 'M' no seletor de modos da câmera) para garantir que a exposição não seja alterada entre os conjuntos de exposições em bracketing. Em cada tempo de exposição usado, o panorama inteiro deve ser coberto."
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior",
@@ -1933,7 +1933,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.filenaming.relativepathtxt2",
-			"txt": "(qualquer caminho relativo informado é interpretado a partir da localização do arquivo do projeto )"
+			"txt": "(qualquer caminho relativo informado é interpretado a partir da localização do arquivo do projeto)"
 		},
 		{
 			"id": "mainwindow.projectsettings.filenaming.outputfileoverriddentxt",
@@ -2085,11 +2085,11 @@
 		},
 		{
 			"id": "mainwindow.imageparameters.focallength",
-			"txt": "Comprimento focal"
+			"txt": "Distância focal"
 		},
 		{
 			"id": "mainwindow.imageparameters.fisheyefactor",
-			"txt": "Fator de olho de peixe:"
+			"txt": "Fator de olho de peixe"
 		},
 		{
 			"id": "mainwindow.imageparameters.longshift",
@@ -2185,7 +2185,7 @@
 		},
 		{
 			"id": "mainwindow.optimizertab.focallength",
-			"txt": "Comprimento focal"
+			"txt": "Distância focal"
 		},
 		{
 			"id": "mainwindow.optimizertab.fov",
@@ -2435,7 +2435,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.createpanorama",
-			"txt": "Criar Panorama"
+			"txt": "Criar panorama"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.saveandsendtobatchstitcher",
@@ -2507,7 +2507,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.initializingopencl",
-			"txt": "Inicializando o OpenCL ..."
+			"txt": "Inicializando o OpenCL..."
 		},
 		{
 			"id": "cptable.num",
@@ -2620,7 +2620,7 @@
 		{
 			"id": "philosphere.heading",
 			"format": "html",
-			"txt": "A Criar PhiloSphere consiste na projeção de uma fotografia panorâmica em um Poliedro, imitando a estrutura de uma esfera autêntica. É, sem dúvida, a forma mais adequada de imprimir tais imagens. Desenvolvida por Philo, <a href=\"https://www.philohome.com/rhombicuboctahedron/rhombicuboctahedron.htm\">visite seu site para mais informações.</a><br><br>Para do panorama costurado uma Criar PhiloSphere, clique no botão <b>@philosphere.start@</b> . Você precisará selecionar onde sua imagem panorâmica está armazenada. Ela deve ser um panorama completo de 360° x 180°, na projeção equirretangular. O PTGui processará e fornecerá duas imagens, as quais você poderá imprimir, dobrar e unir para construir sua Criar PhiloSphere."
+			"txt": "Uma PhiloSphere é a projeção de uma fotografia panorâmica em um poliedro, uma forma que se aproxima de uma esfera real. É provavelmente a melhor maneira de imprimir fotografias panorâmicas. Foi inventada por Philo; <a href=\"https://www.philohome.com/rhombicuboctahedron/rhombicuboctahedron.htm\">visite o site dele para obter mais informações.</a><br><br>Para criar uma PhiloSphere, clique no botão <b>@philosphere.start@</b>. Você precisará indicar onde está sua imagem panorâmica. Ela deve ser um panorama de 360° x 180° na projeção equirretangular. O PTGui criará duas imagens, que você poderá imprimir, dobrar e colar para montar sua PhiloSphere."
 		},
 		{
 			"id": "philosphere.outputsize",
@@ -2757,7 +2757,7 @@
 		{
 			"id": "options.foldersandfileshtml",
 			"format": "html",
-			"txt": "Pastas e Arquivos"
+			"txt": "Pastas e arquivos"
 		},
 		{
 			"id": "options.general",
@@ -2805,7 +2805,7 @@
 		},
 		{
 			"id": "options.tooltipmode",
-			"txt": "Exibir Dicas de Ajuda:"
+			"txt": "Mostrar dicas de ferramenta:"
 		},
 		{
 			"id": "options.tooltipmode.no",
@@ -3278,7 +3278,7 @@
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errnoendmarker",
-			"txt": "O código de resposta deve terminar com:\n%0\n\nPor favor, digite a resposta completa, incluindo esta linha."
+			"txt": "O código de resposta deve terminar com:\n%0\n\nDigite a resposta completa, incluindo esta linha."
 		},
 		{
 			"id": "licenseinfo.offlineactivation.errinvalidresponse",
@@ -3303,7 +3303,7 @@
 		{
 			"id": "licenseagreement.privacy",
 			"format": "html",
-			"txt": "Seus dados são tratados de acordo com nossa <a href=0>política de privacidade</a> ."
+			"txt": "Seus dados são tratados de acordo com nossa <a href=0>política de privacidade</a>."
 		},
 		{
 			"id": "licenseagreement.savetofile",
@@ -3421,7 +3421,7 @@
 		},
 		{
 			"id": "txt.runningx",
-			"txt": "%0 está sendo executado ..."
+			"txt": "%0 está sendo executado..."
 		},
 		{
 			"id": "err.blendernotconfigured",
@@ -3593,7 +3593,7 @@
 		},
 		{
 			"id": "batchbuilder.asksendtobatchstitcher",
-			"txt": "Deseja enviar a lista de lote gerada para o Lista de lote agora?"
+			"txt": "Deseja enviar a lista de lote gerada para o Costurador de Lote agora?"
 		},
 		{
 			"id": "batchbuilder.or",
@@ -4032,7 +4032,7 @@
 		},
 		{
 			"id": "focallengthdialog.caption",
-			"txt": "Comprimento focal"
+			"txt": "Distância focal"
 		},
 		{
 			"id": "focallengthdialog.exiflens",
@@ -4068,7 +4068,7 @@
 		},
 		{
 			"id": "focallengthdialog.alwaysusefor",
-			"txt": "Sempre use esses dados para %0"
+			"txt": "Sempre usar estes dados para %0"
 		},
 		{
 			"id": "lensdatabase.xony",
@@ -5433,7 +5433,7 @@
 		},
 		{
 			"id": "gridsetup.errwiderthan360byoverlap",
-			"txt": "Suas configurações resultariam em um panorama maior que 360 °. Se este for um panorama de 360 °, selecione a opção \"@gridsetup.stretch360@\". Caso contrário, aumente a porcentagem de sobreposição horizontal para que as imagens fiquem mais próximas."
+			"txt": "Suas configurações resultariam em um panorama com mais de 360°. Se este for um panorama de 360°, selecione a opção '@gridsetup.stretch360@'. Caso contrário, aumente a porcentagem de sobreposição horizontal para que as imagens fiquem mais próximas."
 		},
 		{
 			"id": "gridsetup.errwiderthan360byspacing",
@@ -5631,11 +5631,11 @@
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedsize",
-			"txt": "As dimensões dessa imagem são diferentes das dimensões da imagem registradas no arquivo de projeto. Por favor, recarregue o projeto.\n\nImagem:\n%0"
+			"txt": "As dimensões dessa imagem são diferentes das dimensões da imagem registradas no arquivo de projeto. Recarregue o projeto.\n\nImagem:\n%0"
 		},
 		{
 			"id": "err.stitcher.imagehasunexpectedpixelformat",
-			"txt": "O formato de pixel desta imagem é diferente do formato de pixel gravado no arquivo de projeto. Por favor, recarregue o projeto.\n\nImagem:\n%0"
+			"txt": "O formato de pixel desta imagem é diferente do formato de pixel gravado no arquivo de projeto. Recarregue o projeto.\n\nImagem:\n%0"
 		},
 		{
 			"id": "warn.alignimagesmissingcontrolpoints",
@@ -5696,7 +5696,7 @@
 		},
 		{
 			"id": "batchstitcher.askmergebatchlist",
-			"txt": "A Lista de lote atual ainda não foi completamente processada. Deseja fechar a Lista de lote atual e substituí-la por esta? Ou os projetos desta Lista de lote devem ser anexados à lista atual?"
+			"txt": "A lista de lote atual ainda não foi completamente processada. Deseja fechar a lista de lote atual e substituí-la por esta? Ou os projetos desta lista de lote devem ser anexados à lista atual?"
 		},
 		{
 			"id": "batchbuilder.helptext.appendbatchlist",
@@ -5710,7 +5710,7 @@
 		{
 			"id": "txt.licenseinfo.reactivationwarning",
 			"format": "html",
-			"txt": "@txt.mustbereactivated@ <a href=0>Renovar a ativação agora ...</a>"
+			"txt": "@txt.mustbereactivated@ <a href=0>Renovar a ativação agora...</a>"
 		},
 		{
 			"id": "txt.mustbereactivated",
@@ -5874,7 +5874,7 @@
 		},
 		{
 			"id": "err.deletecameracurve_inuse",
-			"txt": "Não é possível deletar esta curva da câmera, porque está sendo usada por uma ou mais imagens. Você pode escolher a curva de câmera para cada imagem na aba de @mainwindow.tabs.imageparameters@."
+			"txt": "Não é possível excluir esta curva da câmera porque ela é usada por uma ou mais imagens. A curva da câmera de cada imagem pode ser escolhida na aba @mainwindow.tabs.imageparameters@."
 		},
 		{
 			"id": "panoramaeditor.sidebar.postprocess",
@@ -5934,7 +5934,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.halffloat",
-			"txt": "Meio flutuante"
+			"txt": "Ponto flutuante de 16 bits"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.blenddatatype.float",
@@ -5942,7 +5942,7 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.alignimagesbehavior.optimizeexposure.onlyifalignmentsuccesful",
-			"txt": "mas somente se o alinhamento for bem sucedido"
+			"txt": "mas somente se o alinhamento for bem-sucedido"
 		},
 		{
 			"id": "txt.startupwithshift",
@@ -6253,7 +6253,7 @@
 		{
 			"id": "detailviewer.sidebar.onlyavailableinperspectivemode",
 			"format": "html",
-			"txt": "Esta função está disponível apenas no <a href=0>modo Perspectiva</a> ."
+			"txt": "Esta função está disponível apenas no <a href=0>modo Perspectiva</a>."
 		},
 		{
 			"id": "detailviewer.sidebar.patch.size",
@@ -6322,7 +6322,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.enableblendplanes",
-			"txt": "Habilitar @mainwindow.createpanoramatab.output.blendplanes@"
+			"txt": "Ativar @mainwindow.createpanoramatab.output.blendplanes@"
 		},
 		{
 			"id": "txt.disabledfordngoutput",
@@ -6525,7 +6525,7 @@
 		},
 		{
 			"id": "panoramaeditor.dropper.setwhitebalance",
-			"txt": "Ajuste o equilíbrio de branco (clique em uma área cinza)"
+			"txt": "Ajustar o balanço de branco (clique em uma área cinza)"
 		},
 		{
 			"id": "panoramaeditor.dropper.adjusthdrexposure",
@@ -6576,7 +6576,7 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"txt": "Exposições em bracketing"
+			"txt": "imagens em bracketing"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",
@@ -6600,7 +6600,7 @@
 		},
 		{
 			"id": "menubar.help.upgrade",
-			"txt": "Atualizar para PTGui Pro"
+			"txt": "Fazer upgrade para o PTGui Pro"
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.seamfindingprecision.warnslow",
@@ -6658,7 +6658,7 @@
 		{
 			"id": "detailviewer.sidebar.patch.wrongblendsettings",
 			"format": "html",
-			"txt": "Esta função está disponível somente quando o Mesclar como a imagem @panoramaeditor.sidebar.blendsettings.blender.zerooverlap@ é usado e a compensação de exposição está ativada. <a href=0>Corrigir agora.</a>"
+			"txt": "Esta função está disponível somente quando o algoritmo de mesclagem @panoramaeditor.sidebar.blendsettings.blender.zerooverlap@ é usado e a compensação de exposição está ativada. <a href=0>Corrigir agora.</a>"
 		},
 		{
 			"id": "dng.outputwillbeover4gb",
@@ -6836,7 +6836,7 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "O Banco de Dados de Lentes pode ser usado para armazenar e recuperar parâmetros de lentes personalizados."
+			"helptext": "<b>@lensdatabase@</b>\r<br>\r<br>Você pode usar o banco de dados de lentes para armazenar e recuperar os parâmetros de uma lente. O banco de dados de lentes está inicialmente vazio e é usado apenas para seus próprios dados. Pode ser aberto usando @menubar.tools@ | @lensdatabase@. Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos, configurando o PTGui para carregar configurações de lentes específicas automaticamente sempre que uma imagem de uma determinada lente é carregada.\r<br>\r<br>O banco de dados de lentes consiste em dois painéis: o painel esquerdo é uma lista de registros do banco de dados de lentes. Quando um registro é selecionado, o painel direito mostra as propriedades do registro do banco de dados de lentes selecionado.\r<br>\r<br><b>Usando o banco de dados de lentes</b>\r<br>\r<br>A janela do banco de dados da lente pode ser aberta via @menubar.tools@ | @lensdatabase@. Os registros não são carregados e salvos diretamente na janela do Banco de Dados de Lentes; em vez disso, isso é feito a partir da aba @mainwindow.tabs.lenssettings@ na janela principal. Se a aba @mainwindow.tabs.lenssettings@ não for mostrada, pressione o botão @advanced@ na barra lateral da janela principal. Na aba @mainwindow.tabs.lenssettings@, pressione o botão @lensdatabase@ para carregar ou armazenar as configurações atuais da lente de ou para o banco de dados de lentes.\r<br>\r<br>Os seguintes parâmetros são armazenados no banco de dados de lentes:\r<br>• Projeção da lente (retilínea, olho de peixe, etc)\r<br>• Distância focal (para projeções retilíneas e Fator de olho de peixe:) ou campo de visão horizontal (para projeção equirretangular e cilíndrica)\r<br>• Fator de olho de peixe: (para lentes Fator de olho de peixe:)\r<br>• Configurações de recorte\r<br>• Correção de distorção da lente\r<br>• Deslocamento da lente\r<br>• Correção de @shear@\r<br>\r<br><b>Associações EXIF</b>\r<br>\r<br>Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos. Quando há uma associação, as configurações do Banco de Dados de Lentes são aplicadas automaticamente quando uma imagem dessa combinação específica de câmera/lente é carregada. As associações podem ser feitas de duas maneiras:\r<br>\r<br>Se imagens de uma câmera/lente não reconhecida forem carregadas, o PTGui solicitará que você digite o tipo de lente e a distância focal. Na mesma janela há uma caixa de seleção 'sempre use esses dados para ... [combinação câmera/lente]'. Se essa caixa for marcada, um novo registro do banco de dados da lente será feito e associado aos dados EXIF da imagem.\r<br>\r<br>As associações também podem ser feitas manualmente a partir da aba @mainwindow.tabs.lenssettings@: depois de carregar uma imagem, clique no botão EXIF e escolha '@mainwindow.lensparams.makeexifassociation@' para fazer uma associação.\r<br>\r<br>Para remover uma associação, abra a janela do Banco de Dados de Lentes, selecione a associação na tabela à direita e pressione o botão Remover."
 		},
 		{
 			"id": "cameradatabase",
@@ -7022,7 +7022,7 @@
 		{
 			"id": "mainwindow.toolbar.panoramaeditor",
 			"label": "@panoramaeditor@",
-			"helptext": "O Editor de Panorama mostra uma visualização ao vivo do panorama montado e fornece opções para nivelar, cortar e definir a projeção e o campo de visão."
+			"helptext": "O Editor de Panorama mostra uma visualização ao vivo do panorama costurado e fornece opções para nivelar, cortar e definir a projeção e o campo de visão."
 		},
 		{
 			"id": "mainwindow.toolbar.controlpointstable",
@@ -7102,7 +7102,7 @@
 		},
 		{
 			"id": "lensparams.theoreticalfocallength",
-			"helptext": "Comprimento focal teórico, determinado a partir dos dados EXIF. Pode estar vazio.<br><br>Se disponível, @menubar.project@ | @menubar.project.initializeandoptimize@ redefinirá a distância focal para esse valor."
+			"helptext": "Distância focal teórica, determinada a partir dos dados EXIF. Pode estar vazio.<br><br>Se disponível, @menubar.project@ | @menubar.project.initializeandoptimize@ redefinirá a distância focal para esse valor."
 		},
 		{
 			"id": "lensparams.horizontalfieldofview",
@@ -7121,7 +7121,7 @@
 		{
 			"id": "lensparams.shift",
 			"helptext": "Compensação do deslocamento da lente, para corrigir o desalinhamento entre o centro óptico da lente e o centro da imagem. O PTGui determina esses valores automaticamente.",
-			"morehelptext": "<br><br>A correção de distorção de lente e o ajuste para a criação de panoramas precisam ser realizados considerando o centro óptico da lente. Devido a variações mecânicas, o eixo óptico da lente frequentemente não coincide com o centro do sensor da câmera. Esse desajuste precisa ser corrigido para garantir a precisão na montagem das imagens.\r<br>O ajuste é representado como um percentual das dimensões maiores e menores das imagens, permitindo que os mesmos valores sejam aplicados a imagens de diferentes tamanhos e orientações, seja paisagem ou retrato.\r<br>O PTGui, por padrão, aplica o mesmo ajuste a todas as imagens no projeto (ou a todas as imagens que compartilham o mesmo perfil de lente). Caso tenha sido utilizada uma lente tilt-shift com ajustes variados de deslocamento para cada foto, é possível habilitar ajustes específicos para cada imagem na opção '@mainwindow.lensparams.useindividual@' abaixo."
+			"morehelptext": "<br><br>A correção de distorção de lente e o ajuste para a criação de panoramas precisam ser realizados considerando o centro óptico da lente. Devido a variações mecânicas, o eixo óptico da lente frequentemente não coincide com o centro do sensor da câmera. Esse desajuste precisa ser corrigido para garantir a precisão na costura das imagens.\r<br>O ajuste é representado como um percentual das dimensões maiores e menores das imagens, permitindo que os mesmos valores sejam aplicados a imagens de diferentes tamanhos e orientações, seja paisagem ou retrato.\r<br>O PTGui, por padrão, aplica o mesmo ajuste a todas as imagens no projeto (ou a todas as imagens que compartilham o mesmo perfil de lente). Caso tenha sido utilizada uma lente tilt-shift com ajustes variados de deslocamento para cada foto, é possível habilitar ajustes específicos para cada imagem na opção '@mainwindow.lensparams.useindividual@' abaixo."
 		},
 		{
 			"id": "lensparams.shear",
@@ -7172,7 +7172,7 @@
 		},
 		{
 			"id": "croptab.individualcrop",
-			"helptext": "Use deslocamento de recorte individual para esta imagem.",
+			"helptext": "Use deslocamento de corte individual para esta imagem.",
 			"morehelptext": "<br><br>Por padrão, todas as imagens (ou todas as imagens que utilizam o mesmo perfil de lente) usarão as mesmas configurações de recorte. Ao marcar esta caixa, a área de recorte para esta imagem específica pode ser modificada. Isso pode ser útil para configurações com múltiplas câmeras e câmeras 360 de captura única, onde cada lente terá a mesma projeção, mas com um deslocamento diferente.<br><br>Isso apenas <b>desloca</b> a área de recorte; seu tamanho permanecerá o mesmo das outras imagens. Se for necessário um recorte de tamanho diferente, use os parâmetros individuais da lente para esta imagem.<br><br>Corresponde à caixa de seleção 'recorte' na seção '@mainwindow.lensparams.useindividual@' na aba @mainwindow.tabs.lenssettings@."
 		},
 		{
@@ -7307,7 +7307,7 @@
 		{
 			"id": "cptab.cptypetoadd",
 			"helptext": "Tipo do próximo ponto de controle a adicionar.",
-			"morehelptext": "<br><br><b>@cptable.normal@:</b> um ponto de controle comum, usado para o alinhamento das imagens. O otimizador modifica as posições das imagens e outros parâmetros para que os pontos de controle correspondentes em ambas as imagens de origem se sobreponham no panorama finalizado. É possível adicionar pontos de controle normais somente quando imagens distintas são mostradas nas áreas esquerda e direita da tela.<br><br><b>@cptable.horizontalline@ e @cptable.verticalline@:</b> são um tipo especial de ponto de controle, usados para o nivelamento de panoramas. Geralmente, seleciona-se a mesma imagem para os painéis da esquerda e da direita. Primeiro, faça um clique no painel da esquerda sobre um elemento que seja vertical ou horizontal, depois, faça um clique em um local diferente do mesmo elemento, mas no painel da direita. <br><br>O otimizador (e a função @panoeditor.menubar.edit.level@ no Panorama Editor) realinhará o panorama de maneira que os dois pontos selecionados configurem uma linha reta vertical ou horizontal na projeção do panorama. <br><br>Devido ao uso comum da projeção equirectangular para panoramas esféricos (que mantém retas todas as linhas verticais, mas não as horizontais), recomenda-se utilizar pontos de controle do tipo @cptable.verticalline@ para nivelamento. Os pontos de controle de @cptable.horizontalline@ são aconselháveis somente para o horizonte da cena (a exemplo de panoramas marítimos), já que o horizonte é a única linha horizontal que se conserva reta na projeção equirectangular.<br><br><b>@cptable.newline@:</b> O PTGui oferece também pontos de controle de tipo linha reta genérica. O objetivo do otimizador é ajustar as imagens de maneira que esses pontos constituam uma linha reta no panorama, que não precisa ser obrigatoriamente horizontal ou vertical. Isso é especialmente útil para o alinhamento de elementos como cabos de eletricidade suspensos, nos quais pontos específicos não são facilmente identificáveis. Selecione @cptable.newline@ para iniciar uma nova linha. Em seguida, marque dois pontos da linha nas imagens dos painéis esquerdo e direito. O nome identificador será alterado para Linha 1, permitindo a adição de mais pontos para a mesma linha.<br><br>Para mudar o tipo de um ponto de controle já existente, basta clicar com o botão direito do mouse em seu marcador."
+			"morehelptext": "<br><br><b>@cptable.normal@:</b> um ponto de controle comum, usado para o alinhamento das imagens. O otimizador modifica as posições das imagens e outros parâmetros para que os pontos de controle correspondentes em ambas as imagens de origem se sobreponham no panorama finalizado. É possível adicionar pontos de controle normais somente quando imagens distintas são mostradas nas áreas esquerda e direita da tela.<br><br><b>@cptable.horizontalline@ e @cptable.verticalline@:</b> são um tipo especial de ponto de controle, usados para o nivelamento de panoramas. Geralmente, seleciona-se a mesma imagem para os painéis da esquerda e da direita. Primeiro, faça um clique no painel da esquerda sobre um elemento que seja vertical ou horizontal, depois, faça um clique em um local diferente do mesmo elemento, mas no painel da direita. <br><br>O otimizador (e a função @panoeditor.menubar.edit.level@ no Editor de Panorama) realinhará o panorama de maneira que os dois pontos selecionados configurem uma linha reta vertical ou horizontal na projeção do panorama. <br><br>Devido ao uso comum da projeção equirectangular para panoramas esféricos (que mantém retas todas as linhas verticais, mas não as horizontais), recomenda-se utilizar pontos de controle do tipo @cptable.verticalline@ para nivelamento. Os pontos de controle de @cptable.horizontalline@ são aconselháveis somente para o horizonte da cena (a exemplo de panoramas marítimos), já que o horizonte é a única linha horizontal que se conserva reta na projeção equirectangular.<br><br><b>@cptable.newline@:</b> O PTGui oferece também pontos de controle de tipo linha reta genérica. O objetivo do otimizador é ajustar as imagens de maneira que esses pontos constituam uma linha reta no panorama, que não precisa ser obrigatoriamente horizontal ou vertical. Isso é especialmente útil para o alinhamento de elementos como cabos de eletricidade suspensos, nos quais pontos específicos não são facilmente identificáveis. Selecione @cptable.newline@ para iniciar uma nova linha. Em seguida, marque dois pontos da linha nas imagens dos painéis esquerdo e direito. O nome identificador será alterado para Linha 1, permitindo a adição de mais pontos para a mesma linha.<br><br>Para mudar o tipo de um ponto de controle já existente, basta clicar com o botão direito do mouse em seu marcador."
 		},
 		{
 			"id": "cptab.cptable",
@@ -7331,7 +7331,7 @@
 		{
 			"id": "optimizertab.minimizelensdistortion",
 			"helptext": "Ative a otimização da distorção da lente e do deslocamento da lente.",
-			"morehelptext": "<br><br>Ao ser habilitado, o otimizador modificará as configurações pertinentes na aba @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@:</b> não haverá otimização da distorção da lente. Essa opção é vantajosa quando se usam dados de lentes já calibrados.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@:</b> foca na otimização somente do parâmetro 'b' da distorção da lente. Recomendado quando há poucos pontos de controle ou quando as imagens têm problemas de paralaxe, minimizando o risco de ajuste excessivo.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@:</b> Realiza a otimização total da distorção da lente (a, b e c).<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@ (a configuração recomendada):</b> Realiza a otimização total da distorção da lente e também do deslocamento da lente. Esse processo garantirá a montagem/costura mais exata."
+			"morehelptext": "<br><br>Ao ser habilitado, o otimizador modificará as configurações pertinentes na aba @mainwindow.tabs.lenssettings@.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.no@:</b> não haverá otimização da distorção da lente. Essa opção é vantajosa quando se usam dados de lentes já calibrados.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.medium@:</b> foca na otimização somente do parâmetro 'b' da distorção da lente. Recomendado quando há poucos pontos de controle ou quando as imagens têm problemas de paralaxe, minimizando o risco de ajuste excessivo.<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavy@:</b> Realiza a otimização total da distorção da lente (a, b e c).<br><br><b>@mainwindow.optimizertab.minimizelensdistortion.heavyplusshift@ (a configuração recomendada):</b> Realiza a otimização total da distorção da lente e também do deslocamento da lente. Esse processo garantirá a costura mais exata."
 		},
 		{
 			"id": "optimizertab.simplebutton",
@@ -7370,13 +7370,13 @@
 		},
 		{
 			"id": "exposurehdrtab.truehdrmode",
-			"helptext": "Combine planos de mescla para criar uma imagem com alto alcance dinâmico.",
+			"helptext": "Combine planos de mesclagem para criar uma imagem com alto alcance dinâmico.",
 			"morehelptext": "<br><br>A imagem em alta faixa dinâmica (HDR) abrange toda a faixa dinâmica, das áreas mais escuras às mais claras do panorama. Se desejar, é possível aplicar mapeamento de tons para criar uma imagem de faixa dinâmica baixa, adequada para ser exibida ou impressa.<br><br>Ajustes podem ser feitos na barra lateral do Editor de Panorama."
 		},
 		{
 			"id": "exposurehdrtab.exposurefusionmode",
-			"helptext": "Una os planos de mescla utilizando a fusão de exposição.",
-			"morehelptext": "<br><br>A Fusão de Exposição combina os planos de mescla diretamente em uma imagem com mapeamento de tons e baixa faixa dinâmica. Isso elimina a etapa de gerar inicialmente uma imagem de alta faixa dinâmica para mapeamento de tons.<br><br>Os ajustes podem ser feitos na barra lateral do Editor de Panorama."
+			"helptext": "Una os planos de mesclagem utilizando a fusão de exposição.",
+			"morehelptext": "<br><br>A fusão de exposição combina os planos de mesclagem diretamente em uma imagem com mapeamento de tons e baixa faixa dinâmica. Isso elimina a etapa de gerar inicialmente uma imagem de alta faixa dinâmica para mapeamento de tons.<br><br>Os ajustes podem ser feitos na barra lateral do Editor de Panorama."
 		},
 		{
 			"id": "exposurehdrtab.dontgroupintoblendplanes",
@@ -7438,7 +7438,7 @@
 		{
 			"id": "projectsettingstab.alignimagesbehavior",
 			"helptext": "Esta seção controla o que acontece quando '@alignimages@' é clicado na aba @mainwindow.tabs.projectassistant@ ou quando um projeto é carregado no Costurador de Lote e '@alignimages@' é ativado em @mainwindow.projectsettings.batchstitcheractions@ abaixo.",
-			"morehelptext": "<br><br>'@alignimages@' realiza vários passos para configurar o panorama: primeiro, são gerados pontos de controle, em seguida, as imagens são alinhadas com base nesses pontos. Opcionalmente, o panorama é nivelado e uma projeção adequada é escolhida conforme o campo de visão.<br><br>A personalização desse comportamento pode ser útil, em particular, ao usar modelos ou quando '@alignimages@' é executado como parte da união em lote. Por exemplo, a projeção desejada pode já estar definida no modelo e não deve ser alterada durante a costura em lote."
+			"morehelptext": "<br><br>'@alignimages@' realiza vários passos para configurar o panorama: primeiro, são gerados pontos de controle, em seguida, as imagens são alinhadas com base nesses pontos. Opcionalmente, o panorama é nivelado e uma projeção adequada é escolhida conforme o campo de visão.<br><br>A personalização desse comportamento pode ser útil, em particular, ao usar modelos ou quando '@alignimages@' é executado como parte da costura em lote. Por exemplo, a projeção desejada pode já estar definida no modelo e não deve ser alterada durante a costura em lote."
 		},
 		{
 			"id": "projectsettingstab.alignimages.generatecp",
@@ -7461,12 +7461,12 @@
 		{
 			"id": "projectsettingstab.alignimages.straighten",
 			"helptext": "Tente endireitar o panorama",
-			"morehelptext": "<br><br>Endireitar moverá ou girará o panorama de forma que todas as imagens tenham aproximadamente o mesmo ângulo @roll@ (para um panorama de várias linhas) ou todas as imagens tenham aproximadamente o mesmo ângulo @pitch@ (para um panorama de linha única). Se a câmera estiver devidamente nivelada, isso deve resultar em uma imagem nivelada.<br><br>Se a câmera não estiver nivelada, será necessário um nivelamento adicional usando pontos de controle @cptable.verticalline@ (consulte a aba @mainwindow.tabs.controlpoints@).<br><br>Essa função também pode ser acessada pela <optional platform='windows linux'>barra de menus na janela do Panorama Editor (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>barra de menu: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
+			"morehelptext": "<br><br>Endireitar moverá ou girará o panorama de forma que todas as imagens tenham aproximadamente o mesmo ângulo @roll@ (para um panorama de várias linhas) ou todas as imagens tenham aproximadamente o mesmo ângulo @pitch@ (para um panorama de linha única). Se a câmera estiver devidamente nivelada, isso deve resultar em uma imagem nivelada.<br><br>Se a câmera não estiver nivelada, será necessário um nivelamento adicional usando pontos de controle @cptable.verticalline@ (consulte a aba @mainwindow.tabs.controlpoints@).<br><br>Essa função também pode ser acessada pela <optional platform='windows linux'>barra de menus na janela do Editor de Panorama (@menubar.edit@ | @panoeditor.menubar.edit.straightenpano@).</optional><optional platform='mac'>barra de menu: Editor de Panorama | @menubar.edit@ | @panoeditor.menubar.edit.straightenpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.fit",
 			"helptext": "Ajuste o campo de visão do panorama para que a imagem ocupe todo o quadro.",
-			"morehelptext": "<br><br>Esta função também pode ser acessada a partir da <optional platform='windows linux'>barra de menus na janela do Panorama Editor (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>barra de menu: Panorama Editor | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
+			"morehelptext": "<br><br>Esta função também pode ser acessada a partir da <optional platform='windows linux'>barra de menus na janela do Editor de Panorama (@menubar.edit@ | @panoeditor.menubar.edit.fitpano@).</optional><optional platform='mac'>barra de menu: Editor de Panorama | @menubar.edit@ | @panoeditor.menubar.edit.fitpano@.</optional>"
 		},
 		{
 			"id": "projectsettingstab.alignimages.chooseprojection",
@@ -7523,7 +7523,7 @@
 		{
 			"id": "projectsettingstab.templatebehavior.panoramasettings",
 			"helptext": "Se ativado, copie todos os parâmetros relacionados a saída e projeção para o projeto de destino.",
-			"morehelptext": "Os seguintes parâmetros são copiados:<br><br>• Projeção do panorama e campo de visão\r<br>• Recorte de saída\r<br>• Tamanho de saída (largura x altura)\r<br>• Formato do arquivo de saída e configurações associadas\r<br>• Configurações do mesclador\r<br>• Configurações de HDR, fusão de exposição e mapeamento de tons\r<br>• Interpolador\r<br>• Configurações de otimização de exposição (para correção de exposição e vinheta)\r<br>• Balanço de branco global e compensação de exposição\r<br>• Configurações de metadados para o panorama\r<br>"
+			"morehelptext": "Os seguintes parâmetros são copiados:<br><br>• Projeção do panorama e campo de visão\r<br>• Corte da saída\r<br>• Tamanho de saída (largura x altura)\r<br>• Formato do arquivo de saída e configurações associadas\r<br>• Configurações do mesclador\r<br>• Configurações de HDR, fusão de exposição e mapeamento de tons\r<br>• Interpolador\r<br>• Configurações de otimização de exposição (para correção de exposição e vinheta)\r<br>• Balanço de branco global e compensação de exposição\r<br>• Configurações de metadados para o panorama\r<br>"
 		},
 		{
 			"id": "projectsettingstab.templatebehavior.pojectsettings",
@@ -7608,7 +7608,7 @@
 		{
 			"id": "createpanoramatab.fixsize",
 			"helptext": "Você pode definir o tamanho da saída em número de pixels ou no tamanho ideal (ou uma fração dele).",
-			"morehelptext": "<br><br><b>@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@:</b> o tamanho de saída será mantido no número de pixels especificado. Se a proporção da imagem mudar (por exemplo, devido à alteração da projeção, campo de visão panorâmico ou recorte de saída), a largura e a altura podem variar, mas o número total de pixels permanecerá o mesmo. Para panoramas esféricos, normalmente é usada uma projeção equirretangular 2:1, então essa opção resultará em uma largura e altura fixas.<br><br><b>@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.percentofoptimumsize@:</b> mantenha o panorama no tamanho ideal, ou na porcentagem especificada do tamanho ideal.<br><br>O tamanho ideal é a dimensão de saída na qual a resolução do panorama iguala a resolução das imagens de origem. Em outras palavras, nenhum detalhe das imagens de origem será perdido.<br><br>Como a deformação da imagem não é uniforme em todo o panorama, não há um tamanho ideal verdadeiro: algumas partes das imagens de origem podem ser ampliadas enquanto outras partes podem ser reduzidas. Portanto, de forma um tanto arbitrária, o PTGui considera o tamanho ideal como o tamanho onde a resolução angular do centro das imagens de origem iguala a resolução angular do centro do panorama. Se forem usadas imagens de várias lentes, esse cálculo será baseado na imagem de origem com a maior resolução.<br><br>Como o tamanho ideal depende de vários parâmetros, incluindo a distância focal da lente que geralmente é ajustada pelo otimizador, o tamanho ideal pode variar ligeiramente após cada otimização. Isso também depende da colocação dos pontos de controle. Se essa variação não for desejada, escolha um tamanho desejado e selecione '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'."
+			"morehelptext": "<br><br><b>@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@:</b> o tamanho de saída será mantido no número de pixels especificado. Se a proporção da imagem mudar (por exemplo, devido à alteração da projeção, campo de visão panorâmico ou corte da saída), a largura e a altura podem variar, mas o número total de pixels permanecerá o mesmo. Para panoramas esféricos, normalmente é usada uma projeção equirretangular 2:1, então essa opção resultará em uma largura e altura fixas.<br><br><b>@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.percentofoptimumsize@:</b> mantenha o panorama no tamanho ideal, ou na porcentagem especificada do tamanho ideal.<br><br>O tamanho ideal é a dimensão de saída na qual a resolução do panorama iguala a resolução das imagens de origem. Em outras palavras, nenhum detalhe das imagens de origem será perdido.<br><br>Como a deformação da imagem não é uniforme em todo o panorama, não há um tamanho ideal verdadeiro: algumas partes das imagens de origem podem ser ampliadas enquanto outras partes podem ser reduzidas. Portanto, de forma um tanto arbitrária, o PTGui considera o tamanho ideal como o tamanho onde a resolução angular do centro das imagens de origem iguala a resolução angular do centro do panorama. Se forem usadas imagens de várias lentes, esse cálculo será baseado na imagem de origem com a maior resolução.<br><br>Como o tamanho ideal depende de vários parâmetros, incluindo a distância focal da lente que geralmente é ajustada pelo otimizador, o tamanho ideal pode variar ligeiramente após cada otimização. Isso também depende da colocação dos pontos de controle. Se essa variação não for desejada, escolha um tamanho desejado e selecione '@mainwindow.createpanoramatab.fixsize@ ... @mainwindow.createpanoramatab.fixsize.megapixels@'."
 		},
 		{
 			"id": "createpanoramatab.hundredpercent",
@@ -8156,7 +8156,7 @@
 		{
 			"id": "converttocubic.targetformat",
 			"helptext": "Formato de destino da conversão.",
-			"morehelptext": "<br><br><b>@cubicconverter.convertto.qtvr@:</b> O QTVR era um dialeto especial no formato de vídeo .mov do QuickTime que suporta a reprodução interativa de panoramas esféricos. Por muitos anos, esse foi o formato escolhido para incorporar panoramas em páginas da Web: o plugin do QuickTime foi instalado em todos os Macs e em muitos computadores Windows (incluído no iTunes para Windows). Em 2009, a Apple removeu do QuickTime o suporte ao QTVR, portanto, ele deve ser considerado um formato obsoleto agora.<br><br><b>@cubicconverter.convertto.cubefacestrip@:</b> converte em 6 faces de cubos, colocados em uma única imagem como uma faixa horizontal.<br><br><b>@cubicconverter.convertto.cubefaces@:</b> converte em 6 imagens individuais de faces do cubo."
+			"morehelptext": "<br><br><b>@cubicconverter.convertto.qtvr@:</b> O QTVR era um dialeto especial no formato de vídeo .mov do QuickTime que suporta a reprodução interativa de panoramas esféricos. Por muitos anos, esse foi o formato escolhido para incorporar panoramas em páginas da Web: o plugin do QuickTime foi instalado em todos os Macs e em muitos computadores Windows (incluído no iTunes para Windows). Em 2009, a Apple removeu do QuickTime o suporte ao QTVR, portanto, ele deve ser considerado um formato obsoleto agora.<br><br><b>@cubicconverter.convertto.cubefacestrip@:</b> converte em 6 faces de cubo, dispostas em uma única imagem como uma faixa horizontal.<br><br><b>@cubicconverter.convertto.cubefaces@:</b> converte em 6 imagens individuais de faces do cubo."
 		},
 		{
 			"id": "converttocubic.fileformat",
@@ -8509,7 +8509,7 @@
 		},
 		{
 			"id": "options.showroundedvalues",
-			"helptext": "Se ativado, os campos que não estão sendo editados mostram valores truncados. Por exemplo, 28,1876 será arredondado para 28,2 quando o cursor não estiver na caixa de edição."
+			"helptext": "Se ativado, os campos que não estão sendo editados mostram valores arredondados. Por exemplo, 28,1876 será arredondado para 28,2 quando o cursor não estiver na caixa de edição."
 		},
 		{
 			"id": "options.checkforupdates",
@@ -8574,11 +8574,11 @@
 		{
 			"id": "options.viewers.viewerapp",
 			"helptext": "Configure aplicativos externos para visualizar ou editar panoramas. Digite o caminho completo para o executável ou use o botão @browse@ para localizar o aplicativo.",
-			"morehelptext": "<br><br>Os aplicativos configurados aqui aparecerão nas listas pop-up para:<br>• o botão @mainwindow.previewtab.previewbutton@ na aba @mainwindow.tabs.preview@<br>• o botão @mainwindow.createpanoramatab.view@ na aba @mainwindow.tabs.createpanorama@<br>• o botão da barra de ferramentas 'abrir no visualizador externo' no Editor de Panorama.<br><br>Além dos aplicativos configurados aqui, serão exibidas opções para abrir no Visualizador PTGui (se o panorama tiver projeção equirretangular), para abrir a pasta de saída e para abrir o arquivo no visualizador de imagens padrão do sistema operacional."
+			"morehelptext": "<br><br>Os aplicativos configurados aqui aparecerão nas listas pop-up para:<br>• o botão @mainwindow.previewtab.previewbutton@ na aba @mainwindow.tabs.preview@<br>• o botão @mainwindow.createpanoramatab.view@ na aba @mainwindow.tabs.createpanorama@<br>• o botão da barra de ferramentas 'abrir no visualizador externo' no Editor de Panorama.<br><br>Além dos aplicativos configurados aqui, serão exibidas opções para abrir no PTGui Viewer (se o panorama tiver projeção equirretangular), para abrir a pasta de saída e para abrir o arquivo no visualizador de imagens padrão do sistema operacional."
 		},
 		{
 			"id": "options.cpeditor.zoomersize",
-			"helptext": "Dimensões da janela de ampliação flutuante na aba @mainwindow.tabs.controlpoints@. Observe que isso é medido nos pixels da imagem de origem; o tamanho real na tela também depende do fator de ampliação."
+			"helptext": "Dimensões da lupa flutuante na aba @mainwindow.tabs.controlpoints@. Observe que isso é medido nos pixels da imagem de origem; o tamanho real na tela também depende do fator de ampliação."
 		},
 		{
 			"id": "options.cpeditor.zoomermagnification",
@@ -8628,7 +8628,7 @@
 		{
 			"id": "options.plugins.smartblend.application",
 			"helptext": "Selecione o caminho do executável Smartblend ou clique em @browse@ para selecioná-lo no disco.",
-			"morehelptext": "<br><br>Smartblend é um aplicativo de mistura de panorama de terceiros. O Smartblend pode ser selecionado para ser usado na mesclagem na aba @mainwindow.tabs.createpanorama@, em '@mainwindow.createpanoramatab.blendusing@'."
+			"morehelptext": "<br><br>Smartblend é um aplicativo de mesclagem de panoramas de terceiros. O Smartblend pode ser selecionado para ser usado na mesclagem na aba @mainwindow.tabs.createpanorama@, em '@mainwindow.createpanoramatab.blendusing@'."
 		},
 		{
 			"id": "options.plugins.smartblend.cmdline",
@@ -8641,7 +8641,7 @@
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",
-			"helptext": "Se ativado, os plugins de mistura Enblend e Smartblend serão executados em uma janela separada de prompt de comando (DOS) durante a costura.",
+			"helptext": "Se ativado, os plugins de mesclagem Enblend e Smartblend serão executados em uma janela separada de prompt de comando (DOS) durante a costura.",
 			"morehelptext": "<br><br>Isso pode ser útil para depurar problemas com o Enblend ou o Smartblend. Se ativado, o plugin será executado em uma janela de prompt de comando ('caixa DOS'), para que você possa ver o progresso detalhado.<br><br>Recomenda-se desabilitar esta configuração: ao fazer com que os plugins sejam executados em segundo plano, o PTGui poderá capturar e exibir qualquer mensagem de erro. Se ocorrer um erro durante a execução de um plugin em uma janela de prompt de comando, o PTGui não poderá capturar a mensagem de erro e a janela será fechada antes que você tenha a oportunidade de ler a mensagem de erro."
 		},
 		{
@@ -8660,7 +8660,7 @@
 		},
 		{
 			"id": "options.advanced.gpuacceleration.enableforpreview",
-			"helptext": "Desabilite isso se você tiver problemas ou travar enquanto estiver usando o Panorama Editor ou o Visualizador de Detalhes."
+			"helptext": "Desabilite isso se você tiver problemas ou travar enquanto estiver usando o Editor de Panorama ou o Visualizador de Detalhes."
 		},
 		{
 			"id": "options.advanced.gpuacceleration.device",
@@ -8690,7 +8690,7 @@
 		{
 			"id": "photometricsettings.optimizevignetting",
 			"helptext": "Configure se o vinheta será otimizado.",
-			"morehelptext": "<br><br>A vinheta também é chamada de &quot;queda de luz&quot;. O efeito de vinheta faz com que uma imagem fique mais escura em direção aos cantos. É um artefato da lente; geralmente o efeito é mais forte em aberturas maiores (valores mais baixos de f-stop). A vinheta é a principal causa de incompatibilidade de exposição em panoramas.<br><br><b>Desativado:</b> o vinheta não será otimizado e a curva de vinheta será redefinida para zero na próxima otimização.<br><br><b>@photometricsettings.enabled@:</b> a vinheta será otimizada.<br><br><b>@photometricsettings.keepcurrent@:</b> os parâmetros atuais de vinheta serão mantidos."
+			"morehelptext": "<br><br>A vinheta também é chamada de &quot;queda de luz&quot;. O efeito de vinheta faz com que uma imagem fique mais escura em direção aos cantos. É um artefato da lente; geralmente o efeito é mais forte em aberturas maiores (valores mais baixos de f-stop). A vinheta é a principal causa de incompatibilidade de exposição em panoramas.<br><br><b>Desativado:</b> a vinheta não será otimizada e a curva de vinheta será redefinida para zero na próxima otimização.<br><br><b>@photometricsettings.enabled@:</b> a vinheta será otimizada.<br><br><b>@photometricsettings.keepcurrent@:</b> os parâmetros atuais de vinheta serão mantidos."
 		},
 		{
 			"id": "photometricsettings.optimizecameracurve",
@@ -8784,13 +8784,13 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
-			"helptext": "Ativar Fusão de Exposição para imagens sem bracketing",
-			"morehelptext": "<br><br>Normalmente, a Fusão de Exposição é usada para combinar múltiplas exposições em bracketing em uma única imagem com faixa dinâmica reduzida. No entanto, o PTGui também pode usar a fusão de exposição em imagens únicas, criando cópias artificiais mais escuras e mais claras da mesma imagem. Isso aumenta a visibilidade dos detalhes nas sombras e nos destaques, semelhante ao mapeamento de tons."
+			"helptext": "Ativar Fusão de exposição para imagens sem bracketing",
+			"morehelptext": "<br><br>Normalmente, a Fusão de exposição é usada para combinar múltiplas exposições em bracketing em uma única imagem com faixa dinâmica reduzida. No entanto, o PTGui também pode usar a fusão de exposição em imagens únicas, criando cópias artificiais mais escuras e mais claras da mesma imagem. Isso aumenta a visibilidade dos detalhes nas sombras e nos destaques, semelhante ao mapeamento de tons."
 		},
 		{
 			"id": "panoramaeditor.sidebar.exposurefusionsettings.enable",
-			"helptext": "Combine exposições em bracketing usando Fusão de Exposição",
-			"morehelptext": "<br><br>A Fusão de Exposição é utilizada para combinar múltiplas exposições em bracketing em uma única imagem com faixa dinâmica reduzida. Também é possível usar a Fusão de Exposição em imagens únicas, sem bracketing, criando cópias artificiais mais escuras e mais claras da mesma imagem. Isso aumenta a visibilidade dos detalhes nas sombras e nos destaques, semelhante ao mapeamento de tons."
+			"helptext": "Combine exposições em bracketing usando Fusão de exposição",
+			"morehelptext": "<br><br>A fusão de exposição é utilizada para combinar múltiplas exposições em bracketing em uma única imagem com faixa dinâmica reduzida. Também é possível usar a Fusão de exposição em imagens únicas, sem bracketing, criando cópias artificiais mais escuras e mais claras da mesma imagem. Isso aumenta a visibilidade dos detalhes nas sombras e nos destaques, semelhante ao mapeamento de tons."
 		},
 		{
 			"id": "photometricsettings.optimizewhitebalance",
@@ -8881,8 +8881,8 @@
 		},
 		{
 			"id": "panoramaeditor.sidebar.blendsettings.blender",
-			"helptext": "O algoritmo de mistura a ser usado.",
-			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@:</b> Este algoritmo de mistura funciona na junção entre duas imagens. As diferenças de brilho e cor são distribuídas por toda a imagem, de modo que quaisquer diferenças sejam minimizadas onde as imagens se encontram nas costuras. As imagens não precisam se sobrepor; nenhum pixel é usado fora das costuras.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@:</b> Este é o algoritmo clássico de mistura panorâmica (usado nas versões anteriores do PTGui). A mesclagem é feita suavizando as diferenças de cor e brilho na área onde as imagens se sobrepõem. Detalhes finos são mesclados em uma faixa de sobreposição estreita, cores lisas são mescladas com uma sobreposição gradual.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@:</b> Não faz nenhuma mesclagem. As diferenças de cor e brilho permanecerão visíveis.<br><br>Em geral, '@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@' fornecerá os melhores resultados, em particular se '@panoramaeditor.sidebar.blendsettings.seamfinding@' for usado (apenas PTGui Pro). Quaisquer objetos fora das costuras ficarão completamente ocultos, enquanto '@panoramaeditor.sidebar.blendsettings.blender.multiband@' pode resultar em imagens fantasmas de objetos fora das costuras porque toda a região de sobreposição é usada para mesclar. Por outro lado, '@panoramaeditor.sidebar.blendsettings.blender.multiband@' pode dar melhores resultados ao combinar padrões repetidos muito finos (por exemplo, em tetos ou carpetes) e pode dar resultados um pouco melhores se um objeto em movimento for cortado ao meio por uma costura.<br><br>'@panoramaeditor.sidebar.blendsettings.blender.none@' pode ser usado nos casos em que a mistura não é necessária, por exemplo, ao reconstruir um panorama a partir de faces de cubo (não sobrepostas)."
+			"helptext": "O algoritmo de mesclagem a ser usado.",
+			"morehelptext": "<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@:</b> Este algoritmo de mesclagem funciona na junção entre duas imagens. As diferenças de brilho e cor são distribuídas por toda a imagem, de modo que quaisquer diferenças sejam minimizadas onde as imagens se encontram nas costuras. As imagens não precisam se sobrepor; nenhum pixel é usado fora das costuras.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.multiband@:</b> Este é o algoritmo clássico de mesclagem de panoramas (usado nas versões anteriores do PTGui). A mesclagem é feita suavizando as diferenças de cor e brilho na área onde as imagens se sobrepõem. Detalhes finos são mesclados em uma faixa de sobreposição estreita, cores lisas são mescladas com uma sobreposição gradual.<br><br><b>@panoramaeditor.sidebar.blendsettings.blender.none@:</b> Não faz nenhuma mesclagem. As diferenças de cor e brilho permanecerão visíveis.<br><br>Em geral, '@panoramaeditor.sidebar.blendsettings.blender.zerooverlap@' fornecerá os melhores resultados, em particular se '@panoramaeditor.sidebar.blendsettings.seamfinding@' for usado (apenas PTGui Pro). Quaisquer objetos fora das costuras ficarão completamente ocultos, enquanto '@panoramaeditor.sidebar.blendsettings.blender.multiband@' pode resultar em imagens fantasmas de objetos fora das costuras porque toda a região de sobreposição é usada para mesclar. Por outro lado, '@panoramaeditor.sidebar.blendsettings.blender.multiband@' pode dar melhores resultados ao combinar padrões repetidos muito finos (por exemplo, em tetos ou carpetes) e pode dar resultados um pouco melhores se um objeto em movimento for cortado ao meio por uma costura.<br><br>'@panoramaeditor.sidebar.blendsettings.blender.none@' pode ser usado nos casos em que a mesclagem não é necessária, por exemplo, ao reconstruir um panorama a partir de faces de cubo (não sobrepostas)."
 		},
 		{
 			"id": "exposurehdrtab.cameracurvegraph_v2",
@@ -9189,11 +9189,11 @@
 		},
 		{
 			"id": "projections",
-			"helptext": "<b>Projeções</b><br><br>Um panorama, ou na verdade qualquer fotografia, é uma representação plana da cena ao redor da câmera. Existem várias maneiras de projetar um mundo tridimensional em uma superfície plana, portanto o PTGui oferece uma ampla variedade de projeções panorâmicas. Cada uma tem suas próprias propriedades e limitações.<br><br>A projeção desejada é selecionada no Editor de Panorama, na seção Projeção na barra lateral ou usando os botões de projeção na barra de ferramentas. O PTGui suporta as seguintes projeções:<br><br><b>@+projection.rectilinear@ ('plana'):</b> Esta é a projeção da esfera panorâmica em uma superfície plana. É a projeção a que nossos olhos estão acostumados, a projeção de uma câmera normal. A projeção retilínea tem a propriedade exclusiva de preservar todas as linhas retas: qualquer linha reta no mundo real é exibida como uma linha reta no panorama. Isso faz com que seja uma projeção adequada para imagens arquitetônicas. A mesma propriedade limita o campo de visão: é fisicamente impossível projetar mais de 180° de campo de visão e, ao mesmo tempo, preservar linhas retas. Acima de 90° de campo de visão, o alongamento se torna visível nos lados e cantos da imagem; a projeção retilínea se torna inutilizável acima de 120°.<br><br>O efeito de alongamento nos cantos pode ser reduzido usando compressão horizontal e/ou vertical; veja os controles deslizantes '@panoramaeditor.sidebar.projectionpanel.compression@' na seção Projeção da barra lateral do Editor de Panorama. Ao comprimir a visualização retilínea, é possível criar panoramas próximos a 180° x 180° sem distorção extrema. No entanto, as linhas retas não são mais preservadas: as linhas horizontais e verticais ainda permanecem retas, mas as linhas diagonais se curvam quando a compressão é usada.<br><br>Para panoramas com mais de 180° de largura, uma das outras projeções deve ser usada:<br><br><b>@+projection.cylindrical@:</b> este é o resultado da projeção da esfera panorâmica na superfície de um cilindro. Panoramas cilíndricos suportam campo de visão horizontal de 360°. Verticalmente, a projeção se comporta de maneira semelhante à retilínea: o campo de visão vertical tem um limite físico de 180° e um limite prático de cerca de 120°. A projeção cilíndrica, portanto, é adequada principalmente para panoramas de uma única linha de 360°.<br><br>Todas as linhas retas verticais são preservadas. Linhas retas horizontais são geralmente curvas. Apenas o horizonte permanece reto.<br><br>Como na projeção retilínea, a projeção cilíndrica pode ser comprimida verticalmente. O aumento da compressão vertical reduz o efeito de alongamento perto da parte superior e inferior do panorama. Na compressão vertical completa, o resultado é igual à projeção equirretangular.<br><br><b>@+projection.mercator@:</b> Esta projeção é semelhante a @+projection.cylindrical@, mas com alongamento menos acentuado nas partes superior e inferior quando o campo de visão vertical é maior. É um bom meio-termo entre as projeções cilíndrica e equirretangular, adequado para panoramas de 360° com um campo de visão vertical maior (mais de 90°). Fora isso, as propriedades são idênticas às da projeção cilíndrica: o campo de visão vertical é limitado a 180°; apenas linhas retas verticais e a linha do horizonte permanecem retas no panorama.<br><br><b>@+projection.equirectangular@:</b> Esta é uma projeção de latitude/longitude da esfera panorâmica. A projeção equirretangular pode ter um campo de visão de até 360° x 180°, o que a torna adequada para panoramas totalmente esféricos.<br><br>Como nas projeções cilíndrica e mercator, somente as linhas verticais e a linha do horizonte são projetadas como linhas retas na projeção equirretangular. Todas as outras linhas ficam curvas.<br><br>A projeção equirretangular de 360° x 180° se tornou o formato padrão para a troca de panoramas esféricos entre aplicativos. Muitos visualizadores interativos de panoramas suportam diretamente imagens equirretangulares.<br><br><b>@+projection.transversecylindrical@, @+projection.transversemercator@ e @+projection.transverseequirectangular@:</b> Estas projeções são iguais às projeções @+projection.cylindrical@, @+projection.mercator@ e @+projection.equirectangular@, respectivamente, mas giradas em 90°. Elas suportam um campo de visão vertical de até 360°, enquanto o campo de visão horizontal é limitado a 180°. Essas projeções são adequadas para panoramas verticais altos.<br><br><b>@+projection.circularfisheye@ e @+projection.fullframefisheye@:</b> Essas projeções simulam uma lente Fator de olho de peixe:. Ambas as projeções fornecem o mesmo resultado, mas a saída @projection.circularfisheye@ é cortada em um círculo, enquanto a saída @projection.fullframefisheye@ é cortada em um retângulo. O campo de visão pode ser de até 360° em todas as direções.<br><br>Uma configuração de compactação está disponível para essa projeção. Na compactação completa padrão, o resultado é uma verdadeira projeção fisheye. Quando a compressão é reduzida (o controle deslizante é movido para a esquerda), a projeção se transforma em projeção retilínea. Uma vista Fator de olho de peixe: com compressão reduzida pode ser usada como um compromisso para vistas retilíneas de grande angular: linhas retas são preservadas perto do centro do panorama mas se tornarão mais curvas em direção às bordas.<br><br><b>@+projection.vedutismo@:</b> Batizada em homenagem ao gênero de pintura do século XVIII, essa projeção preserva todas as linhas retas diagonais que passam pelo centro do panorama. É mais adequada para cenas de grande angular com um &quot;ponto de fuga&quot; claro: se o ponto de fuga for movido para o centro do panorama, todas as linhas que convergem para o ponto de fuga permanecerão retas.<br><br>A projeção de Vedutismo suporta um campo de visão horizontal de até 360°, embora algum alongamento vertical se torne visível nas bordas em panoramas muito largos. O campo de visão vertical é limitado a 180°. Todas as linhas retas que não passarem pelo ponto central do panorama ficarão curvas.<br><br><b>@+projection.transversevedutismo@:</b> tem as mesmas propriedades, mas está limitado a 180° na horizontal e 360° na vertical e pode ser usado para panoramas verticais altos.<br><br><b>@+projection.stereographic@:</b> esta é a projeção de uma esfera, vista do polo, sobre uma superfície plana. É famosa pelas imagens de &quot;pequeno planeta&quot;. Para facilitar a criação de pequenos planetas, é fornecida uma projeção adicional chamada '@+projection.stereographicdown@', que é a mesma projeção, mas girada de forma que o ponto mais baixo da cena esteja no centro do panorama.<br><br>A projeção estereográfica tem um parâmetro de compressão adicional. Na compressão máxima, o resultado é uma verdadeira projeção estereográfica; reduzir a compressão move o ponto de vista do pólo para o centro da esfera, transformando efetivamente a visão em uma projeção retilínea."
+			"helptext": "<b>Projeções</b><br><br>Um panorama, ou na verdade qualquer fotografia, é uma representação plana da cena ao redor da câmera. Existem várias maneiras de projetar um mundo tridimensional em uma superfície plana, portanto o PTGui oferece uma ampla variedade de projeções panorâmicas. Cada uma tem suas próprias propriedades e limitações.<br><br>A projeção desejada é selecionada no Editor de Panorama, na seção Projeção na barra lateral ou usando os botões de projeção na barra de ferramentas. O PTGui suporta as seguintes projeções:<br><br><b>@+projection.rectilinear@ ('plana'):</b> Esta é a projeção da esfera panorâmica em uma superfície plana. É a projeção a que nossos olhos estão acostumados, a projeção de uma câmera normal. A projeção retilínea tem a propriedade exclusiva de preservar todas as linhas retas: qualquer linha reta no mundo real é exibida como uma linha reta no panorama. Isso faz com que seja uma projeção adequada para imagens arquitetônicas. A mesma propriedade limita o campo de visão: é fisicamente impossível projetar mais de 180° de campo de visão e, ao mesmo tempo, preservar linhas retas. Acima de 90° de campo de visão, o alongamento se torna visível nos lados e cantos da imagem; a projeção retilínea se torna inutilizável acima de 120°.<br><br>O efeito de alongamento nos cantos pode ser reduzido usando compressão horizontal e/ou vertical; veja os controles deslizantes '@panoramaeditor.sidebar.projectionpanel.compression@' na seção Projeção da barra lateral do Editor de Panorama. Ao comprimir a visualização retilínea, é possível criar panoramas próximos a 180° x 180° sem distorção extrema. No entanto, as linhas retas não são mais preservadas: as linhas horizontais e verticais ainda permanecem retas, mas as linhas diagonais se curvam quando a compressão é usada.<br><br>Para panoramas com mais de 180° de largura, uma das outras projeções deve ser usada:<br><br><b>@+projection.cylindrical@:</b> este é o resultado da projeção da esfera panorâmica na superfície de um cilindro. Panoramas cilíndricos suportam campo de visão horizontal de 360°. Verticalmente, a projeção se comporta de maneira semelhante à retilínea: o campo de visão vertical tem um limite físico de 180° e um limite prático de cerca de 120°. A projeção cilíndrica, portanto, é adequada principalmente para panoramas de uma única linha de 360°.<br><br>Todas as linhas retas verticais são preservadas. Linhas retas horizontais são geralmente curvas. Apenas o horizonte permanece reto.<br><br>Como na projeção retilínea, a projeção cilíndrica pode ser comprimida verticalmente. O aumento da compressão vertical reduz o efeito de alongamento perto da parte superior e inferior do panorama. Na compressão vertical completa, o resultado é igual à projeção equirretangular.<br><br><b>@+projection.mercator@:</b> Esta projeção é semelhante a @+projection.cylindrical@, mas com alongamento menos acentuado nas partes superior e inferior quando o campo de visão vertical é maior. É um bom meio-termo entre as projeções cilíndrica e equirretangular, adequado para panoramas de 360° com um campo de visão vertical maior (mais de 90°). Fora isso, as propriedades são idênticas às da projeção cilíndrica: o campo de visão vertical é limitado a 180°; apenas linhas retas verticais e a linha do horizonte permanecem retas no panorama.<br><br><b>@+projection.equirectangular@:</b> Esta é uma projeção de latitude/longitude da esfera panorâmica. A projeção equirretangular pode ter um campo de visão de até 360° x 180°, o que a torna adequada para panoramas totalmente esféricos.<br><br>Como nas projeções cilíndrica e mercator, somente as linhas verticais e a linha do horizonte são projetadas como linhas retas na projeção equirretangular. Todas as outras linhas ficam curvas.<br><br>A projeção equirretangular de 360° x 180° se tornou o formato padrão para a troca de panoramas esféricos entre aplicativos. Muitos visualizadores interativos de panoramas suportam diretamente imagens equirretangulares.<br><br><b>@+projection.transversecylindrical@, @+projection.transversemercator@ e @+projection.transverseequirectangular@:</b> Estas projeções são iguais às projeções @+projection.cylindrical@, @+projection.mercator@ e @+projection.equirectangular@, respectivamente, mas giradas em 90°. Elas suportam um campo de visão vertical de até 360°, enquanto o campo de visão horizontal é limitado a 180°. Essas projeções são adequadas para panoramas verticais altos.<br><br><b>@+projection.circularfisheye@ e @+projection.fullframefisheye@:</b> Essas projeções simulam uma lente Fator de olho de peixe:. Ambas as projeções fornecem o mesmo resultado, mas a saída @projection.circularfisheye@ é cortada em um círculo, enquanto a saída @projection.fullframefisheye@ é cortada em um retângulo. O campo de visão pode ser de até 360° em todas as direções.<br><br>Uma configuração de compactação está disponível para essa projeção. Na compactação completa padrão, o resultado é uma verdadeira projeção fisheye. Quando a compressão é reduzida (o controle deslizante é movido para a esquerda), a projeção se transforma em projeção retilínea. Uma vista Fator de olho de peixe: com compressão reduzida pode ser usada como um compromisso para vistas retilíneas de grande angular: linhas retas são preservadas perto do centro do panorama mas se tornarão mais curvas em direção às bordas.<br><br><b>@+projection.vedutismo@:</b> Batizada em homenagem ao gênero de pintura do século XVIII, essa projeção preserva todas as linhas retas diagonais que passam pelo centro do panorama. É mais adequada para cenas de grande angular com um &quot;ponto de fuga&quot; claro: se o ponto de fuga for movido para o centro do panorama, todas as linhas que convergem para o ponto de fuga permanecerão retas.<br><br>A projeção de Vedutismo suporta um campo de visão horizontal de até 360°, embora algum alongamento vertical se torne visível nas bordas em panoramas muito largos. O campo de visão vertical é limitado a 180°. Todas as linhas retas que não passarem pelo ponto central do panorama ficarão curvas.<br><br><b>@+projection.transversevedutismo@:</b> tem as mesmas propriedades, mas está limitado a 180° na horizontal e 360° na vertical e pode ser usado para panoramas verticais altos.<br><br><b>@+projection.stereographic@:</b> esta é a projeção de uma esfera, vista do polo, sobre uma superfície plana. É famosa pelas imagens de &quot;pequeno planeta&quot;. Para facilitar a criação de pequenos planetas, é fornecida uma projeção adicional chamada '@+projection.stereographicdown@', que é a mesma projeção, mas girada de forma que o ponto mais baixo da cena esteja no centro do panorama.<br><br>A projeção estereográfica tem um parâmetro de compressão adicional. Na compressão máxima, o resultado é uma verdadeira projeção estereográfica; reduzir a compressão move o ponto de vista do polo para o centro da esfera, transformando, na prática, a visualização em uma projeção retilínea."
 		},
 		{
 			"id": "publishtowebsite",
-			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>PTGui inclui um plugin chamado Visualizador PTGui, para publicar uma panorâmica de 360° ou totalmente esférica em um site. O plugin permite que os visitantes do site \"olhem ao redor\" da sua panorâmica clicando e arrastando com o mouse. Para exemplos de panorâmicas interativas, veja a Galeria no site www.ptgui.com.<br><br>PTGui pode gerar todos os arquivos necessários para publicar uma panorâmica em um site com um clique. O Visualizador PTGui é compatível com todos os navegadores modernos, incluindo aqueles em dispositivos móveis.<br><br><b>Uso</b><br><br>Primeiro, o panorama deve ser costurado como uma imagem plana comum, em formato jpeg ou tiff. Na janela @menubar.tools.publishtowebsite@, adicione o panorama costurado à lista e pressione <b>@txt.convert@</b> para criar os arquivos necessários para publicação na web. Finalmente, os arquivos gerados precisam ser enviados para o servidor web.<br><br><b>Costurando o panorama</b><br><br>Em geral, use a projeção equirretangular, pois ela suporta panoramas totalmente esféricos. Ao costurar o panorama, a projeção pode ser selecionada na janela do Editor de Panorama. Ajuste o campo de visão usando os dois controles deslizantes até que o panorama preencha toda a tela, ou use 360° x 180° para panoramas totalmente esféricos. Não use as linhas de corte amarelas no Editor de Panorama: elas causam cortes assimétricos, que não são suportados pelo PTGui Viewer.<br><br>Anote o campo de visão horizontal do panorama: ele é mostrado na barra lateral do Editor de Panorama, em Projeção. Recomenda-se usar a ferramenta @menubar.tools.publishtowebsite@ apenas para panoramas com largura superior a 180°: internamente, o panorama é convertido para uma representação completa de 360° x 180°; muito espaço é desperdiçado se a parte visível do panorama for apenas uma pequena fração. Por fim, vá para a aba @mainwindow.tabs.createpanorama@ e crie o panorama no formato TIFF ou JPEG.<br><br><b>Enviar para o site</b><br><br>A ferramenta @menubar.tools.publishtowebsite@ gera vários arquivos; estes devem ser enviados para uma pasta no seu servidor web. Geralmente isso é feito usando FTP, SFTP ou SCP. Entre em contato com a empresa de hospedagem para mais informações sobre como fazer isso. Quando os arquivos forem publicados, você pode criar um link para o arquivo .htm enviado para mostrar o panorama.<br><br><b>Usando modelos personalizados</b><br><br>O PTGui gera uma página web básica com um layout padrão. Se você souber como editar html e css, poderá personalizar a página web gerada como qualquer outro arquivo html. Alternativamente, um modelo pode ser usado para personalizar o layout das páginas geradas pela ferramenta @menubar.tools.publishtowebsite@.<br><br>Selecione <b>@publishtowebsite.usecustomtemplate@</b> para usar seu próprio modelo. Clique em @browse@ e aponte para seu próprio arquivo de modelo (formato .htm). Ou clique em <b>@publishtowebsite.createtemplate@</b> para criar um novo arquivo de modelo: isso cria uma cópia do modelo padrão do PTGui, que você pode personalizar.<br><br>O modelo é um arquivo .htm comum com três tags personalizadas:<br><br>{{TITLE}} - será substituído pelo valor inserido no campo \"Título da Página Web\"<br>{{DESCRIPTION}} - substituído pelo texto inserido no campo \"Descrição\"<br>{{PARAMS}} - parâmetros para o plugin do visualizador de panoramas"
+			"helptext": "<b>@menubar.tools.publishtowebsite@</b><br><br>O PTGui inclui um plugin chamado PTGui Viewer, para publicar um panorama de 360° ou totalmente esférico em um site. O plugin permite que os visitantes do site \"olhem ao redor\" no seu panorama clicando e arrastando com o mouse. Para ver exemplos desses panoramas interativos, veja a Galeria no site www.ptgui.com.<br><br>O PTGui pode gerar todos os arquivos necessários para publicar um panorama em um site com um clique. O PTGui Viewer é compatível com todos os navegadores modernos, incluindo os de dispositivos móveis.<br><br><b>Uso</b><br><br>Primeiro, o panorama deve ser costurado como uma imagem plana comum, em formato jpeg ou tiff. Na janela @menubar.tools.publishtowebsite@, adicione o panorama costurado à lista e pressione <b>@txt.convert@</b> para criar os arquivos necessários para publicação na web. Por fim, os arquivos gerados precisam ser enviados para o servidor web.<br><br><b>Costurando o panorama</b><br><br>Em geral, use a projeção equirretangular, pois ela suporta panoramas totalmente esféricos. Ao costurar o panorama, a projeção pode ser selecionada na janela do Editor de Panorama. Ajuste o campo de visão usando os dois controles deslizantes até que o panorama preencha toda a tela, ou use 360° x 180° para panoramas totalmente esféricos. Não use as linhas de corte amarelas no Editor de Panorama: elas causam cortes assimétricos, que não são suportados pelo PTGui Viewer.<br><br>Anote o campo de visão horizontal do panorama: ele é mostrado na barra lateral do Editor de Panorama, em Projeção. Recomenda-se usar a ferramenta @menubar.tools.publishtowebsite@ apenas para panoramas com largura superior a 180°: internamente, o panorama é convertido para uma representação completa de 360° x 180°; muito espaço é desperdiçado se a parte visível do panorama for apenas uma pequena fração. Por fim, vá para a aba @mainwindow.tabs.createpanorama@ e crie o panorama no formato TIFF ou JPEG.<br><br><b>Enviar para o site</b><br><br>A ferramenta @menubar.tools.publishtowebsite@ gera vários arquivos; estes devem ser enviados para uma pasta no seu servidor web. Geralmente isso é feito usando FTP, SFTP ou SCP. Entre em contato com a empresa de hospedagem para mais informações sobre como fazer isso. Quando os arquivos forem publicados, você pode criar um link para o arquivo .htm enviado para mostrar o panorama.<br><br><b>Usando modelos personalizados</b><br><br>O PTGui gera uma página web básica com um layout padrão. Se você souber como editar html e css, poderá personalizar a página web gerada como qualquer outro arquivo html. Alternativamente, um modelo pode ser usado para personalizar o layout das páginas geradas pela ferramenta @menubar.tools.publishtowebsite@.<br><br>Selecione <b>@publishtowebsite.usecustomtemplate@</b> para usar seu próprio modelo. Clique em @browse@ e aponte para seu próprio arquivo de modelo (formato .htm). Ou clique em <b>@publishtowebsite.createtemplate@</b> para criar um novo arquivo de modelo: isso cria uma cópia do modelo padrão do PTGui, que você pode personalizar.<br><br>O modelo é um arquivo .htm comum com três tags personalizadas:<br><br>{{TITLE}} - será substituído pelo valor inserido no campo \"Título da Página Web\"<br>{{DESCRIPTION}} - substituído pelo texto inserido no campo \"Descrição\"<br>{{PARAMS}} - parâmetros para o plugin do visualizador de panoramas"
 		},
 		{
 			"id": "converttocubic",
@@ -9273,7 +9273,7 @@
 		},
 		{
 			"id": "lensdatabase",
-			"helptext": "<b>@lensdatabase@</b>\r<br>\r<br>Você pode usar o banco de dados de lentes para armazenar e recuperar os parâmetros de uma lente. O banco de dados de lentes está inicialmente vazio e é usado apenas para seus próprios dados. Pode ser aberto usando @menubar.tools@ | @lensdatabase@. Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos, configurando o PTGui para carregar configurações de lentes específicas automaticamente sempre que uma imagem de uma determinada lente é carregada.\r<br>\r<br>O banco de dados de lentes consiste em dois painéis: o painel esquerdo é uma lista de registros do banco de dados de lentes. Quando um registro é selecionado, o painel direito mostra as propriedades do registro do banco de dados de lentes selecionado.\r<br>\r<br><b>Usando o banco de dados de lentes</b>\r<br>\r<br>A janela do banco de dados da lente pode ser aberta via @menubar.tools@ | @lensdatabase@. Os registros não são carregados e salvos diretamente na janela do Banco de Dados de Lentes; em vez disso, isso é feito a partir da aba @mainwindow.tabs.lenssettings@ na janela principal. Se a aba @mainwindow.tabs.lenssettings@ não for mostrada, pressione o botão @advanced@ na barra lateral da janela principal. Na aba @mainwindow.tabs.lenssettings@, pressione o botão @lensdatabase@ para carregar ou armazenar as configurações atuais da lente de ou para o banco de dados de lentes.\r<br>\r<br>Os seguintes parâmetros são armazenados no banco de dados da lente:\r<br>• Projeção da lente (retilínea, Fator de olho de peixe:, etc)\r<br>• Distância focal (para projeções retilíneas e Fator de olho de peixe:) ou campo de visão horizontal (para projeção equirretangular e cilíndrica)\r<br>• Fator de olho de peixe: (para lentes Fator de olho de peixe:)\r<br>• Configurações de recorte\r<br>• Correção de distorção da lente\r<br>• Deslocamento da lente\r<br>• Correção de @shear@\r<br>\r<br><b>Associações EXIF</b>\r<br>\r<br>Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos. Quando há uma associação, as configurações do Banco de Dados de Lentes são aplicadas automaticamente quando uma imagem dessa combinação específica de câmera/lente é carregada. As associações podem ser feitas de duas maneiras:\r<br>\r<br>Se imagens de uma câmera/lente não reconhecida forem carregadas, o PTGui solicitará que você digite o tipo de lente e a distância focal. Na mesma janela há uma caixa de seleção 'sempre use esses dados para ... [combinação câmera/lente]'. Se essa caixa for marcada, um novo registro do banco de dados da lente será feito e associado aos dados EXIF da imagem.\r<br>\r<br>As associações também podem ser feitas manualmente a partir da aba @mainwindow.tabs.lenssettings@: depois de carregar uma imagem, clique no botão EXIF e escolha '@mainwindow.lensparams.makeexifassociation@' para fazer uma associação.\r<br>\r<br>Para remover uma associação, abra a janela do Banco de Dados de Lentes, selecione a associação na tabela à direita e pressione o botão Remover."
+			"helptext": "<b>@lensdatabase@</b>\r<br>\r<br>Você pode usar o banco de dados de lentes para armazenar e recuperar os parâmetros de uma lente. O banco de dados de lentes está inicialmente vazio e é usado apenas para seus próprios dados. Pode ser aberto usando @menubar.tools@ | @lensdatabase@. Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos, configurando o PTGui para carregar configurações de lentes específicas automaticamente sempre que uma imagem de uma determinada lente é carregada.\r<br>\r<br>O banco de dados de lentes consiste em dois painéis: o painel esquerdo é uma lista de registros do banco de dados de lentes. Quando um registro é selecionado, o painel direito mostra as propriedades do registro do banco de dados de lentes selecionado.\r<br>\r<br><b>Usando o banco de dados de lentes</b>\r<br>\r<br>A janela do banco de dados da lente pode ser aberta via @menubar.tools@ | @lensdatabase@. Os registros não são carregados e salvos diretamente na janela do Banco de Dados de Lentes; em vez disso, isso é feito a partir da aba @mainwindow.tabs.lenssettings@ na janela principal. Se a aba @mainwindow.tabs.lenssettings@ não for mostrada, pressione o botão @advanced@ na barra lateral da janela principal. Na aba @mainwindow.tabs.lenssettings@, pressione o botão @lensdatabase@ para carregar ou armazenar as configurações atuais da lente de ou para o banco de dados de lentes.\r<br>\r<br>Os seguintes parâmetros são armazenados no banco de dados de lentes:\r<br>• Projeção da lente (retilínea, olho de peixe, etc)\r<br>• Distância focal (para projeções retilíneas e Fator de olho de peixe:) ou campo de visão horizontal (para projeção equirretangular e cilíndrica)\r<br>• Fator de olho de peixe: (para lentes Fator de olho de peixe:)\r<br>• Configurações de recorte\r<br>• Correção de distorção da lente\r<br>• Deslocamento da lente\r<br>• Correção de @shear@\r<br>\r<br><b>Associações EXIF</b>\r<br>\r<br>Os registros do banco de dados de lentes podem ser associados a dados EXIF específicos. Quando há uma associação, as configurações do Banco de Dados de Lentes são aplicadas automaticamente quando uma imagem dessa combinação específica de câmera/lente é carregada. As associações podem ser feitas de duas maneiras:\r<br>\r<br>Se imagens de uma câmera/lente não reconhecida forem carregadas, o PTGui solicitará que você digite o tipo de lente e a distância focal. Na mesma janela há uma caixa de seleção 'sempre use esses dados para ... [combinação câmera/lente]'. Se essa caixa for marcada, um novo registro do banco de dados da lente será feito e associado aos dados EXIF da imagem.\r<br>\r<br>As associações também podem ser feitas manualmente a partir da aba @mainwindow.tabs.lenssettings@: depois de carregar uma imagem, clique no botão EXIF e escolha '@mainwindow.lensparams.makeexifassociation@' para fazer uma associação.\r<br>\r<br>Para remover uma associação, abra a janela do Banco de Dados de Lentes, selecione a associação na tabela à direita e pressione o botão Remover."
 		},
 		{
 			"id": "cameradatabase",

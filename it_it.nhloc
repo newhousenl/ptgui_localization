@@ -4580,7 +4580,7 @@
 		},
 		{
 			"id": "txt.pleasewait",
-			"txt": "Attendi…"
+			"txt": "Attendi"
 		},
 		{
 			"id": "txt.busywouldyouliketoabort",
@@ -4856,7 +4856,7 @@
 		},
 		{
 			"id": "txt.aligningimages",
-			"txt": "Allineamento delle immagini…"
+			"txt": "Allineamento delle immagini"
 		},
 		{
 			"id": "warn.alignimagesmissingcontrolpoints",
@@ -4884,11 +4884,11 @@
 		},
 		{
 			"id": "txt.savingproject",
-			"txt": "Salvataggio del progetto…"
+			"txt": "Salvataggio del progetto"
 		},
 		{
 			"id": "txt.loadingproject",
-			"txt": "Caricamento del progetto…"
+			"txt": "Caricamento del progetto"
 		},
 		{
 			"id": "txt.loadingtemplate",
@@ -4896,11 +4896,11 @@
 		},
 		{
 			"id": "txt.savingtemplate",
-			"txt": "Salvataggio del modello…"
+			"txt": "Salvataggio del modello"
 		},
 		{
 			"id": "txt.exportingproject",
-			"txt": "Esportazione del progetto…"
+			"txt": "Esportazione del progetto"
 		},
 		{
 			"id": "txt.asksavefirsttime",

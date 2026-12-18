@@ -8579,7 +8579,7 @@
 		{
 			"id": "options.viewers.viewerapp",
 			"helptext": "配置用于查看或编辑全景图的外部应用程序。输入可执行文件的完整路径，或使用@browse@按钮找到该应用程序。",
-			"morehelptext": "<br><br>此处配置的应用程序将显示在弹出列表中：<br>• @mainwindow.tabs.preview@选项卡中的@mainwindow.previewtab.previewbutton@按钮<br>• @mainwindow.tabs.createpanorama@选项卡中的@mainwindow.createpanoramatab.view@按钮<br>• 全景编辑器中的“@panoeditor.toolbar.preview@”工具栏按钮。<br><br>除了此处配置的应用程序外，还会显示以下选项：在 PTGui 查看器中打开（如果全景图使用等距柱状投影）、打开输出文件夹，以及在操作系统的默认图像查看器中打开文件。"
+			"morehelptext": "<br><br>此处配置的应用程序将显示在弹出列表中：<br>• @mainwindow.tabs.preview@选项卡中的@mainwindow.previewtab.previewbutton@按钮<br>• @mainwindow.tabs.createpanorama@选项卡中的@mainwindow.createpanoramatab.view@按钮<br>• 全景编辑器中的“在外部查看器中打开”工具栏按钮。<br><br>除了此处配置的应用程序外，还会显示以下选项：在 PTGui 查看器中打开（如果全景图使用等距柱状投影）、打开输出文件夹，以及在操作系统的默认图像查看器中打开文件。"
 		},
 		{
 			"id": "options.cpeditor.zoomersize",

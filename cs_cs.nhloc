@@ -3382,7 +3382,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "Děkujeme za upgrade %0 na verzi %1!\n\nChcete se podívat, co je v této verzi nového?"
+			"txt": "Děkujeme za aktualizaci %0 na verzi %1!\n\nChcete se podívat, co je v této verzi nového?"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3402,7 +3402,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "Je k dispozici nová verze, %0 %1! Chcete nyní provést upgrade?"
+			"txt": "Je k dispozici nová verze, %0 %1! Chcete nyní aktualizovat?"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3423,7 +3423,7 @@
 		},
 		{
 			"id": "txt.newversiondownloadlink",
-			"txt": "Odkaz ke stažení se otevře ve webovém prohlížeči. Kliknutím na OK přejděte do prohlížeče a pokračujte v upgradu."
+			"txt": "Odkaz ke stažení se otevře ve webovém prohlížeči. Kliknutím na OK přejděte do prohlížeče a pokračujte v aktualizaci."
 		},
 		{
 			"id": "txt.optimizerresult",

@@ -8648,7 +8648,7 @@
 		{
 			"id": "options.plugins.dcraw.application",
 			"helptext": "Saisissez l'emplacement de votre exécutable dcraw personnalisé. Laissez vide pour utiliser le dcraw fourni avec PTGui.",
-			"morehelptext": "<br><br>Pour le chargement des fichiers RAW de l'appareil photo, PTGui utilise l'application open source DCRaw. PTGui est fourni avec une copie de DCRaw, mais vous pouvez le configurer pour utiliser une version différente de DCRaw en entrant ici le chemin complet vers l'exécutable. Cela peut être utile si une version plus récente de DCRaw est disponible par rapport à celle incluse dans PTGui.<br><br>Laisser ce champ vide pour utiliser l'application DCRaw fournie avec PTGui ; De nouvelles versions de DCRaw seront incluses avec chaque mise à niveau de PTGui."
+			"morehelptext": "<br><br>Pour le chargement des fichiers RAW de l'appareil photo, PTGui utilise l'application open source DCRaw. PTGui est fourni avec une copie de DCRaw, mais vous pouvez le configurer pour utiliser une version différente de DCRaw en entrant ici le chemin complet vers l'exécutable. Cela peut être utile si une version plus récente de DCRaw est disponible par rapport à celle incluse dans PTGui.<br><br>Laisser ce champ vide pour utiliser l'application DCRaw fournie avec PTGui ; de nouvelles versions de DCRaw seront incluses avec chaque mise à jour de PTGui."
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",

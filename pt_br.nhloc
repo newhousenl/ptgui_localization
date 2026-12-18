@@ -3327,7 +3327,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "Obrigado por fazer upgrade para a versão %1 do %0!\n\nDeseja ver as novidades desta versão?"
+			"txt": "Obrigado por atualizar para a versão %1 do %0!\n\nDeseja ver as novidades desta versão?"
 		},
 		{
 			"id": "txt.seewhatsnew.later",

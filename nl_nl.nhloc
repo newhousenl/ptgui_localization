@@ -3345,7 +3345,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "Bedankt voor het upgraden naar %0 versie %1!\n\nWilt u zien wat er nieuw is in deze versie?"
+			"txt": "Bedankt voor het bijwerken naar %0 versie %1!\n\nWilt u zien wat er nieuw is in deze versie?"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3365,7 +3365,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "Er is een nieuwe versie beschikbaar: %0 %1. Wilt u nu upgraden?"
+			"txt": "Er is een nieuwe versie beschikbaar: %0 %1. Wilt u nu bijwerken?"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3386,7 +3386,7 @@
 		},
 		{
 			"id": "txt.newversiondownloadlink",
-			"txt": "De downloadlink wordt geopend in uw webbrowser. Klik op OK en schakel over naar de webbrowser om door te gaan met de upgrade."
+			"txt": "De downloadlink wordt geopend in uw webbrowser. Klik op OK en schakel over naar de webbrowser om door te gaan met de update."
 		},
 		{
 			"id": "txt.optimizerresult",
@@ -8645,7 +8645,7 @@
 		{
 			"id": "options.plugins.dcraw.application",
 			"helptext": "Voer de locatie van de aangepaste dcraw applicatie in. Laat leeg om de meegeleverde dcraw applicatie te gebruiken.",
-			"morehelptext": "<br><br>Voor het laden van RAW-bestanden maakt PTGui gebruik van de opensource-applicatie DCRaw. PTGui beschikt over een meegeleverde DCRaw. Indien u een eigen DCRaw copie heeft kunt u deze gebruiken door hier het volledige pad naar het uitvoerbare bestand in te voeren.<br><br>Laat dit veld leeg om de meegeleverde DCRaw-applicatie te gebruiken. Bij elke upgrade van PTGui wordt de nieuwste versie van DCRaw meegeleverd."
+			"morehelptext": "<br><br>Voor het laden van RAW-bestanden maakt PTGui gebruik van de opensource-applicatie DCRaw. PTGui beschikt over een meegeleverde DCRaw. Indien u een eigen DCRaw copie heeft kunt u deze gebruiken door hier het volledige pad naar het uitvoerbare bestand in te voeren.<br><br>Laat dit veld leeg om de meegeleverde DCRaw-applicatie te gebruiken. Bij elke update van PTGui wordt de nieuwste versie van DCRaw meegeleverd."
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",

@@ -3342,7 +3342,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "%0 버전 %1로 업그레이드해 주셔서 감사합니다!\n\n이 릴리스의 새로운 기능을 확인하시겠습니까?"
+			"txt": "%0 버전 %1로 업데이트해 주셔서 감사합니다!\n\n이 릴리스의 새로운 기능을 확인하시겠습니까?"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3362,7 +3362,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "새 버전 %0 %1을(를) 사용할 수 있습니다! 지금 업그레이드하시겠습니까?"
+			"txt": "새 버전 %0 %1을(를) 사용할 수 있습니다! 지금 업데이트하시겠습니까?"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3383,7 +3383,7 @@
 		},
 		{
 			"id": "txt.newversiondownloadlink",
-			"txt": "다운로드 링크가 웹 브라우저에서 열립니다. 확인을 클릭하고 웹 브라우저로 전환하여 업그레이드를 계속하세요."
+			"txt": "다운로드 링크가 웹 브라우저에서 열립니다. 확인을 클릭하고 웹 브라우저로 전환하여 업데이트를 계속하세요."
 		},
 		{
 			"id": "txt.optimizerresult",
@@ -8640,7 +8640,7 @@
 		{
 			"id": "options.plugins.dcraw.application",
 			"helptext": "사용자 정의 dcraw 실행 파일의 위치를 입력하세요. PTGui에 포함된 dcraw를 사용하려면 비워 두세요.",
-			"morehelptext": "<br><br>카메라 RAW 파일을 불러오기 위해 PTGui는 오픈 소스 DCRaw 애플리케이션을 사용합니다. PTGui에는 DCRaw 사본이 포함되어 있지만, 실행 파일의 전체 경로를 입력하여 다른 버전의 DCRaw를 사용하도록 구성할 수 있습니다. PTGui에 포함된 버전보다 새로운 DCRaw가 나온 경우 유용할 수 있습니다.<br><br>PTGui와 함께 제공되는 DCRaw 애플리케이션을 사용하려면 이 입력란을 비워 두십시오. PTGui를 업그레이드할 때마다 최신 버전의 DCRaw가 포함됩니다."
+			"morehelptext": "<br><br>카메라 RAW 파일을 불러오기 위해 PTGui는 오픈 소스 DCRaw 애플리케이션을 사용합니다. PTGui에는 DCRaw 사본이 포함되어 있지만, 실행 파일의 전체 경로를 입력하여 다른 버전의 DCRaw를 사용하도록 구성할 수 있습니다. PTGui에 포함된 버전보다 새로운 DCRaw가 나온 경우 유용할 수 있습니다.<br><br>PTGui와 함께 제공되는 DCRaw 애플리케이션을 사용하려면 이 입력란을 비워 두십시오. PTGui를 업데이트할 때마다 최신 버전의 DCRaw가 포함됩니다."
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",

@@ -3346,7 +3346,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "感謝您升級到 %0 %1 版！\n\n要查看此版本的新功能嗎？"
+			"txt": "感謝您更新到 %0 %1 版！\n\n要查看此版本的新功能嗎？"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3366,7 +3366,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "新版本 %0 %1 已推出！要立即升級嗎？"
+			"txt": "新版本 %0 %1 已推出！要立即更新嗎？"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3387,7 +3387,7 @@
 		},
 		{
 			"id": "txt.newversiondownloadlink",
-			"txt": "下載連結將在您的Web瀏覽器中開啟。按一下「確定」並切換到Web瀏覽器以繼續升級。"
+			"txt": "下載連結將在您的Web瀏覽器中開啟。按一下「確定」並切換到Web瀏覽器以繼續更新。"
 		},
 		{
 			"id": "txt.optimizerresult",
@@ -8640,7 +8640,7 @@
 		{
 			"id": "options.plugins.dcraw.application",
 			"helptext": "輸入自定義dcraw可執行檔案的位置。留空以使用與PTGui捆綁的dcraw。",
-			"morehelptext": "<br><br>對於載入相機RAW檔案，PTGui使用開源DCRaw應用程式。 PTGui附帶了一份DCRaw，但可以通過在此處輸入可執行檔案的完整路徑來配置為使用不同版本的DCRaw。如果可以使用比PTGui附帶的更新版本的DCRaw，這可能很有用。<br><br>將此欄位留空以使用與PTGui捆綁的DCRaw應用程式;每次升級PTGui都會包含更新版本的DCRaw。"
+			"morehelptext": "<br><br>對於載入相機RAW檔案，PTGui使用開源DCRaw應用程式。 PTGui附帶了一份DCRaw，但可以通過在此處輸入可執行檔案的完整路徑來配置為使用不同版本的DCRaw。如果可以使用比PTGui附帶的更新版本的DCRaw，這可能很有用。<br><br>將此欄位留空以使用與PTGui捆綁的DCRaw應用程式;每次更新PTGui都會包含較新版本的DCRaw。"
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",

@@ -3347,7 +3347,7 @@
 		},
 		{
 			"id": "txt.seewhatsnew",
-			"txt": "感谢您升级到 %0 %1 版！\n\n是否要查看此版本的新功能？"
+			"txt": "感谢您更新到 %0 %1 版！\n\n是否要查看此版本的新功能？"
 		},
 		{
 			"id": "txt.seewhatsnew.later",
@@ -3367,7 +3367,7 @@
 		},
 		{
 			"id": "txt.newversionavailable",
-			"txt": "有新版本可用：%0 %1！是否立即升级？"
+			"txt": "有新版本可用：%0 %1！是否立即更新？"
 		},
 		{
 			"id": "txt.ptguiuptodate",
@@ -3388,7 +3388,7 @@
 		},
 		{
 			"id": "txt.newversiondownloadlink",
-			"txt": "下载链接将在您的 Web 浏览器中打开。单击“确定”并切换到 Web 浏览器以继续升级。"
+			"txt": "下载链接将在您的 Web 浏览器中打开。单击“确定”并切换到 Web 浏览器以继续更新。"
 		},
 		{
 			"id": "txt.optimizerresult",
@@ -8642,7 +8642,7 @@
 		{
 			"id": "options.plugins.dcraw.application",
 			"helptext": "输入自定义 dcraw 可执行文件的位置。留空以使用与 PTGui 捆绑的 dcraw。",
-			"morehelptext": "<br><br>对于加载相机RAW文件，PTGui 使用开源DCRaw应用程序。PTGui 附带了一份DCRaw，但可以通过在此处输入可执行文件的完整路径来配置为使用不同版本的DCRaw。如果可以使用比 PTGui 附带的更新版本的DCRaw，这可能很有用。<br><br>将此字段留空以使用与 PTGui 捆绑的DCRaw应用程序；每次升级 PTGui 都会包含更新版本的DCRaw。"
+			"morehelptext": "<br><br>对于加载相机RAW文件，PTGui 使用开源DCRaw应用程序。PTGui 附带了一份DCRaw，但可以通过在此处输入可执行文件的完整路径来配置为使用不同版本的DCRaw。如果可以使用比 PTGui 附带的更新版本的DCRaw，这可能很有用。<br><br>将此字段留空以使用与 PTGui 捆绑的DCRaw应用程序；每次更新 PTGui 都会包含较新版本的 DCRaw。"
 		},
 		{
 			"id": "options.advanced.showconsolewindowforplugins",

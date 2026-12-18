@@ -345,7 +345,7 @@
 		},
 		{
 			"id": "menubar.file.resetdefault",
-			"txt": "Standard-Projekteinstellungen zurücksetzen"
+			"txt": "Standardeinstellungen zurücksetzen"
 		},
 		{
 			"id": "resetdefault.confirmation",
@@ -757,7 +757,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"txt": "Panorama nivellieren"
+			"txt": "Panorama ausrichten"
 		},
 		{
 			"id": "panoeditor.menubar.projection",
@@ -1081,7 +1081,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"txt": "Bilder zu HDR-Belichtungsreihen verknüpfen"
+			"txt": "Bilder zu Belichtungsreihen verknüpfen"
 		},
 		{
 			"id": "menubar.images.unlinkall",
@@ -1831,7 +1831,7 @@
 		},
 		{
 			"id": "resetdefaults",
-			"txt": "Standardwerte wiederherstellen"
+			"txt": "Standardeinstellungen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults",
@@ -1843,11 +1843,11 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link",
-			"txt": "Belichtungsreihen zu HDR zusammenfügen und die Bildpositionen verknüpfen"
+			"txt": "HDR-Modus aktivieren und die Bilder jeder Belichtungsreihe verknüpfen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink",
-			"txt": "Belichtungsreihen zu HDR zusammenfügen, aber die Bilder einzeln ausrichten"
+			"txt": "HDR-Modus aktivieren und alle Bilder einzeln ausrichten"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr",
@@ -2533,7 +2533,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.restoredefaults",
-			"txt": "Standardwerte wiederherstellen"
+			"txt": "Standardeinstellungen"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.initializingopencl",
@@ -5086,7 +5086,7 @@
 		},
 		{
 			"id": "publishtowebsite.sourcefiles",
-			"txt": "Quelldateien:"
+			"txt": "Quelldaten:"
 		},
 		{
 			"id": "publishtowebsite.projection",
@@ -5162,7 +5162,7 @@
 		},
 		{
 			"id": "publishtowebsite.create.sizelimitmobile.txt",
-			"txt": "Megapixel (bei zu großen Werten stürzt der Browser ab)"
+			"txt": "Megapixel"
 		},
 		{
 			"id": "publishtowebsite.autorotate",
@@ -5259,7 +5259,7 @@
 		},
 		{
 			"id": "cubicconverter.convertto.cubefaces",
-			"txt": "Würfelflächen, 6 separate Dateien"
+			"txt": "Würfelfläche, 6 separate Dateien"
 		},
 		{
 			"id": "cubicconverter.cubefacenaming",
@@ -5479,7 +5479,7 @@
 		},
 		{
 			"id": "gridsetup.dontchange",
-			"txt": "Nicht ändern"
+			"txt": "Nicht änderen"
 		},
 		{
 			"id": "gridsetup.setto",
@@ -5851,7 +5851,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod_short",
-			"txt": "Zusammenfügen mit:"
+			"txt": "Überblenden mit:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
@@ -6428,7 +6428,7 @@
 		},
 		{
 			"id": "menubar.view.gototab",
-			"txt": "Zu Registerkarte wechseln"
+			"txt": "Registerkarte"
 		},
 		{
 			"id": "menubar.view.nexttab",
@@ -6707,7 +6707,7 @@
 		},
 		{
 			"id": "menubar.apple.quit",
-			"txt": "%0 beenden"
+			"txt": "Beenden %0"
 		},
 		{
 			"id": "fileformatsettings.effort",

@@ -345,7 +345,7 @@
 		},
 		{
 			"id": "menubar.file.resetdefault",
-			"txt": "Standardeinstellungen zurücksetzen"
+			"txt": "Standard-Projekteinstellungen zurücksetzen"
 		},
 		{
 			"id": "resetdefault.confirmation",
@@ -757,7 +757,7 @@
 		},
 		{
 			"id": "panoeditor.menubar.edit.level",
-			"txt": "Panorama ausrichten"
+			"txt": "Panorama nivellieren"
 		},
 		{
 			"id": "panoeditor.menubar.projection",
@@ -1081,7 +1081,7 @@
 		},
 		{
 			"id": "menubar.images.linkbracketed",
-			"txt": "Bilder zu Belichtungsreihen verknüpfen"
+			"txt": "Bilder zu HDR-Belichtungsreihen verknüpfen"
 		},
 		{
 			"id": "menubar.images.unlinkall",
@@ -1831,7 +1831,7 @@
 		},
 		{
 			"id": "resetdefaults",
-			"txt": "Standardeinstellungen"
+			"txt": "Standardwerte wiederherstellen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults",
@@ -1843,11 +1843,11 @@
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.link",
-			"txt": "HDR-Modus aktivieren und die Bilder jeder Belichtungsreihe verknüpfen"
+			"txt": "Belichtungsreihen zu HDR zusammenfügen und die Bildpositionen verknüpfen"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.dontlink",
-			"txt": "HDR-Modus aktivieren und alle Bilder einzeln ausrichten"
+			"txt": "Belichtungsreihen zu HDR zusammenfügen, aber die Bilder einzeln ausrichten"
 		},
 		{
 			"id": "mainwindow.projectsettings.hdrdefaults.hdrdefaultmode.nohdr",
@@ -2533,7 +2533,7 @@
 		},
 		{
 			"id": "mainwindow.createpanoramatab.restoredefaults",
-			"txt": "Standardeinstellungen"
+			"txt": "Standardwerte wiederherstellen"
 		},
 		{
 			"id": "mainwindow.createpanoramatab.initializingopencl",
@@ -5086,7 +5086,7 @@
 		},
 		{
 			"id": "publishtowebsite.sourcefiles",
-			"txt": "Quelldaten:"
+			"txt": "Quelldateien:"
 		},
 		{
 			"id": "publishtowebsite.projection",
@@ -5162,7 +5162,7 @@
 		},
 		{
 			"id": "publishtowebsite.create.sizelimitmobile.txt",
-			"txt": "Megapixel"
+			"txt": "Megapixel (bei zu großen Werten stürzt der Browser ab)"
 		},
 		{
 			"id": "publishtowebsite.autorotate",
@@ -5259,7 +5259,7 @@
 		},
 		{
 			"id": "cubicconverter.convertto.cubefaces",
-			"txt": "Würfelfläche, 6 separate Dateien"
+			"txt": "Würfelflächen, 6 separate Dateien"
 		},
 		{
 			"id": "cubicconverter.cubefacenaming",
@@ -5479,7 +5479,7 @@
 		},
 		{
 			"id": "gridsetup.dontchange",
-			"txt": "Nicht änderen"
+			"txt": "Nicht ändern"
 		},
 		{
 			"id": "gridsetup.setto",
@@ -5851,7 +5851,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.mergemethod_short",
-			"txt": "Überblenden mit:"
+			"txt": "Zusammenfügen mit:"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.exposurefusesinglebrackets",
@@ -6428,7 +6428,7 @@
 		},
 		{
 			"id": "menubar.view.gototab",
-			"txt": "Registerkarte"
+			"txt": "Zu Registerkarte wechseln"
 		},
 		{
 			"id": "menubar.view.nexttab",
@@ -6707,7 +6707,7 @@
 		},
 		{
 			"id": "menubar.apple.quit",
-			"txt": "Beenden %0"
+			"txt": "%0 beenden"
 		},
 		{
 			"id": "fileformatsettings.effort",

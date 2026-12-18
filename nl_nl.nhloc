@@ -1737,7 +1737,7 @@
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.warningmixhdrldr",
-			"txt": "Uw project bevat een combinatie van HDR- en niet-HDR-bronafbeeldingen. Hoogstwaarschijnlijk zal dit tot onverwachte resultaten leiden!"
+			"txt": "Uw project bevat een combinatie van HDR- en LDR-bronafbeeldingen. Hoogstwaarschijnlijk zal dit tot onverwachte resultaten leiden!"
 		},
 		{
 			"id": "mainwindow.exposurehdrpanel.shouldenablehdrmode",
@@ -3049,7 +3049,7 @@
 		},
 		{
 			"id": "options.dcrawapp.orleaveempty",
-			"txt": "(laat leeg om de meegeleverde DCRaw te gebruiken)"
+			"txt": "(laat leeg om de met PTGui meegeleverde versie van DCRaw te gebruiken)"
 		},
 		{
 			"id": "options.dcrawapp.version",
@@ -4947,7 +4947,7 @@
 		},
 		{
 			"id": "err.removeworstcps.nocps",
-			"txt": "Het project heeft nog geen controlepunten."
+			"txt": "Het project heeft nog geen controlepunten. Er valt dus niets te verwijderen."
 		},
 		{
 			"id": "err.removeworstcps.didnothing",
@@ -6579,7 +6579,7 @@
 		},
 		{
 			"id": "linkbracketcustomdialog.caption.postfix",
-			"txt": "afbeeldingen"
+			"txt": "opnamen uit een belichtingsreeks"
 		},
 		{
 			"id": "linkbracketcustomdialog.err.toofewimages",

@@ -843,7 +843,7 @@
 		},
 		{
 			"id": "menubar.controlpoints.generateforselectedimages",
-			"txt": "Generar puntos de control para las imágenes seleccionadas."
+			"txt": "Generar puntos de control para las imágenes seleccionadas"
 		},
 		{
 			"id": "menubar.controlpoints.generatefor",

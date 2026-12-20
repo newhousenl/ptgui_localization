@@ -4762,6 +4762,10 @@
 			"txt": "A guardar o projeto"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "A processar %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "A carregar o projeto"
 		},

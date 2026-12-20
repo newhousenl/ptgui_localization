@@ -4826,6 +4826,10 @@
 			"txt": "Project opslaan"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "%0 verwerken"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Project laden"
 		},

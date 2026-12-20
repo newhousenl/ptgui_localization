@@ -4791,6 +4791,10 @@
 			"txt": "正在保存项目"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "正在处理 %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "正在加载项目"
 		},

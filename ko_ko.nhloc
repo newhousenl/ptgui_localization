@@ -4786,6 +4786,10 @@
 			"txt": "프로젝트 저장 중"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "%0 처리 중"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "프로젝트 불러오는 중"
 		},

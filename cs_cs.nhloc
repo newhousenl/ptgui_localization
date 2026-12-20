@@ -4888,6 +4888,10 @@
 			"txt": "Ukládání projektu"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Zpracování %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Načítání projektu"
 		},

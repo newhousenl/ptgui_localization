@@ -4790,6 +4790,10 @@
 			"txt": "正在儲存專案"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "正在處理 %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "正在載入專案"
 		},

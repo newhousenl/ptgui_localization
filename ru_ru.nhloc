@@ -4890,6 +4890,10 @@
 			"txt": "Сохранение проекта"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Обработка %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Загрузка проекта"
 		},

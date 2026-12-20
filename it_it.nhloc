@@ -4887,6 +4887,10 @@
 			"txt": "Salvataggio del progetto"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Elaborazione di %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Caricamento del progetto"
 		},

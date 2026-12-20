@@ -5014,6 +5014,10 @@
     "txt": "Saving project"
 },
 {
+    "id": "txt.processingproject",
+    "txt": "Processing %0"
+},
+{
     "id": "txt.loadingproject",
     "txt": "Loading project"
 },

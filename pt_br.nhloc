@@ -4763,6 +4763,10 @@
 			"txt": "Salvando projeto"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Processando %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Carregando projeto"
 		},

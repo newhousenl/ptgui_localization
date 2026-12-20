@@ -4794,6 +4794,10 @@
 			"txt": "Enregistrement du projet"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Traitement de %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Chargement du projet"
 		},

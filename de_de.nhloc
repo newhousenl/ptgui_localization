@@ -4841,6 +4841,10 @@
 			"txt": "Projekt wird gespeichert"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "%0 wird verarbeitet"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Projekt wird geladen"
 		},

@@ -4851,6 +4851,10 @@
 			"txt": "プロジェクトを保存中"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "%0 を処理中"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "プロジェクトを読み込み中"
 		},

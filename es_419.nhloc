@@ -4768,6 +4768,10 @@
 			"txt": "Guardando proyecto"
 		},
 		{
+			"id": "txt.processingproject",
+			"txt": "Procesando %0"
+		},
+		{
 			"id": "txt.loadingproject",
 			"txt": "Cargando proyecto"
 		},

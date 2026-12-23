@@ -5094,7 +5094,7 @@
 		},
 		{
 			"id": "publishtowebsite.sourcefiles",
-			"txt": "Quelldaten:"
+			"txt": "Quelldateien:"
 		},
 		{
 			"id": "publishtowebsite.projection",
@@ -5267,7 +5267,7 @@
 		},
 		{
 			"id": "cubicconverter.convertto.cubefaces",
-			"txt": "Würfelfläche, 6 separate Dateien"
+			"txt": "Würfelflächen, 6 separate Dateien"
 		},
 		{
 			"id": "cubicconverter.cubefacenaming",
@@ -5487,7 +5487,7 @@
 		},
 		{
 			"id": "gridsetup.dontchange",
-			"txt": "Nicht änderen"
+			"txt": "Nicht ändern"
 		},
 		{
 			"id": "gridsetup.setto",
@@ -6347,11 +6347,11 @@
 		},
 		{
 			"id": "trialversion.trystandard",
-			"txt": "PTGui Standard ausprobieren"
+			"txt": "PTGui Standard testen"
 		},
 		{
 			"id": "trialversion.trypro",
-			"txt": "PTGui Pro ausprobieren"
+			"txt": "PTGui Pro testen"
 		},
 		{
 			"id": "trialversion.whatsthedifference",
@@ -7560,7 +7560,7 @@
 		{
 			"id": "projectsettingstab.misc.useexiforientation",
 			"helptext": "Legt den Umgang mit Bildern mit dem EXIF-Hochformat-Tag fest.",
-			"morehelptext": "<br><br>Wenn ein Bild im Hochformat aufgenommen wird, erstellen viele Kameras ein Bild im Querformat mit einem zusätzlichen EXIF-Orientierungs-Tag. Das Orientierungs-Tag informiert über die tatsächliche Ausrichtung des Bildes. Diese Einstellung legt fest, wie PTGui diese Bilder behandelt.<br><br><b>Nicht ausgewählt:</b> Die Ausrichtung wird ignoriert, das Bild wird als Querformatbild geladen. Wenn ein solches Bild einem neuen PTGui-Projekt hinzugefügt wird, wird ein geeigneter @roll@ angewendet, um das Bild ins Hochformat zu bringen, aber technisch wird es als Querformatbild behandelt.<br><br><b>Ausgewählt:</b> Beim Laden wird die richtige Ausrichtung angewendet, um das Bild im Hochformat zu laden.<br><br>Diese Einstellung wurde ursprünglich zur Kompatibilität mit anderen Anwendungen hinzugefügt, die das Orientierungs-Tag nicht unterstützen. Da heutzutage die meisten Anwendungen das Orientierungs-Tag unterstützen, wird empfohlen, diese Einstellung aktiviert zu lassen.<br><br>Diese Einstellung können Sie nicht mehr änderen, nachdem Sie Bilder geladen haben. Sie müssen sie vor dem Laden des ersten Bildes entsprechend setzen."
+			"morehelptext": "<br><br>Wenn ein Bild im Hochformat aufgenommen wird, erstellen viele Kameras ein Bild im Querformat mit einem zusätzlichen EXIF-Orientierungs-Tag. Das Orientierungs-Tag informiert über die tatsächliche Ausrichtung des Bildes. Diese Einstellung legt fest, wie PTGui diese Bilder behandelt.<br><br><b>Nicht ausgewählt:</b> Die Ausrichtung wird ignoriert, das Bild wird als Querformatbild geladen. Wenn ein solches Bild einem neuen PTGui-Projekt hinzugefügt wird, wird ein geeigneter @roll@ angewendet, um das Bild ins Hochformat zu bringen, aber technisch wird es als Querformatbild behandelt.<br><br><b>Ausgewählt:</b> Beim Laden wird die richtige Ausrichtung angewendet, um das Bild im Hochformat zu laden.<br><br>Diese Einstellung wurde ursprünglich zur Kompatibilität mit anderen Anwendungen hinzugefügt, die das Orientierungs-Tag nicht unterstützen. Da heutzutage die meisten Anwendungen das Orientierungs-Tag unterstützen, wird empfohlen, diese Einstellung aktiviert zu lassen.<br><br>Diese Einstellung können Sie nicht mehr ändern, nachdem Sie Bilder geladen haben. Sie müssen sie vor dem Laden des ersten Bildes entsprechend setzen."
 		},
 		{
 			"id": "projectsettingstab.misc.useexif",
